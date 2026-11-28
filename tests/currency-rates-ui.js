@@ -65,7 +65,12 @@ async function loadPage(pagePath, mode, params = {}) {
   check('freshness shows last retrieval timestamp', t.includes('Last checked: 2026-10-30 12:00 UTC'), t);
   const link = fresh && fresh.querySelector('a');
   check('freshness has a Frankfurter attribution link', !!link && link.href === 'https://frankfurter.dev/' && link.textContent === 'Frankfurter' && link.rel.includes('noopener'), link && link.outerHTML);
-  check('freshness has reference-rate disclosure', t.includes('Reference rates, not live trading prices.'), t);
+  check('freshness line has no extra disclaimer sentence', !t.includes('not live trading prices'), t);
+  check('freshness line is exactly the required rate-information line and nothing else', t === 'Reference-rate date: 2026-10-29 \u00b7 Last checked: 2026-10-30 12:00 UTC \u00b7 Source: Frankfurter.', JSON.stringify(t));
+  const OFFLINE_WORDING = /offline|off-line|fallback|fall back|backup|cached|stale|built-in|could not be loaded|out of date/i;
+  const noteText = doc.getElementById('conversionNote').textContent;
+  check('conversion note carries no offline/fallback wording', !OFFLINE_WORDING.test(noteText) && noteText === 'Results update instantly as you type.', noteText);
+  check('category description carries no offline/fallback wording', !OFFLINE_WORDING.test(doc.getElementById('activeCategoryDescription').textContent), doc.getElementById('activeCategoryDescription').textContent);
   check('no page errors', errs.length === 0, errs.join(' | '));
 
   // 2) Reverse direction + other pairs through the same formula the site uses
@@ -85,18 +90,25 @@ async function loadPage(pagePath, mode, params = {}) {
   check('1 USD -> SOS = 571', Math.abs(await setPair('USD', 'SOS', 1) - 571) < 0.1);
   check('571 SOS -> USD ~ 1', Math.abs(await setPair('SOS', 'USD', 571) - 1) < 0.001);
   check('1 EUR -> BGN = 1.95583', Math.abs(await setPair('EUR', 'BGN', 1) - 1.95583) < 1e-4);
-  const bgn = doc.getElementById('currencyFreshness').textContent;
-  check('BGN shows legacy fixed-conversion notice', /Legacy fixed conversion/.test(bgn) && bgn.includes('1 EUR = 1.95583 BGN') && /not a live market rate/.test(bgn), bgn);
+  const bgnLine = doc.getElementById('currencyFreshness').textContent;
+  check('BGN: status line is still only the required line', /^Reference-rate date: 2026-10-29 \u00b7 Last checked: 2026-10-30 12:00 UTC \u00b7 Source: Frankfurter\.$/.test(bgnLine), bgnLine);
+  const bgn = doc.getElementById('currencyRateNotes').textContent;
+  check('BGN shows legacy fixed-conversion notice (separate note)', /Legacy fixed conversion/.test(bgn) && bgn.includes('1 EUR = 1.95583 BGN') && /not a live market rate/.test(bgn), bgn);
   check('1 EUR -> HRK = 7.5345', Math.abs(await setPair('EUR', 'HRK', 1) - 7.5345) < 1e-4);
   await setPair('USD', 'SOS', 1);
-  check('SOS shows official-rate caveat', /official rate can differ/.test(doc.getElementById('currencyFreshness').textContent));
+  check('SOS shows official-rate caveat (separate note)', /official rate can differ/.test(doc.getElementById('currencyRateNotes').textContent) && !/official rate/.test(doc.getElementById('currencyFreshness').textContent));
   w.close();
 
-  // 3) Remote unavailable -> offline snapshot, clearly disclosed (never silently presented as live)
+  // 3) Remote unavailable -> bundled /rates.json is still loaded (rate system unchanged), but the page shows NO
+  //    offline/fallback wording anywhere and no status line (the bundled snapshot has no reference date/last-checked time).
   for (const mode of ['remote-down', 'remote-http-error', 'remote-incomplete']) {
     ({ w, errs } = await loadPage('currency/usd-to-kes', mode));
     const f = w.document.getElementById('currencyFreshness');
-    check(`${mode}: falls back to /rates.json and discloses it`, w.__fetched.some((x) => x.url.endsWith('/rates.json') && x.cache === 'no-store') && !!f && /could not be loaded/.test(f.textContent) && /2026-07-23/.test(f.textContent), f && f.textContent);
+    check(`${mode}: still falls back to /rates.json (rate system unchanged)`, w.__fetched.some((x) => x.url.endsWith('/rates.json') && x.cache === 'no-store'), JSON.stringify(w.__fetched));
+    check(`${mode}: no offline/fallback wording or status line shown`, (!f || f.hidden || f.textContent === '') && !OFFLINE_WORDING.test(w.document.getElementById('conversionNote').textContent), f && f.textContent);
+    const nn = w.document.getElementById('currencyRateNotes');
+    check(`${mode}: notes element also hidden/empty (no stray text)`, !nn || nn.hidden || nn.textContent === '', nn && nn.textContent);
+    check(`${mode}: conversion still computes`, Number.isFinite(parseFloat(String(w.document.getElementById('toValue').value).replace(/,/g, ''))), w.document.getElementById('toValue').value);
     check(`${mode}: no errors`, errs.length === 0, errs.join(' | '));
     w.close();
   }
@@ -105,7 +117,7 @@ async function loadPage(pagePath, mode, params = {}) {
   ({ w, errs } = await loadPage('currency/usd-to-kes', 'live'));
   const T = w.__t.T;
   const langs = Object.keys(T);
-  const KEYS = ['currencyFreshObserved', 'currencyFreshChecked', 'currencyFreshSource', 'currencyFreshDisclaimer', 'currencyFreshLegacy', 'currencyFreshOffline', 'currencyFreshBuiltin', 'currencyFreshOfficial', 'currencyFreshPegged'];
+  const KEYS = ['currencyFreshObserved', 'currencyFreshChecked', 'currencyFreshSource', 'currencyFreshLegacy', 'currencyFreshOfficial', 'currencyFreshPegged'];
   const ph = (x) => (x.match(/\{\w+\}/g) || []).sort().join(',');
   check('14 supported languages found', langs.length === 14, langs.join(','));
   for (const lang of langs) {
@@ -120,11 +132,20 @@ async function loadPage(pagePath, mode, params = {}) {
     w.document.getElementById('fromUnit').value = 'EUR'; w.document.getElementById('toUnit').value = 'BGN';
     w.__t.update();
     const node = w.document.getElementById('currencyFreshness');
+    const notes = w.document.getElementById('currencyRateNotes');
     const expectObserved = T[lang].messages.currencyFreshObserved.replace('{DATE}', '2026-10-29');
+    const expectExact = expectObserved + ' \u00b7 ' + T[lang].messages.currencyFreshChecked.replace('{TIME}', '2026-10-30 12:00 UTC') + ' \u00b7 ' + T[lang].messages.currencyFreshSource.replace('{SOURCE}', 'Frankfurter') + '.';
+    check(`${lang}: status line is exactly the translated required line (nothing else)`, node.textContent === expectExact && !node.hidden, JSON.stringify(node.textContent) + ' vs ' + JSON.stringify(expectExact));
     const expectLegacy = T[lang].messages.currencyFreshLegacy.replace(/\{CODE\}/g, 'BGN').replace('{RATE}', '1.95583');
     check(`${lang}: freshness line rendered in that language (date, legacy fixed conversion, disclaimer, link)`,
-      node.textContent.includes(expectObserved) && node.textContent.includes(expectLegacy) && node.textContent.includes(T[lang].messages.currencyFreshDisclaimer) && !!node.querySelector('a[href="https://frankfurter.dev"]'), node.textContent);
+      node.textContent.includes(expectObserved) && node.textContent.endsWith('.') && !node.textContent.includes(expectLegacy) && !!node.querySelector('a[href="https://frankfurter.dev"]') && node.querySelector('a').textContent === 'Frankfurter' && notes.textContent === expectLegacy, node.textContent + ' || ' + notes.textContent);
   }
+  for (const lang of langs) {
+    const m = T[lang].messages, c = T[lang].calculators;
+    const gone = ['currencyOfflineNote', 'currencyFreshOffline', 'currencyFreshBuiltin', 'currencyFreshDisclaimer'].filter((k) => k in m);
+    check(`${lang}: removed offline status keys are gone`, !gone.length, gone.join(','));
+  }
+  check('en: currency widget strings have no offline/fallback wording', ['currencyDesc', 'currencyLiveRatesFailedPrompt', 'currencyNeedEndpointPrompt'].every((k) => !OFFLINE_WORDING.test(T.en.calculators[k])) && !OFFLINE_WORDING.test(T.en.common.addApiEndpoint) && !OFFLINE_WORDING.test(T.en.common.couldNotLoadRates));
   w.close();
   process.exit(failures ? 1 : 0);
 })();
