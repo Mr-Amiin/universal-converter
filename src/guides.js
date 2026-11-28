@@ -164,11 +164,7 @@
       // guides) and sitemapCategories (confirmed real landing page), so
       // every slug reaching this loop is known-real one way or the
       // other. A category we have no record of anywhere (no guides, not
-      // in sitemap.html) is never in this list at all — we don't
-      // fabricate a "Soon" chip for something we can't confirm exists,
-      // since that would mean hardcoding its name. applyFilters() still
-      // supports a data-soon="1" chip below as a defensive no-op, in
-      // case a future static chip is ever added by hand.
+      // in sitemap.html) is never in this list at all.
       orderedSlugs.forEach(function (slug) {
         var hasGuides = localSlugs.indexOf(slug) !== -1;
         var sitemapEntry = sitemapCategories[slug];
@@ -200,24 +196,7 @@
     }
 
     function applyFilters() {
-      var chip = chipsWrap.querySelector('.guide-chip[data-soon="1"].is-active');
-      var isSoon = !!chip;
       var visibleCount = 0;
-
-      if (isSoon) {
-        // A genuinely nonexistent category: no real URL to send people
-        // to, so point them back at the full sitemap instead of guessing.
-        cards.forEach(function (card) {
-          card.hidden = true;
-        });
-        var label = chip.textContent.replace(/Soon\s*$/i, "").trim();
-        emptyTitle.textContent = "New " + label + " guides are coming soon.";
-        emptyLink.textContent = "Browse all categories \u2192";
-        emptyLink.href = "sitemap.html";
-        emptyState.hidden = false;
-        resultCount.textContent = "";
-        return;
-      }
 
       cards.forEach(function (card) {
         var matchesCategory = activeChip === "all" || card.dataset.category === activeChip;
