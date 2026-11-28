@@ -133,8 +133,8 @@
     },
     "currency": {
       "name": "Divisa",
-      "description": "Convierte las principales monedas mundiales con tasas de respaldo sin conexión.",
-      "note": "Las tasas de moneda son estimaciones sin conexión a menos que se carguen tasas en vivo de la API."
+      "description": "Convierte las principales monedas mundiales.",
+      "note": "Los resultados se actualizan al instante mientras escribes."
     }
   },
   "prefixes": {

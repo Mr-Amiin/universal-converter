@@ -133,8 +133,8 @@
     },
     "currency": {
       "name": "Moeda",
-      "description": "Converta as principais moedas mundiais com taxas de reserva offline.",
-      "note": "As taxas de câmbio são estimativas offline, a menos que taxas da API em tempo real tenham sido carregadas."
+      "description": "Converta as principais moedas mundiais.",
+      "note": "Os resultados são atualizados instantaneamente enquanto você digita."
     }
   },
   "prefixes": {

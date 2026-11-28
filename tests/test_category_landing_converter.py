@@ -14,6 +14,7 @@ landing pages and prove that pages not yet converted are byte-identical to HEAD.
 """
 import functools
 import http.server
+import json
 import math
 import os
 import re
@@ -84,6 +85,80 @@ HOMEPAGE_LINK_FIX_FILES = frozenset({
     "weight-converter.html",
     "what-is-a-kilometer.html",
 })
+
+
+# --- Approved currency wording change (offline/fallback messaging cleanup) ---------------------------------------
+# The ONLY text differences from HEAD that the currency pages / hub may carry. Exact strings, nothing broader: a page
+# that differs from HEAD in any other way is still reported as modified.
+APPROVED_CURRENCY_WORDING = (
+    ("Currency uses offline fallback rates unless live API rates were loaded.", "Results update instantly as you type."),
+    ("Convert major world currencies with offline fallback rates and optional API support.", "Convert major world currencies."),
+    ("Rates may use offline fallback data", "Rates are reference rates"),
+)
+# Exact file names changed by the same cleanup that have no simple text-for-text form (the readable source of the
+# already-allowed app.js, and the test that covers it). i18n-seo/*.json is verified structurally instead.
+APPROVED_CURRENCY_WORDING_EXACT_FILES = frozenset({"src/app.js", "tests/currency-rates-ui.js"})
+_CURRENCY_PAGE_RE = re.compile(r"currency/[^/]+/index\.html")
+_I18N_SEO_RE = re.compile(r"i18n-seo/[a-z]{2}\.json")
+
+
+def apply_approved_currency_wording(text):
+    for old, new in APPROVED_CURRENCY_WORDING:
+        text = text.replace(old, new)
+    return text
+
+
+def page_matches_approved_wording(current_bytes, head_bytes):
+    """True only if the current page is byte-identical to HEAD with the approved replacements applied."""
+    return current_bytes == apply_approved_currency_wording(head_bytes.decode("utf8")).encode("utf8")
+
+
+def i18n_seo_matches_approved_wording(current_text, head_text):
+    """True only if the sole difference from HEAD is categories.currency.description / .note."""
+    cur, head = json.loads(current_text), json.loads(head_text)
+    for doc in (cur, head):
+        for key in ("description", "note"):
+            doc["categories"]["currency"].pop(key, None)
+    return cur == head
+
+
+def git_head_bytes(paths, chunk=1000):
+    """HEAD contents of many files through one `git cat-file --batch` per chunk (not one git process per file)."""
+    result = {}
+    paths = list(paths)
+    for i in range(0, len(paths), chunk):
+        part = paths[i:i + chunk]
+        out = subprocess.run(
+            ["git", "cat-file", "--batch"], cwd=ROOT, check=True, capture_output=True,
+            input="".join(f"HEAD:{p}\n" for p in part).encode("utf8"),
+        ).stdout
+        pos = 0
+        for p in part:
+            nl = out.index(b"\n", pos)
+            header = out[pos:nl].split()
+            if header[-1] == b"missing":
+                raise AssertionError(f"{p} is not in HEAD")
+            size = int(header[2])
+            result[p] = out[nl + 1:nl + 1 + size]
+            pos = nl + 1 + size + 1
+    return result
+
+
+def approved_currency_wording_paths(paths):
+    """Subset of `paths` whose change from HEAD is exactly the approved currency wording change and nothing else."""
+    paths = set(paths)
+    ok = paths & APPROVED_CURRENCY_WORDING_EXACT_FILES
+    pages = sorted(p for p in paths if _CURRENCY_PAGE_RE.fullmatch(p))
+    seo = sorted(p for p in paths if _I18N_SEO_RE.fullmatch(p))
+    heads = git_head_bytes(pages)
+    for p in pages:
+        if page_matches_approved_wording((ROOT / p).read_bytes(), heads.pop(p)):
+            ok.add(p)
+    heads = git_head_bytes(seo)
+    for p in seo:
+        if i18n_seo_matches_approved_wording((ROOT / p).read_text(encoding="utf8"), heads[p].decode("utf8")):
+            ok.add(p)
+    return ok
 
 # The existing SEO conversion page each landing converter was copied from. Each
 # was verified at runtime to initialise as its own category. (digital has no SEO
@@ -218,6 +293,42 @@ def convert(page, from_id, to_id, value):
     return page.input_value("#toValue")
 
 
+
+class TestApprovedCurrencyWordingGuard(unittest.TestCase):
+    """The narrow exemption must not become a loophole for unrelated page modifications."""
+
+    HEAD = (
+        '<p id="activeCategoryDescription">Convert major world currencies with offline fallback rates and optional API support.</p>'
+        '<p class="conversion-note" id="conversionNote">Currency uses offline fallback rates unless live API rates were loaded.</p>'
+        '<footer>unrelated</footer>'
+    )
+
+    def test_exactly_the_approved_replacements_are_accepted(self):
+        cur = apply_approved_currency_wording(self.HEAD)
+        self.assertNotIn("offline", cur)
+        self.assertTrue(page_matches_approved_wording(cur.encode("utf8"), self.HEAD.encode("utf8")))
+
+    def test_any_additional_change_is_rejected(self):
+        cur = apply_approved_currency_wording(self.HEAD)
+        for tampered in (cur.replace("unrelated", "changed"), cur + " ", cur.replace("Results update", "Results refresh")):
+            self.assertFalse(page_matches_approved_wording(tampered.encode("utf8"), self.HEAD.encode("utf8")))
+
+    def test_unmodified_old_wording_is_not_mistaken_for_approved(self):
+        self.assertFalse(page_matches_approved_wording(self.HEAD.encode("utf8"), self.HEAD.encode("utf8")))
+
+    def test_i18n_seo_only_currency_description_and_note_may_differ(self):
+        head = json.dumps({"categories": {"currency": {"name": "X", "description": "a", "note": "b"}, "length": {"description": "c"}}})
+        ok = json.dumps({"categories": {"currency": {"name": "X", "description": "A2", "note": "B2"}, "length": {"description": "c"}}})
+        bad_other = json.dumps({"categories": {"currency": {"name": "X", "description": "A2", "note": "B2"}, "length": {"description": "changed"}}})
+        bad_name = json.dumps({"categories": {"currency": {"name": "Y", "description": "a", "note": "b"}, "length": {"description": "c"}}})
+        self.assertTrue(i18n_seo_matches_approved_wording(ok, head))
+        self.assertFalse(i18n_seo_matches_approved_wording(bad_other, head))
+        self.assertFalse(i18n_seo_matches_approved_wording(bad_name, head))
+
+    def test_unlisted_files_are_never_exempt(self):
+        self.assertEqual(approved_currency_wording_paths({"length/index.html", "app.js.bak", "i18n-seo/readme.json", "currency/index.html.orig"}), set())
+
+
 class TestLandingStructure(unittest.TestCase):
     """1, 8: placement after the H1 and preservation of existing page content."""
 
@@ -294,7 +405,7 @@ class TestLandingStructure(unittest.TestCase):
                 # normalise CRLF (a Windows checkout with core.autocrlf) so only content is compared
                 cur = (ROOT / cat / "index.html").read_bytes().decode("utf8").replace("\r\n", "\n")
                 cur_rest, cur_block = strip_known(cur)
-                head_rest, head_block = strip_known(git_head(f"{cat}/index.html"))
+                head_rest, head_block = strip_known(apply_approved_currency_wording(git_head(f"{cat}/index.html")))
                 self.assertIsNotNone(cur_block, "the converter block must be present")
                 self.assertEqual(cur.count(cur_block), 1)
                 if head_block is not None:
@@ -753,6 +864,9 @@ class TestExistingPagesUnaffected(BrowserCase):
         # a baseline entry ending in "/" therefore exempts everything beneath it.
         exempt_dirs = tuple(p for p in preexisting if p.endswith("/"))
         stray = {p for p in set(changed + untracked) - allowed - preexisting if not p.startswith(exempt_dirs)}
+        # The approved currency wording change is recognised ONLY when the file equals HEAD apart from exactly those
+        # replacements; any other edit to the same files stays in `stray` and fails here.
+        stray -= approved_currency_wording_paths(stray)
         self.assertEqual(stray, set())
 
     def test_sample_seo_pages_every_category_identical_to_head(self):

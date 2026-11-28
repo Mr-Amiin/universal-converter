@@ -133,8 +133,8 @@
     },
     "currency": {
       "name": "Währung",
-      "description": "Wichtige Weltwährungen mit Offline-Fallback-Kursen umrechnen.",
-      "note": "Währungskurse sind Offline-Schätzungen, sofern keine Live-API-Kurse geladen wurden."
+      "description": "Wichtige Weltwährungen umrechnen.",
+      "note": "Die Ergebnisse werden beim Tippen sofort aktualisiert."
     }
   },
   "prefixes": {
