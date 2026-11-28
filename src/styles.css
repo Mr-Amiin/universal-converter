@@ -10,6 +10,9 @@ color-scheme: light;
 --accent-strong: #087d7a;
 --accent-soft: #dff7f4;
 --warm: #f4a83d;
+/* Category icon chips: white SVG strokes need >= 3:1 across the whole gradient. */
+--icon-chip-start: #0f9f9a;
+--icon-chip-end: #c0840a;
 --danger: #cf3d4f;
 --shadow: 0 18px 50px rgba(21, 32, 46, 0.11);
 --radius: 8px;
@@ -31,6 +34,8 @@ color-scheme: dark;
 --accent-strong: #72ded7;
 --accent-soft: #143f3d;
 --warm: #f6bd60;
+--icon-chip-start: #2b9f97;
+--icon-chip-end: #c0840a;
 --danger: #ff6b7a;
 --shadow: 0 18px 50px rgba(0, 0, 0, 0.35);
 }
@@ -1450,7 +1455,7 @@ place-items: center;
 width: 42px;
 height: 34px;
 color: #ffffff;
-background: linear-gradient(135deg, var(--accent), var(--warm));
+background: linear-gradient(135deg, var(--icon-chip-start), var(--icon-chip-end));
 border-radius: var(--radius);
 font-size: 0.66rem;
 font-weight: 900;
