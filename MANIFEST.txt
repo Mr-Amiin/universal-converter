@@ -80,7 +80,7 @@ Scope of these changes (no other files were touched):
     originalText/originalHtml caching mechanism.
 
 Explicitly NOT included/changed by these files:
-  - None of the 327,527 generated SEO conversion-page HTML files.
+  - None of the generated conversion-page HTML files.
   - Sitemaps, canonical URLs, SEO titles.
   - Conversion factors, formulas, UNIT_META, unit IDs, category IDs,
     category order, resolver logic.
