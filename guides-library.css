@@ -1,0 +1,77 @@
+/* Measurement Knowledge Centre. Loaded only by guides.html, guide pages and author pages.
+   Every rule is scoped to a gl-* class or to the guide body classes, so converter pages are unaffected. */
+body.guide-article .gl-shell,body.guides-page .page-shell{min-width:0}
+.gl-crumbs{margin:1rem 0;font-size:.88rem;color:var(--muted)}
+.gl-crumbs ol{display:flex;flex-wrap:wrap;gap:.4rem;margin:0;padding:0;list-style:none}
+.gl-crumbs li:not(:last-child)::after {
+content:"/";margin-left:.4rem
+}
+.gl-crumbs a{color:var(--accent-strong)}
+body.guide-article .gl-shell>.gl-crumbs,body.guide-article .gl-shell>article,body.guide-article .gl-shell>header,body.guide-article .gl-shell>.gl-content{width:100%;max-width:860px;margin-left:auto;margin-right:auto}
+.gl-hero h1{overflow-wrap:break-word}
+.gl-meta{margin:.5rem 0 0;color:var(--muted);font-size:.9rem;line-height:1.6}
+.gl-meta a{color:var(--accent-strong);text-decoration:underline}
+.gl-content{min-width:0;padding:1.5rem 0 2rem;color:var(--text);font-size:1.03rem;line-height:1.75;overflow-wrap:break-word}
+.gl-content h2{margin:2.2rem 0 .7rem;font-size:1.55rem;line-height:1.25;scroll-margin-top:calc(var(--header-height,70px) + 1rem)}
+.gl-content h3{margin:1.5rem 0 .4rem;font-size:1.15rem;line-height:1.35}
+.gl-content p{margin:.7rem 0}
+.gl-content ul,.gl-content ol{padding-left:1.35rem}
+.gl-content li{margin:.3rem 0}
+.gl-content a{color:var(--accent-strong);text-decoration:underline;text-underline-offset:2px}
+.gl-toc{margin:1.5rem 0;padding:1rem 1.2rem;background:var(--surface);border:1px solid var(--line);border-radius:var(--radius)}
+.gl-toc p{margin:0 0 .4rem}
+.gl-toc ol{columns:2 17rem;column-gap:2rem;margin:0;font-size:.94rem}
+.gl-toc li{break-inside:avoid}
+.gl-table{max-width:100%;margin:1.2rem 0;overflow-x:auto;background:var(--surface);border:1px solid var(--line);border-radius:var(--radius)}
+.gl-table:focus-visible{outline:2px solid var(--accent);outline-offset:2px}
+.gl-table table{width:100%;border-collapse:collapse;font-size:.93rem;line-height:1.5;overflow-wrap:normal}
+.gl-table caption{padding:.75rem .85rem;text-align:left;font-weight:800;border-bottom:1px solid var(--line)}
+.gl-table th,.gl-table td{min-width:6.5rem;padding:.55rem .85rem;text-align:left;vertical-align:top;border-bottom:1px solid var(--line)}
+.gl-table th{background:var(--surface-strong)}
+.gl-table tbody tr:last-child td{border-bottom:0}
+.gl-formula{margin:1rem 0;padding:.65rem 1rem;overflow-x:auto;background:var(--surface-strong);border-left:4px solid var(--accent);border-radius:var(--radius);font-family:ui-monospace,SFMono-Regular,Menlo,Consolas,monospace;font-size:.92rem}
+.gl-content .gl-formula p{margin:.25rem 0}
+.gl-example{margin:1.4rem 0;padding:.2rem 1.2rem .6rem;background:var(--surface);border:1px solid var(--line);border-top:3px solid var(--accent);border-radius:var(--radius)}
+.gl-content .gl-example h3{margin-top:.9rem}
+.gl-note{margin:1.2rem 0;padding:.3rem 1.1rem;background:var(--accent-soft);border:1px solid var(--line);border-radius:var(--radius)}
+.gl-figure{margin:1.5rem 0;padding:1rem;color:var(--text);background:var(--surface);border:1px solid var(--line);border-radius:var(--radius)}
+.gl-figure svg{display:block;width:100%;max-width:640px;height:auto;margin:0 auto}
+.gl-figure figcaption{margin-top:.5rem;color:var(--muted);font-size:.88rem;text-align:center}
+.gl-content ul.gl-tools{display:flex;flex-wrap:wrap;gap:.6rem;padding:0;list-style:none}
+.gl-content .gl-tools li{margin:0}
+.gl-content .gl-tools a{display:inline-block;padding:.5rem .85rem;background:var(--surface);border:1px solid var(--line);border-radius:999px;font-weight:700;font-size:.92rem;text-decoration:none}
+.gl-content .gl-tools a:hover{border-color:var(--accent)}
+.gl-content .gl-list li{margin:.65rem 0}
+.gl-list li>a{display:block;font-weight:700}
+.gl-list li>span{display:block;color:var(--muted);font-size:.9rem;line-height:1.55}
+.gl-author{margin:2rem 0;padding:.4rem 1.2rem;background:var(--surface);border:1px solid var(--line);border-radius:var(--radius)}
+.gl-disclaimer{color:var(--muted);font-size:.88rem}
+body.guides-page .page-shell>.gl-crumbs{margin-top:1rem}
+/* The shared sticky toolbar would cover too much of a phone screen with nine categories. */
+.gl-toolbar .guides-chips{flex-wrap:wrap}
+.gl-group{margin:0 0 2.4rem;scroll-margin-top:calc(var(--header-height,70px) + 11rem)}
+.gl-group>h2{margin:0 0 1rem;color:var(--text);font-size:1.6rem}
+/* .guide-card sets no display, but these keep [hidden] reliable if that ever changes. */
+.gl-group[hidden],.guide-card[hidden],#featuredGuides[hidden],#readingPaths[hidden],#guidesEmpty[hidden]{display:none!important}
+.guides-page .guide-card h3{overflow-wrap:break-word}
+.guides-page .guide-card-meta{flex-wrap:wrap}
+.gl-paths{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:1rem}
+.gl-path{padding:.9rem 1.1rem;background:var(--surface);border:1px solid var(--line);border-radius:var(--radius)}
+.gl-path h3{margin:.1rem 0 .6rem;font-size:1.05rem}
+.gl-path ul{margin:0;padding-left:1.1rem;line-height:1.5}
+.gl-path li{margin:.4rem 0}
+.gl-path a{color:var(--accent-strong)}
+@media (max-width:1000px){.gl-paths{grid-template-columns:repeat(2,minmax(0,1fr))}}
+@media (max-width:720px){
+  .gl-figure{overflow-x:auto}
+  .gl-figure svg{min-width:520px}
+  .gl-figure figcaption{position:sticky;left:0}
+  .gl-content{font-size:1rem}
+  .gl-content h2{font-size:1.35rem}
+  body.guide-article .gl-hero h1{font-size:1.8rem;line-height:1.18}
+  .gl-paths{grid-template-columns:1fr}
+  .gl-toolbar{position:static}
+  .gl-toolbar .guides-chips{flex-wrap:nowrap;overflow-x:auto}
+  .gl-table th,.gl-table td{min-width:5.5rem;padding:.5rem .6rem}
+}
+@media print{.gl-toc,.gl-tools,.ad-band,.in-content-ad{display:none!important}}

@@ -1,0 +1,116 @@
+---
+{"slug":"metric-vs-imperial","modified":"2026-11-28","legacy":true,"category":"general","featured":true,
+"title":"Metric vs Imperial vs US Customary: A Practical Guide",
+"seo_title":"Metric vs Imperial vs US Customary Units: A Practical Guide",
+"description":"Compare metric, British imperial and US customary units, including different gallons, pints and tons, with exact factors and worked examples.",
+"summary":"Three systems, shared names and different sizes: gallons, pints, tons and fluid ounces explained.",
+"keywords":"imperial gallon us gallon pint ton fluid ounce SI",
+"tools":[["/length/","Length converter"],["/volume/","Volume converter"],["/weight/","Weight converter"],["/liter-to-gallon/","Liter to gallon"],["/kg-to-lbs/","Kilograms to pounds"],["/meter-to-feet/","Meter to feet"],["/miles-to-km/","Miles to kilometers"]],
+"related":["unit-converter","weight-converter","fuel-economy-mpg-l-100km-guide","recipe-scaling-guide"],
+"sources":[["nist811","SI usage, inch and foot definitions, US gallon and survey foot factors"],["uk-act","Imperial yard, gallon, pound and acre definitions"],["sp330","SI units and decimal structure"]]}
+---
+A British recipe, an American paint tin and a European product label can all mention volume while meaning different sizes. "Metric versus imperial" is often presented as a two-way choice, but three systems are in everyday circulation: the metric system in its modern SI form, the British imperial system and United States customary measure. The last two share many names and several sizes, which is exactly why the exceptions cause trouble.
+
+## Who this guide is for
+Importers, travellers, home cooks, students, mechanics and anyone reading specifications from another country need to identify the system before converting. The most useful habit is to ask where a document was written and which standard it follows.
+
+## The metric system and SI
+Metric units are built from a few reference units and decimal prefixes. Kilo means one thousand, centi one hundredth and milli one thousandth. Moving between prefixed units shifts the decimal point: 2.35 km is 2,350 m, and 750 mL is 0.75 L. The SI is the formal modern metric system. The litre and tonne are not SI base units, but are accepted for use with it.
+
+Derived units fit together without extra constants. One newton accelerates one kilogram at one metre per second squared. One joule is a newton acting through a metre, and one watt is a joule per second.
+
+## Imperial and US customary
+Both descend from older English measures, then developed separately. For length, the modern international yard of exactly 0.9144 m is used in both, which fixes the foot at 0.3048 m and the inch at 0.0254 m. The avoirdupois pound is exactly 0.45359237 kg in both. The differences appear mainly in volume, in the larger weight units and in some historical land-survey measures.
+
+Table: Shared units (exact)
+| Unit | Metric equivalent |
+| 1 inch | 25.4 mm |
+| 1 foot = 12 in | 0.3048 m |
+| 1 yard = 3 ft | 0.9144 m |
+| 1 mile = 5,280 ft | 1.609344 km |
+| 1 pound = 16 oz | 453.59237 g |
+| 1 acre = 4,840 yd² | 4,046.8564224 m² |
+
+## Where the same name means a different size
+The imperial gallon is defined in UK law as exactly 4.54609 cubic decimetres, which is 4.54609 L. The US liquid gallon is 231 cubic inches, or exactly 3.785411784 L. Each gallon has four quarts and eight pints, but a US pint has 16 fluid ounces while an imperial pint has 20. The fluid ounces therefore also differ.
+
+Table: US liquid versus imperial volume
+| Measure | US liquid | Imperial |
+| Gallon | 3.785 L | 4.546 L |
+| Pint | 473.2 mL | 568.3 mL |
+| Fluid ounces per pint | 16 | 20 |
+| Fluid ounce | 29.57 mL | 28.41 mL |
+
+Notice the reversal: the US fluid ounce is slightly larger, yet the US pint and gallon are smaller.
+
+Weight has a similar split. A US "short ton" is 2,000 lb (907.18474 kg). A British "long ton" is 2,240 lb (1,016.0469088 kg). A metric tonne is 1,000 kg. The stone, 14 lb, is used for body weight in Britain and Ireland and is rarely used in the United States.
+
+Land has one more historical wrinkle. The older US survey foot is very slightly longer than the international foot. NIST lists them separately, and US surveying has moved to deprecate the survey foot. Existing coordinate data may still use it, so surveyors should read the metadata and not assume. Over a one-metre part the difference is irrelevant; over large coordinate values it is not.
+
+::: example Fuel volume across systems
+A tank is filled with 12 gallons. If these are US gallons, the volume is 12 × 3.785411784 = 45.42 L. If they are imperial gallons, it is 12 × 4.54609 = 54.55 L. The same written figure differs by 9.13 L. Before comparing prices or consumption, identify which gallon the pump, manual or invoice uses.
+= 12*3.785411784 => 45.42
+= 12*4.54609 => 54.55
+= 12*(4.54609-3.785411784) => 9.13
+:::
+
+## Conversion formulas and why they work
+A conversion factor is a fraction equal to one, such as 0.3048 m / 1 ft. Multiplying by it cancels the old unit and leaves the new one:
+
+$ metres = feet × 0.3048
+$ litres = US gallons × 3.785411784
+$ litres = imperial gallons × 4.54609
+$ kilograms = pounds × 0.45359237
+
+To reverse a conversion, divide by the same factor.
+
+@calc Gallons to litres || Gallons ; US gallons in litres ; Imperial gallons in litres || x*3.785411784:2 ; x*4.54609:2 || 1,2,5,10,20,55
+
+::: example A person's height and mass
+A form asks for centimetres and kilograms. A person records 5 ft 9 in and 11 stone 4 lb. Height is 69 in × 2.54 = 175.26 cm, usually written 175 cm. Mass is 11 × 14 + 4 = 158 lb, and 158 × 0.45359237 = 71.67 kg. Combine the mixed units into one unit first; typing 5.9 feet would be wrong because 9 inches is 0.75 foot.
+= (5*12+9)*2.54 => 175.26
+= 11*14+4 => 158
+= 158*0.45359237 => 71.67
+:::
+
+::: example Comparing two drink sizes
+A menu in London offers a pint and a US product offers a 20 fl oz bottle. An imperial pint is 4.54609 ÷ 8 × 1000 = 568.3 mL. A US fluid ounce is 3.785411784 ÷ 128 × 1000 = 29.5735 mL, so 20 of them are 591.5 mL. Although the imperial pint is "20 ounces", the US 20 fl oz bottle holds 23.2 mL more.
+= 4.54609/8*1000 => 568.3
+= 3.785411784/128*1000 => 29.5735
+= 20*3.785411784/128*1000 => 591.5
+= 20*3.785411784/128*1000 - 4.54609/8*1000 => 23.2
+:::
+
+## Where each system appears
+SI is the standard language of science and is the principal legal measurement system in most countries. US customary measure remains common in American retail, construction and weather reports, while American science and much of medicine use metric units. The United Kingdom uses a mixture: road distances in miles, draught beer in pints, and most packaged goods and fuel sales in metric units. Many trades elsewhere keep inch-based names for pipe, screen and timber sizes. Some of these are **nominal** names, not measured dimensions, so do not convert them blindly into a metric requirement.
+
+## Industry scenarios
+**Workshop and repair.** Metric and inch fasteners can look alike. A 5/16-inch spanner is 7.94 mm, close to 8 mm, and may appear to fit while damaging the fastener over time. Close arithmetic does not make threads or tools interchangeable: thread diameter, pitch and form must all match the specification.
+
+**Imports and labelling.** A buyer comparing two paint tins should convert both to litres, then compare coverage using the manufacturer's stated area per litre. A coverage figure quoted in square feet per US gallon needs both an area conversion and a volume conversion.
+
+**Study and travel.** When reading older British books, assume pints and gallons are imperial unless stated otherwise, and check land and weight terms against the period and place. Historical units can differ from every modern definition.
+
+## Common mistakes
+- Using "imperial" to mean any non-metric unit, then selecting an imperial gallon for American data.
+- Confusing fluid ounces (volume) with ounces (mass), or pound-force with pound mass.
+- Reading 5.9 ft as 5 ft 9 in.
+- Treating a tonne, short ton and long ton as interchangeable.
+- Converting an area with a length factor. One square foot is 0.09290304 m², not 0.3048 m².
+- Replacing a nominal trade size with its arithmetic conversion when buying parts.
+
+## Accuracy and rounding
+Many cross-system factors are exact by definition, but your input may not be. "About 10 miles" should become "about 16 km". For purchasing or manufacturing, keep the controlling unit from the contract or drawing, show the converted figure for reference and state which one governs. When filling a container, round capacity down for what fits and requirements up for what must be bought.
+
+## Frequently asked questions
+### Is US customary the same as imperial?
+No. They share the modern international inch and avoirdupois pound but differ in important volume and ton units.
+
+### Which system is more accurate?
+Neither. Accuracy comes from the definition, instrument and procedure. Metric units are often easier to calculate because prefixes are decimal.
+
+### Why are metric products sometimes odd numbers such as 473 mL?
+They may be US customary sizes relabelled in metric. A US pint is about 473 mL.
+
+### What should I write on an international document?
+Give the unit symbol and name the system where ambiguity exists, for example "12 US gal (45.42 L)".

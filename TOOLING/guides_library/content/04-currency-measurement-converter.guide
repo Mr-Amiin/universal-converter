@@ -1,0 +1,118 @@
+---
+{"slug":"currency-measurement-converter","modified":"2026-11-28","legacy":true,"category":"general",
+"title":"Currency Conversion vs Physical Unit Conversion",
+"seo_title":"Currency Conversion vs Unit Conversion: What Is Different?",
+"description":"Why exchange rates change while physical conversion factors do not: reference rates, spreads, fees, rounding and price-per-unit calculations.",
+"summary":"Why exchange rates move, what spreads and fees do, and how to convert a price per unit correctly.",
+"keywords":"exchange rate mid market spread fee reference rate ISO 4217 price per kilogram",
+"tools":[["/currency/","Currency converter"],["/weight/","Weight converter"],["/volume/","Volume converter"],["/area/","Area converter"]],
+"related":["unit-converter","online-calculator","weight-converter","fuel-economy-mpg-l-100km-guide"],
+"sources":[["ecb","How the ECB publishes reference rates and states they are for information only"],["iso4217","Three-letter currency codes and minor units"],["nist811","Fixed physical conversion factors used in the price examples"]]}
+---
+A metre-to-foot conversion done today will give the same answer next year. A dollar-to-shilling conversion may not give the same answer this afternoon. Both look like "enter a number, choose two units, read the result", but they rest on different foundations. Treating an exchange rate like a physical constant can distort a quotation, an import budget or an expense report.
+
+## Who needs to know the difference
+Importers, exporters, travellers, freelancers, buyers comparing supplier prices and anyone converting a price per pound or per gallon will often need both kinds of conversion in one calculation.
+
+## What makes a physical factor stable
+A physical conversion relates two units of the same quantity, often by definition. One avoirdupois pound is exactly 0.45359237 kg. The relationship does not depend on place, date or buyer. Uncertainty comes from measuring the object, selecting the right unit and rounding.
+
+## What an exchange rate is
+An exchange rate is a price: how much of one currency is exchanged for another in a particular context. It changes with market activity and differs among providers, transaction types, amounts and times. A rate shown without a source and time is incomplete.
+
+The European Central Bank publishes euro reference rates on working days, normally around 16:00 CET, reflecting conditions at about 14:15 CET. It states that they are published for information purposes only and strongly discourages their use for transactions. A reference rate is therefore a useful benchmark, but not a promise that anyone will trade at that figure.
+
+ISO 4217 provides three-letter codes such as USD, EUR, GBP and KES. Use codes, because a symbol like "$" is shared by many currencies. The standard also describes minor units; not every currency uses two decimal places.
+
+## Quote direction and formulas
+Always write what one unit of what buys. If a quote says 1 USD = r units of currency Q:
+
+$ amount in Q = amount in USD × r
+$ amount in USD = amount in Q ÷ r
+
+A **mid rate** lies midway between a buying and selling quote. Retail transactions normally use a less favourable rate, a separate fee or both. If the provider's rate is q and the mid rate is m, both quoted as Q per USD, the markup when the customer buys USD is:
+
+$ markup % = (q − m) ÷ m × 100
+
+The sign depends on transaction direction, so compare how much you finally receive or pay.
+
+::: note
+All exchange rates below are **invented, illustrative numbers** chosen to make the arithmetic clear. They are not current or historical market rates. Check a live quote for any real transaction.
+:::
+
+Table: Two kinds of conversion
+| Question | Physical unit | Currency |
+| What links the units? | Definition or physical relationship | A quoted price |
+| Changes with time? | Not for fixed definitions | Yes |
+| Provider fees? | None | Often |
+| Record date and source? | Cite factor if needed | Essential |
+| Reverse conversion | Same factor | Buy and sell rates may differ |
+
+::: example Mid rate and provider rate
+Assume a mid rate of 1 USD = 100.00 Q and a provider that sells USD at 103.00 Q, plus a fixed fee of 500 Q. Buying 2,000 USD costs 2,000 × 103 + 500 = 206,500 Q. At the mid rate the arithmetic value would be 200,000 Q. The total difference is 6,500 Q, or 3.25 percent. The all-in rate is 206,500 ÷ 2,000 = 103.25 Q per USD. A "low fee" offer can still be expensive if its rate is poor.
+= 2000*103+500 => 206,500
+= (2000*103+500-200000)/200000*100 => 3.25
+= (2000*103+500)/2000 => 103.25
+:::
+
+::: example Converting a price per pound
+A supplier quotes 2.40 USD per lb. You want a price per kilogram in currency Q at an assumed 1 USD = 100 Q. A kilogram contains more than one pound, so its price must be higher. Divide by 0.45359237: 2.40 ÷ 0.45359237 = 5.2911 USD/kg. Apply the rate: 529.11 Q/kg. Multiplying 2.40 by 0.45359237 is the classic error; that converts a mass, not a price per unit mass.
+= 2.40/0.45359237 => 5.2911
+= 2.40/0.45359237*100 => 529.11
+:::
+
+## Why price units invert
+A price per unit places the unit in the denominator. To change USD/lb into USD/kg, multiply by pounds per kilogram. The same applies to fuel: a price per US gallon is divided by 3.785411784 to obtain a price per litre.
+
+Table: Price-per-unit patterns
+| From | To | Operation on price |
+| per lb | per kg | ÷ 0.45359237 |
+| per kg | per lb | × 0.45359237 |
+| per US gal | per L | ÷ 3.785411784 |
+| per ft² | per m² | ÷ 0.09290304 |
+| per acre | per hectare | ÷ 0.40468564224 |
+
+::: example Comparing fuel and land quotes
+At an illustrative 3.80 USD per US gallon, the litre price is 3.80 ÷ 3.785411784 = 1.0039 USD/L. Separately, land rent of 120 USD per acre per season is 120 ÷ 0.40468564224 = 296.53 USD per hectare. A hectare is larger than an acre, so the higher number is expected.
+= 3.80/3.785411784 => 1.0039
+= 120/0.40468564224 => 296.53
+:::
+
+## Round trips do not return the starting amount
+Suppose a provider buys 1 USD from you for 97 Q and sells it for 103 Q. Changing 1,000 USD into Q yields 97,000 Q. Buying USD back immediately yields about 941.75 USD. The missing amount is the spread. A mathematical inverse of one quote cannot reveal the other side of the market.
+= 97000/103 => 941.75
+
+## A landed-cost view for importers
+A unit price is only one part of what goods cost on arrival. A comparison between suppliers should put every offer into the same currency, the same physical unit and the same delivery terms. List the goods price, freight, insurance, duty, taxes, handling and payment charges separately, each with its currency and date. Convert the physical quantity first so that "per short ton" and "per tonne" offers are comparable: a short ton is about 907.185 kg, so an identical number means a higher price per kilogram when quoted per short ton.
+
+Then test how sensitive the decision is. Recalculate with the rate a few percent higher and lower. If the cheaper supplier changes, the difference between offers is smaller than the currency risk you are carrying, and that is worth knowing before ordering. These test percentages are scenarios chosen by you, not predictions of how the market will move.
+
+## Rounding money
+Currency rules can come from law, contract, accounting policy or the payment system. Decide whether to round each invoice line or only the total, and apply the same rule consistently. Keep the unrounded rate. Rounding a very small rate to two decimals can destroy it, particularly when one currency unit is worth far less than the other.
+
+## What to record
+For any business conversion, record the original amount and code, quote direction, rate, source, date and time with time zone, rate type, fees, converted total and rounding rule. For accounts or tax, follow the rate source your jurisdiction or accountant requires. This guide is general information and is not financial, tax or accounting advice.
+
+## About rates on this website
+The [currency converter](/currency/) is intended for estimates. Check the rate date shown by the tool, and remember that a saved or offline snapshot can be older than the market. Confirm the binding rate and charges with your bank or payment provider before acting.
+
+## Common mistakes
+- Using an old rate without noticing its date.
+- Reversing "Q per USD" and "USD per Q".
+- Comparing advertised rates while ignoring fees.
+- Assuming the mid rate is available to a retail customer.
+- Applying a unit factor in the wrong direction to a price.
+- Treating dynamic currency conversion at a card terminal as free without comparing the offered rate.
+
+## Frequently asked questions
+### Is there one official exchange rate?
+Not universally. Some authorities publish official or reference rates for particular purposes. Which applies depends on the transaction and jurisdiction.
+
+### Why does my bank statement differ from a converter?
+Timing, provider rate, spread and fees can differ. Card transactions may also be processed on a later date.
+
+### Should I convert the mass or the currency first?
+For pure multiplication and division, the order gives the same unrounded result. Keep full precision and label every intermediate unit.
+
+### Can I forecast a future rate from today's converter?
+No. A current rate is not a forecast. For future payments, state which party carries the exchange risk and when the rate will be fixed.

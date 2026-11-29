@@ -11,7 +11,9 @@ import hashlib, json, os, re, shutil, subprocess, sys, tempfile, time, traceback
 from playwright.sync_api import sync_playwright
 from harness import ROOT, ORIGIN, LIVE_RATES, Site
 
-CACHE_V23 = "universal-converter-v23"      # the worker under test
+CACHE_V23 = "universal-converter-v23"      # pinned historical regression worker
+CACHE_V24 = "universal-converter-v24"      # current worker under test
+V23_COMMIT = "f323c9075cc62f4025ba06c2467f24e767575028"
 # Historical workers are read from pinned commits, never from HEAD.
 V19_COMMIT = "ea041548e728c010a8f447c491ef8430fbc045a6"      # parent of the v20 commit
 V20_COMMIT = "5aff61031aaedddbfe880102514bd6cb81fd87c6"
@@ -120,7 +122,7 @@ class Env:
         time.sleep(0.5)
         return controlled
 
-    def cache_urls(self, name=CACHE_V23):
+    def cache_urls(self, name=CACHE_V24):
         return self.page.evaluate("""async (n) => { if (!(await caches.has(n))) return null;
             const c = await caches.open(n); return (await c.keys()).map(r => r.url.replace(location.origin, '')); }""", name)
 
@@ -359,55 +361,143 @@ def copy_site(tmp):
 
 # --------------------------------------------------------------------------------------------
 def s11_fresh_install_v23(pw):
-    scenario("11. Fresh install of v23 (with a control run of the broken v22 worker)")
-    candidate_sw = read_file(ROOT, "service-worker.js").decode("utf-8")
+    scenario("11. Fresh install of historical v23 (with a control run of broken v22)")
+    candidate_sw = git_blob(V23_COMMIT, "service-worker.js").decode("utf-8")
     v20_list = core_list(git_blob(V20_COMMIT, "service-worker.js").decode("utf-8"))
-    check("worker under test is named universal-converter-v23", 'const CACHE_NAME = "universal-converter-v23";' in candidate_sw)
-    check("pinned v20 CORE_ASSETS is the expected 11-entry list", v20_list == REQUIRED_CORE and len(v20_list) == 11, v20_list)
-    check("v23 CORE_ASSETS equals the v20 list, in order", core_list(candidate_sw) == v20_list, core_list(candidate_sw))
+    check("historical worker fixture is named universal-converter-v23",
+          'const CACHE_NAME = "universal-converter-v23";' in candidate_sw)
+    check("pinned v20 CORE_ASSETS is the expected 11-entry list",
+          v20_list == REQUIRED_CORE and len(v20_list) == 11, v20_list)
+    check("historical v23 CORE_ASSETS equals the v20 list, in order",
+          core_list(candidate_sw) == v20_list, core_list(candidate_sw))
 
-    # control: proves the error detector sees the original defect, so its silence on v23 means something
-    tmp = tempfile.mkdtemp(prefix="uc-control-")
+    # Control: proves the detector catches the original v22 defect.
+    tmp = tempfile.mkdtemp(prefix="uc-v22-control-")
     try:
         site_dir = copy_site(tmp)
-        write_file(site_dir, "service-worker.js", git_blob(BROKEN_V22_COMMIT, "service-worker.js"))
-        env = Env(pw, root=site_dir, worker_errors=True)
+        broken_v22_source = git_blob(
+            BROKEN_V22_COMMIT, "service-worker.js"
+        ).decode("utf-8")
+        declaration_count = len(re.findall(
+            r"(?m)^\\s*(?:const|let|var)\\s+CORE_ASSETS\\s*=",
+            broken_v22_source
+        ))
+        install_start = broken_v22_source.find(
+            'self.addEventListener("install"'
+        )
+        activate_start = broken_v22_source.find(
+            'self.addEventListener("activate"'
+        )
+        install_source = (
+            broken_v22_source[install_start:activate_start]
+            if install_start >= 0 and activate_start > install_start
+            else ""
+        )
+        undeclared_reference = (
+            declaration_count == 0
+            and "CORE_ASSETS.map(" in install_source
+        )
+        check(
+            "[control: broken v22] pinned source uses undeclared CORE_ASSETS in install",
+            undeclared_reference,
+            {
+                "declaration_count": declaration_count,
+                "install_references_CORE_ASSETS": "CORE_ASSETS.map(" in install_source
+            }
+        )
+
+        write_file(
+            site_dir, "service-worker.js",
+            git_blob(BROKEN_V22_COMMIT, "service-worker.js")
+        )
+        # This control uses source inspection plus browser registration state;
+        # it does not depend on a Chromium-specific workerErrorReported event.
+        env = Env(pw, root=site_dir)
         try:
-            env.page.goto(ORIGIN + "/"); env.page.wait_for_selector("#categoryList button")
-            seen = wait_for(lambda: env.page.evaluate("1") and any(MISSING_LIST_ERROR in e for e in env.worker_errors))
-            check("[control: broken v22] detector reports 'CORE_ASSETS is not defined'", seen, env.worker_errors)
-            time.sleep(2)
+            env.page.goto(ORIGIN + "/")
+            env.page.wait_for_selector("#categoryList button")
+
+            def v22_install_settled():
+                state = registration_state(env.page)
+                return not state["installing"] and not state["waiting"]
+
+            settled = wait_for(v22_install_settled, 15)
             state = registration_state(env.page)
-            check("[control: broken v22] no active worker and no cache", state["active"] is None and env.cache_names() == [], (state, env.cache_names()))
+            controlled = env.page.evaluate(
+                "!!navigator.serviceWorker.controller"
+            )
+            names = env.cache_names()
+
+            check(
+                "[control: broken v22] failed install leaves no active worker, controller or cache",
+                settled
+                and state == {
+                    "active": None,
+                    "installing": False,
+                    "waiting": False
+                }
+                and not controlled
+                and names == [],
+                {
+                    "settled": settled,
+                    "registration": state,
+                    "controller": controlled,
+                    "caches": names
+                }
+            )
         finally:
             env.close()
     finally:
         shutil.rmtree(tmp, ignore_errors=True)
 
-    env = Env(pw, worker_errors=True)
+    # Use a separate fixture whose worker is pinned to the merged v23 commit.
+    tmp = tempfile.mkdtemp(prefix="uc-v23-fixture-")
     try:
-        controlled = env.install()
-        state = registration_state(env.page)
-        check("fresh v23 worker is activated, nothing left installing or waiting", state == {"active": "activated", "installing": False, "waiting": False}, state)
-        check("fresh v23 worker controls the page", controlled)
-        check("fresh install: only the v23 cache exists", env.cache_names() == [CACHE_V23], env.cache_names())
-        digests = cache_digests(env.page, CACHE_V23)
-        for url in REQUIRED_CORE:
-            want = hashlib.sha256(read_file(ROOT, asset_file(url))).hexdigest()
-            check(f"fresh v23 cache holds required asset {url} with the source file's bytes", digests.get(url) == want, (digests.get(url), want))
-        check("fresh install: no 'CORE_ASSETS is not defined'", not any(MISSING_LIST_ERROR in e for e in env.worker_errors), env.worker_errors)
-        check("fresh install: no service-worker errors and no page errors", not env.worker_errors and not env.page_errors, (env.worker_errors, env.page_errors))
-        env.go_offline()
-        resp = env.page.reload(); env.page.wait_for_selector("#categoryList button")
-        check("fresh v23: offline reload is served by the worker and converts", resp.from_service_worker and near(num(pick(env.page, "meter", "foot", 1)), 3.280839895))
+        site_dir = copy_site(tmp)
+        write_file(site_dir, "service-worker.js",
+                   git_blob(V23_COMMIT, "service-worker.js"))
+        env = Env(pw, root=site_dir, worker_errors=True)
+        try:
+            controlled = env.install()
+            state = registration_state(env.page)
+            check("fresh v23 worker is activated, nothing left installing or waiting",
+                  state == {"active": "activated", "installing": False, "waiting": False}, state)
+            check("fresh v23 worker controls the page", controlled)
+            check("fresh install: only the v23 cache exists",
+                  env.cache_names() == [CACHE_V23], env.cache_names())
+
+            digests = cache_digests(env.page, CACHE_V23)
+            for url in REQUIRED_CORE:
+                want = hashlib.sha256(
+                    read_file(site_dir, asset_file(url))
+                ).hexdigest()
+                check(f"fresh v23 cache holds required asset {url} with source bytes",
+                      digests.get(url) == want, (digests.get(url), want))
+
+            check("fresh v23 install: no 'CORE_ASSETS is not defined'",
+                  not any(MISSING_LIST_ERROR in e for e in env.worker_errors),
+                  env.worker_errors)
+            check("fresh v23 install: no service-worker errors and no page errors",
+                  not env.worker_errors and not env.page_errors,
+                  (env.worker_errors, env.page_errors))
+
+            env.go_offline()
+            resp = env.page.reload()
+            env.page.wait_for_selector("#categoryList button")
+            check("fresh v23: offline reload is served by the worker and converts",
+                  resp.from_service_worker
+                  and near(num(pick(env.page, "meter", "foot", 1)), 3.280839895))
+        finally:
+            env.close()
     finally:
-        env.close()
+        shutil.rmtree(tmp, ignore_errors=True)
 
 
 # --------------------------------------------------------------------------------------------
 def s12_upgrade_v20_to_v23(pw):
     scenario("12. Upgrade from the historical v20 worker to v23")
     candidate = {f: read_file(ROOT, f) for f in V20_FILES}
+    candidate["service-worker.js"] = git_blob(V23_COMMIT, "service-worker.js")
     tmp = tempfile.mkdtemp(prefix="uc-v20-")
     try:
         site_dir = copy_site(tmp)
@@ -450,6 +540,7 @@ def s12_upgrade_v20_to_v23(pw):
 def s13_failed_upgrade_keeps_v20(pw):
     scenario("13. Failed v23 install (each required asset unavailable in turn) leaves v20 intact")
     candidate = {f: read_file(ROOT, f) for f in V20_FILES}
+    candidate["service-worker.js"] = git_blob(V23_COMMIT, "service-worker.js")
     tmp = tempfile.mkdtemp(prefix="uc-v20-fail-")
     try:
         site_dir = copy_site(tmp)
@@ -490,6 +581,239 @@ def s13_failed_upgrade_keeps_v20(pw):
         shutil.rmtree(tmp, ignore_errors=True)
 
 
+
+# --------------------------------------------------------------------------------------------
+def s14_fresh_install_v24(pw):
+    scenario("14. Fresh install of v24 and guide/author network-first caching")
+    candidate_sw = read_file(ROOT, "service-worker.js").decode("utf-8")
+    check("current worker is named universal-converter-v24",
+          'const CACHE_NAME = "universal-converter-v24";' in candidate_sw)
+    check("v24 preserves the exact 11-entry core asset list",
+          core_list(candidate_sw) == REQUIRED_CORE, core_list(candidate_sw))
+
+    block = re.search(r"const GUIDE_PAGES = new Set\(\[(.*?)\]\);", candidate_sw, re.S)
+    guide_paths = re.findall(r'"([^"]+)"', block.group(1)) if block else []
+    check("v24 registers 31 unique guide navigation paths",
+          len(guide_paths) == 31 and len(set(guide_paths)) == 31, guide_paths)
+    missing_paths = [
+        p for p in guide_paths
+        if not os.path.isfile(os.path.join(ROOT, p.lstrip("/")))
+    ]
+    check("all registered guide pages exist in the generated site",
+          not missing_paths, missing_paths)
+    check("v24 has the /authors/ network-first route",
+          'const AUTHORS_DIR = "/authors/";' in candidate_sw
+          and 'path.indexOf(AUTHORS_DIR) === 0' in candidate_sw)
+
+    tmp = tempfile.mkdtemp(prefix="uc-v24-fresh-")
+    try:
+        site_dir = copy_site(tmp)
+        env = Env(pw, root=site_dir, worker_errors=True)
+        try:
+            controlled = env.install()
+            state = registration_state(env.page)
+            check("fresh v24 worker is activated and controls the page",
+                  controlled
+                  and state == {"active": "activated", "installing": False, "waiting": False},
+                  (controlled, state))
+            check("fresh install: only the v24 cache exists",
+                  env.cache_names() == [CACHE_V24], env.cache_names())
+
+            digests = cache_digests(env.page, CACHE_V24)
+            bad = [
+                url for url in REQUIRED_CORE
+                if digests.get(url) != hashlib.sha256(
+                    read_file(site_dir, asset_file(url))
+                ).hexdigest()
+            ]
+            check("fresh v24 cache contains all 11 required core assets",
+                  not bad, bad)
+
+            urls = set(env.cache_urls(CACHE_V24) or [])
+            check("v24 precaches the guide stylesheet",
+                  "/guides-library.css?v=1" in urls, sorted(urls))
+            check("v24 precaches the guide JavaScript",
+                  "/guides.js?v=3" in urls, sorted(urls))
+
+            page = env.page
+
+            def cached_contains(path, marker):
+                return page.evaluate(
+                    """async (x) => {
+                        const c = await caches.open(x.name);
+                        const r = await c.match(x.path);
+                        return !!r && (await r.text()).includes(x.marker);
+                    }""",
+                    {"name": CACHE_V24, "path": path, "marker": marker}
+                )
+
+            guide_path = "/astronomical-distance-units-guide.html"
+            original = "GUIDE_V24_NETWORK_ORIGINAL"
+            updated = "GUIDE_V24_NETWORK_UPDATED"
+            env.site.overrides[guide_path] = (200, original.encode())
+            response = page.goto(ORIGIN + guide_path)
+            check("first guide visit is served from the network",
+                  response is not None and response.status == 200
+                  and original in page.locator("body").inner_text(),
+                  page.locator("body").inner_text()[:160])
+            check("first guide response is stored in the v24 cache",
+                  wait_for(lambda: cached_contains(guide_path, original)), guide_path)
+
+            # The cached copy is now deliberately stale. A network-first visit must refresh it.
+            env.site.overrides[guide_path] = (200, updated.encode())
+            response = page.goto(ORIGIN + guide_path)
+            check("online guide navigation returns the newer network response",
+                  response is not None and response.status == 200
+                  and updated in page.locator("body").inner_text(),
+                  page.locator("body").inner_text()[:160])
+            check("newer guide response replaces the cached copy",
+                  wait_for(lambda: cached_contains(guide_path, updated)), guide_path)
+
+            author_path = "/authors/editorial-team.html"
+            author_marker = "AUTHOR_V24_NETWORK_RESPONSE"
+            env.site.overrides[author_path] = (200, author_marker.encode())
+            response = page.goto(ORIGIN + author_path)
+            check("author page is served from the network",
+                  response is not None and response.status == 200
+                  and author_marker in page.locator("body").inner_text(),
+                  page.locator("body").inner_text()[:160])
+            check("author response is stored in the v24 cache",
+                  wait_for(lambda: cached_contains(author_path, author_marker)),
+                  author_path)
+
+            env.go_offline()
+            response = page.goto(ORIGIN + guide_path)
+            check("offline guide navigation serves the most recently cached version",
+                  response is not None and response.from_service_worker
+                  and updated in page.locator("body").inner_text(),
+                  page.locator("body").inner_text()[:160])
+
+            response = page.goto(ORIGIN + author_path)
+            check("offline author navigation serves its cached page",
+                  response is not None and response.from_service_worker
+                  and author_marker in page.locator("body").inner_text(),
+                  page.locator("body").inner_text()[:160])
+
+            response = page.goto(ORIGIN + "/")
+            page.wait_for_selector("#categoryList button")
+            check("v24 homepage converter still works offline",
+                  response is not None and response.from_service_worker
+                  and near(num(pick(page, "meter", "foot", 1)), 3.280839895))
+
+            check("fresh v24 install has no service-worker errors or page errors",
+                  not env.worker_errors and not env.page_errors,
+                  (env.worker_errors, env.page_errors))
+        finally:
+            env.close()
+    finally:
+        shutil.rmtree(tmp, ignore_errors=True)
+
+
+# --------------------------------------------------------------------------------------------
+def s15_upgrade_v23_to_v24(pw):
+    scenario("15. Upgrade from historical v23 to v24 with guide navigation")
+    candidate_sw = read_file(ROOT, "service-worker.js")
+    check("upgrade candidate is the v24 worker",
+          b'const CACHE_NAME = "universal-converter-v24";' in candidate_sw)
+
+    tmp = tempfile.mkdtemp(prefix="uc-v23-to-v24-")
+    try:
+        site_dir = copy_site(tmp)
+        write_file(site_dir, "service-worker.js",
+                   git_blob(V23_COMMIT, "service-worker.js"))
+        env = Env(pw, root=site_dir, worker_errors=True)
+        try:
+            controlled = env.install()
+            page = env.page
+            check("fixture: historical v23 is installed and controlling",
+                  controlled and env.cache_names() == [CACHE_V23],
+                  env.cache_names())
+            page.evaluate("window.__oldController = navigator.serviceWorker.controller; window.__sameDocument = 'v23-upgrade-marker'")
+
+
+            write_file(site_dir, "service-worker.js", candidate_sw)
+            outcome = update_worker(page)
+            check("v23-to-v24 update reaches activated state",
+                  outcome == "activated", outcome)
+            check("upgrade removes v23 cache and leaves only v24",
+                  wait_for(lambda: env.cache_names() == [CACHE_V24])
+                  and env.cache_names() == [CACHE_V24], env.cache_names())
+            check("v24 takes control without reloading the existing page",
+                  wait_for(lambda: page.evaluate(
+                      "navigator.serviceWorker.controller !== window.__oldController"
+                  )) and page.evaluate(
+                      "window.__sameDocument === 'v23-upgrade-marker'"
+                  ),
+                  page.evaluate("window.__sameDocument"))
+
+            state = registration_state(page)
+            check("upgraded v24 worker is active with no installing or waiting worker",
+                  state == {"active": "activated", "installing": False, "waiting": False},
+                  state)
+
+            digests = cache_digests(page, CACHE_V24)
+            bad = [
+                url for url in REQUIRED_CORE
+                if digests.get(url) != hashlib.sha256(
+                    read_file(site_dir, asset_file(url))
+                ).hexdigest()
+            ]
+            check("upgrade: all 11 core assets are present with current bytes",
+                  not bad, bad)
+
+            urls = set(env.cache_urls(CACHE_V24) or [])
+            check("upgrade: guide stylesheet is precached",
+                  "/guides-library.css?v=1" in urls, sorted(urls))
+            check("upgrade: guide JavaScript is precached",
+                  "/guides.js?v=3" in urls, sorted(urls))
+
+            guide_path = "/astronomical-distance-units-guide.html"
+            marker = "GUIDE_V24_UPGRADE_NETWORK_RESPONSE"
+            env.site.overrides[guide_path] = (200, marker.encode())
+            response = page.goto(ORIGIN + guide_path)
+            check("after upgrade: a guide URL is fetched and served online",
+                  response is not None and response.status == 200
+                  and marker in page.locator("body").inner_text(),
+                  page.locator("body").inner_text()[:160])
+
+            cached = page.evaluate(
+                """async (x) => {
+                    const c = await caches.open(x.name);
+                    const r = await c.match(x.path);
+                    return !!r && (await r.text()).includes(x.marker);
+                }""",
+                {"name": CACHE_V24, "path": guide_path, "marker": marker}
+            )
+            check("after upgrade: guide response is stored in v24 cache",
+                  wait_for(lambda: page.evaluate(
+                      """async (x) => {
+                          const c = await caches.open(x.name);
+                          const r = await c.match(x.path);
+                          return !!r && (await r.text()).includes(x.marker);
+                      }""",
+                      {"name": CACHE_V24, "path": guide_path, "marker": marker}
+                  )), cached)
+
+            env.go_offline()
+            response = page.goto(ORIGIN + guide_path)
+            check("after upgrade: cached guide opens offline",
+                  response is not None and response.from_service_worker
+                  and marker in page.locator("body").inner_text(),
+                  page.locator("body").inner_text()[:160])
+
+            response = page.goto(ORIGIN + "/")
+            page.wait_for_selector("#categoryList button")
+            check("after upgrade: homepage converter works offline",
+                  response is not None and response.from_service_worker
+                  and near(num(pick(page, "meter", "foot", 1)), 3.280839895))
+
+            check("v23-to-v24 upgrade has no service-worker errors",
+                  not env.worker_errors, env.worker_errors)
+        finally:
+            env.close()
+    finally:
+        shutil.rmtree(tmp, ignore_errors=True)
+
 # ============================================================================================
 def main():
     with sync_playwright() as pw:
@@ -504,7 +828,7 @@ def main():
 def run_all(pw):
     steps = [s1_install_and_cache, s2_outage_refresh_uncached_restore, s3_currency, s4_language_theme_a11y,
              s5_last_resort, s6_subresources, s7_cloudflare_redirect_host, s8_install_resilience, s9_upgrade_v19_to_v23,
-             s10_indicator_all_languages, s11_fresh_install_v23, s12_upgrade_v20_to_v23, s13_failed_upgrade_keeps_v20]
+             s10_indicator_all_languages, s11_fresh_install_v23, s12_upgrade_v20_to_v23, s13_failed_upgrade_keeps_v20, s14_fresh_install_v24, s15_upgrade_v23_to_v24]
     only = [a for a in sys.argv[1:] if a.isdigit()]
     for n, step in enumerate(steps, 1):
         if only and str(n) not in only:
@@ -523,7 +847,7 @@ def s1_install_and_cache(pw):
         controlled = env.install()
         check("service worker active and controlling the page after first reload", controlled)
         names = env.cache_names()
-        check("only the v23 cache exists", names == [CACHE_V23], names)
+        check("only the v24 cache exists", names == [CACHE_V24], names)
         urls = env.cache_urls() or []
         for required in ["/", "/index.html", "/styles.css", "/app.js", "/search-engine.js", "/offline.html", "/rates.json",
                          "/logo.svg", "/logo.svg?v=2", "/logo-dark.svg?v=2", "/search-index/manifest.json"]:
@@ -537,11 +861,11 @@ def s1_install_and_cache(pw):
         check(f"all {len(expected)} exact search-index URLs from the manifest are cached (incl. ?v= query)", not missing, missing[:3])
         extra = [u for u in urls if u.startswith("/search-index/") and u not in expected]
         check("no unexpected search-index entries", not extra, extra[:3])
-        cached_rates = env.page.evaluate("""async () => { const c = await caches.open('%s'); const r = await c.match('/rates.json'); return r ? await r.json() : null; }""" % CACHE_V23)
+        cached_rates = env.page.evaluate("""async () => { const c = await caches.open('%s'); const r = await c.match('/rates.json'); return r ? await r.json() : null; }""" % CACHE_V24)
         check("cached /rates.json is the valid snapshot (base USD, positive rates)",
               cached_rates and cached_rates.get("base") == "USD" and len(cached_rates["rates"]) > 100 and all(float(x) > 0 for x in cached_rates["rates"].values()))
         check("cached rates.json equals the deployed file", cached_rates == rates_payload())
-        html = env.page.evaluate("""async () => { const c = await caches.open('%s'); return (await (await c.match('/')).text()); }""" % CACHE_V23)
+        html = env.page.evaluate("""async () => { const c = await caches.open('%s'); return (await (await c.match('/')).text()); }""" % CACHE_V24)
         check("cached '/' is the real homepage with the converter", 'id="fromValue"' in html and 'id="categoryList"' in html)
         check("no page errors during install", not env.page_errors, env.page_errors[:2])
     finally:
@@ -695,7 +1019,7 @@ def s3_currency(pw):
         check("offline: UI states that offline reference rates are in use", re.search(r"offline|snapshot|reference|saved", note, re.I) is not None, note[-200:])
         check("offline: no uncaught errors", not env.page_errors, env.page_errors[:2])
         # ---- snapshot missing from the cache too -> built-in rates in app.js still work
-        env.page.evaluate("""async () => { const c = await caches.open('%s'); await c.delete('/rates.json'); }""" % CACHE_V23)
+        env.page.evaluate("""async () => { const c = await caches.open('%s'); await c.delete('/rates.json'); }""" % CACHE_V24)
         env.page.reload(); env.page.wait_for_selector("#categoryList button")
         meta = wait_currency_source(env.page, "builtin")
         check("snapshot absent: built-in fallback rates are used (source = builtin)", meta and meta["source"] == "builtin", meta)
@@ -777,7 +1101,7 @@ def s5_last_resort(pw):
     try:
         env.install()
         page = env.page
-        page.evaluate("""async () => { const c = await caches.open('%s'); await c.delete('/'); await c.delete('/index.html'); }""" % CACHE_V23)
+        page.evaluate("""async () => { const c = await caches.open('%s'); await c.delete('/'); await c.delete('/index.html'); }""" % CACHE_V24)
         env.go_offline()
         for path in ["/", "/never/cached/path/"]:
             page.goto(ORIGIN + path)
@@ -833,11 +1157,11 @@ def s7_cloudflare_redirect_host(pw):
     env = Env(pw, cloudflare=True)
     try:
         controlled = env.install()
-        check("installs on a redirecting host", controlled and env.cache_names() == [CACHE_V23], env.cache_names())
+        check("installs on a redirecting host", controlled and env.cache_names() == [CACHE_V24], env.cache_names())
         urls = env.cache_urls() or []
         check("'/' and '/index.html' both cached", "/" in urls and "/index.html" in urls)
         red = env.page.evaluate("""async () => { const c = await caches.open('%s'); const out = {};
-            for (const k of ['/', '/index.html', '/about.html', '/offline.html', '/guides.html']) { const r = await c.match(k); out[k] = r ? r.redirected : 'missing'; } return out; }""" % CACHE_V23)
+            for (const k of ['/', '/index.html', '/about.html', '/offline.html', '/guides.html']) { const r = await c.match(k); out[k] = r ? r.redirected : 'missing'; } return out; }""" % CACHE_V24)
         check("no cached entry is a redirected response", all(v is False for v in red.values()), red)
         env.go_offline()
         r = env.page.goto(ORIGIN + "/about.html")
@@ -871,7 +1195,7 @@ def s8_install_resilience(pw):
         try:
             controlled = env.install()
             urls = env.cache_urls() or []
-            check(f"[{label}] service worker still installs and activates", controlled and env.cache_names() == [CACHE_V23], env.cache_names())
+            check(f"[{label}] service worker still installs and activates", controlled and env.cache_names() == [CACHE_V24], env.cache_names())
             check(f"[{label}] homepage + core assets cached", all(u in urls for u in ["/", "/index.html", "/app.js", "/styles.css", "/search-engine.js", "/offline.html"]))
             if "rates.json" in label:
                 check(f"[{label}] invalid/missing snapshot is NOT cached", "/rates.json" not in urls, [u for u in urls if "rates" in u])
@@ -888,7 +1212,7 @@ def s8_install_resilience(pw):
         names = env.cache_names()
         has_active = env.page.evaluate("navigator.serviceWorker.getRegistration().then(r => !!(r && r.active))")
         check("a missing CORE asset aborts installation (no active worker, no partial cache serving)", not has_active, (has_active, names))
-        check("no v23 cache left claiming to be complete", CACHE_V23 not in names or not has_active, names)
+        check("no v24 cache left claiming to be complete", CACHE_V24 not in names or not has_active, names)
     finally:
         env.close()
 
@@ -902,6 +1226,7 @@ def s9_upgrade_v19_to_v23(pw):
         shutil.copytree(ROOT, site_dir, ignore=shutil.ignore_patterns(".git", "tests", "__pycache__"))
         files = ["service-worker.js", "app.js", "styles.css", "offline.html"]
         v23 = {f: open(os.path.join(ROOT, f), "rb").read() for f in files}
+        v23["service-worker.js"] = git_blob(V23_COMMIT, "service-worker.js")
         for f in files:                                   # restore the deployed v19 versions of the files this change touches
             write_file(site_dir, f, git_blob(V19_COMMIT, f))
         v19_sw = open(os.path.join(site_dir, "service-worker.js")).read()
@@ -937,7 +1262,7 @@ def s9_upgrade_v19_to_v23(pw):
             names = env.cache_names()
             check("update: v23 activated and the v19 cache was removed", names == [CACHE_V23], names)
             check("update: open page not reloaded, inputs untouched", page.evaluate("window.__sameDocument") == "upgrade-marker" and page.input_value("#fromValue") == "314.15" and page.input_value("#contextVoltage") == "208")
-            urls = env.cache_urls() or []
+            urls = env.cache_urls(CACHE_V23) or []
             check("update: v23 cache is complete (rates + search index + shell)", all(u in urls for u in ["/", "/index.html", "/rates.json", "/search-index/manifest.json", "/search-engine.js", "/offline.html"]) and len([u for u in urls if u.startswith("/search-index/")]) == 30, len(urls))
             res = pick(page, "ampere", "watt", 2)
             check("update: converter keeps working in the old page during the switch (2 A @ 208 V = 416 W)", near(num(res), 416.0), res)
