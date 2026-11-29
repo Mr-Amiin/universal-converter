@@ -1,0 +1,159 @@
+---
+{"slug":"si-prefixes-scientific-notation-guide","modified":"2026-11-28","category":"science",
+"title":"SI Prefixes and Scientific Notation: Nano to Giga and Beyond",
+"seo_title":"SI Prefixes and Scientific Notation: Nano to Giga",
+"description":"Use SI prefixes from nano to giga and beyond, write scientific and engineering notation, and convert squared and cubed units correctly.",
+"summary":"Prefix table, scientific and engineering notation, powered units and binary look-alikes.",
+"keywords":"si prefixes nano micro milli centi kilo mega giga scientific notation engineering notation powers of ten",
+"tools":[["/scientific/","Scientific converter"],["/length/","Length converter"],["/weight/","Weight converter"],["/area/","Area converter"],["/volume/","Volume converter"],["/digital/","Digital storage converter"]],
+"related":["digital-storage-units-guide","engineering-tolerances-measurement-precision-guide","astronomical-distance-units-guide","unit-converter"],
+"sources":[["bipm-prefix","Names, symbols and powers of ten of all SI prefixes"],["sp330","Rules for writing prefixed units, including no compound prefixes, the kilogram and powers of prefixed units"],["nist811","Number formatting and writing style for SI quantities"],["nist-binary","Binary prefixes such as kibi and mebi, distinct from SI prefixes"]]}
+---
+Science and engineering span huge ranges, from nanometre-scale features to distances of billions of metres. SI prefixes and scientific notation keep these readable. Used carefully, they make conversions simple; used carelessly, one letter's case can change a value a billionfold.
+
+## Who needs this information
+Students, laboratory staff, technicians, engineers, writers of technical documents and anyone reading product specifications.
+
+## What a prefix does
+A prefix multiplies a unit by a power of ten. "kilometre" means 1,000 metres and "milligram" one thousandth of a gram.
+
+Table: Everyday SI prefixes
+| Prefix | Symbol | Power | Example |
+| giga | G | 10⁹ | GW |
+| mega | M | 10⁶ | MPa |
+| kilo | k | 10³ | km |
+| hecto | h | 10² | hPa |
+| deca | da | 10¹ | dam |
+| deci | d | 10⁻¹ | dL |
+| centi | c | 10⁻² | cm |
+| milli | m | 10⁻³ | mm |
+| micro | µ | 10⁻⁶ | µm |
+| nano | n | 10⁻⁹ | nm |
+
+Table: Larger and smaller prefixes
+| Large | Power | Small | Power |
+| tera (T) | 10¹² | pico (p) | 10⁻¹² |
+| peta (P) | 10¹⁵ | femto (f) | 10⁻¹⁵ |
+| exa (E) | 10¹⁸ | atto (a) | 10⁻¹⁸ |
+| zetta (Z) | 10²¹ | zepto (z) | 10⁻²¹ |
+| yotta (Y) | 10²⁴ | yocto (y) | 10⁻²⁴ |
+| ronna (R) | 10²⁷ | ronto (r) | 10⁻²⁷ |
+| quetta (Q) | 10³⁰ | quecto (q) | 10⁻³⁰ |
+
+The ronna, quetta, ronto and quecto prefixes were added in 2022, so older tables and software may not include them.
+
+## Converting between prefixes
+$ value in new unit = value × 10^(old power − new power)
+
+::: example Micrometres to millimetres
+A coating is 75 µm thick. Micro is 10⁻⁶ and milli is 10⁻³, so multiply by 10^(−6 − (−3)) = 10⁻³. The result is 0.075 mm. A quick check: a larger unit should give a smaller number.
+= 75*10**(-3) => 0.075
+:::
+
+@calc Nanometres, micrometres and millimetres || nm ; µm ; mm || x/1000:3 ; x/1000000:6 || 100,500,1000,25000,100000,1000000
+
+## Writing rules that prevent errors
+- Symbol case matters: **m** is milli and **M** is mega. k is lowercase.
+- Do not stack prefixes: write nm, not mµm.
+- Put a space between number and unit: 25 mm.
+- Symbols do not take a plural "s": 5 kg, not 5 kgs.
+- The **kilogram** is the SI base unit even though it carries a prefix. Prefixes for mass attach to gram: mg and µg, not µkg.
+- Where µ cannot be typed, "u" sometimes appears, as in "um". State it clearly, particularly in dose or lab records, where a misread µ can be dangerous. Follow your organisation's rules.
+
+## Squared and cubed units
+A prefix is bound to its unit **before** the power applies. 1 km² means (1 km)², not "a thousand square metres".
+
+$ 1 km² = (1,000 m)² = 1,000,000 m²
+$ 1 cm³ = (0.01 m)³ = 0.000001 m³
+$ 1 m³ = 1,000,000 cm³
+
+::: example Cubic millimetres to litres
+A part's volume is 2,400,000 mm³. One mm³ is 10⁻⁹ m³, so the volume is 0.0024 m³, equal to 2.4 L. Using the length factor 1,000 only once would give an answer a million times too large.
+= 2400000*1e-9 => 0.0024
+= 2400000*1e-9*1000 => 2.4
+:::
+
+## Prefixes in compound units
+Units made from several parts need each part handled. A speed in km/s converts to m/s by multiplying by 1,000, but a quantity per square kilometre must be divided by 1,000,000 to become per square metre, because the prefixed unit sits in the denominator and is squared. A prefix in the denominator works in the opposite direction from one on top.
+
+$ 1 g/cm³ = 0.001 kg ÷ 0.000001 m³ = 1,000 kg/m³
+$ 1 N/mm² = 1 N ÷ 0.000001 m² = 1,000,000 Pa = 1 MPa
+$ 1 mg/L = 1 g/m³
+
+The second identity is why stress values in N/mm² and MPa are numerically equal in engineering documents.
+
+::: example A rate with two prefixes
+A flow is 2.5 mL/s. One millilitre is 10⁻⁶ m³, so this is 2.5 × 10⁻⁶ m³/s. Multiply by 3,600 to get 0.009 m³/h, or 9 L/h. Writing each factor beside its unit shows which ones cancel. If an answer is off by a power of one thousand, check whether a prefix was applied once when the unit was squared or cubed.
+= 2.5e-6*3600 => 0.009
+= 2.5*3600/1000 => 9
+:::
+
+## Scientific notation
+Scientific notation writes a number as a coefficient from 1 up to but not including 10, times a power of ten.
+
+$ number = a × 10ⁿ, where 1 ≤ |a| < 10
+
+For example, 149,600,000 km is 1.496 × 10⁸ km, and 0.00000053 m is 5.3 × 10⁻⁷ m, or 530 nm. Calculators may show "5.3E-7". Here E means "times ten to the power of", not the exa prefix or the number e.
+
+**Engineering notation** restricts exponents to multiples of three, so the coefficient is from 1 to under 1,000 and maps directly to prefixes: 47,000 Ω = 47 × 10³ Ω = 47 kΩ.
+
+Table: The same values in three forms
+| Decimal | Scientific | Engineering with prefix |
+| 0.0047 A | 4.7 × 10⁻³ A | 4.7 mA |
+| 230,000 V | 2.3 × 10⁵ V | 230 kV |
+| 0.000000035 m | 3.5 × 10⁻⁸ m | 35 nm |
+| 2,400,000,000 Hz | 2.4 × 10⁹ Hz | 2.4 GHz |
+
+## Calculating in scientific notation
+Multiply coefficients and add exponents; divide coefficients and subtract exponents. For addition, first express both with the same power of ten.
+
+::: example A frequency calculation
+Light travels at 299,792,458 m/s in vacuum. A signal at 2.4 GHz has wavelength c ÷ f = 2.99792458 × 10⁸ ÷ 2.4 × 10⁹ = 0.1249 m, about 12.5 cm. The powers combine to 10⁻¹, and the coefficient ratio is about 1.249. In another medium, wave speed differs.
+= 299792458/2.4e9 => 0.1249
+:::
+
+## Operations step by step
+To multiply (3.0 × 10⁴) by (2.0 × 10⁻⁷), multiply the coefficients to get 6.0 and add the exponents, 4 + (−7) = −3. The result is 6.0 × 10⁻³. To divide 8.4 × 10⁶ by 2.1 × 10², divide coefficients to get 4.0 and subtract exponents, giving 4.0 × 10⁴. If a coefficient leaves the 1 to 10 range, renormalise: 25 × 10³ becomes 2.5 × 10⁴.
+
+For addition, 4.2 × 10⁵ + 3.1 × 10⁴ is 42 × 10⁴ + 3.1 × 10⁴ = 45.1 × 10⁴, or 4.51 × 10⁵. Adding exponents here would be wrong. Round according to the least certain place in the measured values: here the first term, if known only to the nearest 10⁴, limits the sum to about 4.5 × 10⁵.
+
+Table: Exponent rules at a glance
+| Operation | Rule |
+| Multiply | Add exponents |
+| Divide | Subtract exponents |
+| Raise to a power | Multiply the exponent by the power |
+| Add or subtract | Match exponents first |
+| Negative exponent | Means one divided by the positive power |
+
+## Spreadsheets and data entry
+Spreadsheets and instruments often switch to E notation automatically. The stored value normally keeps more digits than are displayed, so change the cell format to see them, and avoid retyping the rounded display into later calculations. Long identification codes, such as serial numbers, are not quantities; store them as text so they are not converted to scientific notation and truncated. When sharing a data file, put the unit in the column heading, for example "thickness (µm)", and confirm the receiving software reads the micro sign correctly. A column that silently mixes mm and µm is a common source of thousandfold errors, which a quick sort or plot will usually reveal.
+
+## Significant figures
+Scientific notation shows significant figures clearly. 1,500 may have two, three or four significant figures depending on context; 1.50 × 10³ shows three. A conversion factor that is exact does not limit precision, but the measurement does. Round at the end. See [accurate conversion calculations](/online-calculator.html) and [tolerances](/engineering-tolerances-measurement-precision-guide.html).
+
+## SI versus binary prefixes
+In SI, kilo always means 1,000. For binary multiples, IEC prefixes such as **kibi** (Ki, 1,024) and **mebi** (Mi, 1,048,576) exist so that the two are not confused. Software sometimes labels binary quantities with MB or GB. See [digital storage units](/digital-storage-units-guide.html).
+
+## Choosing a prefix
+Choose one that gives readable numbers, often between 0.1 and 1,000, and keep one unit within a table column so comparisons are easy. On drawings, follow the project's unit convention: many mechanical drawings use millimetres even for large numbers, and switching prefixes partway invites errors.
+
+## Common mistakes
+- Typing MW for milliwatt or mΩ for megohm.
+- Converting area or volume with a length factor.
+- Reading E notation as a unit.
+- Using kilo for 1,024 without saying so.
+- Adding quantities with different exponents without aligning them.
+- Dropping a negative sign in an exponent.
+
+## Frequently asked questions
+### What is 1 nanometre in metres?
+10⁻⁹ m.
+
+### Is a micron the same as a micrometre?
+"Micron" is an older name for the micrometre. SI uses micrometre, µm.
+
+### Why is the kilogram special?
+It is the base unit of mass despite having a prefix in its name, so other mass prefixes attach to gram.
+
+### Is 1 MB 1,000,000 bytes?
+Under SI prefixes, yes. Some software uses 1,048,576 bytes, properly written 1 MiB.

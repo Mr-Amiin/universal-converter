@@ -1,0 +1,143 @@
+---
+{"slug":"industrial-flow-pump-guide","modified":"2026-11-28","category":"pressure-flow","featured":true,"schema":"TechArticle",
+"title":"Industrial Flow Rates and Pump Calculations",
+"seo_title":"Flow Rate and Pump Calculations: L/s, m³/h and GPM",
+"description":"Convert L/s, L/min, m³/h and US or imperial GPM, then calculate pipe velocity, tank filling, mass flow, pump power and energy.",
+"summary":"Flow units, velocity, filling time, mass flow, pump power, efficiency and affinity laws.",
+"keywords":"flow rate L/s L/min m3/h gpm pump power head efficiency velocity affinity laws water pumping",
+"tools":[["/flow-rate/","Flow rate converter"],["/volume/","Volume converter"],["/power/","Power converter"],["/pressure/","Pressure converter"],["/energy/","Energy converter"]],
+"related":["irrigation-calculations-guide","hydraulic-pneumatic-pressure-guide","energy-vs-power-guide","density-specific-gravity-guide"],
+"sources":[["doe-pump","Pump system performance, system curves, efficiency and affinity relationships"],["fao-pumps","Relationship between flow, head, power and energy in water lifting"],["nist811","US gallon, imperial gallon and standard gravity factors"],["uk-act","Imperial gallon definition"]]}
+---
+Pump data sheets, water meters and irrigation plans often use different flow units: L/s, L/min, m³/h and gallons per minute. A conversion puts them on the same footing. Then flow can be connected to pipe speed, filling time and power. This guide covers those steps and shows where a short formula stops being enough to select equipment.
+
+::: note
+Examples use **illustrative** flows, heads and efficiencies. Pump selection and system design need pump curves, system curves, suction conditions, fluid properties and electrical protection checked by competent people.
+:::
+
+## Who needs this information
+Plant operators, irrigation and water-supply technicians, farmers, maintenance staff, students and purchasers comparing pump quotations.
+
+## Units and factors
+Flow rate here means **volume per unit time**. Mass flow, mass per unit time, is a different quantity.
+
+Table: Flow relationships
+| Unit | Equals | Status |
+| 1 L/s | 60 L/min = 3.6 m³/h | Exact |
+| 1 m³/h | 16.667 L/min | Rounded |
+| 1 US gallon | 3.785411784 L | Exact |
+| 1 imperial gallon | 4.54609 L | Exact |
+| 1 US gpm | 3.785411784 L/min | Exact |
+| 1 imperial gpm | 4.54609 L/min | Exact |
+
+$ L/min = L/s × 60
+$ m³/h = L/s × 3.6
+$ L/min = gpm × litres per gallon
+
+@calc Litres per second in other units || L/s ; L/min ; m³/h ; US gpm ; Imperial gpm || x*60:0 ; x*3.6:1 ; x*60/3.785411784:1 ; x*60/4.54609:1 || 1,2,5,10,15,25,50
+
+"GPM" alone is ambiguous. An imperial gallon is about 20.1 percent larger than a US gallon, so confirm which one a data sheet or meter uses.
+= (4.54609/3.785411784-1)*100 => 20.1
+
+::: example Reading a US pump rating
+A pump is listed at 250 US gpm at a stated head. Flow is 250 × 3.785411784 = 946.35 L/min. Divide by 60 for 15.77 L/s, or multiply L/s by 3.6 for 56.78 m³/h. That flow applies at the listed operating point. The same pump delivers a different flow at a different head, so do not convert the headline number and assume your installation will get it.
+= 250*3.785411784 => 946.35
+= 250*3.785411784/60 => 15.77
+= 250*3.785411784*60/1000 => 56.78
+:::
+
+## Measuring actual flow
+For small open discharges, a timed container is a simple check: flow equals collected volume divided by time. A 20 L container filled in 8.4 s indicates 2.38 L/s, or about 8.57 m³/h. Repeat several times and use a long enough fill time to reduce timing error. This changes the discharge condition if the outlet height or restriction changes. Closed pipes generally need a suitable meter installed according to its instructions, including straight lengths where required.
+= 20/8.4 => 2.38
+= 20/8.4*3.6 => 8.57
+
+## Tank filling and emptying
+$ time = usable volume ÷ net flow rate
+$ net flow = inflow − outflow
+
+A 50 m³ tank filled at a steady 15 L/s takes 50,000 ÷ 15 = 3,333 s, about 55.6 minutes. If 4 L/s leaves at the same time, net inflow is 11 L/s and filling takes about 75.8 minutes. Pump flow often changes as tank level changes head, so measure rather than assume constant flow when timing matters. Do not rely on a calculated time for overflow protection.
+= 50000/15/60 => 55.6
+= 50000/11/60 => 75.8
+
+## Turning a daily demand into a design flow
+A daily volume does not define a pumping rate until you set the operating hours. Average required flow is daily volume divided by available pumping time. For an illustrative demand of 90 m³ per day pumped over 6 hours, the average is 15 m³/h, or 4.17 L/s. If maintenance, power interruptions or source recovery shorten the window to 4 hours, the rate rises to 22.5 m³/h, or 6.25 L/s. A well, intake or treatment unit may not be able to supply the higher rate, so source capacity must be tested and permitted where required.
+= 90/6 => 15
+= 90/6/3.6 => 4.17
+= 90/4 => 22.5
+= 90/4/3.6 => 6.25
+
+Totals from a cumulative meter provide a useful check on instantaneous readings. If a meter total rises by 42.6 m³ in 3 hours, the average was 14.2 m³/h, or about 3.94 L/s. That average can conceal stops and peaks. Note the start and finish times and whether the meter reports litres, cubic metres or another unit, including any multiplier on the dial.
+= 42.6/3 => 14.2
+= 42.6/3/3.6 => 3.94
+
+## Pipe velocity
+$ velocity = flow rate ÷ internal area
+$ area = π × inside diameter² ÷ 4
+
+::: example Speed in a pipe
+At 15 L/s, or 0.015 m³/s, through a pipe with 100 mm **inside** diameter, area is 0.007854 m² and mean velocity is 1.91 m/s. In a 75 mm inside diameter, velocity rises to 3.40 m/s. Nominal pipe size is not necessarily inside diameter. Higher velocity usually means more friction loss and may increase noise, erosion or surge risk; acceptable limits depend on application and design criteria.
+= 3.14159265*0.1**2/4 => 0.007854
+= 0.015/(3.14159265*0.1**2/4) => 1.91
+= 0.015/(3.14159265*0.075**2/4) => 3.40
+:::
+
+## Head, pressure and system demand
+**Head** expresses energy per unit weight as a height of the pumped fluid. A pressure difference converts to head using density and gravity.
+
+$ head = pressure difference ÷ (density × g)
+
+For water at an assumed 1,000 kg/m³, 200 kPa is 20.39 m. Total dynamic head can include static lift, required outlet pressure, pipe and fitting friction, and other terms with signs determined by the system. Vertical lift alone often understates what a pump must overcome. The operating point is where the **pump curve** meets the **system curve**.
+= 200000/(1000*9.80665) => 20.39
+
+## Pump power
+$ hydraulic power (W) = density × g × flow (m³/s) × head (m)
+$ shaft power = hydraulic power ÷ pump efficiency
+$ electrical input = shaft power ÷ motor and drive efficiency
+
+::: example Power and energy
+Pump water at 15 L/s against 25 m total head, using 1,000 kg/m³ and 9.80665 m/s². Hydraulic power is 1,000 × 9.80665 × 0.015 × 25 = 3,677.5 W. With assumed pump efficiency 68 percent, shaft power is 5,408 W. With combined motor and drive efficiency 90 percent, electrical input is 6,009 W. Running six hours uses about 36.1 kWh. Motor nameplate sizing also needs the full operating range, starting conditions and manufacturer requirements.
+= 1000*9.80665*0.015*25 => 3,677.5
+= 1000*9.80665*0.015*25/0.68 => 5,408
+= 1000*9.80665*0.015*25/0.68/0.9 => 6,009
+= 1000*9.80665*0.015*25/0.68/0.9*6/1000 => 36.1
+:::
+
+## Energy per cubic metre
+Dividing electrical input energy by delivered volume gives a practical performance record. In the six-hour example, 15 L/s delivers 324 m³. About 36.1 kWh divided by 324 m³ is 0.111 kWh/m³. Compare this figure only under similar static head, pressure and duty. A rising value can suggest a change in pump condition, friction, operating point or instruments, but it does not identify the cause. Record flow, suction and discharge pressures, electrical readings and speed together, because readings taken hours apart may describe different conditions.
+= 0.015*3600*6 => 324
+= 36.05/324 => 0.111
+
+To estimate electricity cost, multiply measured or estimated energy by the applicable tariff. Tariffs may include time-of-use rates, demand charges, fixed fees and taxes, so energy times one price may not reproduce a bill. See [energy versus power](/energy-vs-power-guide.html).
+
+## Data sheet checklist
+Before comparing two pump quotations, put flows and heads into one set of units and check that each uses the same point of comparison. Confirm pump speed, impeller size, fluid, temperature, density and viscosity. Read efficiency at the duty point and identify whether power means pump shaft power or electrical input. Compare materials and seal compatibility separately; unit conversion cannot establish them. Keep the manufacturer curves and project assumptions with the calculation.
+
+## Mass flow
+$ mass flow = volume flow × density
+
+A process moving 12 m³/h of liquid at 1,030 kg/m³ carries 12,360 kg/h, about 3.43 kg/s. Density must correspond to operating temperature and composition. Gas flow needs even more care: a volume rate may be actual or referenced to defined standard or normal conditions, and those definitions vary. State pressure and temperature. See [density](/density-specific-gravity-guide.html).
+= 12*1030 => 12,360
+= 12*1030/3600 => 3.43
+
+## Speed changes and affinity laws
+For a given centrifugal pump under similar operating conditions, idealised affinity relationships say flow varies with speed, head with speed squared, and shaft power with speed cubed. At 90 percent speed these give 90 percent flow, 81 percent head and 72.9 percent power. A real system with static head does **not** automatically follow this operating-point change. Use the new pump curve with the system curve, and respect minimum flow, suction limits and motor limits.
+= 0.9**2*100 => 81
+= 0.9**3*100 => 72.9
+
+Suction conditions matter too. Cavitation can occur when local pressure falls enough for vapour bubbles to form. Check the pump's required net positive suction head against the available value with an appropriate margin; a discharge-side conversion cannot answer this.
+
+## Accuracy and common mistakes
+Meter error, fluctuating head and fluid changes may matter much more than rounding conversion factors. Record time, operating condition and instrument. Common mistakes include confusing US and imperial gpm, using nominal pipe diameter, leaving L/s in a formula requiring m³/s, treating maximum flow and maximum head as simultaneous, ignoring efficiencies, and counting pipe friction only on one side.
+
+## Frequently asked questions
+### How many m³/h is 1 L/s?
+Exactly 3.6 m³/h.
+
+### Does a larger motor mean more water?
+Not necessarily. Pump, speed and system determine the operating point.
+
+### Why is pump efficiency not fixed?
+It varies across the curve. Use the value at the expected operating point.
+
+### Can flow be computed from pressure alone?
+Not generally. It needs a device or system relationship with relevant fluid and geometry data.

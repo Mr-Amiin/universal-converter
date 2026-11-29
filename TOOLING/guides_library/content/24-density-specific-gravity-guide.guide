@@ -1,0 +1,128 @@
+---
+{"slug":"density-specific-gravity-guide","modified":"2026-11-28","category":"engineering","schema":"TechArticle",
+"title":"Density and Specific Gravity: Units and Calculations",
+"seo_title":"Density and Specific Gravity: kg/m³, g/mL and lb/ft³",
+"description":"Convert kg/m³, g/cm³, g/mL and lb/ft³, understand specific gravity and reference temperatures, and work through lab and industrial examples.",
+"summary":"Density units, specific gravity references, temperature effects and mass–volume examples.",
+"keywords":"density specific gravity relative density kg/m3 g/cm3 g/ml lb/ft3 bulk density fluid",
+"tools":[["/density/","Density converter"],["/volume/","Volume converter"],["/weight/","Weight converter"],["/temperature/","Temperature converter"],["/chemistry/","Chemistry converter"]],
+"related":["cups-to-grams-ingredient-guide","industrial-flow-pump-guide","construction-material-quantities-guide","weight-converter"],
+"sources":[["water","Density of air-free and air-saturated water at 20 °C and 101.325 kPa (its tables and fit do not cover 0 to 4 °C)"],["nist-glp10","GLP 10: formula for air-free water from 0 to 40 °C, from which the maximum of about 999.97 kg/m³ near 4 °C follows, and the correction for air-saturated water"],["nist811","Pound and foot factors, litre and US gallon, and use of relative density"],["nist-mass","Mass and its units"]]}
+---
+Density links mass and volume, so it lets you estimate the mass in a tank from litres, or the volume occupied by a delivered mass. The link is only as good as the density value: composition, temperature and, for gases, pressure all matter. This guide explains units, specific gravity and the checks that keep results meaningful.
+
+::: note
+Material and sample values in examples are **illustrative** unless identified as water reference data. Do not identify a material or release a batch from a single density result without the specified test method.
+:::
+
+## Who needs this information
+Laboratory and science students, process operators, shippers, builders, brewers and anyone converting between litres and kilograms.
+
+## Definitions and formulas
+$ density (ρ) = mass ÷ volume
+$ mass = density × volume
+$ volume = mass ÷ density
+
+**Specific gravity**, often called **relative density**, is the ratio of a substance's density to the density of a reference substance under stated conditions. For liquids and solids, the reference is usually water. It has no unit.
+
+$ SG = density of sample ÷ density of reference
+
+An SG of 0.85 means nothing precise until the reference condition is known. Labels such as 20/20 °C or 20/4 °C give sample temperature and reference-water temperature. They are not the same number.
+
+## Units and factors
+Table: Density equivalents
+| Quantity | Equivalent | Status |
+| 1 g/cm³ | 1,000 kg/m³ | Exact |
+| 1 g/mL | 1 g/cm³ | Exact |
+| 1 kg/L | 1 g/mL | Exact |
+| 1 g/cm³ | 62.428 lb/ft³ | Rounded |
+| 1 g/mL | 8.3454 lb per US gallon | Rounded |
+| 1 lb/ft³ | 16.0185 kg/m³ | Rounded |
+
+@calc Density conversions || g/cm³ ; kg/m³ ; lb/ft³ ; lb/US gal || x*1000:0 ; x*62.42796:2 ; x*8.345404:3 || 0.5,0.8,1,1.2,1.6,2.4,2.7,7.8
+
+## Water as a reference
+Water's density changes with temperature, and very slightly with dissolved air. At 20 °C and atmospheric pressure it is near 998.2 kg/m³; the values for air-free and air-saturated water both round to this. Water is densest near 4 °C. NIST's GLP 10 gives a formula for **air-free** water, citing Tanaka and others (2001), and recommends it from 0 to 40 °C. The formula reaches its highest value, about 999.97 kg/m³, at about 3.98 °C. GLP 10's correction makes **air-saturated** water less dense by only a few thousandths of a kg/m³ there, so that value also rounds to 999.97 kg/m³. "Water is 1 g/mL" is a useful approximation, but it differs from the 20 °C value by about 0.18 percent. For routine kitchen work this is small; for calibration of laboratory volumes it is not.
+= (1-0.9982)*100 => 0.18
+
+@calc Same sample ratio expressed against two water references || SG relative to 4 °C water ; kg/m³ ; Same sample as SG relative to 20 °C water || x*999.97:1 ; x*999.97/998.2:4 || 0.8,1,1.2
+
+The table shows why a reference label matters: the density stays fixed while the ratio changes slightly with the reference.
+
+## Measuring a regular solid
+Measure dimensions, calculate volume and divide mass by volume. For a rectangular block, volume is length × width × height; for a cylinder, π × radius² × height. Small dimension errors matter. If one dimension is 1 percent high, calculated density is about 1 percent low.
+
+## Displacement for irregular solids
+::: example Water displacement
+A dry object has mass 135.0 g. When fully submerged in a graduated cylinder, the level rises from 100.0 to 150.0 mL. Volume is 50.0 mL, or 50.0 cm³, so apparent density is 2.70 g/cm³, equal to 2,700 kg/m³. A density value similar to a known material does not identify it by itself. Bubbles, porosity, absorption, cylinder resolution and reading angle affect the result. Choose a method suitable for samples that float, dissolve or react with water.
+= 135/50 => 2.70
+:::
+
+## Pycnometer calculation
+A pycnometer is a vessel with repeatable volume used to compare masses of liquids.
+
+::: example A liquid sample at 20 °C
+An empty pycnometer is 32.416 g. Filled with water at 20 °C it is 82.321 g, so water mass is 49.905 g. Using water density 0.99820 g/mL gives vessel volume 49.995 mL. Filled with a sample at 20 °C it is 73.456 g, giving sample mass 41.040 g. The 20/20 relative density is 41.040 ÷ 49.905 = 0.8224, and density is 41.040 ÷ 49.995 = 0.8209 g/mL. This simplified calculation neglects air buoyancy and does not include calibration or uncertainty.
+= 82.321-32.416 => 49.905
+= 49.905/0.9982 => 49.995
+= 73.456-32.416 => 41.040
+= 41.04/49.905 => 0.8224
+= 41.04/(49.905/0.9982) => 0.8209
+:::
+
+## Tank inventory
+::: example Litres to kilograms
+A process liquid has stated SG 0.840 relative to water at 4 °C, at the actual tank temperature. Density is 0.840 × 999.97 = 839.97 kg/m³. A measured 2,000 L is 2 m³, so mass is 1,679.9 kg. If the temperature differs from the condition for the density, use a validated density-temperature relationship. Tank-level conversion also depends on tank geometry and calibration.
+= 999.974950*(1-(20-3.983035)**2*(20+301.797)/(522528.9*(20+69.34881))) => 998.2
+= 999.974950+(-4.612+0.106*3.983035)/1000 => 999.97
+= 0.84*999.97 => 839.97
+= 0.84*999.97*2 => 1,679.9
+:::
+
+## Mixtures and solutions
+For an **assumed** additive-volume blend, mixture density equals total mass divided by total volume. Mixing 3 L at 1.20 kg/L with 2 L at 1.00 kg/L gives 5.6 kg ÷ 5 L = 1.12 kg/L under that assumption. Many liquid mixtures contract or expand, and temperature may change, so measured final volume can differ. For mass fractions, do not average densities directly unless the relevant model is justified. For ideal additive volumes, calculate each component volume from mass then sum.
+= (3*1.2+2*1)/5 => 1.12
+
+## Planning containers from delivered mass
+A supplier may sell by kilogram while a receiving tank is marked in litres. For an illustrative delivery of 920 kg at 1.15 kg/L under delivery conditions, volume is 920 ÷ 1.15 = 800 L. If the tank has 850 L of stated working capacity and already holds 100 L, the delivery would take the total to 900 L, exceeding the limit by 50 L. This comparison should happen before transfer. Do not use geometric full volume as permitted filling volume, and allow for thermal expansion and site procedures. If density is a range from 1.12 to 1.18 kg/L, delivered volume could range from about 780 to 821 L. The low density produces the larger volume, which can matter most for overflow planning.
+= 920/1.15 => 800
+= 920/1.18 => 780
+= 920/1.12 => 821
+
+## Sensitivity and error checks
+Mass and volume affect density in opposite directions. A relative mass error produces approximately the same relative error in density. A small positive relative volume error lowers calculated density by about the same fraction. For a 50.0 mL displacement reading, an error of 0.5 mL is 1 percent. With mass fixed at 135.0 g, using 50.5 mL gives 2.673 g/mL, while 49.5 mL gives 2.727 g/mL. Reading resolution can therefore dominate even if the balance is very sensitive. Select equipment according to the decision you need to make.
+= 135/50.5 => 2.673
+= 135/49.5 => 2.727
+
+Run a simple size check after conversion. A water-like liquid has about 1,000 kg per cubic metre. A result of 1 kg or 1,000,000 kg for one cubic metre of such liquid points to a unit mistake. For an unfamiliar material, verify its safety data sheet, certificate and stated test conditions rather than selecting a density from a search-result snippet.
+
+## Bulk, particle and apparent density
+Granular material includes air between particles. **Bulk density** uses the overall packed volume and depends on filling and compaction. **Particle** or other densities use different volume definitions and may exclude some voids. A bucket of dry sand loosely poured has a different bulk density from compacted damp sand. For purchase or structural calculations, use the definition and test method specified by the supplier or standard.
+
+This is why a single "density of sand", flour or gravel can mislead. For kitchen examples, see [cups to grams](/cups-to-grams-ingredient-guide.html).
+
+## Gases
+Gas density can change strongly with absolute pressure and temperature. For an ideal gas, density is proportional to absolute pressure and molar mass and inversely proportional to absolute temperature. Specific gravity for a gas is commonly referenced to air under specified conditions. Do not use a liquid SG table for gas. Use kelvin and absolute pressure, and check composition and compressibility when accuracy matters.
+
+## Accuracy, rounding and common mistakes
+Write temperature, pressure where relevant, composition, method and reference substance. Keep mass and volume uncertainty separate before combining them. Common mistakes include:
+- Treating SG as kg/m³.
+- Using water density at an unspecified temperature in precise work.
+- Confusing pounds per US gallon with pounds per imperial gallon.
+- Multiplying litres by kg/m³ without converting litres to m³.
+- Assuming mixed volumes add exactly.
+- Treating a bulk value as a material constant.
+- Reporting five decimals from a coarse measuring cylinder.
+
+## Frequently asked questions
+### Is density the same as weight?
+No. Density is mass per volume. Weight is a force.
+
+### Does SG greater than 1 mean an object sinks?
+For comparing average density with the surrounding fluid, denser objects tend to sink. Reference conditions, trapped air, surface tension and shape can affect practical behaviour.
+
+### How do I convert kg/L to kg/m³?
+Multiply by exactly 1,000.
+
+### Can I use density to convert cups to grams?
+Yes, only when you have density matching the ingredient's condition and cup volume. Measured recipe weights are often more useful.

@@ -1,0 +1,117 @@
+---
+{"slug":"temperature-converter","modified":"2026-11-28","legacy":true,"category":"science",
+"title":"Temperature Conversion: Celsius, Fahrenheit and Kelvin",
+"seo_title":"Temperature Conversion: Celsius, Fahrenheit and Kelvin",
+"description":"Convert Celsius, Fahrenheit and kelvin, distinguish temperature readings from temperature differences, and avoid ratio mistakes in science and engineering.",
+"summary":"Absolute and offset scales, readings versus differences, tolerances, and thermometer accuracy.",
+"keywords":"kelvin absolute zero rankine temperature difference thermometer",
+"tools":[["/temperature/","Temperature converter"],["/celsius-to-fahrenheit/","Celsius to Fahrenheit"],["/fahrenheit-to-celsius/","Fahrenheit to Celsius"]],
+"related":["celsius-vs-fahrenheit","recipe-scaling-guide","energy-vs-power-guide","engineering-tolerances-measurement-precision-guide"],
+"sources":[["nist-temp","Kelvin, Celsius and Fahrenheit relationships"],["sp330","The kelvin as the SI base unit and its definition through the Boltzmann constant"],["iso1","20 °C reference temperature for dimensional specifications"]]}
+---
+A process sheet specifies 350 K, a thermometer reads in Fahrenheit and the report must be in Celsius. Temperature looks like any other conversion, but it has a trap that length and mass do not: the common scales start from different zero points. The right formula also depends on whether the number is a temperature or a change in temperature.
+
+## Who needs this information
+Science students, laboratory and process staff, HVAC technicians, engineers, cooks and travellers.
+
+## The three scales
+The **kelvin** (K) is the SI base unit of thermodynamic temperature. Since 2019 it has been defined by fixing the value of the Boltzmann constant. Its zero is absolute zero. It is written without a degree sign: 300 K, not 300 °K.
+
+The **degree Celsius** (°C) has the same size as the kelvin. Its zero is set at 273.15 K. Water at ordinary atmospheric pressure freezes near 0 °C and boils near 100 °C. These everyday anchors are useful, though they are no longer the definition, and the boiling point changes with pressure.
+
+The **degree Fahrenheit** (°F) is smaller: an interval of 1 °C equals an interval of 1.8 °F. Water's everyday freezing and boiling anchors are near 32 °F and 212 °F.
+
+## Formulas and how they work
+$ K = °C + 273.15
+$ °C = K − 273.15
+$ °F = °C × 1.8 + 32
+$ °C = (°F − 32) ÷ 1.8
+$ K = (°F + 459.67) ÷ 1.8
+
+Going from Celsius to kelvin only moves the zero. Going to Fahrenheit changes both the size of the degree and the zero. To reverse it, undo the steps in the opposite order: subtract 32 first, then divide by 1.8.
+
+The **Rankine** scale, used in some US thermodynamics, starts at absolute zero with Fahrenheit-sized degrees: °R = °F + 459.67.
+
+@calc Celsius to Fahrenheit and kelvin || °C ; °F ; K || x*1.8+32:1 ; x+273.15:2 || -273.15,-40,-18,0,4,20,25,37,100,180,500
+
+## Absolute zero as a validity check
+Absolute zero is 0 K, −273.15 °C or −459.67 °F. A thermodynamic temperature below this in an ordinary calculation signals an error such as subtracting 273.15 twice. A negative Celsius or Fahrenheit value is entirely normal; a negative kelvin reading in these applications is not.
+= -273.15*1.8+32 => -459.67
+
+## Readings versus differences
+A temperature **reading** locates a point on a scale. A temperature **difference** measures the interval between two points. For differences, the offsets cancel:
+
+$ Δ°F = Δ°C × 1.8
+$ ΔK = Δ°C
+
+A specification of "20 °C ± 2 °C" means 18 to 22 °C. In Fahrenheit it is 68 ± 3.6 °F. Applying the reading formula to the ±2 would give the nonsense value ±35.6 °F.
+= 20*1.8+32 => 68
+= 2*1.8 => 3.6
+= 2*1.8+32 => 35.6
+
+::: example A process temperature
+A specification gives 350 K. In Celsius it is 350 − 273.15 = 76.85 °C. In Fahrenheit it is 76.85 × 1.8 + 32 = 170.33 °F. If the instrument displays whole degrees Fahrenheit, you may read 170 °F, but retain the source specification. If it gives a minimum, do not silently round the control setting below that minimum.
+= 350-273.15 => 76.85
+= (350-273.15)*1.8+32 => 170.33
+:::
+
+::: example Heating a quantity of water
+Water is heated from 59 °F to 140 °F. Endpoint conversions give 15 °C and 60 °C, so the rise is 45 K. The direct interval calculation, (140 − 59) ÷ 1.8, also gives 45. Using an approximate specific heat of water of 4.18 kJ per kg per kelvin, heating 50 kg takes 50 × 4.18 × 45 = 9,405 kJ, or 2.61 kWh, before losses. Using the Fahrenheit rise of 81 with a per-kelvin property would overstate energy by 80 percent.
+= (59-32)/1.8 => 15
+= (140-32)/1.8 => 60
+= (140-59)/1.8 => 45
+= 50*4.18*45 => 9,405
+= 50*4.18*45/3600 => 2.61
+:::
+
+## Ratios and absolute temperature
+Is 40 °C twice as hot as 20 °C? Not in a thermodynamic sense. Converted to kelvin, the values are 313.15 K and 293.15 K, a ratio of about 1.068. Equations involving temperature ratios or products, including the ideal gas law, require absolute temperature.
+= 313.15/293.15 => 1.068
+
+::: example Pressure change in a rigid container
+A fixed amount of gas behaves ideally in a rigid vessel at 200 kPa **absolute** and 20 °C. It warms to 60 °C. At constant volume, pressure is proportional to absolute temperature: 200 × 333.15 ÷ 293.15 = 227.3 kPa absolute. Using Celsius numbers would predict 600 kPa. This idealised exercise demonstrates scales; it is not a vessel safety calculation.
+= 200*333.15/293.15 => 227.3
+= 200*60/20 => 600
+:::
+
+## Where each scale is used
+Celsius is the everyday scale in most countries and common in laboratories. Fahrenheit appears widely in US weather, cooking, HVAC and equipment settings. Kelvin is used in scientific formulas and for very low or high temperatures. Lighting also quotes **colour temperature** in kelvin. That describes the appearance of light by comparison with a heated ideal radiator; it does not say the lamp surface is at that temperature.
+
+## Temperature affects other measurements
+Densities change with temperature, so litres of fuel or water do not map to an unchanging mass. Solids expand, so dimensional work refers to a standard temperature; ISO 1 sets it at 20 °C. Electronic sensors can also drift with temperature. When reporting these results, state the temperature at which they apply.
+
+## Measurement accuracy
+Converting does not improve a sensor. A thermometer accurate to ±1 °C has an interval uncertainty of ±1.8 °F. Resolution is not accuracy: a display showing tenths can be offset by more than a degree. Placement matters too. Air sensors in direct sun, probes not immersed deeply enough, and infrared instruments aimed at reflective surfaces can all report something other than the temperature you intended. Infrared thermometers generally read surfaces, not the inside of food or material.
+
+Where the result matters, check the instrument against its calibration record, allow it time to equilibrate and record where and how the reading was taken.
+
+## Converting limits safely
+A converted minimum should not be rounded downward, and a converted maximum should not be rounded upward. For example, 63 °C is 145.4 °F. A whole-degree minimum should use 146 °F if rounding would otherwise relax the requirement. An applicable standard may state its own paired values, in which case follow that document.
+= 63*1.8+32 => 145.4
+
+## Working with rates and coefficients
+Many engineering quantities are stated "per degree": thermal expansion per kelvin, heat capacity per kilogram per kelvin, or heating rate in degrees per minute. Because the degree here is an interval, only the scale factor applies, and it sits in the denominator. A coefficient of 12 millionths per kelvin becomes 12 ÷ 1.8 = 6.67 millionths per Fahrenheit degree: a smaller number, because a Fahrenheit degree is a smaller step. A heating rate behaves the other way round since degrees are on top: 5 °C per minute is 9 °F per minute.
+= 12/1.8 => 6.67
+= 5*1.8 => 9
+
+## Common mistakes
+- Forgetting to subtract 32 before dividing.
+- Adding 273.15 to a temperature difference.
+- Using Celsius or Fahrenheit in gas-law ratios.
+- Writing °K.
+- Assuming water always boils at exactly 100 °C.
+- Rounding a limit toward the less restrictive side.
+- Treating a dial setting as proof of internal temperature.
+
+## Frequently asked questions
+### At what point are Celsius and Fahrenheit equal?
+At −40, where both scales have the same reading.
+
+### Why is kelvin useful?
+Its zero is absolute, so thermodynamic equations can use proportional relationships.
+
+### Is a one-degree Celsius change equal to one kelvin?
+Yes. Their interval sizes are identical.
+
+### How do I estimate Fahrenheit from Celsius?
+Double and add 30 for rough everyday temperatures. It can be inaccurate outside that range; use 1.8 and 32 when it matters.
