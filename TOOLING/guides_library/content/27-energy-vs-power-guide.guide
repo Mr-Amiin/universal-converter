@@ -1,0 +1,119 @@
+---
+{"slug":"energy-vs-power-guide","modified":"2026-11-28","category":"energy","featured":true,
+"title":"Energy vs Power: kW, kWh, MJ and BTU Explained",
+"seo_title":"Energy vs Power: kW, kWh, MJ and BTU Explained",
+"description":"Tell kW from kWh, convert kWh, MJ and BTU, estimate appliance use, and read an industrial load profile with demand and load factor.",
+"summary":"Rates versus totals, appliance estimates, load profiles, demand, load factor and BTU ratings.",
+"keywords":"kw kwh mj btu therm energy power appliance consumption electricity bill demand load factor",
+"tools":[["/energy/","Energy converter"],["/power/","Power converter"],["/electricity/","Electricity converter"],["/time/","Time converter"]],
+"related":["electrical-units-explained-guide","industrial-flow-pump-guide","force-torque-power-guide","fuel-economy-mpg-l-100km-guide"],
+"sources":[["sp330","Joule and watt as SI units of energy and power"],["nist811","Kilowatt hour and British thermal unit factors, including that several Btu definitions exist"],["eia","Meaning of the Btu, the therm and electricity-to-Btu values"]]}
+---
+A kilowatt and a kilowatt-hour look almost identical and mean different things. **Power** is how fast energy is transferred. **Energy** is the total amount. A heater's rating in kW says how quickly it can use energy; your meter's kWh says how much was used. Getting this straight makes appliance estimates, equipment comparisons and bills much easier.
+
+## Who needs this information
+Households checking bills, facility staff, students, solar users, small businesses and anyone comparing heating or cooling equipment.
+
+## The core relationship
+$ energy = power × time (constant power)
+$ average power = energy ÷ time
+$ energy (kWh) = power (kW) × time (hours)
+
+When power varies, add the energy of each interval. A speed-and-distance analogy helps: kW is like a rate, and kWh like a total. "kW per hour" is almost never what someone means when talking about consumption.
+
+## Units and conversion factors
+Table: Energy conversions
+| From | To | Status |
+| 1 kWh | 3.6 MJ | Exact |
+| 1 kWh | 3,600,000 J | Exact |
+| 1 Btu (International Table) | 1,055.056 J | Rounded |
+| 1 kWh | 3,412.14 Btu (IT) | Rounded |
+| 1 MJ | 0.277778 kWh | Rounded |
+| 1 therm | 100,000 Btu | As used by EIA |
+
+More than one Btu definition exists, and they differ slightly. The US EIA describes a Btu as the heat needed to raise one pound of water by 1 °F, and lists electricity at 3,412 Btu per kWh. For contracts, use the definition the contract or meter standard names.
+
+@calc kWh in other energy units || kWh ; MJ ; Btu (IT) || x*3.6:1 ; x*3412.142:0 || 0.5,1,5,10,50,100,500
+
+## Appliance estimates
+::: example A space heater
+A 1.5 kW heater running at full power for 3 hours uses 4.5 kWh, or 16.2 MJ. At an illustrative tariff of 0.20 currency units per kWh, that part of the cost is 0.90 units. If a thermostat switches it on only half the time, energy over the same 3 hours is about half. Real bills can include fixed charges, tax and tiered or time-based rates.
+= 1.5*3 => 4.5
+= 4.5*3.6 => 16.2
+= 4.5*0.2 => 0.90
+:::
+
+::: example Lighting and standby
+Replacing one 60 W lamp with a 9 W lamp, each used 4 hours a day for 365 days, saves 51 W × 1,460 hours = 74.46 kWh a year, assuming similar light output and the same use. A device drawing 6 W continuously uses 6 × 8,760 ÷ 1,000 = 52.56 kWh per year. Small power over long times can matter, while large power used briefly may not.
+= 51*4*365/1000 => 74.46
+= 6*8760/1000 => 52.56
+:::
+
+## Devices that cycle
+Refrigerators, ovens and pumps often cycle, so nameplate power multiplied by clock time overstates use. A plug-in energy meter rated for the load, or an energy label measured under stated test conditions, gives better information. An illustrative appliance using 300 kWh per year has an average power of 300 ÷ 8,760 = 34.2 W, even though its instantaneous draw is zero at some times and much higher at others. Do not use an average to size cables or inverters; starting and peak demand matter.
+= 300/8760*1000 => 34.2
+
+## Industrial load profiles
+::: example One day of a small plant
+A plant draws 40 kW for 6 hours, 100 kW for 2 hours and 20 kW for 16 hours. Energy is 240 + 200 + 320 = 760 kWh. Average power over 24 hours is 31.7 kW. Peak power in this simplified profile is 100 kW, so load factor, average divided by peak, is 31.7 percent.
+= 40*6+100*2+20*16 => 760
+= 760/24 => 31.7
+= 760/24/100*100 => 31.7
+:::
+
+Utilities that charge for **demand** often measure it as average power over a set interval, which may be 15 or 30 minutes depending on the tariff. A brief spike may or may not affect the billing demand. Read the tariff for the interval, reset period and any power-factor terms. Reducing peak power can lower a demand charge without lowering kWh, and the reverse also happens.
+
+::: example Moving a load
+In the profile, suppose a 20 kW process currently running during the 2-hour peak can move to the low period. Peak falls from 100 to 80 kW while daily energy stays 760 kWh, and the load factor rises to 39.6 percent. Whether this is allowed or saves money depends on production needs and the tariff.
+= 760/24/80*100 => 39.6
+:::
+
+## Heating water: energy for a task
+Comparing devices by the job they do is clearer than comparing their ratings. The energy to warm water, ignoring losses and the container, is mass times specific heat capacity times temperature rise. Using an assumed specific heat of 4.18 kJ/(kg·K), warming 1.5 kg of water from 20 °C to 100 °C takes about 502 kJ, or 0.139 kWh, before any boiling off.
+
+::: example Two kettles, one job
+With an assumed 85 percent transfer efficiency, each kettle needs about 0.164 kWh from the supply. A 2 kW kettle would take roughly 4.9 minutes and a 3 kW kettle roughly 3.3 minutes. The faster one draws more power but, in this equal-efficiency model, uses the same energy. Real efficiencies and standby losses differ, so measure if the difference matters. Heating only the water you need reduces energy roughly in proportion to its mass.
+= 1.5*4.18*80 => 502
+= 1.5*4.18*80/3600 => 0.139
+= 1.5*4.18*80/3600/0.85 => 0.164
+= 1.5*4.18*80/3600/0.85/2*60 => 4.9
+= 1.5*4.18*80/3600/0.85/3*60 => 3.3
+:::
+
+## Heating and cooling ratings
+Heating and cooling equipment may be rated in Btu/h, a **power** unit, sometimes loosely shortened to "BTU". A rating of 12,000 Btu/h equals about 3.517 kW of heat transfer. That is not electrical input: a heat pump or air conditioner moves heat and can deliver more thermal power than it draws, depending on conditions. Input power is thermal power divided by the coefficient of performance. With an illustrative COP of 3.2, input would be about 1.10 kW. Ratings and seasonal measures depend on test conditions.
+= 12000*1055.05585/3600/1000 => 3.517
+= 12000*1055.05585/3600/1000/3.2 => 1.10
+
+## Fuels and efficiency
+Fuel has chemical energy content, often listed per litre, gallon, kilogram or cubic metre. The US EIA lists average heat contents, for example for gasoline and diesel, and notes factors are recalculated as fuel composition changes. For useful heat or work:
+
+$ useful energy = fuel energy input × efficiency
+
+Heating values can be quoted as higher or lower heating value, which changes the apparent efficiency. State which basis was used before comparing. A direct conversion of fuel energy to kWh does not mean a generator produces that many electrical kWh.
+
+## Batteries and generation
+A solar array rated in kW describes power under specified test conditions. Its daily energy depends on sunlight, temperature, orientation, shading and losses. A battery has both an energy capacity in kWh and a power limit in kW. A 5 kWh usable capacity cannot necessarily deliver 10 kW; if it could, ideal run time would be half an hour, but the power limit and losses decide. Compare both numbers.
+
+## Accuracy and common mistakes
+Use meter data when possible, and keep time units consistent. Minutes must become hours before multiplying by kW. Round bill estimates in line with tariff precision. Common mistakes:
+- Writing kW where kWh is meant.
+- Multiplying W by hours and calling the result kWh without dividing by 1,000.
+- Treating Btu/h and Btu as the same.
+- Assuming nameplate power equals average use.
+- Confusing thermal output with electrical input.
+- Applying one price when the tariff has tiers or demand charges.
+- Assuming rated solar kW delivers that power all day.
+
+## Frequently asked questions
+### How many MJ is 1 kWh?
+Exactly 3.6 MJ.
+
+### Does a higher kW appliance always use more energy?
+Not necessarily. A faster kettle may run for less time; compare energy for the same job.
+
+### What does BTU on an air conditioner mean?
+Usually a cooling capacity in Btu per hour.
+
+### Why does my estimate differ from the bill?
+Billing periods, cycling, other loads, tariff structure and meter data can all differ from your assumptions.

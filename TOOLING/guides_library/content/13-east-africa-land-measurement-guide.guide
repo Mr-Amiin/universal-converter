@@ -1,0 +1,109 @@
+---
+{"slug":"east-africa-land-measurement-guide","modified":"2026-11-28","category":"agriculture",
+"title":"Land Measurement in East Africa: Acres, Hectares and Farm Plots",
+"seo_title":"Land Measurement in East Africa: Acres, Hectares and Plots",
+"description":"Calculate East African farm plots in square metres, hectares and acres, check '50 by 100' plot sizes, and treat local and customary land terms carefully.",
+"summary":"Farm plot calculations, the '50 by 100' arithmetic, and why local land terms must be checked against records.",
+"keywords":"Kenya Uganda Tanzania Rwanda Ethiopia Somalia plot 50x100 eighth acre shamba",
+"tools":[["/area/","Area converter"],["/acres-to-hectares/","Acres to hectares"],["/square-feet-to-square-meters/","Square feet to square metres"],["/length/","Length converter"],["/agriculture/","Agriculture converter"]],
+"related":["acre-vs-hectare","crop-spacing-plant-population-guide","agricultural-application-rates-guide","south-asia-land-units-guide"],
+"sources":[["uk-act","Acre and yard definitions that underlie international acre figures"],["nist811","Square metre, hectare and foot factors"],["kenya-lra","Kenyan land registration relies on registration records and survey-office cadastral maps; the text consulted does not define a trade 'plot' size"]]}
+---
+In East African land conversations you may hear hectares from an agronomist, acres from a farmer, feet from a plot seller and a local expression from an elder, all about similar pieces of ground. The arithmetic between defined units is easy. The harder task is knowing what a spoken or advertised size actually refers to. This guide covers both and is careful about what it does not claim.
+
+## Who needs this information
+Smallholder farmers, cooperative and extension staff, students of agriculture, land buyers and families comparing parcels, and organisations collecting farm survey data.
+
+## The units you can rely on
+A square metre is the area of a square 1 m on each side. A **hectare** is 10,000 m². An **acre** is 4,840 square yards, which is exactly 4,046.8564224 m² using the international yard. These definitions do not change from village to village.
+
+Other expressions, including words for a plot, a garden, a number of paces, a day's ploughing or a customary portion, may describe different areas in different places, or may be a way of naming a parcel rather than measuring it. We have not verified any single regional value for such terms from an authoritative source, so this guide does not publish one. Ethiopia's *timad*, for example, is widely described as a local farm unit whose size is not uniform; treat any figure you hear as local information to be measured.
+
+::: note
+Land law and registration differ among Kenya, Uganda, Tanzania, Rwanda, Burundi, Ethiopia, Somalia, South Sudan and other countries in the region, and can differ by tenure type. Nothing here is a statement of any country's legal unit rules. Ask the responsible land office or a licensed surveyor which units and records govern a particular parcel.
+:::
+
+## Core formulas
+$ rectangle area (m²) = length (m) × width (m)
+$ hectares = m² ÷ 10,000
+$ acres = m² ÷ 4,046.8564224
+$ m² = square feet × 0.09290304
+
+@calc Fractions of an acre || Acres ; Square metres ; Hectares ; Square feet || x*4046.8564224:1 ; x*0.40468564224:4 ; x*43560:0 || 0.125,0.25,0.5,1,2,3,5,10
+
+::: example A rectangular maize field
+A field measures 140 m by 95 m. Area is 13,300 m², which is 1.33 ha or 3.287 acres. If a household splits it equally into four management blocks, each is 3,325 m², about 0.822 acre. Equal area does not guarantee equal value: soil, slope, water and access can differ between blocks.
+= 140*95 => 13,300
+= 13300/10000 => 1.33
+= 13300/4046.8564224 => 3.287
+= 13300/4 => 3,325
+= 3325/4046.8564224 => 0.822
+:::
+
+## The "50 by 100" plot
+Property advertisements in parts of the region often describe a plot as "50 by 100", meaning feet, and some informally call it an eighth of an acre. Check the arithmetic. A 50 ft by 100 ft rectangle is 5,000 ft², or 464.5 m². A true eighth of an acre is 5,445 ft², or 505.9 m². The 50 × 100 rectangle is therefore about 41.3 m² smaller, and is about 0.1148 acre. It takes about 8.71 such plots to equal one acre in area, before any allowance for roads or irregular boundaries.
+= 50*100 => 5,000
+= 5000*0.09290304 => 464.5
+= 43560/8 => 5,445
+= 4046.8564224/8 => 505.9
+= 4046.8564224/8-5000*0.09290304 => 41.3
+= 5000/43560 => 0.1148
+= 43560/5000 => 8.71
+
+This is a statement about geometry, not about any particular sale. A registered plot may have different dimensions, and "an eighth" may be used as a market label. Read the registered area and survey plan, and confirm the boundaries on the ground. Do not assume the numbers are feet: 50 m by 100 m is 5,000 m², or half a hectare, which is more than ten times larger.
+= 50*100/10000 => 0.5
+
+::: example How many small plots fit in a parcel?
+A subdivision sketch shows 1 hectare divided into rectangles of 50 ft by 100 ft. By area, 10,000 ÷ 464.515 gives 21.5, so at most 21 whole plots could fit even with perfect packing and no access. Suppose, for illustration, that 2,000 m² is set aside for access and other uses. The remaining 8,000 m² is equivalent by area to 17.2, at most 17 whole plots. A real layout may yield fewer because rectangles must fit the parcel shape, and approvals and minimum parcel rules are set by the relevant authorities.
+= 10000/(5000*0.09290304) => 21.5
+= 8000/(5000*0.09290304) => 17.2
+:::
+
+## Measuring a smallholding with a tape
+Walk the boundary first and agree it with those entitled to confirm it. Mark corners. For a rectangle, check opposite sides and compare both diagonals. For an irregular field, split it into triangles and measure all three sides of each, then use Heron's formula, where s is half the triangle's perimeter:
+
+$ area = √[s(s − a)(s − b)(s − c)]
+
+Pacing can help a rough sketch, but step length changes with the person and terrain. If pacing is used, measure that person's average pace over a taped distance on similar ground and label the result an estimate. Never use a paced figure to set a legal boundary.
+
+::: example Two triangles
+An irregular field is split by a diagonal into two triangles. Triangle 1 has sides 60, 80 and 100 m. It is right-angled, and its area is 2,400 m². Triangle 2 has sides 100, 70 and 75 m. Its semiperimeter is 122.5 m, and Heron's formula gives about 2,622 m². The total is 5,022 m², or 0.502 ha and 1.241 acres.
+= 60*80/2 => 2,400
+= sqrt(122.5*22.5*52.5*47.5) => 2,622
+= 2400+sqrt(122.5*22.5*52.5*47.5) => 5,022
+= (2400+sqrt(122.5*22.5*52.5*47.5))/10000 => 0.502
+= (2400+sqrt(122.5*22.5*52.5*47.5))/4046.8564224 => 1.241
+:::
+
+## Converting farm inputs
+Plot labels are often used to buy seed and fertilizer. Base quantities on the **measured cropped area**. If an adviser gives a rate per acre and the field is measured in square metres, divide the area by 4,046.8564224 and multiply by the rate. For a 5,000 ft² plot, a per-acre quantity is multiplied by 0.1148, not 0.125. Using 0.125 would apply about 8.9 percent more than intended. See [agricultural application rates](/agricultural-application-rates-guide.html).
+= (0.125/(5000/43560)-1)*100 => 8.9
+
+## Records, surveys and customary tenure
+Record the stated size exactly, the unit used, who stated it, and how it was measured. Store the converted figure in a separate column. In surveys, ask what a local term means and measure a sample of parcels before adopting a conversion for analysis; even then, report the variation and the places covered.
+
+Registered land records and survey maps may carry area and boundary information with defined legal effect. Kenya's Land Registration Act, for instance, provides for cadastral maps maintained by the survey office, and procedures for boundaries and corrections. Legislation can be amended, and this guide does not interpret it. Customary and community tenure raise questions that area arithmetic cannot answer.
+
+## Accuracy and precision
+Report farm estimates to a realistic precision. A paced field described as "0.5022 ha" suggests accuracy it does not have; "about 0.5 ha, paced" is more honest. Phone mapping apps can be helpful, but errors on small plots may be significant. Walk the boundary more than once and compare results. A difference between two methods is a reason to investigate, not simply average.
+
+## Common mistakes
+- Equating a 50 ft by 100 ft plot with exactly one eighth of an acre.
+- Reading feet as metres or metres as feet.
+- Applying one local meaning to another district or country.
+- Calculating an irregular field from its perimeter.
+- Using title area for inputs when only part is planted.
+- Treating a phone map as proof of ownership boundaries.
+
+## Frequently asked questions
+### Which unit should a farm record use?
+Record square metres or hectares for calculation, and keep the locally used description alongside. Follow reporting requirements where they exist.
+
+### Is a hectare 100 m by 100 m only?
+That square is one hectare, but any shape enclosing 10,000 m² has the same area.
+
+### Can I convert paces into metres?
+Only as an estimate, after calibrating the specific walker on similar ground.
+
+### Who can settle a boundary dispute?
+The processes and professionals authorised in your jurisdiction, not a converter.

@@ -1,0 +1,121 @@
+---
+{"slug":"what-is-a-kilometer","modified":"2026-11-28","legacy":true,"category":"length-area",
+"title":"Kilometers vs Miles: Distance and Practical Calculations",
+"seo_title":"Kilometers vs Miles: Formulas, Tables and Travel Examples",
+"description":"What a kilometre is, how it compares with a mile and a nautical mile, with speed, running pace, trip time and map scale calculations.",
+"summary":"Road distances, speed limits, running pace, map scales and trip times in both units.",
+"keywords":"km to miles pace map scale speed limit marathon",
+"tools":[["/km-to-miles/","Kilometres to miles"],["/miles-to-km/","Miles to kilometres"],["/mph-to-kmh/","MPH to km/h"],["/speed/","Speed converter"],["/time/","Time converter"]],
+"related":["length-converter","fuel-economy-mpg-l-100km-guide","metric-vs-imperial","astronomical-distance-units-guide"],
+"sources":[["nist811","International mile of 5,280 feet, inch and foot factors, rounding guidance"],["sp330","Definition of the metre and decimal prefixes"],["uk-act","The yard defined as 0.9144 metre"]]}
+---
+A hire car shows kilometres per hour, your travel notes give miles, and the next town is "80" on a sign. To plan fuel, time and speed correctly you need to know which unit each number uses. This guide explains the kilometre and the mile and then applies them to the calculations travellers, runners, drivers and students actually make.
+
+## Who needs this information
+International drivers, delivery planners, hikers, runners, pupils learning metric units and anyone reading a vehicle manual from another market will benefit.
+
+## What is a kilometre?
+A kilometre is exactly 1,000 metres. The metre is an SI base unit, defined by fixing the speed of light in vacuum at 299,792,458 metres per second. The prefix kilo means one thousand. The symbol is lowercase **km**, with no full stop and no plural "s".
+
+An international mile is 5,280 feet. With the foot fixed at 0.3048 m, a mile is exactly 1,609.344 m or 1.609344 km. A nautical mile is a different unit of exactly 1,852 m.
+
+Table: Distance units
+| Unit | Metres | Typical use |
+| kilometre | 1,000 | Road and map distances in most countries |
+| mile | 1,609.344 | Road distances in the US and UK |
+| nautical mile | 1,852 | Sea and air navigation |
+
+## Formulas
+$ km = miles × 1.609344
+$ miles = km ÷ 1.609344
+$ km/h = mph × 1.609344
+$ time = distance ÷ average speed
+
+A mile is longer, so the number of miles is smaller than the number of kilometres for the same journey. The same factor works for speed because only the distance part of the unit changes; the hour stays.
+
+@calc Distance and speed from kilometres || Kilometres (or km/h) ; Miles (or mph) || x/1.609344:2 || 1,5,10,30,50,80,100,120,500
+
+@calc From miles || Miles (or mph) ; Kilometres (or km/h) || x*1.609344:2 || 1,5,10,30,55,70,100,500
+
+::: example A speed limit sign
+A road sign shows 80 km/h and your speedometer reads only mph. Divide 80 by 1.609344 to get 49.71 mph. Treat this as information, not permission to round upward: to stay within 80 km/h you must not exceed 49.7 mph, so a driver would keep below about 49 on a coarse dial. Always obey posted limits, and use the vehicle's dual scale where it has one.
+= 80/1.609344 => 49.71
+:::
+
+::: example Planning a driving day
+A route is 465 km. You estimate an average moving speed of 75 km/h, plus two 20-minute breaks. Moving time is 465 ÷ 75 = 6.2 h, which is 6 hours 12 minutes. Add 40 minutes for a total of 6 hours 52 minutes. In miles the route is 465 ÷ 1.609344 = 288.9 miles, and the average is 46.6 mph. The time is identical in either unit system. The average speed is your planning assumption; congestion, road condition and weather can change it.
+= 465/75 => 6.2
+= 465/1.609344 => 288.9
+= 75/1.609344 => 46.6
+:::
+
+## Running and walking pace
+Pace is time per unit distance, the reciprocal of speed. Because the distance is in the denominator, converting pace works the opposite way to converting distance:
+
+$ pace per mile = pace per km × 1.609344
+$ pace per km = pace per mile ÷ 1.609344
+
+::: example A 10 km pace expressed per mile
+A runner completes 10 km in 55 minutes. Pace is 5.5 minutes per km, or 5:30. Per mile it is 5.5 × 1.609344 = 8.8514 minutes. The decimal 0.8514 minute is about 51 seconds, so the pace is about 8:51 per mile. Reading 8.85 as 8 minutes 85 seconds would be wrong. The distance is 10 ÷ 1.609344 = 6.214 miles.
+= 5.5*1.609344 => 8.8514
+= 0.8514*60 => 51
+= 10/1.609344 => 6.214
+:::
+
+Table: Common running distances
+| Event | Kilometres | Miles (rounded) |
+| 5K | 5 | 3.107 |
+| 10K | 10 | 6.214 |
+| Half marathon | 21.0975 | 13.109 |
+| Marathon | 42.195 | 26.219 |
+
+## Map scales
+A scale of 1:50,000 means one unit on the map represents 50,000 of the same unit on the ground. Therefore 1 cm represents 50,000 cm, which is 500 m or 0.5 km. A 7.4 cm map line represents 7.4 × 0.5 = 3.7 km. This is horizontal map distance along the line measured. A winding trail or steep climb involves a longer walk and more time. Reprinting or zooming a map changes the stated ratio unless it also carries a scale bar that resizes with it.
+= 7.4*50000/100000 => 3.7
+
+## Quick estimates
+Multiplying miles by 1.6 is within about 0.6 percent of the exact factor. Multiplying kilometres by 0.6 is a rougher estimate, about 3.4 percent low; 0.62 is much closer. A useful anchor is that 5 miles is a little over 8 km. Use the full factor for records, billing and calculations that will be reused.
+
+## Fuel, distance billing and records
+If fuel use is given as litres per 100 km, convert the trip to kilometres first. A vehicle using an assumed 7 L/100 km on a 465 km route needs about 465 × 7 ÷ 100 = 32.55 L under that assumption. For mileage reimbursement, convert the distance using the policy's stated unit and rounding rule. A rate per mile must be divided by 1.609344 to become a rate per kilometre.
+= 465*7/100 => 32.55
+
+## Distances you cannot compare directly
+Straight-line distance, road distance and distance recorded by GPS measure different paths. Vehicle odometers depend on calibration and tyre rolling size. Two correct conversions can therefore describe different measurements. State what kind of distance you used.
+
+## Accuracy and rounding
+The mile–kilometre factor is exact, but a sign saying a town is 12 miles away is rounded. Writing 19.312128 km would invent precision. "About 19 km" is more faithful. Retain more digits when summing many measured legs, then round the total.
+
+## Planning a stage with several legs
+Add legs in their original unit, convert the total once and keep the individual legs for checking. Suppose a route has legs of 38 mi, 61.5 mi and 12.3 mi. The sum is 111.8 mi, or about 179.9 km. If each leg were rounded to whole kilometres first, small rounding differences could add up across a long itinerary. When legs come from different maps, convert all of them to one unit before adding and record which source supplied each leg.
+= 38+61.5+12.3 => 111.8
+= (38+61.5+12.3)*1.609344 => 179.9
+
+## Reading unfamiliar road information
+Look for the unit printed on the sign, instrument or rental agreement. A bare number can be read in the habit of your home country, which is exactly when mistakes happen. Many cars can switch the digital display between units, but the odometer, trip computer and fuel-economy readout may have separate settings. Check each one before departure. Distance signs may measure to a city's reference point rather than your destination, so the final leg to a hotel or depot can add distance that the sign never included.
+
+## Speed, distance and stopping
+The distance covered each second makes speed easier to picture. At 100 km/h a vehicle travels 100,000 m in 3,600 s, which is about 27.8 m every second. At 60 mph it travels about 26.8 m per second. These figures describe movement at constant speed; they are not stopping distances, which also depend on reaction, braking, tyres and road conditions.
+= 100000/3600 => 27.8
+= 60*1609.344/3600 => 26.8
+
+## Common mistakes
+- Multiplying kilometres by 1.609344 to get miles.
+- Converting pace with the same direction as distance.
+- Treating decimal minutes as minutes and seconds.
+- Confusing miles with nautical miles.
+- Writing KM or kms instead of km.
+- Assuming the fastest displayed arrival time includes rest and traffic.
+
+## Frequently asked questions
+### Which is longer, a kilometre or a mile?
+A mile, by about 61 percent.
+
+### How many metres is a half mile?
+Exactly 804.672 m.
+
+### How far is 100 km in miles?
+About 62.14 miles.
+
+### Does converting speed change the travel time?
+No. Distance and speed change units together, so the physical journey takes the same time at the same actual speed.
