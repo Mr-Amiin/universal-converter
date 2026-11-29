@@ -21,9 +21,9 @@ HUB_KEYS = ["popular_conversions_heading", "all_conversions_heading_template",
 SEO_KEYS = ["factor_explanation_template", "comparison_aspect_label", "comparison_family_label",
             "comparison_typical_use_label", "comparison_vs_connector", "formula", "about_converting"]
 SITEMAP_KEYS = ["sitemap_eyebrow", "sitemap_intro", "sitemap_open_xml", "sitemap_back_home",
-                "sitemap_overview_aria", "sitemap_search_aria", "sitemap_categories_aria",
-                "sitemap_route_count_template", "sitemap_search_label", "sitemap_search_placeholder",
-                "sitemap_show_pages_template", "sitemap_pages_count_template", "sitemap_show_more_template",
+                "sitemap_search_aria", "sitemap_categories_aria",
+                "sitemap_search_label", "sitemap_search_placeholder",
+                "sitemap_browse_conversions", "sitemap_show_more_template",
                 "sitemap_loading", "sitemap_load_failed", "sitemap_status_none",
                 "sitemap_status_some_template", "sitemap_converter_template"]
 NAV_KEYS = ["openMenu", "closeMenu", "mobileNavigation", "primaryNavigation", "homeLink",

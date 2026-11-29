@@ -7,7 +7,7 @@ Each of the 27 category cards in the "All converter categories" grid now include
 - Icon (existing)
 - Category name (existing)
 - **Number of supported units** — pulled live from the real `categories` data (e.g. Length: 45 units)
-- **Number of available conversion pages** — new `conversionPageCountFor()` lookup, built from the real per-category URL counts in `sitemap.xml` (e.g. Length: 1,981 pages; Currency: 23,871 pages)
+- **Number of available conversion pages** — new `conversionPageCountFor()` lookup, built from the per-category URL counts in `sitemap.xml`
 - One descriptive sentence (existing)
 - **The entire card is now a clickable `<a>`** linking to the category's real landing page (e.g. `/length/`, `/flow-rate/`), matching the same URLs already used in the header's Categories dropdown
 
@@ -19,10 +19,8 @@ Reviewed — each guide already had a summary sentence beneath its title (`<h3>`
 ## 3. New "Universal Converter by the Numbers" section (index.html + styles.css)
 Added between the converter and the category grid. Reuses the existing `.trust-section` / `.trust-grid` card layout entirely (only a one-line CSS override, `.stats-section { order: 2; }`, was added to place it in that spot — the site positions homepage sections via CSS `order`, not HTML order, and slot `2` was unused). Displays:
 - 27 measurement categories
-- 6,413 supported units
-- 394,700+ SEO conversion pages generated site-wide
 
-All three figures were computed directly from the project's real data (`app.js`'s category/unit definitions and `sitemap.xml`), not estimated.
+The figure is the number of category definitions in `app.js`.
 
 ## 4. New "Our Mission" section (index.html + styles.css)
 Added as the last section in `<main>`, just above the footer, using a small new `.mission-section` CSS block (title + centered paragraph, consistent with existing typography/color variables).
