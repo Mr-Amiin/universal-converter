@@ -1,0 +1,127 @@
+---
+{"slug":"unit-converter","modified":"2026-11-28","legacy":true,"category":"general","featured":true,
+"title":"How Unit Converters Work: Base Units, Formulas and Rounding",
+"seo_title":"How Unit Converters Work: Base Units, Formulas and Rounding",
+"description":"See how a unit converter normalizes values through a base unit, handles offsets and reciprocals, and why rounding and data type affect the result.",
+"summary":"Base units, scale factors, offsets, reciprocals and rounding: what happens between your input and the result.",
+"keywords":"conversion factor base unit floating point significant figures",
+"tools":[["/#converter","Open the unit converter"],["/length/","Length converter"],["/temperature/","Temperature converter"],["/fuel-economy/","Fuel economy converter"]],
+"related":["online-calculator","metric-vs-imperial","si-prefixes-scientific-notation-guide","currency-measurement-converter"],
+"sources":[["sp330","SI base and derived units"],["nist811","Conversion factors, exact definitions, the 235.215 fuel economy relation and rounding rules"],["nist-temp","Temperature relationships"]]}
+---
+Type 25 into a converter, choose inches and millimetres, and 635 appears before you have finished looking up. The speed hides a short chain of decisions: which quantity you are converting, which reference unit links the two choices, which kind of formula applies, and how many digits to show. Knowing that chain lets you check any result, notice when a tool has been given the wrong unit, and explain your numbers to someone else.
+
+## Who needs to understand this
+Anyone who passes a converted number to another person benefits. A buyer turning a supplier's inches into millimetres, a student checking homework, a farm manager restating a field area and a developer building a calculation into a spreadsheet all face the same question: can I trust this figure, and to how many digits?
+
+## Quantities, dimensions and units
+A **quantity** is the thing measured: length, mass, time, temperature or a combination such as speed. A **unit** is an agreed reference amount of that quantity. A conversion changes the unit and the number together while the quantity stays the same. A board that is 8 feet long is also 2.4384 metres long; the board did not change.
+
+Conversions are only valid between units of the same dimension. Metres can become feet, but not kilograms. Moving between dimensions needs extra physical information. Turning litres of oil into kilograms needs the oil's density, so it is really a calculation with a second measured input.
+
+The International System of Units (SI) defines seven base units, including the metre, kilogram, second and kelvin. Other units, such as the newton and pascal, are derived by multiplying and dividing base units.
+
+## The base-unit method
+A catalogue of 20 length units has 380 ordered pairs. Storing a separate factor for each invites inconsistency. Instead, a converter can store one factor per unit that expresses it in a chosen reference unit, then convert in two steps:
+
+$ value in base unit = input × factor of source unit
+$ result = value in base unit ÷ factor of target unit
+
+Multiplying moves into the base unit. Dividing moves out of it. Adding a new unit then requires only one new factor, and converting A to B and back uses the same two numbers.
+
+Table: Factors to a base unit (all exact by definition)
+| Quantity | Unit | Value in base unit |
+| Length | 1 inch | 0.0254 m |
+| Length | 1 foot | 0.3048 m |
+| Length | 1 international mile | 1,609.344 m |
+| Mass | 1 avoirdupois pound | 0.45359237 kg |
+| Area | 1 hectare | 10,000 m² |
+| Pressure | 1 bar | 100,000 Pa |
+| Volume | 1 US gallon | 3.785411784 L |
+
+::: example Feet to inches through metres
+Convert 5.5 ft to inches. First move into metres: 5.5 × 0.3048 = 1.6764 m. Then move out: 1.6764 ÷ 0.0254 = 66 in. The answer matches the familiar 12 inches per foot because both stored factors are exact. If one of them had been rounded to 0.305 m, the result would have been about 66.04 in, a visible error created purely by the stored constant.
+= 5.5*0.3048 => 1.6764
+= 5.5*0.3048/0.0254 => 66
+= 5.5*0.305/0.0254 => 66.04
+:::
+
+## Three families of formula
+Most conversions are a pure scale: zero in one unit is zero in the other. Length, mass, area, volume, energy and absolute pressure units behave this way. Two other families need different handling.
+
+**Offset scales.** Celsius, Fahrenheit and kelvin do not share a zero point, so a single multiplier cannot link their readings:
+
+$ °F = °C × 1.8 + 32
+$ K = °C + 273.15
+
+The 1.8 changes the size of the degree and the 32 moves the zero. A temperature *difference* uses only the scale: a rise of 10 °C is a rise of 18 °F, not 50 °F.
+
+**Reciprocal relationships.** US miles per gallon states distance per fuel. Litres per 100 kilometres states fuel per distance. Moving between them divides a constant by the input:
+
+$ L/100 km = 235.215 ÷ US mpg
+
+Doubling the mpg figure halves the consumption figure, so equal steps in one are not equal steps in the other.
+
+Table: The same input pattern gives different behaviour
+| Family | Example | Zero maps to zero? | Doubling the input |
+| Scale | inches to millimetres | Yes | Doubles the result |
+| Offset | Celsius to Fahrenheit | No | Does not double the result |
+| Reciprocal | US mpg to L/100 km | Undefined at zero | Halves the result |
+
+::: example Why a temperature cannot use one factor
+At 20 °C the Fahrenheit reading is 20 × 1.8 + 32 = 68 °F. At 40 °C it is 40 × 1.8 + 32 = 104 °F. The Celsius number doubled, but 104 is not twice 68. A tool that applied the ratio 68 ÷ 20 = 3.4 as a fixed factor would report 136 °F for 40 °C, which is wrong by 32 degrees.
+= 20*1.8+32 => 68
+= 40*1.8+32 => 104
+= 40*3.4 => 136
+= 136-104 => 32
+:::
+
+## Compound units
+Speed, density and flow rate combine units. Convert each part, keeping track of whether it sits above or below the division line. For 90 km/h in metres per second, the numerator becomes 90,000 m and the denominator 3,600 s, giving 25 m/s. For squared and cubed units, the factor is squared or cubed too: 1 ft² is 0.3048² m², and 1 ft³ is 0.3048³ m³.
+
+::: example A cubed factor
+A tank holds 12 ft³. One cubic foot is 0.3048 × 0.3048 × 0.3048 = 0.028316846592 m³. The tank volume is 12 × 0.028316846592 = 0.3398 m³ to four decimal places, or about 339.8 L. Using 0.3048 only once would give 3.6576, more than ten times too large.
+= 0.3048**3*12 => 0.3398
+= 0.3048**3*12*1000 => 339.8
+= 12*0.3048 => 3.6576
+:::
+
+## Exact factors, rounded factors and constants
+Some relationships are exact because a unit is defined through another one. The inch is defined as exactly 0.0254 m. Other published values are rounded forms of longer numbers: 1 pound per square inch is about 6,894.757 Pa. Some depend on a stated convention, such as which gallon, which horsepower or which British thermal unit is meant. A converter is only as clear as its unit labels, so look for "US" or "imperial", and "conventional" or "IT" where they apply.
+
+## What computers do to the digits
+Most web calculators use binary floating-point numbers. They carry about 15 to 17 significant decimal digits, but many ordinary decimals such as 0.1 have no exact binary form. A calculation may therefore end in a long tail such as 0.30000000000000004. This is a storage effect, not a measurement. It is far smaller than the uncertainty of any tape, scale or gauge, and display formatting should remove it. Keep unrounded values inside a calculation and round once, at the end.
+
+## Rounding to match the measurement
+A converter can print many digits, but it cannot add information. NIST guidance is to round a converted value so that its precision reflects the precision of the original. Its example treats a length of 36 ft, known to two significant digits, as 11.0 m instead of 10.9728 m: the choice follows the rounding error already present in the input.
+
+Ask what the original number means. A road sign showing "5 miles" does not justify "8.04672 km". A drawing dimension of 5.000 in carries much tighter intent. When a tolerance is given, convert the limits as well as the nominal value and make sure rounding does not widen the permitted band. Our [calculation and record-keeping guide](/online-calculator.html) shows a repeatable method.
+
+## Where this matters in practice
+- **Purchasing:** a product listed per US gallon and quoted per litre needs the correct gallon before prices can be compared.
+- **Spreadsheets:** put the factor in a labelled cell with its source, rather than typing it inside many formulas.
+- **Software:** store values in one base unit and convert only for display, so repeated switching cannot accumulate rounding.
+- **Reporting:** show the original measurement beside the converted one so a reader can reverse the calculation.
+
+## Common mistakes
+- Multiplying when the factor required division. Check whether the target unit is smaller; if it is, the number should grow.
+- Treating "ton", "gallon", "mile" or "cup" as if each had only one meaning.
+- Applying a length factor once to an area or volume.
+- Using a temperature reading formula for a temperature difference, or the reverse.
+- Rounding after every step, then converting the rounded figure again.
+
+## How to check any converter result
+First estimate the size. A metre is a little over three feet, so 20 m should be a little over 60 ft. Second, reverse the conversion and confirm you recover the input. Third, test an anchor you already know, such as 100 °C equalling 212 °F. A reversal alone cannot catch a wrong factor used consistently in both directions, which is why the anchor test matters.
+
+## Frequently asked questions
+### Is the base unit always the SI unit?
+No. Any unit can serve as an internal reference. SI units are a common choice because many other units are officially related to them.
+
+### Why do two converters give slightly different answers?
+Usually they display different numbers of digits, use factors rounded at different points, or mean different versions of a unit, such as US and imperial volume.
+
+### Can a converter tell me the weight of a litre?
+Only for a stated material at a stated condition, because density is needed. See [density and specific gravity](/density-specific-gravity-guide.html).
+
+### Does more decimal places mean more accuracy?
+No. Decimal places describe the display. Accuracy depends on the measurement, the factor and whether the right unit was selected.

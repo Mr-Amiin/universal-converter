@@ -1,0 +1,137 @@
+<!doctype html>
+<html lang="en" data-theme="light">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Engineering Tolerances, Precision and Uncertainty Explained</title>
+  <meta name="description" content="Understand nominal size, tolerance, accuracy, precision and uncertainty, convert mm, µm, inches and thou, and work through machining examples.">
+  <meta name="robots" content="index, follow">
+  <link rel="canonical" href="https://theuniversalconverter.com/engineering-tolerances-measurement-precision-guide.html">
+  <meta property="og:title" content="Engineering Tolerances, Precision and Uncertainty Explained">
+  <meta property="og:description" content="Understand nominal size, tolerance, accuracy, precision and uncertainty, convert mm, µm, inches and thou, and work through machining examples.">
+  <meta property="og:type" content="article">
+  <meta property="og:url" content="https://theuniversalconverter.com/engineering-tolerances-measurement-precision-guide.html">
+  <meta property="og:image" content="https://theuniversalconverter.com/og-image.png?v=2">
+  <meta name="twitter:card" content="summary_large_image">
+  <meta name="twitter:title" content="Engineering Tolerances, Precision and Uncertainty Explained">
+  <meta name="twitter:description" content="Understand nominal size, tolerance, accuracy, precision and uncertainty, convert mm, µm, inches and thou, and work through machining examples.">
+  <meta name="twitter:image" content="https://theuniversalconverter.com/og-image.png?v=2">
+  <link rel="icon" href="/favicon.svg?v=2" type="image/svg+xml">
+  <link rel="icon" href="/favicon.ico?v=2" sizes="any">
+  <link rel="icon" type="image/png" sizes="32x32" href="/favicon-32x32.png?v=2">
+  <link rel="icon" type="image/png" sizes="16x16" href="/favicon-16x16.png?v=2">
+  <link rel="apple-touch-icon" sizes="180x180" href="/apple-touch-icon.png?v=2">
+  <meta name="theme-color" content="#0f9f9a">
+  <link rel="manifest" href="/site.webmanifest?v=2">
+  <link rel="preconnect" href="https://pagead2.googlesyndication.com" crossorigin>
+  <link rel="dns-prefetch" href="https://pagead2.googlesyndication.com">
+  <link rel="preconnect" href="https://fundingchoicesmessages.google.com" crossorigin>
+  <link rel="stylesheet" href="/styles.css">
+  <link rel="stylesheet" href="/guides-library.css?v=1">
+  <script type="application/ld+json">{"@context": "https://schema.org", "@type": "TechArticle", "headline": "Engineering Tolerances and Measurement Precision", "description": "Understand nominal size, tolerance, accuracy, precision and uncertainty, convert mm, µm, inches and thou, and work through machining examples.", "mainEntityOfPage": "https://theuniversalconverter.com/engineering-tolerances-measurement-precision-guide.html", "url": "https://theuniversalconverter.com/engineering-tolerances-measurement-precision-guide.html", "dateModified": "2026-11-28", "inLanguage": "en", "articleSection": "Engineering", "wordCount": 1373, "image": "https://theuniversalconverter.com/og-image.png?v=2", "author": {"@type": "Organization", "name": "Universal Converter", "url": "https://theuniversalconverter.com/authors/editorial-team.html"}, "publisher": {"@type": "Organization", "name": "Universal Converter", "url": "https://theuniversalconverter.com/"}, "citation": ["https://www.bipm.org/en/doi/10.59161/jcgm100-2008e", "https://www.iso.org/standard/45975.html", "https://cdn.standards.iteh.ai/samples/80702/17080fbc3edd438f98fb84b33a40e1da/ISO-1-2022.pdf", "https://nvlpubs.nist.gov/nistpubs/Legacy/SP/nistspecialpublication811e2008.pdf"]}</script>
+  <script type="application/ld+json">{"@context": "https://schema.org", "@type": "BreadcrumbList", "itemListElement": [{"@type": "ListItem", "position": 1, "name": "Home", "item": "https://theuniversalconverter.com/"}, {"@type": "ListItem", "position": 2, "name": "Guides", "item": "https://theuniversalconverter.com/guides.html"}, {"@type": "ListItem", "position": 3, "name": "Engineering Tolerances and Measurement Precision", "item": "https://theuniversalconverter.com/engineering-tolerances-measurement-precision-guide.html"}]}</script>
+  <script src="/adsense-config.js" defer></script>
+  <script src="/adsense.js" defer></script>
+  <meta name="google-adsense-account" content="ca-pub-2057098005458261">
+  <script type="text/plain" data-cookie-category="advertising" data-src="https://pagead2.googlesyndication.com/pagead/js/adsbygoogle.js?client=ca-pub-2057098005458261" async crossorigin="anonymous"></script>
+</head>
+<body class="guide-article">
+  <header class="site-header" id="siteHeader"></header>
+<div class="mobile-drawer-overlay" id="mobileDrawerOverlay" hidden></div><nav class="mobile-drawer" id="mobileDrawer" aria-hidden="true" aria-label="Mobile navigation"></nav>
+<section class="ad-band header-ad" data-ad-placement="header" aria-label="Header advertisement placeholder"><span>Advertisement</span><strong>Header ad slot</strong><p>Reserved responsive banner space.</p></section>
+  <main class="page-shell gl-shell">
+    <nav class="gl-crumbs" aria-label="Breadcrumb"><ol><li><a href="/">Home</a></li><li><a href="/guides.html">Guides</a></li><li aria-current="page">Engineering Tolerances and Measurement Precision</li></ol></nav>
+    <article>
+    <header class="page-hero gl-hero">
+      <p class="eyebrow">Engineering</p>
+      <h1>Engineering Tolerances and Measurement Precision</h1>
+      <p class="gl-meta">By <a href="/authors/editorial-team.html" rel="author">Universal Converter</a> · 6 min read</p>
+      <p class="gl-meta">Independent technical review: Pending</p>
+    </header>
+    <div class="gl-content">
+<p>A dimension of 25 mm on a drawing is not a promise that any part can be exactly 25 mm. Manufacturing varies and measurement has limits. A <strong>tolerance</strong> states how much variation the design permits; <strong>uncertainty</strong> describes how well a measurement result is known. This guide separates these ideas and shows the unit arithmetic that connects metric and inch work.</p>
+<aside class="gl-note">
+<p>Dimensions, tolerances, coefficients and readings in the examples are <strong>illustrative</strong>. Use the controlling drawing, the applicable standard and your quality system for real parts. This guide does not reproduce tolerance tables from any standard.</p>
+</aside>
+
+<nav class="gl-toc" aria-labelledby="tocTitle"><p id="tocTitle"><strong>In this guide</strong></p><ol><li><a href="#who-needs-this-information">Who needs this information</a></li><li><a href="#five-terms-that-are-often-confused">Five terms that are often confused</a></li><li><a href="#units-millimetres-micrometres-inches-and-thou">Units: millimetres, micrometres, inches and thou</a></li><li><a href="#writing-a-tolerance">Writing a tolerance</a></li><li><a href="#fits-between-a-hole-and-a-shaft">Fits between a hole and a shaft</a></li><li><a href="#converting-a-toleranced-dimension">Converting a toleranced dimension</a></li><li><a href="#temperature-changes-dimensions">Temperature changes dimensions</a></li><li><a href="#evaluating-uncertainty-a-worked-example">Evaluating uncertainty: a worked example</a></li><li><a href="#acceptance-near-a-limit">Acceptance near a limit</a></li><li><a href="#tolerance-stack-up">Tolerance stack-up</a></li><li><a href="#choosing-a-measuring-method">Choosing a measuring method</a></li><li><a href="#significant-figures-and-rounding">Significant figures and rounding</a></li><li><a href="#common-mistakes">Common mistakes</a></li><li><a href="#frequently-asked-questions">Frequently asked questions</a></li><li><a href="#converter-tools">Universal Converter tools</a></li><li><a href="#related-guides">Related guides</a></li><li><a href="#references">References</a></li></ol></nav>
+<section class="in-content-ad" data-ad-placement="content" aria-label="In-content advertisement placeholder"><span>Advertisement</span><strong>In-content ad slot</strong><p>Reserved placement between helpful content sections.</p></section>
+<h2 id="who-needs-this-information">Who needs this information</h2>
+<p>Machinists, inspectors, fabricators, engineering and technician students, buyers checking supplier reports and anyone converting drawing dimensions.</p>
+<h2 id="five-terms-that-are-often-confused">Five terms that are often confused</h2>
+<div class="gl-table" role="region" tabindex="0" aria-label="Different ideas that sound similar"><table><caption>Different ideas that sound similar</caption><thead><tr><th scope="col">Term</th><th scope="col">What it describes</th><th scope="col">Example</th></tr></thead><tbody><tr><td>Nominal size</td><td>The reference size used to name a feature</td><td>A &quot;25 mm&quot; shaft</td></tr><tr><td>Tolerance</td><td>Permitted variation, set by the designer</td><td>24.980 to 25.000 mm</td></tr><tr><td>Accuracy</td><td>Qualitative closeness of a result to the true value</td><td>An instrument that agrees well with a reference</td></tr><tr><td>Precision</td><td>Closeness of repeated results to each other</td><td>Five readings within 0.004 mm</td></tr><tr><td>Uncertainty</td><td>A quantified doubt about a result</td><td>25.013 mm ± 0.0015 mm, with its basis stated</td></tr></tbody></table></div>
+<p>A gauge can be precise but inaccurate: it repeats closely yet reads consistently high. <strong>Resolution</strong> is different again. It is the smallest change a display or scale can indicate. A display reading to 0.001 mm does not by itself make a measurement accurate to 0.001 mm.</p>
+<h2 id="units-millimetres-micrometres-inches-and-thou">Units: millimetres, micrometres, inches and thou</h2>
+<p>The inch is defined as exactly 25.4 mm. A <strong>thou</strong> is one thousandth of an inch, also called a <strong>mil</strong> in some US industries. A mil is <strong>not</strong> a millimetre.</p>
+<div class="gl-formula"><p>1 mm = 1,000 µm</p><p>1 in = 25.4 mm (exact)</p><p>1 thou = 0.001 in = 0.0254 mm = 25.4 µm (exact)</p></div>
+<div class="gl-table" role="region" tabindex="0" aria-label="Micrometres, millimetres and thou"><table><caption>Micrometres, millimetres and thou</caption><thead><tr><th scope="col">µm</th><th scope="col">mm</th><th scope="col">thou (rounded)</th></tr></thead><tbody><tr><td>1</td><td>0.001</td><td>0.039</td></tr><tr><td>5</td><td>0.005</td><td>0.197</td></tr><tr><td>10</td><td>0.010</td><td>0.394</td></tr><tr><td>25</td><td>0.025</td><td>0.984</td></tr><tr><td>50</td><td>0.050</td><td>1.969</td></tr><tr><td>100</td><td>0.100</td><td>3.937</td></tr><tr><td>250</td><td>0.250</td><td>9.843</td></tr><tr><td>500</td><td>0.500</td><td>19.685</td></tr></tbody></table></div>
+<div class="gl-table" role="region" tabindex="0" aria-label="Inch dimensions in millimetres (exact)"><table><caption>Inch dimensions in millimetres (exact)</caption><thead><tr><th scope="col">in</th><th scope="col">mm</th></tr></thead><tbody><tr><td>0.001</td><td>0.0254</td></tr><tr><td>0.005</td><td>0.1270</td></tr><tr><td>0.01</td><td>0.2540</td></tr><tr><td>0.125</td><td>3.1750</td></tr><tr><td>0.25</td><td>6.3500</td></tr><tr><td>0.5</td><td>12.7000</td></tr><tr><td>1</td><td>25.4000</td></tr><tr><td>2</td><td>50.8000</td></tr></tbody></table></div>
+<h2 id="writing-a-tolerance">Writing a tolerance</h2>
+<p>Common styles include <strong>bilateral</strong> tolerance, such as 25.00 ± 0.05; <strong>unequal</strong> deviations, such as 25.00 with +0.02 and −0.05; and <strong>limit dimensions</strong>, such as 24.95 to 25.05. Each defines upper and lower limits.</p>
+<div class="gl-formula"><p>upper limit = nominal + upper deviation</p><p>lower limit = nominal + lower deviation</p><p>tolerance = upper limit − lower limit</p></div>
+<p>A ± 0.05 mm tolerance has a total tolerance width of 0.10 mm. Confusing the half-width with the total width is a frequent error.</p>
+<p>ISO 286-1 establishes the ISO code system for tolerances on linear sizes of cylinders and of two parallel opposite surfaces, and includes basic terminology for fits. Codes such as hole and shaft classes must be read from the current standard. Limits alone also do not control form, orientation or position; drawings may use geometric tolerances for those.</p>
+<h2 id="fits-between-a-hole-and-a-shaft">Fits between a hole and a shaft</h2>
+<div class="gl-formula"><p>minimum clearance = smallest hole − largest shaft</p><p>maximum clearance = largest hole − smallest shaft</p></div>
+<p>A negative result means interference.</p>
+<section class="gl-example"><h3>Worked example 1: A clearance check</h3>
+<p>An illustrative drawing gives a hole of 20.000 to 20.021 mm and a shaft of 19.980 to 19.993 mm. Minimum clearance is 20.000 − 19.993 = 0.007 mm, or 7 µm. Maximum clearance is 20.021 − 19.980 = 0.041 mm, or 41 µm. Every pair within limits has some clearance by size. Whether it assembles and runs well also depends on form, surface finish, temperature, lubrication and load.</p>
+</section>
+<h2 id="converting-a-toleranced-dimension">Converting a toleranced dimension</h2>
+<p>Convert the <strong>limits</strong>, then round so that the converted limits do not silently permit parts the original rejects. Rounding the lower limit upward and the upper limit downward keeps the converted range inside the original. Any such conversion should be controlled; the original units normally remain authoritative.</p>
+<section class="gl-example"><h3>Worked example 2: Metric limits to inches</h3>
+<p>A feature is 25.000 mm ± 0.020 mm: limits 24.980 and 25.020 mm. Dividing by 25.4 gives about 0.983465 in and 0.985039... in. To four decimals, round inward: lower 0.9835 in, upper 0.9850 in. The total tolerance 0.040 mm is about 1.575 thou. The four-decimal inch range is slightly narrower than the metric original, so a part at 24.9805 mm is inside the metric limits yet converts to 0.983484 in, below 0.9835. The authoritative metric limit decides acceptance.</p>
+</section>
+<h2 id="temperature-changes-dimensions">Temperature changes dimensions</h2>
+<p>ISO 1 sets 20 °C as the standard reference temperature for geometrical and dimensional properties. Materials expand when warm.</p>
+<div class="gl-formula"><p>change in length = expansion coefficient × length × temperature change</p></div>
+<section class="gl-example"><h3>Worked example 3: A warm part on the bench</h3>
+<p>A steel part about 500 mm long is measured at 30 °C. Using an <strong>illustrative</strong> coefficient of 12 × 10⁻⁶ per kelvin, expansion from 20 °C is 0.000012 × 500 × 10 = 0.060 mm, or 60 µm. That is larger than a ±0.02 mm tolerance. The scale used for measurement also has a temperature behaviour, so the full correction needs both materials. Let parts and instruments stabilise, and use verified coefficients for the actual alloy.</p>
+</section>
+<h2 id="evaluating-uncertainty-a-worked-example">Evaluating uncertainty: a worked example</h2>
+<p>The GUM, the international guide on uncertainty, distinguishes evaluation from repeated observations (<strong>Type A</strong>) from evaluation by other information such as calibration certificates or resolution (<strong>Type B</strong>). The following is a simplified teaching budget, not a complete one.</p>
+<section class="gl-example"><h3>Worked example 4: Five micrometer readings</h3>
+<p>Readings are 25.012, 25.015, 25.011, 25.014 and 25.013 mm. The mean is 25.013 mm. The sample standard deviation is about 0.00158 mm, and the standard uncertainty of the mean is 0.00158 ÷ √5 = 0.00071 mm. A 0.001 mm display step modelled as a uniform distribution of half-width 0.0005 mm contributes 0.0005 ÷ √3 = 0.00029 mm. Combining independent parts in quadrature gives about 0.00076 mm. With a coverage factor of 2, the expanded uncertainty is about 0.0015 mm. A real budget would also consider calibration, temperature, probing force, operator and part form. A coverage factor of 2 does not automatically mean 95 percent confidence; that depends on the distribution and degrees of freedom.</p>
+</section>
+<h2 id="acceptance-near-a-limit">Acceptance near a limit</h2>
+<p>Suppose the upper limit is 25.020 mm and a result is 25.019 mm with expanded uncertainty 0.0015 mm. The interval extends to 25.0205 mm, past the limit. Whether to accept depends on an agreed <strong>decision rule</strong>, which may use a guard band that tightens acceptance limits. Decide the rule before measuring, not after seeing the result. Choosing instruments whose uncertainty is small relative to the tolerance makes this situation less frequent.</p>
+<h2 id="tolerance-stack-up">Tolerance stack-up</h2>
+<p>When parts are assembled in a chain, their variations accumulate. A <strong>worst-case</strong> analysis adds the tolerances so that every combination of in-limit parts is covered. A <strong>statistical</strong> analysis, such as root-sum-square, predicts a narrower typical spread, but relies on assumptions about independent variation, centred processes and distribution shape. Do not use it just because it gives a more comfortable number.</p>
+<section class="gl-example"><h3>Worked example 5: Four spacers in a row</h3>
+<p>Four illustrative spacers are each 10.00 ± 0.05 mm. The stack&#x27;s nominal length is 40.00 mm. Worst case is 4 × 0.05 = 0.20 mm, giving 39.80 to 40.20 mm. A root-sum-square estimate is √4 × 0.05 = 0.10 mm, or 39.90 to 40.10 mm. The second figure does not guarantee that every assembly falls inside it. If a housing needs the stack never to exceed 40.15 mm, the worst-case result shows that the drawing limits alone do not ensure it.</p>
+</section>
+<h2 id="choosing-a-measuring-method">Choosing a measuring method</h2>
+<p>Start with the tolerance, then ask whether the method can distinguish good from bad. Consider the feature&#x27;s shape, access, surface and temperature, and the instrument&#x27;s calibration status and measurement range. A steel rule suits coarse layout, while calipers, micrometer instruments, bore gauges and coordinate measuring machines serve different needs. Instrument names alone do not establish capability: the same type can differ widely, and the operator and procedure contribute to the result. Check zero and a suitable reference, record the instrument identity and report the value with units. If results from two methods disagree, investigate before choosing the more convenient one.</p>
+<h2 id="significant-figures-and-rounding">Significant figures and rounding</h2>
+<p>Extra digits from a calculator do not add measurement information. Keep full precision during calculation and round the final result to a resolution consistent with its uncertainty. Report 25.013 mm with 0.0015 mm uncertainty, not 25.01300000 mm. Remember that trailing zeros can carry meaning: 25.000 mm on a controlled drawing implies a different tolerance convention in some companies than 25 mm, so follow the drawing&#x27;s general tolerance note rather than guessing from decimal places.</p>
+<h2 id="common-mistakes">Common mistakes</h2>
+<ul><li>Treating mil as millimetre.</li><li>Rounding converted limits outward and loosening the part.</li><li>Reading ± as the total tolerance width.</li><li>Using display resolution as accuracy.</li><li>Comparing measurements taken at very different temperatures.</li><li>Averaging several readings and then judging individual features that vary in form.</li><li>Quoting uncertainty without a coverage factor or basis.</li></ul>
+<h2 id="frequently-asked-questions">Frequently asked questions</h2>
+<h3>How many micrometres are in one thou?</h3>
+<p>Exactly 25.4 µm.</p>
+<h3>Is tighter tolerance always better?</h3>
+<p>No. Tighter limits can increase cost, inspection effort and rejection without improving function.</p>
+<h3>Does calibration remove uncertainty?</h3>
+<p>No. Calibration establishes a relationship to references and itself has uncertainty.</p>
+<h3>Can an online converter decide whether a part passes?</h3>
+<p>No. It converts values. Acceptance depends on the drawing, the measurement method and the decision rule.</p>
+<h2 id="converter-tools">Universal Converter tools</h2>
+<ul class="gl-tools"><li><a href="/length/">Length converter</a></li><li><a href="/engineering/">Engineering converter</a></li><li><a href="/temperature/">Temperature converter</a></li></ul>
+<h2 id="related-guides">Related guides</h2>
+<ul class="gl-list"><li><a href="/online-calculator.html">How to Perform and Record Accurate Conversion Calculations</a><span>A repeatable method with unit cancellation, sanity checks and a record that another person can audit.</span></li><li><a href="/construction-material-quantities-guide.html">Construction Conversions: From Drawings to Material Quantities</a><span>Drawing scales, concrete volumes, tiles, blocks, paint and why allowances must be shown separately.</span></li><li><a href="/si-prefixes-scientific-notation-guide.html">SI Prefixes and Scientific Notation: Nano to Giga and Beyond</a><span>Prefix table, scientific and engineering notation, powered units and binary look-alikes.</span></li><li><a href="/force-torque-power-guide.html">Force, Torque and Mechanical Power: N, N·m, W and hp</a><span>Newtons, pound-force, torque units, horsepower variants and the torque–speed–power link.</span></li></ul>
+<section class="gl-author" aria-label="About the publisher"><p><strong><a href="/authors/editorial-team.html">Universal Converter</a></strong></p><p>Organization publishing the Universal Converter guides.</p><p>Universal Converter publishes practical educational resources covering measurement systems, unit conversions and real-world calculations. Its guides explain measurement concepts through worked examples, conversion methods and references to relevant published sources. Independent technical review by qualified subject-matter experts is not implied unless explicitly documented for an individual guide.</p></section>
+<h2 id="references">References</h2>
+<ol class="gl-list"><li><a href="https://www.bipm.org/en/doi/10.59161/jcgm100-2008e" rel="noopener">JCGM 100:2008, Guide to the Expression of Uncertainty in Measurement (BIPM listing)</a><span>Used for: Meaning and evaluation of measurement uncertainty, standard and expanded uncertainty</span></li><li><a href="https://www.iso.org/standard/45975.html" rel="noopener">ISO 286-1:2010, ISO code system for tolerances on linear sizes (catalogue abstract)</a><span>Used for: Scope of the ISO code system for tolerances and fits on linear sizes (catalogue abstract only; no tolerance table values are reproduced)</span></li><li><a href="https://cdn.standards.iteh.ai/samples/80702/17080fbc3edd438f98fb84b33a40e1da/ISO-1-2022.pdf" rel="noopener">ISO 1:2022, standard reference temperature (publisher preview sample)</a><span>Used for: Standard reference temperature of 20 °C for geometrical and dimensional properties</span></li><li><a href="https://nvlpubs.nist.gov/nistpubs/Legacy/SP/nistspecialpublication811e2008.pdf" rel="noopener">NIST Special Publication 811 (2008), Guide for the Use of the International System of Units</a><span>Used for: Exact inch definition and rounding of converted values</span></li></ol>
+<p class="gl-disclaimer">Calculated tables and examples are arithmetic from the factors and assumptions stated on this page. Example project figures are illustrative. For legal, safety-critical or contractual work, confirm values against the governing standard, authority or specification.</p>
+    </div>
+    </article>
+  </main>
+  <footer class="site-footer">
+    <div><a class="brand footer-brand" href="/"><img src="/logo.svg" alt="" width="32" height="32"><span>Universal Converter</span></a><p>Fast conversions for everyday, scientific, engineering, and business units.</p></div>
+    <nav aria-label="Footer navigation"><a href="/about.html">About</a><a href="/contact.html">Contact</a><a href="/privacy.html">Privacy Policy</a><a href="/terms.html">Terms</a><a href="/guides.html">Guides</a><a href="/sitemap.html">Sitemap</a></nav>
+  </footer>
+  <script src="/analytics-config.js" defer></script>
+  <script src="/google-analytics.js" defer></script>
+  <script src="/app.js" defer></script>
+</body>
+</html>

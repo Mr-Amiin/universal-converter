@@ -1,0 +1,126 @@
+---
+{"slug":"acre-vs-hectare","modified":"2026-11-28","legacy":true,"category":"length-area","featured":true,
+"title":"Acres vs Hectares: Land Area Conversion and Field Calculations",
+"seo_title":"Acres vs Hectares: Conversion Tables and Field Calculations",
+"description":"Convert acres and hectares, calculate areas of rectangular, triangular and irregular fields, and restate per-acre rates per hectare correctly.",
+"summary":"Convert, measure and calculate fields of different shapes, then restate per-acre rates per hectare.",
+"keywords":"acre hectare square metres field shoelace GPS",
+"tools":[["/acres-to-hectares/","Acres to hectares"],["/hectares-to-acres/","Hectares to acres"],["/area/","Area converter"],["/square-feet-to-square-meters/","Square feet to square metres"],["/agriculture/","Agriculture converter"],["/acre-to-hectare/","Acre to hectare"]],
+"related":["east-africa-land-measurement-guide","south-asia-land-units-guide","agricultural-application-rates-guide","crop-spacing-plant-population-guide"],
+"sources":[["uk-act","The acre defined as 4,840 square yards and the yard as 0.9144 metre"],["nist811","The hectare as 10,000 square metres and acre conversion factors"]]}
+---
+A seed supplier quotes a rate per acre, a soil report works per hectare and a sale agreement states square metres. A farmer or buyer who mixes these up can order the wrong quantity or misunderstand the size of a parcel. This guide defines the two units and shows how to calculate real field areas before converting them.
+
+## Who needs this information
+Farmers, extension officers, property buyers, surveying students, contractors and anyone comparing land prices or yields across countries.
+
+## The two units
+A **hectare** (ha) is 10,000 m², the area of a square 100 m on each side. It is accepted for use with the SI. An **acre** is 4,840 square yards. With the international yard of 0.9144 m, one acre is exactly 4,046.8564224 m². It does not need to be square; any shape enclosing that area is an acre. As a square it would be about 63.61 m on each side.
+
+US data may be based on the survey foot, which gives an acre about four parts per million different. NIST's conversion tables identify this version. For everyday farm quantities the difference is negligible, but survey records should state their basis.
+
+## Conversion formulas
+$ hectares = acres × 0.40468564224
+$ acres = hectares ÷ 0.40468564224
+$ hectares = square metres ÷ 10,000
+$ acres = square metres ÷ 4,046.8564224
+
+One hectare is therefore about 2.47105 acres. When you change from acres to hectares the number becomes smaller.
+
+@calc Acres to hectares || Acres ; Hectares ; Square metres || x*0.40468564224:4 ; x*4046.8564224:0 || 0.25,0.5,1,2,5,10,25,50,100
+
+@calc Hectares to acres || Hectares ; Acres || x/0.40468564224:3 || 0.1,0.25,0.5,1,2,5,10,50,100
+
+## Measuring field areas
+Conversion happens after the area is known. For common shapes:
+
+- Rectangle: length × width.
+- Triangle: base × perpendicular height ÷ 2.
+- Trapezium (one pair of parallel sides): average of parallel sides × perpendicular distance between them.
+- Irregular field: divide into non-overlapping triangles or other simple shapes and sum their areas.
+
+A perimeter alone does not determine area. Two fields with the same fence length can enclose different areas.
+
+::: example A rectangular field
+A farmer has a rectangular field measuring 140 m by 95 m. Area is 140 × 95 = 13,300 m². Divide by 10,000 to get 1.33 ha. Divide 13,300 by 4,046.8564224 to get 3.287 acres. If a plan calls for an illustrative 20 kg of seed per hectare, the field calculation is 1.33 × 20 = 26.6 kg before any allowance. The rate is an assumption for arithmetic, not a crop recommendation.
+= 140*95 => 13,300
+= 140*95/10000 => 1.33
+= 140*95/4046.8564224 => 3.287
+= 1.33*20 => 26.6
+:::
+
+::: example A trapezium-shaped parcel
+Two parallel boundaries measure 180 m and 130 m, and the perpendicular distance between them is 90 m. Average parallel length is 155 m. Area is 155 × 90 = 13,950 m², or 1.395 ha and 3.447 acres. A sloping side length must not be substituted for the perpendicular distance. If a sloping boundary measured 103 m and was used instead, the area would be overstated.
+= (180+130)/2 => 155
+= (180+130)/2*90 => 13,950
+= 13950/10000 => 1.395
+= 13950/4046.8564224 => 3.447
+:::
+
+## Irregular fields from coordinates
+If you know the corner coordinates in metres on a flat projected grid, the shoelace method gives the area. List corners in order around the boundary. For each pair of neighbouring corners calculate x₁y₂ − x₂y₁, add the results, take the absolute value and halve it.
+
+::: example Four surveyed corners
+Illustrative local coordinates in metres are A(0,0), B(120,0), C(100,80) and D(10,70). The four cross terms are 0, 9,600, 6,200 and 0. Their sum is 15,800 and half is 7,900 m². The parcel is 0.79 ha, or 1.952 acres. Corners listed out of order can create a crossed shape and a wrong answer. Do not enter latitude and longitude degrees directly into this method.
+= 120*80-100*0 => 9,600
+= 100*70-10*80 => 6,200
+= (9600+6200)/2 => 7,900
+= 7900/10000 => 0.79
+= 7900/4046.8564224 => 1.952
+:::
+
+@figure field-shapes | Measure the perpendicular height, not a sloping side, when calculating triangle or trapezium areas.
+
+## Converting per-area rates and prices
+A rate has area in the denominator, so it converts in the opposite direction to an area:
+
+$ amount per hectare = amount per acre ÷ 0.40468564224
+$ amount per acre = amount per hectare × 0.40468564224
+
+A hectare is bigger and needs more of an input than an acre. A rate of 50 kg per acre is 123.55 kg/ha. A yield of 3 t/ha is 1.214 tonnes per acre. A price per acre must be multiplied by about 2.47105 to obtain a price per hectare. See [agricultural application rates](/agricultural-application-rates-guide.html).
+= 50/0.40468564224 => 123.55
+= 3*0.40468564224 => 1.214
+
+## Measurement accuracy
+Phone GPS can be useful for a rough field estimate. Its accuracy depends on the device, sky view, surroundings and method, and small plots suffer proportionally larger boundary effects. Area computed on a map is usually horizontal (plan) area. The actual ground surface of a steep field is larger, and different operations may care about different areas. Measuring tapes can sag or deviate from a straight line.
+
+If both sides of a rectangle have small errors, the area changes through both. A 1 percent overestimate in each side gives about 2.01 percent overestimate in area. For purchases, boundaries and disputes, use a licensed surveyor or the method required by the relevant land authority. An online conversion cannot establish legal boundaries.
+= (1.01*1.01-1)*100 => 2.01
+
+## Land in documents
+Preserve the area exactly as stated on a title, deed or official plan and show conversions as references. Regional names such as plot, katha or kanal can carry local meanings; see the [East African](/east-africa-land-measurement-guide.html) and [South Asian](/south-asia-land-units-guide.html) guides.
+
+## A field-day workflow
+Start with a sketch and decide what area you need: the whole titled parcel, the fenced land or only the cropped part. Walk the boundary and mark corners and obstacles. Measure each simple shape, including a perpendicular height or diagonal that fixes its geometry. Four side lengths alone do not fix the area of an irregular four-sided field, because the same sides can be joined at different angles. A measured diagonal divides it into two triangles.
+
+When all three sides of a triangle are known, **Heron's formula** gives its area. Let s be half the perimeter:
+
+$ area = √[s × (s − a) × (s − b) × (s − c)]
+
+For illustrative sides of 80 m, 90 m and 100 m, s is 135 m and the area is about 3,420 m², or 0.342 ha. Subtract ponds, rock outcrops and buildings measured separately when they will not be farmed. Record the date and method, so next season's measurement can be compared fairly.
+= sqrt(135*(135-80)*(135-90)*(135-100)) => 3,420
+= sqrt(135*55*45*35)/10000 => 0.342
+
+## Comparing yields and prices fairly
+Before comparing two farms, put area, product quantity and basis on the same footing. State whether yield uses planted or harvested area, and whether produce mass is wet or adjusted to a stated moisture. For land prices, check whether each area is the titled area, usable area or an estimate. Converting to hectares fixes the unit, but not these differences in definition.
+
+## Common mistakes
+- Using 2.5 acres per hectare for an order or contract. The estimate is about 1.2 percent high.
+- Assuming an acre must be 208.7 ft square, although it can be any shape.
+- Multiplying a per-acre rate by 0.4047 to obtain a per-hectare rate.
+- Using perimeter to infer area.
+- Double-counting overlapping field sections.
+- Including roads, ponds or uncropped strips in an input quantity when they will not be treated.
+
+## Frequently asked questions
+### Is a hectare larger than an acre?
+Yes, about 2.47 times larger.
+
+### How many square feet is an acre?
+Exactly 43,560 square feet in the corresponding foot definition.
+
+### Is a football pitch an acre or a hectare?
+Pitch sizes vary, so do not use one as a measuring standard.
+
+### Can two fields with the same acreage have different fence lengths?
+Yes. Long narrow shapes need more boundary than compact shapes with equal area.

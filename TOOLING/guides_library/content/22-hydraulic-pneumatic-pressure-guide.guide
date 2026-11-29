@@ -1,0 +1,143 @@
+---
+{"slug":"hydraulic-pneumatic-pressure-guide","modified":"2026-11-28","category":"pressure-flow","schema":"TechArticle",
+"title":"Hydraulic and Pneumatic Pressure: Bar, PSI, kPa and MPa",
+"seo_title":"Hydraulic and Pneumatic Pressure: Bar, PSI, kPa, MPa",
+"description":"Convert bar, psi, kPa and MPa, separate gauge from absolute pressure, and calculate cylinder force, air volume and hydraulic power.",
+"summary":"Gauge and absolute pressure, cylinder force, intensification, stored air and hydraulic power.",
+"keywords":"hydraulic pneumatic bar psi mpa kpa gauge absolute cylinder force compressed air power",
+"tools":[["/pressure/","Pressure converter"],["/psi-to-bar/","psi to bar"],["/force/","Force converter"],["/flow-rate/","Flow rate converter"],["/power/","Power converter"]],
+"related":["pressure-units-guide","industrial-flow-pump-guide","force-torque-power-guide","electrical-units-explained-guide"],
+"sources":[["nist811","psi, bar and pascal factors and the need to state whether pressure is gauge or absolute"],["sp330","Pascal as the SI unit of pressure and standard atmosphere"],["osha","US compressed-air cleaning rule used as an example that regulations constrain pressure use"]]}
+---
+Hydraulic and pneumatic systems both use pressure to push, hold and move loads, usually with liquid in one and compressed gas in the other. Their gauges may read in bar, psi, kPa or MPa. Converting the number is straightforward. Knowing what the pressure is referenced to, and what it acts on, is where the engineering judgment begins.
+
+::: note
+This is educational arithmetic with **illustrative** values. Pressurised systems store energy that can cause serious injury, including fluid injection through skin and whipping hoses. Design, modification and fault-finding need competent people, manufacturer data, lock-out and pressure-release procedures. A fluid injection injury needs urgent medical care even if the wound looks small.
+:::
+
+## Who needs this information
+Maintenance technicians, fitters, machine operators, engineering students and buyers comparing equipment data sheets.
+
+## Units and conversion factors
+Pressure is force per area. The SI unit is the pascal, one newton per square metre.
+
+Table: Pressure relationships
+| Quantity | Value | Status |
+| 1 kPa | 1,000 Pa | Exact |
+| 1 MPa | 1,000,000 Pa = 10 bar | Exact |
+| 1 bar | 100,000 Pa = 100 kPa | Exact |
+| 1 psi | 6,894.757 Pa | Rounded |
+| 1 bar | 14.5038 psi | Rounded |
+| 1 standard atmosphere | 101,325 Pa | Exact by definition |
+
+@calc Common system pressures (rounded) || bar ; psi ; MPa ; kPa || x*14.503774:1 ; x/10:2 ; x*100:0 || 1,6,8,10,100,160,210,350
+
+## Gauge, absolute and differential
+**Gauge pressure** is measured relative to the surrounding atmosphere. **Absolute pressure** is relative to a perfect vacuum. **Differential pressure** compares two points. The suffixes in barg, bara, psig and psia are common industry labels; in formal reports, state the reference in words.
+
+$ absolute pressure = gauge pressure + local atmospheric pressure
+
+At a standard atmosphere, 6 bar gauge is 7.013 bar absolute. At high altitude local atmospheric pressure is lower, so the absolute value differs. Gas laws need **absolute** pressure. Force on a cylinder exposed to atmosphere on the other side is usually computed from gauge pressure.
+
+@figure gauge-absolute | Gauge pressure starts at local atmosphere; absolute pressure starts at vacuum. Not to scale.
+
+## Cylinder force
+$ force = pressure × effective area
+$ bore area = π × diameter² ÷ 4
+$ annulus area = bore area − rod area
+
+Use pascals and square metres to get newtons. This gives theoretical force; friction, seal drag, back-pressure and dynamic effects reduce usable output.
+
+::: example Extend and retract force
+A hydraulic cylinder has a 63 mm bore and 36 mm rod, supplied at 160 bar gauge, or 16 MPa, with the return side at negligible pressure. Bore area is π × 0.063² ÷ 4 = 0.00311725 m². Extending force is 16,000,000 × 0.00311725 = 49,876 N, about 49.9 kN. Rod area is 0.00101788 m², leaving an annulus of 0.00209937 m². Retracting force is about 33,590 N, or 33.6 kN. The same pressure gives less force on retraction because it acts on less area.
+= 3.14159265*0.063**2/4 => 0.00311725
+= 16e6*3.14159265*0.063**2/4 => 49,876
+= 3.14159265*0.036**2/4 => 0.00101788
+= 3.14159265*(0.063**2-0.036**2)/4 => 0.00209937
+= 16e6*3.14159265*(0.063**2-0.036**2)/4 => 33,590
+:::
+
+## Sizing arithmetic in reverse
+The same relationship can estimate the pressure a load would need. Rearranged, pressure equals force divided by effective area. For an illustrative 30 kN resisting force on the extending side of the 63 mm bore, the ideal pressure is 30,000 ÷ 0.00311725 = 9.62 MPa, or 96.2 bar. If an assessed mechanical efficiency of 90 percent applies to this cylinder, the estimate rises to about 106.9 bar. Supply pressure must also cover losses in valves, hoses and fittings, and any back-pressure on the return side. This arithmetic is a plausibility check. It does not size a cylinder, since buckling of the rod, mounting, side load, shock and safety requirements need separate design work.
+= 30000/(3.14159265*0.063**2/4)/1e5 => 96.2
+= 30000/(3.14159265*0.063**2/4)/1e5/0.9 => 106.9
+
+Table: Theoretical extending force at 6 bar gauge (rounded)
+| Bore | Force (N) |
+| 25 mm | 295 |
+| 32 mm | 483 |
+| 40 mm | 754 |
+| 50 mm | 1,178 |
+| 63 mm | 1,870 |
+| 80 mm | 3,016 |
+= 6e5*3.14159265*0.025**2/4 => 295
+= 6e5*3.14159265*0.032**2/4 => 483
+= 6e5*3.14159265*0.040**2/4 => 754
+= 6e5*3.14159265*0.063**2/4 => 1,870
+= 6e5*3.14159265*0.080**2/4 => 3,016
+
+Doubling bore diameter gives four times the area and ideal force at the same pressure. It also needs four times the fluid volume per stroke length, which affects speed and air consumption.
+
+
+In a double-acting cylinder, pressure on the large side acting against a **blocked** rod-side outlet can create a higher pressure in the smaller chamber. In the ideal static, no-load case, force balance gives rod-side pressure equal to cap-side pressure multiplied by bore area and divided by annulus area. With the dimensions above, 160 bar becomes about 237.6 bar. A supply gauge on one side may not reveal this. Relief protection, component ratings and valve arrangement must account for it.
+= 160*0.063**2/(0.063**2-0.036**2) => 237.6
+
+## Pneumatic force
+::: example A 50 mm air cylinder
+At 6 bar gauge on a 50 mm bore, area is 0.0019635 m². Theoretical extending force is 600,000 × 0.0019635 = 1,178 N, about 265 lbf. A designer would apply a load factor for friction, acceleration and pressure drop; the right factor comes from the manufacturer and application. Air is compressible, so a pneumatic cylinder does not hold intermediate position as stiffly as a trapped liquid column.
+= 3.14159265*0.05**2/4 => 0.0019635
+= 6e5*3.14159265*0.05**2/4 => 1,178
+= 6e5*3.14159265*0.05**2/4/4.4482216 => 265
+:::
+
+## Pressure drop in a working system
+A compressor or pump gauge shows pressure where it is installed. Flow through filters, regulators, valves, fittings and hose causes pressure differences, so the actuator may receive less while moving. With flow stopped, readings can recover and hide a restriction. Meaningful fault-finding compares readings at defined points under a defined operating condition, using approved test ports and rated gauges. For records, note the location, gauge or absolute basis, whether the machine was moving, fluid temperature and gauge identity. A single converted number without those details can mislead the next technician.
+
+## Compressed air and stored volume
+For an ideal gas held at constant temperature, **absolute** pressure multiplied by volume is constant. Real systems cool during rapid discharge, so this is an estimate.
+
+$ expanded volume = receiver volume × absolute pressure ÷ atmospheric pressure
+
+::: example Air released from a small receiver
+A 20 L receiver at 6 bar gauge is at about 7.013 bar absolute using 1.013 bar atmosphere. Expanded isothermally to atmosphere, that gas would occupy about 138.5 L. Since 20 L remains in the vessel, about 118.5 L is released. Using gauge pressure alone would give 20 × 6 = 120 L total, which is the wrong quantity to substitute into the gas law.
+= 20*7.013/1.013 => 138.5
+= 20*7.013/1.013-20 => 118.5
+:::
+
+Compressed gas stores much more recoverable energy for a given pressure and volume than a nearly incompressible liquid, which is one reason pneumatic pressure testing carries particular hazards. Test methods must follow the applicable code and a qualified procedure. Regulations can also limit everyday uses: for example, US OSHA rule 29 CFR 1910.242(b) says compressed air used for cleaning must be reduced to less than 30 psi, and then only with effective chip guarding and personal protective equipment. Other jurisdictions have their own rules.
+
+## Flow, speed and hydraulic power
+$ cylinder speed = flow rate ÷ effective area
+$ hydraulic power = pressure difference × flow rate
+
+::: example Speed and power
+A flow of 40 L/min, or 0.0006667 m³/s, enters the 63 mm bore. Ideal speed is 0.0006667 ÷ 0.00311725 = 0.214 m/s. At a 16 MPa pressure difference, hydraulic power is 16,000,000 × 0.0006667 = 10,667 W, about 10.7 kW. Input power to the pump must be larger because pumps and drives have losses. Leakage also lowers actual cylinder speed.
+= 40/60000 => 0.0006667
+= (40/60000)/(3.14159265*0.063**2/4) => 0.214
+= 16e6*40/60000 => 10,667
+:::
+
+## Reading gauges and data sheets
+A rating may be a working, maximum, proof or burst pressure, and these are not interchangeable. Never use a burst value as a working limit. Check temperature, fluid compatibility and pressure peaks. A gauge face with two scales should be read on one clearly identified scale. Convert a limit **conservatively**, rounding a maximum downward.
+
+## Common mistakes
+- Putting gauge pressure into a gas law.
+- Using bore area for retraction.
+- Confusing MPa with bar by a factor of ten.
+- Treating theoretical force as guaranteed lifting capacity.
+- Assuming zero gauge means every isolated section has been released.
+- Rounding a maximum rating upward after unit conversion.
+- Searching for leaks with a hand.
+
+## Frequently asked questions
+### Is 1 bar the same as 1 atmosphere?
+No. One bar is exactly 100 kPa; a standard atmosphere is 101.325 kPa.
+
+### How do I convert MPa to psi?
+Multiply by about 145.04.
+
+### Why does my cylinder move slower than calculated?
+Possible reasons include pump delivery, leakage, restrictions, valve settings and load. A competent technician should diagnose it safely.
+
+### Does a pressure converter tell me a hose is suitable?
+No. Check manufacturer ratings, fluid, temperature, fittings, routing and applicable standards.
