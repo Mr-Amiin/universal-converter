@@ -1,4 +1,4 @@
-const CACHE_NAME = "universal-converter-v22";
+const CACHE_NAME = "universal-converter-v23";
 const APP_SHELL = [
 "/",
 "/index.html",
@@ -54,6 +54,23 @@ const APP_SHELL = [
 "/psi-to-bar/",
 "/gb-to-mb/",
 "/watts-to-horsepower/"
+];
+
+// REQUIRED: the homepage and everything its converter needs to initialise. If any of these
+// cannot be stored, installation fails and the previously active worker (and its cache) stays
+// in charge, instead of activating a worker with an incomplete offline shell.
+const CORE_ASSETS = [
+  "/",
+  "/styles.css",
+  "/app.js",
+  "/search-engine.js",
+  "/offline.html",
+  "/logo.svg?v=2",
+  "/logo-dark.svg?v=2",
+  "/logo-icon.svg?v=2",
+  "/logo-icon-dark.svg?v=2",
+  "/favicon.svg?v=2",
+  "/site.webmanifest?v=2"
 ];
 
 // BEST EFFORT: stored individually, so one failing file never blocks installation.
