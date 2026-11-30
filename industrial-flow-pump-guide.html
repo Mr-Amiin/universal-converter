@@ -1,0 +1,133 @@
+<!doctype html>
+<html lang="en" data-theme="light">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Flow Rate and Pump Calculations: L/s, m³/h and GPM</title>
+  <meta name="description" content="Convert L/s, L/min, m³/h and US or imperial GPM, then calculate pipe velocity, tank filling, mass flow, pump power and energy.">
+  <meta name="robots" content="index, follow">
+  <link rel="canonical" href="https://theuniversalconverter.com/industrial-flow-pump-guide.html">
+  <meta property="og:title" content="Flow Rate and Pump Calculations: L/s, m³/h and GPM">
+  <meta property="og:description" content="Convert L/s, L/min, m³/h and US or imperial GPM, then calculate pipe velocity, tank filling, mass flow, pump power and energy.">
+  <meta property="og:type" content="article">
+  <meta property="og:url" content="https://theuniversalconverter.com/industrial-flow-pump-guide.html">
+  <meta property="og:image" content="https://theuniversalconverter.com/og-image.png?v=2">
+  <meta name="twitter:card" content="summary_large_image">
+  <meta name="twitter:title" content="Flow Rate and Pump Calculations: L/s, m³/h and GPM">
+  <meta name="twitter:description" content="Convert L/s, L/min, m³/h and US or imperial GPM, then calculate pipe velocity, tank filling, mass flow, pump power and energy.">
+  <meta name="twitter:image" content="https://theuniversalconverter.com/og-image.png?v=2">
+  <link rel="icon" href="/favicon.svg?v=2" type="image/svg+xml">
+  <link rel="icon" href="/favicon.ico?v=2" sizes="any">
+  <link rel="icon" type="image/png" sizes="32x32" href="/favicon-32x32.png?v=2">
+  <link rel="icon" type="image/png" sizes="16x16" href="/favicon-16x16.png?v=2">
+  <link rel="apple-touch-icon" sizes="180x180" href="/apple-touch-icon.png?v=2">
+  <meta name="theme-color" content="#0f9f9a">
+  <link rel="manifest" href="/site.webmanifest?v=2">
+  <link rel="preconnect" href="https://pagead2.googlesyndication.com" crossorigin>
+  <link rel="dns-prefetch" href="https://pagead2.googlesyndication.com">
+  <link rel="preconnect" href="https://fundingchoicesmessages.google.com" crossorigin>
+  <link rel="stylesheet" href="/styles.css">
+  <link rel="stylesheet" href="/guides-library.css?v=1">
+  <script type="application/ld+json">{"@context": "https://schema.org", "@type": "TechArticle", "headline": "Industrial Flow Rates and Pump Calculations", "description": "Convert L/s, L/min, m³/h and US or imperial GPM, then calculate pipe velocity, tank filling, mass flow, pump power and energy.", "mainEntityOfPage": "https://theuniversalconverter.com/industrial-flow-pump-guide.html", "url": "https://theuniversalconverter.com/industrial-flow-pump-guide.html", "dateModified": "2026-11-28", "inLanguage": "en", "articleSection": "Pressure and Flow", "wordCount": 1320, "image": "https://theuniversalconverter.com/og-image.png?v=2", "author": {"@type": "Organization", "name": "Universal Converter", "url": "https://theuniversalconverter.com/authors/editorial-team.html"}, "publisher": {"@type": "Organization", "name": "Universal Converter", "url": "https://theuniversalconverter.com/"}, "citation": ["https://www.energy.gov/sites/prod/files/2014/05/f16/pump.pdf", "https://www.fao.org/4/ah810e/ah810e04.htm", "https://nvlpubs.nist.gov/nistpubs/Legacy/SP/nistspecialpublication811e2008.pdf", "https://www.legislation.gov.uk/ukpga/1985/72/schedule/1"]}</script>
+  <script type="application/ld+json">{"@context": "https://schema.org", "@type": "BreadcrumbList", "itemListElement": [{"@type": "ListItem", "position": 1, "name": "Home", "item": "https://theuniversalconverter.com/"}, {"@type": "ListItem", "position": 2, "name": "Guides", "item": "https://theuniversalconverter.com/guides.html"}, {"@type": "ListItem", "position": 3, "name": "Industrial Flow Rates and Pump Calculations", "item": "https://theuniversalconverter.com/industrial-flow-pump-guide.html"}]}</script>
+  <script src="/adsense-config.js" defer></script>
+  <script src="/adsense.js" defer></script>
+  <meta name="google-adsense-account" content="ca-pub-2057098005458261">
+  <script type="text/plain" data-cookie-category="advertising" data-src="https://pagead2.googlesyndication.com/pagead/js/adsbygoogle.js?client=ca-pub-2057098005458261" async crossorigin="anonymous"></script>
+</head>
+<body class="guide-article">
+  <header class="site-header" id="siteHeader"></header>
+<div class="mobile-drawer-overlay" id="mobileDrawerOverlay" hidden></div><nav class="mobile-drawer" id="mobileDrawer" aria-hidden="true" aria-label="Mobile navigation"></nav>
+<section class="ad-band header-ad" data-ad-placement="header" aria-label="Header advertisement placeholder"><span>Advertisement</span><strong>Header ad slot</strong><p>Reserved responsive banner space.</p></section>
+  <main class="page-shell gl-shell">
+    <nav class="gl-crumbs" aria-label="Breadcrumb"><ol><li><a href="/">Home</a></li><li><a href="/guides.html">Guides</a></li><li aria-current="page">Industrial Flow Rates and Pump Calculations</li></ol></nav>
+    <article>
+    <header class="page-hero gl-hero">
+      <p class="eyebrow">Pressure and Flow</p>
+      <h1>Industrial Flow Rates and Pump Calculations</h1>
+      <p class="gl-meta">By <a href="/authors/editorial-team.html" rel="author">Universal Converter</a> · 6 min read</p>
+      <p class="gl-meta">Independent technical review: Pending</p>
+    </header>
+    <div class="gl-content">
+<p>Pump data sheets, water meters and irrigation plans often use different flow units: L/s, L/min, m³/h and gallons per minute. A conversion puts them on the same footing. Then flow can be connected to pipe speed, filling time and power. This guide covers those steps and shows where a short formula stops being enough to select equipment.</p>
+<aside class="gl-note">
+<p>Examples use <strong>illustrative</strong> flows, heads and efficiencies. Pump selection and system design need pump curves, system curves, suction conditions, fluid properties and electrical protection checked by competent people.</p>
+</aside>
+
+<nav class="gl-toc" aria-labelledby="tocTitle"><p id="tocTitle"><strong>In this guide</strong></p><ol><li><a href="#who-needs-this-information">Who needs this information</a></li><li><a href="#units-and-factors">Units and factors</a></li><li><a href="#measuring-actual-flow">Measuring actual flow</a></li><li><a href="#tank-filling-and-emptying">Tank filling and emptying</a></li><li><a href="#turning-a-daily-demand-into-a-design-flow">Turning a daily demand into a design flow</a></li><li><a href="#pipe-velocity">Pipe velocity</a></li><li><a href="#head-pressure-and-system-demand">Head, pressure and system demand</a></li><li><a href="#pump-power">Pump power</a></li><li><a href="#energy-per-cubic-metre">Energy per cubic metre</a></li><li><a href="#data-sheet-checklist">Data sheet checklist</a></li><li><a href="#mass-flow">Mass flow</a></li><li><a href="#speed-changes-and-affinity-laws">Speed changes and affinity laws</a></li><li><a href="#accuracy-and-common-mistakes">Accuracy and common mistakes</a></li><li><a href="#frequently-asked-questions">Frequently asked questions</a></li><li><a href="#converter-tools">Universal Converter tools</a></li><li><a href="#related-guides">Related guides</a></li><li><a href="#references">References</a></li></ol></nav>
+<section class="in-content-ad" data-ad-placement="content" aria-label="In-content advertisement placeholder"><span>Advertisement</span><strong>In-content ad slot</strong><p>Reserved placement between helpful content sections.</p></section>
+<h2 id="who-needs-this-information">Who needs this information</h2>
+<p>Plant operators, irrigation and water-supply technicians, farmers, maintenance staff, students and purchasers comparing pump quotations.</p>
+<h2 id="units-and-factors">Units and factors</h2>
+<p>Flow rate here means <strong>volume per unit time</strong>. Mass flow, mass per unit time, is a different quantity.</p>
+<div class="gl-table" role="region" tabindex="0" aria-label="Flow relationships"><table><caption>Flow relationships</caption><thead><tr><th scope="col">Unit</th><th scope="col">Equals</th><th scope="col">Status</th></tr></thead><tbody><tr><td>1 L/s</td><td>60 L/min = 3.6 m³/h</td><td>Exact</td></tr><tr><td>1 m³/h</td><td>16.667 L/min</td><td>Rounded</td></tr><tr><td>1 US gallon</td><td>3.785411784 L</td><td>Exact</td></tr><tr><td>1 imperial gallon</td><td>4.54609 L</td><td>Exact</td></tr><tr><td>1 US gpm</td><td>3.785411784 L/min</td><td>Exact</td></tr><tr><td>1 imperial gpm</td><td>4.54609 L/min</td><td>Exact</td></tr></tbody></table></div>
+<div class="gl-formula"><p>L/min = L/s × 60</p><p>m³/h = L/s × 3.6</p><p>L/min = gpm × litres per gallon</p></div>
+<div class="gl-table" role="region" tabindex="0" aria-label="Litres per second in other units"><table><caption>Litres per second in other units</caption><thead><tr><th scope="col">L/s</th><th scope="col">L/min</th><th scope="col">m³/h</th><th scope="col">US gpm</th><th scope="col">Imperial gpm</th></tr></thead><tbody><tr><td>1</td><td>60</td><td>3.6</td><td>15.9</td><td>13.2</td></tr><tr><td>2</td><td>120</td><td>7.2</td><td>31.7</td><td>26.4</td></tr><tr><td>5</td><td>300</td><td>18.0</td><td>79.3</td><td>66.0</td></tr><tr><td>10</td><td>600</td><td>36.0</td><td>158.5</td><td>132.0</td></tr><tr><td>15</td><td>900</td><td>54.0</td><td>237.8</td><td>198.0</td></tr><tr><td>25</td><td>1,500</td><td>90.0</td><td>396.3</td><td>330.0</td></tr><tr><td>50</td><td>3,000</td><td>180.0</td><td>792.5</td><td>659.9</td></tr></tbody></table></div>
+<p>&quot;GPM&quot; alone is ambiguous. An imperial gallon is about 20.1 percent larger than a US gallon, so confirm which one a data sheet or meter uses.</p>
+<section class="gl-example"><h3>Worked example 1: Reading a US pump rating</h3>
+<p>A pump is listed at 250 US gpm at a stated head. Flow is 250 × 3.785411784 = 946.35 L/min. Divide by 60 for 15.77 L/s, or multiply L/s by 3.6 for 56.78 m³/h. That flow applies at the listed operating point. The same pump delivers a different flow at a different head, so do not convert the headline number and assume your installation will get it.</p>
+</section>
+<h2 id="measuring-actual-flow">Measuring actual flow</h2>
+<p>For small open discharges, a timed container is a simple check: flow equals collected volume divided by time. A 20 L container filled in 8.4 s indicates 2.38 L/s, or about 8.57 m³/h. Repeat several times and use a long enough fill time to reduce timing error. This changes the discharge condition if the outlet height or restriction changes. Closed pipes generally need a suitable meter installed according to its instructions, including straight lengths where required.</p>
+<h2 id="tank-filling-and-emptying">Tank filling and emptying</h2>
+<div class="gl-formula"><p>time = usable volume ÷ net flow rate</p><p>net flow = inflow − outflow</p></div>
+<p>A 50 m³ tank filled at a steady 15 L/s takes 50,000 ÷ 15 = 3,333 s, about 55.6 minutes. If 4 L/s leaves at the same time, net inflow is 11 L/s and filling takes about 75.8 minutes. Pump flow often changes as tank level changes head, so measure rather than assume constant flow when timing matters. Do not rely on a calculated time for overflow protection.</p>
+<h2 id="turning-a-daily-demand-into-a-design-flow">Turning a daily demand into a design flow</h2>
+<p>A daily volume does not define a pumping rate until you set the operating hours. Average required flow is daily volume divided by available pumping time. For an illustrative demand of 90 m³ per day pumped over 6 hours, the average is 15 m³/h, or 4.17 L/s. If maintenance, power interruptions or source recovery shorten the window to 4 hours, the rate rises to 22.5 m³/h, or 6.25 L/s. A well, intake or treatment unit may not be able to supply the higher rate, so source capacity must be tested and permitted where required.</p>
+<p>Totals from a cumulative meter provide a useful check on instantaneous readings. If a meter total rises by 42.6 m³ in 3 hours, the average was 14.2 m³/h, or about 3.94 L/s. That average can conceal stops and peaks. Note the start and finish times and whether the meter reports litres, cubic metres or another unit, including any multiplier on the dial.</p>
+<h2 id="pipe-velocity">Pipe velocity</h2>
+<div class="gl-formula"><p>velocity = flow rate ÷ internal area</p><p>area = π × inside diameter² ÷ 4</p></div>
+<section class="gl-example"><h3>Worked example 2: Speed in a pipe</h3>
+<p>At 15 L/s, or 0.015 m³/s, through a pipe with 100 mm <strong>inside</strong> diameter, area is 0.007854 m² and mean velocity is 1.91 m/s. In a 75 mm inside diameter, velocity rises to 3.40 m/s. Nominal pipe size is not necessarily inside diameter. Higher velocity usually means more friction loss and may increase noise, erosion or surge risk; acceptable limits depend on application and design criteria.</p>
+</section>
+<h2 id="head-pressure-and-system-demand">Head, pressure and system demand</h2>
+<p><strong>Head</strong> expresses energy per unit weight as a height of the pumped fluid. A pressure difference converts to head using density and gravity.</p>
+<div class="gl-formula"><p>head = pressure difference ÷ (density × g)</p></div>
+<p>For water at an assumed 1,000 kg/m³, 200 kPa is 20.39 m. Total dynamic head can include static lift, required outlet pressure, pipe and fitting friction, and other terms with signs determined by the system. Vertical lift alone often understates what a pump must overcome. The operating point is where the <strong>pump curve</strong> meets the <strong>system curve</strong>.</p>
+<h2 id="pump-power">Pump power</h2>
+<div class="gl-formula"><p>hydraulic power (W) = density × g × flow (m³/s) × head (m)</p><p>shaft power = hydraulic power ÷ pump efficiency</p><p>electrical input = shaft power ÷ motor and drive efficiency</p></div>
+<section class="gl-example"><h3>Worked example 3: Power and energy</h3>
+<p>Pump water at 15 L/s against 25 m total head, using 1,000 kg/m³ and 9.80665 m/s². Hydraulic power is 1,000 × 9.80665 × 0.015 × 25 = 3,677.5 W. With assumed pump efficiency 68 percent, shaft power is 5,408 W. With combined motor and drive efficiency 90 percent, electrical input is 6,009 W. Running six hours uses about 36.1 kWh. Motor nameplate sizing also needs the full operating range, starting conditions and manufacturer requirements.</p>
+</section>
+<h2 id="energy-per-cubic-metre">Energy per cubic metre</h2>
+<p>Dividing electrical input energy by delivered volume gives a practical performance record. In the six-hour example, 15 L/s delivers 324 m³. About 36.1 kWh divided by 324 m³ is 0.111 kWh/m³. Compare this figure only under similar static head, pressure and duty. A rising value can suggest a change in pump condition, friction, operating point or instruments, but it does not identify the cause. Record flow, suction and discharge pressures, electrical readings and speed together, because readings taken hours apart may describe different conditions.</p>
+<p>To estimate electricity cost, multiply measured or estimated energy by the applicable tariff. Tariffs may include time-of-use rates, demand charges, fixed fees and taxes, so energy times one price may not reproduce a bill. See <a href="/energy-vs-power-guide.html">energy versus power</a>.</p>
+<h2 id="data-sheet-checklist">Data sheet checklist</h2>
+<p>Before comparing two pump quotations, put flows and heads into one set of units and check that each uses the same point of comparison. Confirm pump speed, impeller size, fluid, temperature, density and viscosity. Read efficiency at the duty point and identify whether power means pump shaft power or electrical input. Compare materials and seal compatibility separately; unit conversion cannot establish them. Keep the manufacturer curves and project assumptions with the calculation.</p>
+<h2 id="mass-flow">Mass flow</h2>
+<div class="gl-formula"><p>mass flow = volume flow × density</p></div>
+<p>A process moving 12 m³/h of liquid at 1,030 kg/m³ carries 12,360 kg/h, about 3.43 kg/s. Density must correspond to operating temperature and composition. Gas flow needs even more care: a volume rate may be actual or referenced to defined standard or normal conditions, and those definitions vary. State pressure and temperature. See <a href="/density-specific-gravity-guide.html">density</a>.</p>
+<h2 id="speed-changes-and-affinity-laws">Speed changes and affinity laws</h2>
+<p>For a given centrifugal pump under similar operating conditions, idealised affinity relationships say flow varies with speed, head with speed squared, and shaft power with speed cubed. At 90 percent speed these give 90 percent flow, 81 percent head and 72.9 percent power. A real system with static head does <strong>not</strong> automatically follow this operating-point change. Use the new pump curve with the system curve, and respect minimum flow, suction limits and motor limits.</p>
+<p>Suction conditions matter too. Cavitation can occur when local pressure falls enough for vapour bubbles to form. Check the pump&#x27;s required net positive suction head against the available value with an appropriate margin; a discharge-side conversion cannot answer this.</p>
+<h2 id="accuracy-and-common-mistakes">Accuracy and common mistakes</h2>
+<p>Meter error, fluctuating head and fluid changes may matter much more than rounding conversion factors. Record time, operating condition and instrument. Common mistakes include confusing US and imperial gpm, using nominal pipe diameter, leaving L/s in a formula requiring m³/s, treating maximum flow and maximum head as simultaneous, ignoring efficiencies, and counting pipe friction only on one side.</p>
+<h2 id="frequently-asked-questions">Frequently asked questions</h2>
+<h3>How many m³/h is 1 L/s?</h3>
+<p>Exactly 3.6 m³/h.</p>
+<h3>Does a larger motor mean more water?</h3>
+<p>Not necessarily. Pump, speed and system determine the operating point.</p>
+<h3>Why is pump efficiency not fixed?</h3>
+<p>It varies across the curve. Use the value at the expected operating point.</p>
+<h3>Can flow be computed from pressure alone?</h3>
+<p>Not generally. It needs a device or system relationship with relevant fluid and geometry data.</p>
+<h2 id="converter-tools">Universal Converter tools</h2>
+<ul class="gl-tools"><li><a href="/flow-rate/">Flow rate converter</a></li><li><a href="/volume/">Volume converter</a></li><li><a href="/power/">Power converter</a></li><li><a href="/pressure/">Pressure converter</a></li><li><a href="/energy/">Energy converter</a></li></ul>
+<h2 id="related-guides">Related guides</h2>
+<ul class="gl-list"><li><a href="/irrigation-calculations-guide.html">Irrigation Calculations: Flow Rates, Water Depth and Hectares</a><span>From millimetres of water to cubic metres, efficiency losses, pump run time and power.</span></li><li><a href="/hydraulic-pneumatic-pressure-guide.html">Hydraulic and Pneumatic Pressure: Bar, PSI, kPa and MPa</a><span>Gauge and absolute pressure, cylinder force, intensification, stored air and hydraulic power.</span></li><li><a href="/energy-vs-power-guide.html">Energy vs Power: kW, kWh, MJ and BTU Explained</a><span>Rates versus totals, appliance estimates, load profiles, demand, load factor and BTU ratings.</span></li><li><a href="/density-specific-gravity-guide.html">Density and Specific Gravity: Units and Calculations</a><span>Density units, specific gravity references, temperature effects and mass–volume examples.</span></li></ul>
+<section class="gl-author" aria-label="About the publisher"><p><strong><a href="/authors/editorial-team.html">Universal Converter</a></strong></p><p>Organization publishing the Universal Converter guides.</p><p>Universal Converter publishes practical educational resources covering measurement systems, unit conversions and real-world calculations. Its guides explain measurement concepts through worked examples, conversion methods and references to relevant published sources. Independent technical review by qualified subject-matter experts is not implied unless explicitly documented for an individual guide.</p></section>
+<h2 id="references">References</h2>
+<ol class="gl-list"><li><a href="https://www.energy.gov/sites/prod/files/2014/05/f16/pump.pdf" rel="noopener">US Department of Energy, Improving Pumping System Performance: A Sourcebook for Industry</a><span>Used for: Pump system performance, system curves, efficiency and affinity relationships</span></li><li><a href="https://www.fao.org/4/ah810e/ah810e04.htm" rel="noopener">FAO Irrigation and Drainage Paper 43, Water Lifting Devices: power and energy</a><span>Used for: Relationship between flow, head, power and energy in water lifting</span></li><li><a href="https://nvlpubs.nist.gov/nistpubs/Legacy/SP/nistspecialpublication811e2008.pdf" rel="noopener">NIST Special Publication 811 (2008), Guide for the Use of the International System of Units</a><span>Used for: US gallon, imperial gallon and standard gravity factors</span></li><li><a href="https://www.legislation.gov.uk/ukpga/1985/72/schedule/1" rel="noopener">UK Weights and Measures Act 1985, Schedule 1 (legislation.gov.uk; check the page for later amendments)</a><span>Used for: Imperial gallon definition</span></li></ol>
+<p class="gl-disclaimer">Calculated tables and examples are arithmetic from the factors and assumptions stated on this page. Example project figures are illustrative. For legal, safety-critical or contractual work, confirm values against the governing standard, authority or specification.</p>
+    </div>
+    </article>
+  </main>
+  <footer class="site-footer">
+    <div><a class="brand footer-brand" href="/"><img src="/logo.svg" alt="" width="32" height="32"><span>Universal Converter</span></a><p>Fast conversions for everyday, scientific, engineering, and business units.</p></div>
+    <nav aria-label="Footer navigation"><a href="/about.html">About</a><a href="/contact.html">Contact</a><a href="/privacy.html">Privacy Policy</a><a href="/terms.html">Terms</a><a href="/guides.html">Guides</a><a href="/sitemap.html">Sitemap</a></nav>
+  </footer>
+  <script src="/analytics-config.js" defer></script>
+  <script src="/google-analytics.js" defer></script>
+  <script src="/app.js" defer></script>
+</body>
+</html>

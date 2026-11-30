@@ -1,0 +1,937 @@
+[
+ {
+  "number": 1,
+  "slug": "unit-converter",
+  "title": "How Unit Converters Work: Base Units, Formulas and Rounding",
+  "file": "unit-converter.html",
+  "category": "general",
+  "words": 1269,
+  "total": 1382,
+  "examples": 3,
+  "checks": 10,
+  "minutes": 6,
+  "author": "editorial-team",
+  "sources": [
+   [
+    "https://nvlpubs.nist.gov/nistpubs/SpecialPublications/NIST.SP.330-2019.pdf",
+    "NIST Special Publication 330 (2019), The International System of Units (SI)",
+    "SI base and derived units"
+   ],
+   [
+    "https://nvlpubs.nist.gov/nistpubs/Legacy/SP/nistspecialpublication811e2008.pdf",
+    "NIST Special Publication 811 (2008), Guide for the Use of the International System of Units",
+    "Conversion factors, exact definitions, the 235.215 fuel economy relation and rounding rules"
+   ],
+   [
+    "https://www.nist.gov/pml/weights-and-measures/si-units-temperature",
+    "NIST, SI Units: Temperature",
+    "Temperature relationships"
+   ]
+  ]
+ },
+ {
+  "number": 2,
+  "slug": "metric-vs-imperial",
+  "title": "Metric vs Imperial vs US Customary: A Practical Guide",
+  "file": "metric-vs-imperial.html",
+  "category": "general",
+  "words": 1101,
+  "total": 1196,
+  "examples": 3,
+  "checks": 10,
+  "minutes": 5,
+  "author": "editorial-team",
+  "sources": [
+   [
+    "https://nvlpubs.nist.gov/nistpubs/Legacy/SP/nistspecialpublication811e2008.pdf",
+    "NIST Special Publication 811 (2008), Guide for the Use of the International System of Units",
+    "SI usage, inch and foot definitions, US gallon and survey foot factors"
+   ],
+   [
+    "https://www.legislation.gov.uk/ukpga/1985/72/schedule/1",
+    "UK Weights and Measures Act 1985, Schedule 1 (legislation.gov.uk; check the page for later amendments)",
+    "Imperial yard, gallon, pound and acre definitions"
+   ],
+   [
+    "https://nvlpubs.nist.gov/nistpubs/SpecialPublications/NIST.SP.330-2019.pdf",
+    "NIST Special Publication 330 (2019), The International System of Units (SI)",
+    "SI units and decimal structure"
+   ]
+  ]
+ },
+ {
+  "number": 3,
+  "slug": "online-calculator",
+  "title": "How to Perform and Record Accurate Conversion Calculations",
+  "file": "online-calculator.html",
+  "category": "general",
+  "words": 1080,
+  "total": 1183,
+  "examples": 3,
+  "checks": 10,
+  "minutes": 5,
+  "author": "editorial-team",
+  "sources": [
+   [
+    "https://nvlpubs.nist.gov/nistpubs/Legacy/SP/nistspecialpublication811e2008.pdf",
+    "NIST Special Publication 811 (2008), Guide for the Use of the International System of Units",
+    "Unit writing style, conversion factors and rounding rules"
+   ],
+   [
+    "https://www.bipm.org/en/doi/10.59161/jcgm100-2008e",
+    "JCGM 100:2008, Guide to the Expression of Uncertainty in Measurement (BIPM listing)",
+    "Reference framework for expressing measurement uncertainty"
+   ],
+   [
+    "https://nvlpubs.nist.gov/nistpubs/SpecialPublications/NIST.SP.330-2019.pdf",
+    "NIST Special Publication 330 (2019), The International System of Units (SI)",
+    "Unit symbols and coherent derived units"
+   ]
+  ]
+ },
+ {
+  "number": 4,
+  "slug": "currency-measurement-converter",
+  "title": "Currency Conversion vs Physical Unit Conversion",
+  "file": "currency-measurement-converter.html",
+  "category": "general",
+  "words": 1108,
+  "total": 1204,
+  "examples": 3,
+  "checks": 8,
+  "minutes": 5,
+  "author": "editorial-team",
+  "sources": [
+   [
+    "https://www.ecb.europa.eu/stats/eurofxref/index.en.html",
+    "European Central Bank, euro foreign exchange reference rates",
+    "How the ECB publishes reference rates and states they are for information only"
+   ],
+   [
+    "https://www.iso.org/iso-4217-currency-codes.html",
+    "ISO, ISO 4217 currency codes",
+    "Three-letter currency codes and minor units"
+   ],
+   [
+    "https://nvlpubs.nist.gov/nistpubs/Legacy/SP/nistspecialpublication811e2008.pdf",
+    "NIST Special Publication 811 (2008), Guide for the Use of the International System of Units",
+    "Fixed physical conversion factors used in the price examples"
+   ]
+  ]
+ },
+ {
+  "number": 5,
+  "slug": "length-converter",
+  "title": "Length Conversion for Construction, Fabrication and Travel",
+  "file": "length-converter.html",
+  "category": "length-area",
+  "words": 1091,
+  "total": 1181,
+  "examples": 3,
+  "checks": 12,
+  "minutes": 5,
+  "author": "editorial-team",
+  "sources": [
+   [
+    "https://nvlpubs.nist.gov/nistpubs/Legacy/SP/nistspecialpublication811e2008.pdf",
+    "NIST Special Publication 811 (2008), Guide for the Use of the International System of Units",
+    "Inch, foot, US survey foot factors and the 5,280-foot mile"
+   ],
+   [
+    "https://www.legislation.gov.uk/ukpga/1985/72/schedule/1",
+    "UK Weights and Measures Act 1985, Schedule 1 (legislation.gov.uk; check the page for later amendments)",
+    "The yard defined as 0.9144 metre"
+   ],
+   [
+    "https://cdn.standards.iteh.ai/samples/80702/17080fbc3edd438f98fb84b33a40e1da/ISO-1-2022.pdf",
+    "ISO 1:2022, standard reference temperature (publisher preview sample)",
+    "The 20 °C reference temperature for dimensional specifications"
+   ]
+  ]
+ },
+ {
+  "number": 6,
+  "slug": "what-is-a-kilometer",
+  "title": "Kilometers vs Miles: Distance and Practical Calculations",
+  "file": "what-is-a-kilometer.html",
+  "category": "length-area",
+  "words": 1017,
+  "total": 1124,
+  "examples": 3,
+  "checks": 13,
+  "minutes": 5,
+  "author": "editorial-team",
+  "sources": [
+   [
+    "https://nvlpubs.nist.gov/nistpubs/Legacy/SP/nistspecialpublication811e2008.pdf",
+    "NIST Special Publication 811 (2008), Guide for the Use of the International System of Units",
+    "International mile of 5,280 feet, inch and foot factors, rounding guidance"
+   ],
+   [
+    "https://nvlpubs.nist.gov/nistpubs/SpecialPublications/NIST.SP.330-2019.pdf",
+    "NIST Special Publication 330 (2019), The International System of Units (SI)",
+    "Definition of the metre and decimal prefixes"
+   ],
+   [
+    "https://www.legislation.gov.uk/ukpga/1985/72/schedule/1",
+    "UK Weights and Measures Act 1985, Schedule 1 (legislation.gov.uk; check the page for later amendments)",
+    "The yard defined as 0.9144 metre"
+   ]
+  ]
+ },
+ {
+  "number": 7,
+  "slug": "acre-vs-hectare",
+  "title": "Acres vs Hectares: Land Area Conversion and Field Calculations",
+  "file": "acre-vs-hectare.html",
+  "category": "length-area",
+  "words": 1055,
+  "total": 1136,
+  "examples": 3,
+  "checks": 18,
+  "minutes": 5,
+  "author": "editorial-team",
+  "sources": [
+   [
+    "https://www.legislation.gov.uk/ukpga/1985/72/schedule/1",
+    "UK Weights and Measures Act 1985, Schedule 1 (legislation.gov.uk; check the page for later amendments)",
+    "The acre defined as 4,840 square yards and the yard as 0.9144 metre"
+   ],
+   [
+    "https://nvlpubs.nist.gov/nistpubs/Legacy/SP/nistspecialpublication811e2008.pdf",
+    "NIST Special Publication 811 (2008), Guide for the Use of the International System of Units",
+    "The hectare as 10,000 square metres and acre conversion factors"
+   ]
+  ]
+ },
+ {
+  "number": 8,
+  "slug": "pressure-units-guide",
+  "title": "Pressure Units Explained: Pa, kPa, Bar, PSI and mmHg",
+  "file": "pressure-units-guide.html",
+  "category": "pressure-flow",
+  "words": 1032,
+  "total": 1156,
+  "examples": 3,
+  "checks": 12,
+  "minutes": 5,
+  "author": "editorial-team",
+  "sources": [
+   [
+    "https://nvlpubs.nist.gov/nistpubs/SpecialPublications/NIST.SP.330-2019.pdf",
+    "NIST Special Publication 330 (2019), The International System of Units (SI)",
+    "The pascal as a derived SI unit"
+   ],
+   [
+    "https://nvlpubs.nist.gov/nistpubs/Legacy/SP/nistspecialpublication811e2008.pdf",
+    "NIST Special Publication 811 (2008), Guide for the Use of the International System of Units",
+    "Bar, atmosphere, torr, mmHg, psi factors"
+   ],
+   [
+    "https://nvlpubs.nist.gov/nistpubs/jres/097/jresv97n3p335_a1b.pdf",
+    "NIST Journal of Research 97(3), density of water formulation",
+    "Density of water at 20 °C used in the liquid-column example"
+   ]
+  ]
+ },
+ {
+  "number": 9,
+  "slug": "weight-converter",
+  "title": "Mass and Weight Conversion for Shipping, Trade and Laboratories",
+  "file": "weight-converter.html",
+  "category": "general",
+  "words": 1045,
+  "total": 1139,
+  "examples": 3,
+  "checks": 14,
+  "minutes": 5,
+  "author": "editorial-team",
+  "sources": [
+   [
+    "https://www.nist.gov/pml/weights-and-measures/si-units-mass",
+    "NIST, SI Units: Mass",
+    "The distinction between mass and weight"
+   ],
+   [
+    "https://www.legislation.gov.uk/ukpga/1985/72/schedule/1",
+    "UK Weights and Measures Act 1985, Schedule 1 (legislation.gov.uk; check the page for later amendments)",
+    "The pound defined as 0.45359237 kg"
+   ],
+   [
+    "https://nvlpubs.nist.gov/nistpubs/Legacy/SP/nistspecialpublication811e2008.pdf",
+    "NIST Special Publication 811 (2008), Guide for the Use of the International System of Units",
+    "Pound-force and kilogram-force relationships, and section 8.3 on the meanings and use of the word weight"
+   ],
+   [
+    "https://imo.org/en/OurWork/Safety/Pages/Verification-of-the-gross-mass.aspx",
+    "International Maritime Organization, verification of the gross mass of a packed container",
+    "Verified gross mass requirement and the two permitted methods"
+   ],
+   [
+    "https://www.maersk.com/logistics-explained/transportation-and-freight/2025/03/10/air-cargo-chargeable-weight",
+    "Maersk, air cargo chargeable weight (carrier explanation, not a tariff)",
+    "Volumetric weight formula with a 6,000 cm³/kg divisor and carrier variation"
+   ]
+  ]
+ },
+ {
+  "number": 10,
+  "slug": "temperature-converter",
+  "title": "Temperature Conversion: Celsius, Fahrenheit and Kelvin",
+  "file": "temperature-converter.html",
+  "category": "science",
+  "words": 1043,
+  "total": 1099,
+  "examples": 3,
+  "checks": 17,
+  "minutes": 5,
+  "author": "editorial-team",
+  "sources": [
+   [
+    "https://www.nist.gov/pml/weights-and-measures/si-units-temperature",
+    "NIST, SI Units: Temperature",
+    "Kelvin, Celsius and Fahrenheit relationships"
+   ],
+   [
+    "https://nvlpubs.nist.gov/nistpubs/SpecialPublications/NIST.SP.330-2019.pdf",
+    "NIST Special Publication 330 (2019), The International System of Units (SI)",
+    "The kelvin as the SI base unit and its definition through the Boltzmann constant"
+   ],
+   [
+    "https://cdn.standards.iteh.ai/samples/80702/17080fbc3edd438f98fb84b33a40e1da/ISO-1-2022.pdf",
+    "ISO 1:2022, standard reference temperature (publisher preview sample)",
+    "20 °C reference temperature for dimensional specifications"
+   ]
+  ]
+ },
+ {
+  "number": 11,
+  "slug": "celsius-vs-fahrenheit",
+  "title": "Celsius vs Fahrenheit: Formulas and Real-World Applications",
+  "file": "celsius-vs-fahrenheit.html",
+  "category": "science",
+  "words": 1049,
+  "total": 1147,
+  "examples": 3,
+  "checks": 14,
+  "minutes": 5,
+  "author": "editorial-team",
+  "sources": [
+   [
+    "https://www.nist.gov/pml/weights-and-measures/si-units-temperature",
+    "NIST, SI Units: Temperature",
+    "Exact Celsius–Fahrenheit relationship and interval size"
+   ],
+   [
+    "https://www.fsis.usda.gov/es/node/3293",
+    "USDA Food Safety and Inspection Service, safe minimum internal temperature guidance",
+    "US safe minimum internal temperatures for foods"
+   ],
+   [
+    "https://nvlpubs.nist.gov/nistpubs/SpecialPublications/NIST.SP.330-2019.pdf",
+    "NIST Special Publication 330 (2019), The International System of Units (SI)",
+    "SI temperature units"
+   ]
+  ]
+ },
+ {
+  "number": 12,
+  "slug": "digital-storage-units-guide",
+  "title": "Digital Storage Units: Bits, Bytes, MB, GB and Binary Units",
+  "file": "digital-storage-units-guide.html",
+  "category": "science",
+  "words": 1019,
+  "total": 1113,
+  "examples": 3,
+  "checks": 13,
+  "minutes": 5,
+  "author": "editorial-team",
+  "sources": [
+   [
+    "https://www.physics.nist.gov/cgi-bin/cuu/Info/Units/binary.html",
+    "NIST Reference on Constants, Units and Uncertainty: Prefixes for binary multiples",
+    "IEC binary prefixes and their values compared with decimal prefixes"
+   ],
+   [
+    "https://www.bipm.org/en/measurement-units/si-prefixes",
+    "BIPM, SI prefixes",
+    "SI decimal prefixes"
+   ],
+   [
+    "https://nvlpubs.nist.gov/nistpubs/Legacy/SP/nistspecialpublication811e2008.pdf",
+    "NIST Special Publication 811 (2008), Guide for the Use of the International System of Units",
+    "Unit symbol and rounding practice"
+   ]
+  ]
+ },
+ {
+  "number": 13,
+  "slug": "east-africa-land-measurement-guide",
+  "title": "Land Measurement in East Africa: Acres, Hectares and Farm Plots",
+  "file": "east-africa-land-measurement-guide.html",
+  "category": "agriculture",
+  "words": 1098,
+  "total": 1155,
+  "examples": 3,
+  "checks": 21,
+  "minutes": 5,
+  "author": "editorial-team",
+  "sources": [
+   [
+    "https://www.legislation.gov.uk/ukpga/1985/72/schedule/1",
+    "UK Weights and Measures Act 1985, Schedule 1 (legislation.gov.uk; check the page for later amendments)",
+    "Acre and yard definitions that underlie international acre figures"
+   ],
+   [
+    "https://nvlpubs.nist.gov/nistpubs/Legacy/SP/nistspecialpublication811e2008.pdf",
+    "NIST Special Publication 811 (2008), Guide for the Use of the International System of Units",
+    "Square metre, hectare and foot factors"
+   ],
+   [
+    "https://faolex.fao.org/docs/pdf/ken112133a.pdf",
+    "Kenya, Land Registration Act (FAOLEX copy of the 2012 revised edition; check for later amendments)",
+    "Kenyan land registration relies on registration records and survey-office cadastral maps; the text consulted does not define a trade 'plot' size"
+   ]
+  ]
+ },
+ {
+  "number": 14,
+  "slug": "south-asia-land-units-guide",
+  "title": "South Asian Land Units: Bigha, Katha, Kanal, Marla and Gunta",
+  "file": "south-asia-land-units-guide.html",
+  "category": "agriculture",
+  "words": 1195,
+  "total": 1312,
+  "examples": 3,
+  "checks": 22,
+  "minutes": 6,
+  "author": "editorial-team",
+  "sources": [
+   [
+    "https://www.legislation.gov.uk/ukpga/1985/72/schedule/1",
+    "UK Weights and Measures Act 1985, Schedule 1 (legislation.gov.uk; check the page for later amendments)",
+    "The acre as 4,840 square yards, used for the arithmetic on acre fractions"
+   ],
+   [
+    "https://nvlpubs.nist.gov/nistpubs/Legacy/SP/nistspecialpublication811e2008.pdf",
+    "NIST Special Publication 811 (2008), Guide for the Use of the International System of Units",
+    "Square foot, square yard and hectare relationships"
+   ],
+   [
+    "https://www.bipm.org/en/doi/10.59161/jcgm100-2008e",
+    "JCGM 100:2008, Guide to the Expression of Uncertainty in Measurement (BIPM listing)",
+    "Why a converted value cannot be more certain than the inputs"
+   ],
+   [
+    "https://mahayashada.org/readmore/SG5lc2dPT0NabXduUHZBQzJRNWhFdz09/TWNDNFoxQit0M3FicG9ad3ROQzZEZz09",
+    "YASHADA, Glossary of Revenue Terms Published by CoELAM, YASHADA and DoLR: institutional publication page linking to the glossary (posted 6 February 2026)",
+    "Institutional publication page: its link to the Glossary of Revenue Terms and its identification of the publication with CoELAM, YASHADA and DoLR. No unit sizes or conversion factors are taken from the glossary"
+   ],
+   [
+    "https://www.pib.gov.in/PressReleasePage.aspx?PRID=2210204&reg=3&lang=2",
+    "Press Information Bureau, Government of India: announcement dated 31 December 2025 on the Glossary of Revenue Terms release and DoLR collaboration with CoE-LAM at YASHADA",
+    "Government of India announcement: the glossary's release, DoLR's collaboration with CoE-LAM at YASHADA, and the objective of harmonizing terminology without replacing State-specific terminology"
+   ]
+  ]
+ },
+ {
+  "number": 15,
+  "slug": "agricultural-application-rates-guide",
+  "title": "Agricultural Application Rates: kg/ha, kg/acre and Grams per Plot",
+  "file": "agricultural-application-rates-guide.html",
+  "category": "agriculture",
+  "words": 1286,
+  "total": 1426,
+  "examples": 3,
+  "checks": 23,
+  "minutes": 6,
+  "author": "editorial-team",
+  "sources": [
+   [
+    "https://nrcca.cals.cornell.edu/nutrient/CA4/CA4_SoftChalk/CA412.html",
+    "Cornell University, NRCCA study resource: fertilizer rate calculations",
+    "Method: divide the nutrient target by the fertilizer's nutrient fraction, and account for other nutrients supplied"
+   ],
+   [
+    "https://www.fao.org/4/y5146e/y5146e07.htm",
+    "FAO, seed rate, plant population and row spacing calculations",
+    "Worked example of seed rate from target population, average seed weight and expected establishment; plot seed quantity; and the effect of seed size and establishment on plant population. Its seeds-per-metre calculation differs from this guide's, as the note explains"
+   ],
+   [
+    "https://nvlpubs.nist.gov/nistpubs/Legacy/SP/nistspecialpublication811e2008.pdf",
+    "NIST Special Publication 811 (2008), Guide for the Use of the International System of Units",
+    "Hectare, acre and mass factors"
+   ]
+  ]
+ },
+ {
+  "number": 16,
+  "slug": "irrigation-calculations-guide",
+  "title": "Irrigation Calculations: Flow Rates, Water Depth and Hectares",
+  "file": "irrigation-calculations-guide.html",
+  "category": "agriculture",
+  "words": 1090,
+  "total": 1239,
+  "examples": 3,
+  "checks": 18,
+  "minutes": 6,
+  "author": "editorial-team",
+  "sources": [
+   [
+    "https://www.fao.org/4/s2022e/s2022e00.htm",
+    "FAO Irrigation Water Management Training Manual No. 3, Irrigation Water Needs",
+    "FAO training manual on crop water needs, effective rainfall and irrigation need"
+   ],
+   [
+    "https://www.fao.org/4/X0490E/x0490e0a.htm",
+    "FAO Irrigation and Drainage Paper 56, crop evapotranspiration (ETc = Kc × ETo)",
+    "Crop evapotranspiration as ETc = Kc × ETo"
+   ],
+   [
+    "https://www.fao.org/3/T7202E/t7202e08.htm",
+    "FAO, indicative irrigation conveyance and field application efficiencies",
+    "Indicative conveyance and field application efficiencies"
+   ],
+   [
+    "https://www.fao.org/4/ah810e/ah810e04.htm",
+    "FAO Irrigation and Drainage Paper 43, Water Lifting Devices: power and energy",
+    "Water pumping power from flow and head, pump efficiency and kWh to MJ"
+   ]
+  ]
+ },
+ {
+  "number": 17,
+  "slug": "crop-spacing-plant-population-guide",
+  "title": "Crop Spacing and Plant Population Calculations",
+  "file": "crop-spacing-plant-population-guide.html",
+  "category": "agriculture",
+  "words": 1116,
+  "total": 1215,
+  "examples": 3,
+  "checks": 18,
+  "minutes": 6,
+  "author": "editorial-team",
+  "sources": [
+   [
+    "https://www.fao.org/4/y5146e/y5146e07.htm",
+    "FAO, seed rate, plant population and row spacing calculations",
+    "Relationship of target population, row spacing, establishment, seed rate and emergence counts"
+   ],
+   [
+    "https://nvlpubs.nist.gov/nistpubs/Legacy/SP/nistspecialpublication811e2008.pdf",
+    "NIST Special Publication 811 (2008), Guide for the Use of the International System of Units",
+    "Hectare, acre and length factors"
+   ]
+  ]
+ },
+ {
+  "number": 18,
+  "slug": "cups-to-grams-ingredient-guide",
+  "title": "Cups to Grams by Ingredient: Flour, Sugar, Rice, Butter and More",
+  "file": "cups-to-grams-ingredient-guide.html",
+  "category": "cooking",
+  "words": 1078,
+  "total": 1295,
+  "examples": 3,
+  "checks": 10,
+  "minutes": 6,
+  "author": "editorial-team",
+  "sources": [
+   [
+    "https://www.kingarthurbaking.com/learn/ingredient-weight-chart",
+    "King Arthur Baking, Ingredient Weight Chart",
+    "Gram weights per volume for every ingredient in the chart; these are one publisher's kitchen conventions"
+   ],
+   [
+    "https://www.nist.gov/pml/owm/metric-kitchen-culinary-measurement-tips",
+    "NIST, Metric Kitchen: Culinary Measurement Tips",
+    "Weighing as best practice, differing cup sizes between countries and measuring technique"
+   ],
+   [
+    "https://nvlpubs.nist.gov/nistpubs/Legacy/SP/nistspecialpublication811e2008.pdf",
+    "NIST Special Publication 811 (2008), Guide for the Use of the International System of Units",
+    "Volume of the US cup in millilitres"
+   ]
+  ]
+ },
+ {
+  "number": 19,
+  "slug": "recipe-scaling-guide",
+  "title": "Scaling Recipes: Weight, Volume and Oven Temperature",
+  "file": "recipe-scaling-guide.html",
+  "category": "cooking",
+  "words": 1231,
+  "total": 1369,
+  "examples": 4,
+  "checks": 20,
+  "minutes": 6,
+  "author": "editorial-team",
+  "sources": [
+   [
+    "https://www.nist.gov/pml/owm/metric-kitchen-culinary-measurement-tips",
+    "NIST, Metric Kitchen: Culinary Measurement Tips",
+    "Mass measurement and measuring technique, and country differences in cup and spoon names"
+   ],
+   [
+    "https://www.fsis.usda.gov/es/node/3293",
+    "USDA Food Safety and Inspection Service, safe minimum internal temperature guidance",
+    "Safe minimum internal temperatures"
+   ],
+   [
+    "https://www.nist.gov/pml/weights-and-measures/si-units-temperature",
+    "NIST, SI Units: Temperature",
+    "Fahrenheit and Celsius relationship"
+   ],
+   [
+    "https://nvlpubs.nist.gov/nistpubs/Legacy/SP/nistspecialpublication811e2008.pdf",
+    "NIST Special Publication 811 (2008), Guide for the Use of the International System of Units",
+    "US volume measures"
+   ]
+  ]
+ },
+ {
+  "number": 20,
+  "slug": "construction-material-quantities-guide",
+  "title": "Construction Conversions: From Drawings to Material Quantities",
+  "file": "construction-material-quantities-guide.html",
+  "category": "construction",
+  "words": 1292,
+  "total": 1384,
+  "examples": 4,
+  "checks": 20,
+  "minutes": 6,
+  "author": "editorial-team",
+  "sources": [
+   [
+    "https://www.nrmca.org/wp-content/uploads/2021/01/08pr.pdf",
+    "National Ready Mixed Concrete Association, Concrete in Practice 8: concrete yield and ordering",
+    "Concrete ordering allowance of at least 4 to 10 percent, the effect of a small thickness error, and the volume change on hardening"
+   ],
+   [
+    "https://nvlpubs.nist.gov/nistpubs/Legacy/SP/nistspecialpublication811e2008.pdf",
+    "NIST Special Publication 811 (2008), Guide for the Use of the International System of Units",
+    "Cubic foot, cubic yard, inch and foot factors"
+   ],
+   [
+    "https://www.legislation.gov.uk/ukpga/1985/72/schedule/1",
+    "UK Weights and Measures Act 1985, Schedule 1 (legislation.gov.uk; check the page for later amendments)",
+    "Yard definition"
+   ]
+  ]
+ },
+ {
+  "number": 21,
+  "slug": "engineering-tolerances-measurement-precision-guide",
+  "title": "Engineering Tolerances and Measurement Precision",
+  "file": "engineering-tolerances-measurement-precision-guide.html",
+  "category": "engineering",
+  "words": 1204,
+  "total": 1373,
+  "examples": 5,
+  "checks": 14,
+  "minutes": 6,
+  "author": "editorial-team",
+  "sources": [
+   [
+    "https://www.bipm.org/en/doi/10.59161/jcgm100-2008e",
+    "JCGM 100:2008, Guide to the Expression of Uncertainty in Measurement (BIPM listing)",
+    "Meaning and evaluation of measurement uncertainty, standard and expanded uncertainty"
+   ],
+   [
+    "https://www.iso.org/standard/45975.html",
+    "ISO 286-1:2010, ISO code system for tolerances on linear sizes (catalogue abstract)",
+    "Scope of the ISO code system for tolerances and fits on linear sizes (catalogue abstract only; no tolerance table values are reproduced)"
+   ],
+   [
+    "https://cdn.standards.iteh.ai/samples/80702/17080fbc3edd438f98fb84b33a40e1da/ISO-1-2022.pdf",
+    "ISO 1:2022, standard reference temperature (publisher preview sample)",
+    "Standard reference temperature of 20 °C for geometrical and dimensional properties"
+   ],
+   [
+    "https://nvlpubs.nist.gov/nistpubs/Legacy/SP/nistspecialpublication811e2008.pdf",
+    "NIST Special Publication 811 (2008), Guide for the Use of the International System of Units",
+    "Exact inch definition and rounding of converted values"
+   ]
+  ]
+ },
+ {
+  "number": 22,
+  "slug": "hydraulic-pneumatic-pressure-guide",
+  "title": "Hydraulic and Pneumatic Pressure: Bar, PSI, kPa and MPa",
+  "file": "hydraulic-pneumatic-pressure-guide.html",
+  "category": "pressure-flow",
+  "words": 1084,
+  "total": 1218,
+  "examples": 4,
+  "checks": 21,
+  "minutes": 6,
+  "author": "editorial-team",
+  "sources": [
+   [
+    "https://nvlpubs.nist.gov/nistpubs/Legacy/SP/nistspecialpublication811e2008.pdf",
+    "NIST Special Publication 811 (2008), Guide for the Use of the International System of Units",
+    "psi, bar and pascal factors and the need to state whether pressure is gauge or absolute"
+   ],
+   [
+    "https://nvlpubs.nist.gov/nistpubs/SpecialPublications/NIST.SP.330-2019.pdf",
+    "NIST Special Publication 330 (2019), The International System of Units (SI)",
+    "Pascal as the SI unit of pressure and standard atmosphere"
+   ],
+   [
+    "https://www.ecfr.gov/current/title-29/subtitle-B/chapter-XVII/part-1910/subpart-P/section-1910.242",
+    "US 29 CFR 1910.242, compressed air used for cleaning (eCFR)",
+    "US compressed-air cleaning rule used as an example that regulations constrain pressure use"
+   ]
+  ]
+ },
+ {
+  "number": 23,
+  "slug": "industrial-flow-pump-guide",
+  "title": "Industrial Flow Rates and Pump Calculations",
+  "file": "industrial-flow-pump-guide.html",
+  "category": "pressure-flow",
+  "words": 1183,
+  "total": 1320,
+  "examples": 3,
+  "checks": 28,
+  "minutes": 6,
+  "author": "editorial-team",
+  "sources": [
+   [
+    "https://www.energy.gov/sites/prod/files/2014/05/f16/pump.pdf",
+    "US Department of Energy, Improving Pumping System Performance: A Sourcebook for Industry",
+    "Pump system performance, system curves, efficiency and affinity relationships"
+   ],
+   [
+    "https://www.fao.org/4/ah810e/ah810e04.htm",
+    "FAO Irrigation and Drainage Paper 43, Water Lifting Devices: power and energy",
+    "Relationship between flow, head, power and energy in water lifting"
+   ],
+   [
+    "https://nvlpubs.nist.gov/nistpubs/Legacy/SP/nistspecialpublication811e2008.pdf",
+    "NIST Special Publication 811 (2008), Guide for the Use of the International System of Units",
+    "US gallon, imperial gallon and standard gravity factors"
+   ],
+   [
+    "https://www.legislation.gov.uk/ukpga/1985/72/schedule/1",
+    "UK Weights and Measures Act 1985, Schedule 1 (legislation.gov.uk; check the page for later amendments)",
+    "Imperial gallon definition"
+   ]
+  ]
+ },
+ {
+  "number": 24,
+  "slug": "density-specific-gravity-guide",
+  "title": "Density and Specific Gravity: Units and Calculations",
+  "file": "density-specific-gravity-guide.html",
+  "category": "engineering",
+  "words": 1227,
+  "total": 1320,
+  "examples": 3,
+  "checks": 17,
+  "minutes": 6,
+  "author": "editorial-team",
+  "sources": [
+   [
+    "https://nvlpubs.nist.gov/nistpubs/jres/097/jresv97n3p335_a1b.pdf",
+    "NIST Journal of Research 97(3), density of water formulation",
+    "Density of air-free and air-saturated water at 20 °C and 101.325 kPa (its tables and fit do not cover 0 to 4 °C)"
+   ],
+   [
+    "https://nvlpubs.nist.gov/nistpubs/ir/2019/NIST.IR.7383-2019.pdf",
+    "NIST IR 7383 (2019), Selected Procedures for Volumetric Calibrations (water density in GLP 10)",
+    "GLP 10: formula for air-free water from 0 to 40 °C, from which the maximum of about 999.97 kg/m³ near 4 °C follows, and the correction for air-saturated water"
+   ],
+   [
+    "https://nvlpubs.nist.gov/nistpubs/Legacy/SP/nistspecialpublication811e2008.pdf",
+    "NIST Special Publication 811 (2008), Guide for the Use of the International System of Units",
+    "Pound and foot factors, litre and US gallon, and use of relative density"
+   ],
+   [
+    "https://www.nist.gov/pml/weights-and-measures/si-units-mass",
+    "NIST, SI Units: Mass",
+    "Mass and its units"
+   ]
+  ]
+ },
+ {
+  "number": 25,
+  "slug": "force-torque-power-guide",
+  "title": "Force, Torque and Mechanical Power: N, N·m, W and hp",
+  "file": "force-torque-power-guide.html",
+  "category": "engineering",
+  "words": 1188,
+  "total": 1395,
+  "examples": 5,
+  "checks": 20,
+  "minutes": 6,
+  "author": "editorial-team",
+  "sources": [
+   [
+    "https://nvlpubs.nist.gov/nistpubs/Legacy/SP/nistspecialpublication811e2008.pdf",
+    "NIST Special Publication 811 (2008), Guide for the Use of the International System of Units",
+    "Pound-force, pound-force foot, horsepower and standard gravity conversion factors"
+   ],
+   [
+    "https://nvlpubs.nist.gov/nistpubs/SpecialPublications/NIST.SP.330-2019.pdf",
+    "NIST Special Publication 330 (2019), The International System of Units (SI)",
+    "Newton, joule and watt definitions; section 2.3.4 on torque, including that the joule is never used for expressing it"
+   ]
+  ]
+ },
+ {
+  "number": 26,
+  "slug": "electrical-units-explained-guide",
+  "title": "Electrical Units Explained: Volts, Amps, Ohms and Watts",
+  "file": "electrical-units-explained-guide.html",
+  "category": "energy",
+  "words": 1208,
+  "total": 1382,
+  "examples": 4,
+  "checks": 18,
+  "minutes": 6,
+  "author": "editorial-team",
+  "sources": [
+   [
+    "https://nvlpubs.nist.gov/nistpubs/SpecialPublications/NIST.SP.330-2019.pdf",
+    "NIST Special Publication 330 (2019), The International System of Units (SI)",
+    "Definitions of the ampere, volt, ohm, watt, coulomb and joule as SI units"
+   ],
+   [
+    "https://nvlpubs.nist.gov/nistpubs/Legacy/SP/nistspecialpublication811e2008.pdf",
+    "NIST Special Publication 811 (2008), Guide for the Use of the International System of Units",
+    "SI usage and conversion of derived units"
+   ]
+  ]
+ },
+ {
+  "number": 27,
+  "slug": "energy-vs-power-guide",
+  "title": "Energy vs Power: kW, kWh, MJ and BTU Explained",
+  "file": "energy-vs-power-guide.html",
+  "category": "energy",
+  "words": 1045,
+  "total": 1126,
+  "examples": 5,
+  "checks": 17,
+  "minutes": 5,
+  "author": "editorial-team",
+  "sources": [
+   [
+    "https://nvlpubs.nist.gov/nistpubs/SpecialPublications/NIST.SP.330-2019.pdf",
+    "NIST Special Publication 330 (2019), The International System of Units (SI)",
+    "Joule and watt as SI units of energy and power"
+   ],
+   [
+    "https://nvlpubs.nist.gov/nistpubs/Legacy/SP/nistspecialpublication811e2008.pdf",
+    "NIST Special Publication 811 (2008), Guide for the Use of the International System of Units",
+    "Kilowatt hour and British thermal unit factors, including that several Btu definitions exist"
+   ],
+   [
+    "https://www.eia.gov/EnergyExplained/units-and-calculators/british-thermal-units.php",
+    "US Energy Information Administration, British thermal units",
+    "Meaning of the Btu, the therm and electricity-to-Btu values"
+   ]
+  ]
+ },
+ {
+  "number": 28,
+  "slug": "fuel-economy-mpg-l-100km-guide",
+  "title": "Fuel Economy: US MPG, Imperial MPG and L/100 km",
+  "file": "fuel-economy-mpg-l-100km-guide.html",
+  "category": "energy",
+  "words": 1099,
+  "total": 1207,
+  "examples": 4,
+  "checks": 22,
+  "minutes": 5,
+  "author": "editorial-team",
+  "sources": [
+   [
+    "https://nvlpubs.nist.gov/nistpubs/Legacy/SP/nistspecialpublication811e2008.pdf",
+    "NIST Special Publication 811 (2008), Guide for the Use of the International System of Units",
+    "US gallon, mile and litre relationships"
+   ],
+   [
+    "https://www.legislation.gov.uk/ukpga/1985/72/schedule/1",
+    "UK Weights and Measures Act 1985, Schedule 1 (legislation.gov.uk; check the page for later amendments)",
+    "Imperial gallon and mile definitions"
+   ]
+  ]
+ },
+ {
+  "number": 29,
+  "slug": "si-prefixes-scientific-notation-guide",
+  "title": "SI Prefixes and Scientific Notation: Nano to Giga and Beyond",
+  "file": "si-prefixes-scientific-notation-guide.html",
+  "category": "science",
+  "words": 1017,
+  "total": 1245,
+  "examples": 4,
+  "checks": 6,
+  "minutes": 6,
+  "author": "editorial-team",
+  "sources": [
+   [
+    "https://www.bipm.org/en/measurement-units/si-prefixes",
+    "BIPM, SI prefixes",
+    "Names, symbols and powers of ten of all SI prefixes"
+   ],
+   [
+    "https://nvlpubs.nist.gov/nistpubs/SpecialPublications/NIST.SP.330-2019.pdf",
+    "NIST Special Publication 330 (2019), The International System of Units (SI)",
+    "Rules for writing prefixed units, including no compound prefixes, the kilogram and powers of prefixed units"
+   ],
+   [
+    "https://nvlpubs.nist.gov/nistpubs/Legacy/SP/nistspecialpublication811e2008.pdf",
+    "NIST Special Publication 811 (2008), Guide for the Use of the International System of Units",
+    "Number formatting and writing style for SI quantities"
+   ],
+   [
+    "https://www.physics.nist.gov/cgi-bin/cuu/Info/Units/binary.html",
+    "NIST Reference on Constants, Units and Uncertainty: Prefixes for binary multiples",
+    "Binary prefixes such as kibi and mebi, distinct from SI prefixes"
+   ]
+  ]
+ },
+ {
+  "number": 30,
+  "slug": "astronomical-distance-units-guide",
+  "title": "Astronomical Distance Units: AU, Light-Years, Parsecs and Kilometres",
+  "file": "astronomical-distance-units-guide.html",
+  "category": "science",
+  "words": 1028,
+  "total": 1134,
+  "examples": 5,
+  "checks": 22,
+  "minutes": 5,
+  "author": "editorial-team",
+  "sources": [
+   [
+    "https://nvlpubs.nist.gov/nistpubs/SpecialPublications/NIST.SP.330-2019.pdf",
+    "NIST Special Publication 330 (2019), The International System of Units (SI)",
+    "Exact value of the astronomical unit in metres and the defined speed of light"
+   ],
+   [
+    "https://ar5iv.labs.arxiv.org/html/1510.06262",
+    "IAU 2015 Resolution B2 (text as posted on arXiv:1510.06262), including the parsec definition",
+    "Parsec defined from the astronomical unit and a small angle"
+   ],
+   [
+    "https://science.nasa.gov/universe/cosmic-distances/",
+    "NASA Science, Cosmic Distances",
+    "Plain-language descriptions of the AU, light-year and parsec and the distance to Alpha Centauri"
+   ],
+   [
+    "https://www.esa.int/Science_Exploration/Space_Science/Gaia/Parallax",
+    "European Space Agency, Gaia: Parallax",
+    "How parallax is used to measure stellar distances"
+   ],
+   [
+    "https://www.esa.int/Science_Exploration/Space_Science/Gaia/Cosmic_distances",
+    "European Space Agency, Gaia: Cosmic distances",
+    "Parsec relation to one arcsecond of parallax and the small angle units used by Gaia"
+   ]
+  ]
+ }
+]

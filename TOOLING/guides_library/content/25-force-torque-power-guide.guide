@@ -1,0 +1,166 @@
+---
+{"slug":"force-torque-power-guide","modified":"2026-11-28","category":"engineering","schema":"TechArticle",
+"title":"Force, Torque and Mechanical Power: N, N·m, W and hp",
+"seo_title":"Force, Torque and Power: N, lbf, N·m, lb·ft, kW, hp",
+"description":"Convert newtons and pound-force, N·m and lbf·ft, watts and horsepower, and connect torque with rotational speed using worked examples.",
+"summary":"Newtons, pound-force, torque units, horsepower variants and the torque–speed–power link.",
+"keywords":"force torque power newton lbf nm lb-ft kw horsepower ps rpm gearbox lifting",
+"tools":[["/force/","Force converter"],["/torque/","Torque converter"],["/power/","Power converter"],["/energy/","Energy converter"],["/speed/","Speed converter"]],
+"related":["energy-vs-power-guide","hydraulic-pneumatic-pressure-guide","engineering-tolerances-measurement-precision-guide","weight-converter"],
+"sources":[["nist811","Pound-force, pound-force foot, horsepower and standard gravity conversion factors"],["sp330","Newton, joule and watt definitions; section 2.3.4 on torque, including that the joule is never used for expressing it"]]}
+---
+Force, torque and power show up on torque wrench labels, engine specifications, motor plates and lifting calculations. They connect, but they are not interchangeable. A torque figure without speed says little about power, and a mass in kilograms is not a force in newtons. This guide builds the relationships step by step.
+
+::: note
+Examples are **illustrative** physics calculations. Fastener tightening values, lifting equipment capacity and machine ratings must come from approved manufacturer and engineering data. Never derive a critical torque setting from a unit conversion alone.
+:::
+
+## Who needs this information
+Mechanics, technicians, engineering students, machinery operators, buyers comparing motors and people reading torque specifications from another unit system.
+
+## Force and weight
+The SI unit of force is the newton: the force that gives 1 kg an acceleration of 1 m/s².
+
+$ force = mass × acceleration
+$ weight = mass × local gravitational acceleration
+
+Standard gravity is exactly 9.80665 m/s² as a defined reference; local gravity varies slightly.
+
+Table: Force and torque factors
+| Quantity | Equivalent | Status |
+| 1 lbf | 4.4482216 N | Rounded from the standard-gravity definition |
+| 1 kgf | 9.80665 N | Exact |
+| 1 kN | 1,000 N | Exact |
+| 1 lbf·ft | 1.355818 N·m | Rounded |
+| 1 lbf·in | 0.112985 N·m | Rounded |
+| 1 lbf·ft | 12 lbf·in | Exact |
+
+::: example Weight of a mass
+A 75 kg mass at standard gravity weighs 75 × 9.80665 = 735.5 N, equivalent to 165.35 lbf. The mass remains 75 kg even if local gravity differs; the force changes. Under acceleration, such as a starting hoist, the required force also differs from static weight.
+= 75*9.80665 => 735.5
+= 75*9.80665/4.4482216 => 165.35
+:::
+
+## Reading a specification before converting
+A value is easier to use when its unit and condition travel together. "350 N·m" should lead to questions: is it peak or continuous torque, at what speed, at which shaft and under what test or temperature condition? "10 kN" might be a rated load, a proof test force or an expected working force. These labels carry different decisions. Converting the numeral to lbf does not change its role.
+
+Pounds can mean mass (lb) or pound-force (lbf). In rough everyday talk, people may say a 100 lb object weighs 100 lbf at standard gravity, but formulas should keep the units clear. In inch-pound calculations, using pounds mass as though they were pounds-force without the appropriate mass system introduces errors. For SI work, convert mass to kg, force to N and dimensions to m before applying the equations.
+
+Table: Questions to keep with a force, torque or power figure
+| Quantity | Record with it |
+| Force | Direction, point of application, static or dynamic condition |
+| Torque | Axis, speed, peak or continuous, temperature |
+| Power | Input or output, rating condition and duty |
+| Efficiency | Operating point and boundaries included |
+
+## Torque
+**Torque** is the turning effect of a force about an axis.
+
+$ torque = force × distance × sin(angle between force and lever arm)
+
+Equivalently, force times the **perpendicular** distance from the axis to its line of action. A force pointing through the axis creates no torque about it.
+
+::: example Wrench angle
+A 200 N force is applied at 0.45 m from the axis. At 90 degrees, torque is 200 × 0.45 = 90 N·m. At 60 degrees between force and lever arm, it is 90 × sin 60° = 77.9 N·m. A torque wrench has its own correct grip point and usage method; adding extensions can require a manufacturer-approved correction.
+= 200*0.45 => 90
+= 90*0.8660254 => 77.9
+:::
+
+@calc Torque conversion || N·m ; lbf·ft ; lbf·in || x/1.3558179:2 ; x/0.112984829:1 || 5,10,25,50,100,120,200,400
+
+Torque and energy are different quantities, even though the newton metre and the joule have the same dimensions. Torque is the cross product of a position vector and a force vector; the joule is the SI unit of energy. NIST SP 330 (section 2.3.4) states that, although torque has the same dimension as energy, "the joule is never used for expressing torque". Write torque in N·m, not in J. Likewise, "lb-ft" is often written for torque; "lbf·ft" makes the force unit clear. Foot-pound can also name an energy or work unit.
+
+## Balancing moments
+For a rigid body in simple static equilibrium, clockwise and anticlockwise moments about a chosen point balance. This is useful for understanding levers and checking sketches, although real structures also require force and strength checks.
+
+::: example A lever balance
+A 180 N downward force acts 0.80 m to one side of a pivot. To balance its moment with a downward force 0.24 m away on the other side, the required force is 180 × 0.80 ÷ 0.24 = 600 N. In this weightless-lever model, the pivot carries 780 N upward. A real lever's own weight, deflection, support friction and moving loads need to be considered. Mechanical advantage does not create energy: when movement occurs, the smaller force moves through a greater distance.
+= 180*0.8/0.24 => 600
+= 180+600 => 780
+:::
+
+## Work and power
+$ work = force along movement × distance
+$ power = energy or work ÷ time
+$ rotational power = torque × angular speed
+$ angular speed (rad/s) = rpm × 2π ÷ 60
+
+The watt is one joule per second.
+
+## Horsepower is not one unit
+Table: Common power units
+| Unit | Watts | Status |
+| Mechanical horsepower (550 ft·lbf/s) | 745.6999 | Rounded |
+| Metric horsepower (PS, CV) | 735.49875 | Exact from its definition |
+| Electric horsepower | 746 | Exact |
+| 1 kW | 1,000 | Exact |
+
+Check which horsepower a specification uses. Also check the test standard and operating condition. Gross, net, brake, wheel and rated powers are not interchangeable just because they all have power units.
+
+@calc Kilowatts to horsepower || kW ; Mechanical hp ; Metric hp (PS) || x*1000/745.69987:2 ; x*1000/735.49875:2 || 0.75,1.5,7.5,22,55,100
+
+## Torque, speed and power together
+$ kW = N·m × rpm ÷ 9,549.297
+$ mechanical hp = lbf·ft × rpm ÷ 5,252.11
+
+The constants arise from unit conversions and 2π.
+
+::: example Power from torque
+A shaft transmits 150 N·m at 3,000 rpm. Angular speed is 314.16 rad/s, so power is 47,124 W or 47.12 kW. This is 63.19 mechanical hp or 64.07 metric hp. In inch-pound units, torque is 110.63 lbf·ft, and 110.63 × 3,000 ÷ 5,252.11 = 63.19 hp. Both routes agree. The result applies at this speed and torque point, not necessarily across the machine's full operating range.
+= 3000*2*3.14159265/60 => 314.16
+= 150*3000*2*3.14159265/60 => 47,124
+= 150*3000*2*3.14159265/60/745.69987 => 63.19
+= 150*3000*2*3.14159265/60/735.49875 => 64.07
+= 150/1.3558179 => 110.63
+= 110.63*3000/5252.11 => 63.19
+:::
+
+## Gear reductions
+For an idealised speed reducer, output speed falls by the gear ratio and torque rises by that ratio. Actual torque includes efficiency.
+
+$ output speed = input speed ÷ ratio
+$ output torque = input torque × ratio × efficiency
+
+::: example A 15:1 reducer
+An input of 20 N·m at 1,450 rpm passes through a 15:1 reducer with assumed efficiency 90 percent. Output speed is 96.67 rpm and output torque 270 N·m. Input mechanical power is about 3,037 W; output power is about 2,733 W. The difference becomes losses such as heat. Efficiency changes with load, temperature and design. Peak and continuous torque ratings also need separate checks.
+= 1450/15 => 96.67
+= 20*15*0.9 => 270
+= 20*1450*2*3.14159265/60 => 3,037
+= 20*1450*2*3.14159265/60*0.9 => 2,733
+:::
+
+## Linear power and speed
+For a force acting along the direction of motion, instantaneous mechanical power is force multiplied by velocity. A 1,200 N force at 1.5 m/s represents 1,800 W at that instant. If force and speed vary, calculate energy over the recorded interval rather than multiplying unrelated maximum values. Maximum force and maximum speed may never occur together. The same warning applies to quoted motor torque and top rotational speed: multiplying their separate maxima can overstate achievable power. Use the manufacturer's torque–speed curve and duty rating.
+= 1200*1.5 => 1,800
+
+## Lifting power
+To raise a mass at steady speed, ideal mechanical work against gravity is mass × g × height. Raising 500 kg by 3 m in 12 s requires 14,710 J, averaging 1,225.8 W. At assumed 75 percent overall efficiency, input is 1,634 W. This says **nothing** about whether lifting gear is adequate. Starting acceleration, peak load, duty cycle, rope system, structure and safety factors require formal design and rated equipment.
+= 500*9.80665*3 => 14,710
+= 500*9.80665*3/12 => 1,225.8
+= 500*9.80665*3/12/0.75 => 1,634
+
+## A checking routine
+Draw the force direction and axis before choosing a torque formula. Check units: newtons times metres give N·m, while torque times radians per second gives watts. Cross-check power with the rounded relationship kW ≈ N·m × rpm ÷ 9,550. For a gear train, compare input and output power; a passive transmission cannot deliver more power than it receives in steady operation. Finally, write which values were measured, which came from a data sheet and which were assumed. That record lets another person verify the result and decide whether the calculation applies to their case.
+
+## Accuracy and common mistakes
+Conversion factors can be exact while measured force and speed are uncertain. Retain guard digits and round maximum limits conservatively. Common mistakes are:
+- Using kg as if it were N.
+- Confusing lbf with pounds mass.
+- Applying length along the handle when force is not perpendicular.
+- Mixing N·m torque with J energy language.
+- Using rpm directly in torque × angular speed.
+- Comparing hp ratings without identifying definition or test condition.
+- Ignoring gearbox efficiency or continuous duty limits.
+
+## Frequently asked questions
+### How do I convert N·m to lbf·ft?
+Divide N·m by about 1.355818.
+
+### Does higher torque mean higher power?
+Only at a comparable rotational speed. Power depends on both.
+
+### Is 1 hp always 746 W?
+No. Electric horsepower is 746 W, mechanical is about 745.7 W and metric about 735.5 W.
+
+### Can I tighten a bolt using a converted generic value?
+No. Use the specified procedure for that joint, including lubrication, fastener, material and approved sequence.

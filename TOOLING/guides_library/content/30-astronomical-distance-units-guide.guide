@@ -1,0 +1,148 @@
+---
+{"slug":"astronomical-distance-units-guide","modified":"2026-11-28","category":"science",
+"title":"Astronomical Distance Units: AU, Light-Years, Parsecs and Kilometres",
+"seo_title":"AU, Light-Year, Parsec and km: Astronomy Distance Units",
+"description":"Compare kilometres, astronomical units, light-years and parsecs, see how parallax defines the parsec, and calculate light travel times.",
+"summary":"AU, light-year, parsec and km, light travel time, parallax and uncertainty at great distances.",
+"keywords":"astronomical unit au light year parsec km parallax arcsecond star distance light travel time",
+"tools":[["/astronomy/","Astronomy converter"],["/length/","Length converter"],["/scientific/","Scientific converter"],["/speed/","Speed converter"],["/time/","Time converter"]],
+"related":["si-prefixes-scientific-notation-guide","what-is-a-kilometer","engineering-tolerances-measurement-precision-guide","unit-converter"],
+"sources":[["sp330","Exact value of the astronomical unit in metres and the defined speed of light"],["iau-parsec","Parsec defined from the astronomical unit and a small angle"],["nasa","Plain-language descriptions of the AU, light-year and parsec and the distance to Alpha Centauri"],["esa","How parallax is used to measure stellar distances"],["esa-dist","Parsec relation to one arcsecond of parallax and the small angle units used by Gaia"]]}
+---
+Writing the distance to a nearby star in kilometres produces a 14-digit number. Astronomers use units suited to the scale: the **astronomical unit** within the Solar System, and the **light-year** and **parsec** for stars and beyond. This guide shows what each means, how they connect and how some distances are measured.
+
+## Who needs this information
+Students, teachers, amateur astronomers, science writers and curious readers who meet these units in news and books.
+
+## The units
+- **Kilometre (km):** 1,000 metres, useful for planets, moons and spacecraft.
+- **Astronomical unit (au):** exactly 149,597,870,700 m. It began as roughly the Earth–Sun distance and is now a fixed definition. NASA and many writers use "AU".
+- **Light-year (ly):** the distance light travels in vacuum in one year. With a Julian year of 365.25 days it is 9,460,730,472,580.8 km. It is a **distance**, not a time.
+- **Parsec (pc):** the distance at which 1 au subtends an angle of one arcsecond, as set out by the IAU as 648,000 ÷ π au.
+
+$ 1 au = 149,597,870.7 km (exact)
+$ 1 ly = 299,792,458 m/s × 31,557,600 s
+$ 1 pc = 648,000 ÷ π au
+= 299792458*31557600/1000 => 9,460,730,472,580.8
+
+Table: Approximate relationships
+| From | km | au | ly |
+| 1 au | 1.496 × 10⁸ | 1 | 0.0000158 |
+| 1 ly | 9.461 × 10¹² | 63,241 | 1 |
+| 1 pc | 3.086 × 10¹³ | 206,265 | 3.2616 |
+= 9460730472580.8/149597870.7 => 63,241
+= 648000/3.14159265358979 => 206,265
+= 648000/3.14159265358979*149597870.7/9460730472580.8 => 3.2616
+
+@calc Parsecs to light-years and au || pc ; ly ; au || x*3.261564:2 ; x*206264.806:0 || 1,1.3,10,100,1000
+
+## Light travel time
+$ time = distance ÷ speed of light
+
+The speed of light in vacuum is exactly 299,792,458 m/s.
+
+::: example Sunlight to Earth
+Light crosses 1 au in 149,597,870,700 ÷ 299,792,458 = 499.0 s, about 8 minutes 19 seconds. We see the Sun as it was a little over eight minutes earlier. Earth's actual distance varies during its orbit, so the time varies slightly too.
+= 149597870700/299792458 => 499.0
+:::
+
+::: example A radio delay across the Solar System
+For an illustrative separation of 5 au, a one-way signal takes about 2,495 s, or 41.6 minutes. A round trip takes about 83.2 minutes before any processing time. Real separations change as the bodies move, so mission teams use computed positions for each moment.
+= 5*149597870700/299792458 => 2,495
+= 5*149597870700/299792458/60 => 41.6
+= 10*149597870700/299792458/60 => 83.2
+:::
+
+For comparison, an illustrative Earth–Moon distance of 384,400 km corresponds to about 1.28 light-seconds. The Moon's distance changes through its orbit.
+= 384400000/299792458 => 1.28
+
+## Stars: the light-year and parsec
+NASA gives the distance to the Alpha Centauri system as about 4.3 light-years, which is about 1.32 pc, or about 272,000 au. ESA notes that even the nearest star is about 40 trillion kilometres away.
+= 4.3/3.261564 => 1.32
+= round(4.3*63241.077,-3) => 272,000
+
+## Parallax
+As Earth orbits the Sun, a nearby star appears to shift against more distant background objects. Half the total annual shift, using a baseline of 1 au, is the **parallax angle**.
+
+@figure parallax | Parallax geometry, not to scale. The real angle is far smaller than drawn.
+
+$ distance (pc) ≈ 1 ÷ parallax (arcseconds)
+$ distance (pc) ≈ 1,000 ÷ parallax (milliarcseconds)
+
+An **arcsecond** is 1/3,600 of a degree. The small-angle formula gives the parsec its simplicity.
+
+::: example Distance from parallax
+A star with measured parallax 20 milliarcseconds is about 1,000 ÷ 20 = 50 pc away, about 163 light-years. A smaller parallax of 4 mas corresponds to about 250 pc. The relationship is inverse: halving parallax doubles distance.
+= 1000/20 => 50
+= 1000/20*3.261564 => 163
+= 1000/4 => 250
+:::
+
+## Uncertainty grows with distance
+::: example Why a small angle error matters
+Suppose a parallax is 2.0 ± 0.2 mas. The naive distance is 500 pc, while the interval ends give about 455 and 556 pc. The range is asymmetric around 500 because distance is the reciprocal of parallax. When relative uncertainty is large, simply inverting the measured parallax gives a biased estimate, so astronomers use statistical methods.
+= 1000/2 => 500
+= 1000/2.2 => 455
+= 1000/1.8 => 556
+:::
+
+ESA's Gaia mission measures positions with microarcsecond-level precision for many stars; precision depends strongly on brightness and other factors. For much more distant objects, other techniques are used, such as standard candles whose true brightness is inferred, and for very distant galaxies, redshift combined with a cosmological model. NASA notes that redshift describes how light has been stretched by expansion. At cosmological scales, "distance" has more than one definition, and a light-travel time is not simply the present separation.
+
+## Speeds and travel times
+Distance units become intuitive when converted to travel time at a stated speed. Imagine a constant, illustrative 17 km/s, with no acceleration, gravity or orbital motion. Covering 1 au would take about 8.8 million seconds, roughly 102 days. Covering 4.3 light-years at that speed would take about 76,000 years. These figures are a thought experiment about scale, not a description of any real trajectory: spacecraft follow curved paths, their speed changes, and their targets move.
+= 149597870.7/17/86400 => 102
+= round(4.3*9460730472580.8/17/31557600,-3) => 76,000
+
+$ travel time = distance ÷ speed
+
+Notice the unit handling. Divide kilometres by kilometres per second to get seconds, then divide by 86,400 for days or 31,557,600 for Julian years.
+
+## Angles that set the scale
+Astronomers measure the apparent size of objects and the separation between them as angles. For a small angle, physical size is approximately distance times the angle in radians. In convenient units, an angle of one arcsecond at a distance of one parsec spans one au. By extension, an angle in arcseconds multiplied by a distance in parsecs gives a transverse size in au.
+
+$ size (au) ≈ angle (arcsec) × distance (pc)
+
+::: example Separation of a pair
+Two objects appear 0.5 arcseconds apart at an assumed distance of 40 pc. Their separation across our line of sight is about 20 au. Their true separation could be larger, because this method does not show how far apart they are along the line of sight. Physical association also needs evidence beyond looking close in the sky.
+= 0.5*40 => 20
+:::
+
+## Reading distances in news and sources
+Check which quantity is being reported. A press article may round a catalogue value, convert parsecs to light-years and then add digits that the measurement does not support. A converted figure of 3,261.564 light-years from a source's "1,000 parsecs" suggests far more precision than a rounded kiloparsec carries; "about 3,300 light-years" is honest. For research or coursework, cite the catalogue or paper, its release and the method. Values for particular stars are revised as observations improve, so older books may differ from newer databases without either one having made a conversion error.
+
+## Choosing a unit
+Table: Typical unit choices
+| Context | Usual unit |
+| Satellites and moons | km |
+| Planets and spacecraft | au or km |
+| Nearby stars | ly or pc |
+| Across a galaxy | kpc (1,000 pc) |
+| Between galaxies | Mpc (1,000,000 pc) |
+
+Public writing often uses light-years because they connect to travel time. Research papers often use parsecs because they connect directly to parallax. State the unit every time.
+
+## Scale models
+At a scale where 1 au is 1 metre, 1 light-year is about 63.2 km, and Alpha Centauri at 4.3 ly is about 272 km away. Models like this help make the gaps between stars intuitive; planet sizes at the same scale would be tiny.
+= 63241.077/1000 => 63.2
+= 4.3*63241.077/1000 => 272
+
+## Accuracy and common mistakes
+Defined factors are exact, but measured distances carry uncertainty that is usually much larger than conversion rounding. Report only digits supported by the source. Common mistakes:
+- Treating a light-year as a unit of time.
+- Mixing au and ly, which differ by a factor of about 63,000.
+- Using total annual angular shift in place of parallax.
+- Forgetting to convert milliarcseconds before using 1 ÷ p.
+- Giving a distance to many decimals without a source.
+
+## Frequently asked questions
+### How many light-years is one parsec?
+About 3.26 ly.
+
+### Is the au the average Earth–Sun distance?
+It was historically linked to that distance. It is now defined as exactly 149,597,870,700 m.
+
+### Why not use km for everything?
+You can, but the numbers become unwieldy. Scientific notation helps; see [SI prefixes](/si-prefixes-scientific-notation-guide.html).
+
+### Do we see stars as they are now?
+No. Light from a star 100 light-years away left about 100 years ago, ignoring relative motion and cosmological effects.
