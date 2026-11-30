@@ -1,0 +1,148 @@
+---
+{"slug":"irrigation-calculations-guide","modified":"2026-11-28","category":"agriculture","featured":true,"schema":"TechArticle",
+"title":"Irrigation Calculations: Flow Rates, Water Depth and Hectares",
+"seo_title":"Irrigation Calculations: L/s, m³/h, mm Depth and Hectares",
+"description":"Convert irrigation flow units, turn millimetres of water into litres and cubic metres per hectare, apply efficiency and work out pump run time.",
+"summary":"From millimetres of water to cubic metres, efficiency losses, pump run time and power.",
+"keywords":"irrigation depth mm hectare pump run time evapotranspiration efficiency drip sprinkler",
+"tools":[["/flow-rate/","Flow rate converter"],["/volume/","Volume converter"],["/area/","Area converter"],["/power/","Power converter"],["/agriculture/","Agriculture converter"]],
+"related":["industrial-flow-pump-guide","crop-spacing-plant-population-guide","agricultural-application-rates-guide","energy-vs-power-guide"],
+"sources":[["fao-water","FAO training manual on crop water needs, effective rainfall and irrigation need"],["fao56","Crop evapotranspiration as ETc = Kc × ETo"],["fao-eff","Indicative conveyance and field application efficiencies"],["fao-pumps","Water pumping power from flow and head, pump efficiency and kWh to MJ"]]}
+---
+A pump label says litres per minute. The irrigation schedule says millimetres. The field is in hectares, and the question on the farm is simply: how long should the pump run? These calculations connect depth, area, volume, flow and time. They are straightforward once water depth is understood as a volume spread over land.
+
+## Who needs this information
+Irrigating farmers, farm managers, extension staff, agriculture and water-engineering students, nursery operators and people choosing a small pump.
+
+## Why 1 mm equals 1 litre per square metre
+One millimetre is 0.001 m. Spread over 1 m², it has volume 0.001 m³, which is 1 L. Over 10,000 m² it is 10 m³. So:
+
+$ litres = depth (mm) × area (m²)
+$ m³ = depth (mm) × area (ha) × 10
+
+## Flow units
+Table: Flow conversions
+| Flow | L/s | L/min | m³/h |
+| 1 L/s | 1 | 60 | 3.6 |
+| 1 m³/h | 0.2778 | 16.67 | 1 |
+| 1 US gal/min | 0.06309 | 3.785 | 0.2271 |
+| 1 imperial gal/min | 0.07577 | 4.546 | 0.2728 |
+
+@calc L/s to other units || L/s ; L/min ; m³/h ; m³ in 10 hours || x*60:0 ; x*3.6:1 ; x*36:0 || 0.5,1,2,3,5,10,15,25,50
+
+## Net need, gross application and efficiency
+**Net irrigation depth** is the water that needs to be added to the crop root zone. **Gross** depth is what must be applied, or diverted, allowing for losses.
+
+$ gross depth = net depth ÷ efficiency (as a fraction)
+
+FAO's indicative field application efficiencies are about 60 percent for surface irrigation, 75 percent for sprinkler and 90 percent for drip. It cautions that these are only indicative. Real performance depends on design, soil, wind, slope, management and maintenance. If water travels through a canal, conveyance efficiency is a further factor: scheme efficiency is the product of conveyance and field fractions.
+
+Table: Gross depth for 25 mm net, using FAO indicative field efficiencies
+| Method | Efficiency | Gross depth | Gross volume per ha |
+| Surface | 60% | 41.7 mm | 417 m³ |
+| Sprinkler | 75% | 33.3 mm | 333 m³ |
+| Drip | 90% | 27.8 mm | 278 m³ |
+
+@figure water-depth | One millimetre of water over one hectare is ten cubic metres.
+
+## Where the depth comes from
+Crop water use is commonly estimated as:
+
+$ ETc = Kc × ETo
+
+ETo is reference evapotranspiration from weather data and Kc is a crop coefficient that changes with crop and growth stage. Irrigation need then considers effective rainfall and other water-balance terms such as soil water storage. Use local weather data, locally appropriate coefficients and soil information. A sprinkler schedule copied from another climate may not suit your field.
+
+::: example An illustrative weekly water balance
+Assume ETo is 5.0 mm/day and Kc is 1.10 for a particular crop stage. ETc is 5.5 mm/day, or 38.5 mm over seven days. Assume 8 mm of **effective** rainfall and no change in soil storage or other water sources. Net irrigation need is 30.5 mm. These values are teaching assumptions, not advice for a crop. Effective rainfall can be less than rain-gauge total because some water runs off or drains below roots.
+= 5*1.1 => 5.5
+= 5.5*7 => 38.5
+= 38.5-8 => 30.5
+:::
+
+## Pump run time
+$ hours = volume (m³) ÷ delivered flow (m³/h)
+$ hours = depth (mm) × area (ha) × 10 ÷ delivered m³/h
+
+Use **delivered** flow measured under actual operating conditions. A pump's maximum catalogue flow is often at very low head and is not what a field system receives.
+
+::: example How long to irrigate a field
+A 1.2 ha field needs 25 mm net and uses a sprinkler system assumed to be 75 percent efficient. Gross depth is 33.33 mm. Volume is 33.33 × 1.2 × 10 = 400 m³. Measured delivery is 8 L/s, equal to 28.8 m³/h. Run time is 400 ÷ 28.8 = 13.89 hours, about 13 hours 53 minutes. The system may need to operate in zones; run each according to its area and measured flow, and avoid applying faster than the soil can absorb.
+= 25/0.75 => 33.33
+= 25/0.75*1.2*10 => 400
+= 8*3.6 => 28.8
+= 400/28.8 => 13.89
+:::
+
+## Measuring actual flow
+For a small source, time how long a known container takes to fill:
+
+$ L/s = container litres ÷ seconds
+
+A 200 L drum that fills in 40 s indicates 5 L/s. Repeat measurements and use a safe setup. This measurement applies at that outlet and pressure condition. Sprinklers and long pipelines change the operating point. A calibrated flow meter provides more useful field data.
+= 200/40 => 5
+
+## Drip systems
+For drip irrigation, total design flow is the number of working emitters multiplied by emitter flow, but pressure variation and blocked emitters can make actual delivery uneven. Application depth over the planted field follows total litres divided by the full area being budgeted:
+
+$ depth (mm) = delivered litres ÷ area (m²)
+
+For 1,000 emitters at a stated 2 L/h running for 3 h, nominal delivery is 6,000 L. Over 500 m² it is 12 mm. The wetted soil under drip lines can receive a different local depth because water is not spread uniformly over every square metre.
+= 1000*2*3 => 6,000
+= 6000/500 => 12
+
+## Pump power and energy
+Hydraulic power is:
+
+$ P (kW) = ρ × g × Q × H ÷ 1,000
+
+with water density ρ in kg/m³, g = 9.80665 m/s², Q in m³/s and total dynamic head H in metres. Input power is higher after dividing by pump and motor efficiencies.
+
+::: example Energy estimate for the same irrigation
+At 8 L/s, Q is 0.008 m³/s. Assume H is 24 m, water density 1,000 kg/m³, pump efficiency 60 percent and motor efficiency 85 percent. Hydraulic power is 1.883 kW. Electrical input is 1.883 ÷ 0.60 ÷ 0.85 = 3.69 kW. Over 13.89 h, energy is about 51.3 kWh. These are assumptions; head and efficiency must come from the actual system and pump curve. See [industrial flow and pump calculations](/industrial-flow-pump-guide.html).
+= 1000*9.80665*0.008*24/1000 => 1.883
+= 1000*9.80665*0.008*24/1000/0.6/0.85 => 3.69
+= 1000*9.80665*0.008*24/1000/0.6/0.85*(400/28.8) => 51.3
+:::
+
+## Safety, water quality and permits
+Electricity near water requires properly designed protective equipment and qualified installation. Fuel pumps in enclosed spaces can create carbon monoxide hazards. Water abstraction may require permission, and water quality can affect crops, soils and emitters. These issues are outside unit conversion.
+
+## Rainfall, storage and soil limits
+Soil acts as a limited store. Water added beyond what the root zone can hold drains below it or runs off, so a large calculated deficit is not always best replaced in one application. The depth and timing that suit a field depend on soil texture, rooting depth, crop sensitivity and infiltration rate. A sandy soil usually holds less per metre of depth than a finer one and may need smaller, more frequent applications. These properties should be measured or taken from local advice rather than assumed from a unit table.
+
+**Application rate** is depth per hour. It is found by dividing delivered flow by the area receiving water at once:
+
+$ mm per hour = delivered m³/h ÷ (area in ha × 10)
+
+If 28.8 m³/h is delivered to a zone of 0.20 ha, gross application rate is 14.4 mm per hour. To apply 33.33 mm gross to that zone takes about 2.31 hours. If water ponds or runs off at 14.4 mm per hour, running longer is not a solution; the design or schedule needs attention, perhaps with split applications.
+= 28.8/(0.2*10) => 14.4
+= (25/0.75)/14.4 => 2.31
+
+## Supply check before planting
+Compare the volume a source can deliver in the hours actually available with peak demand. For instance, an assumed net need of 5 mm/day on 2 ha at 75 percent efficiency requires about 133.3 m³ of gross water per day. With 10 pumping hours, required delivered flow is 13.33 m³/h, or about 3.70 L/s. This leaves no allowance for breakdowns or seasonal decline in the source, which need to be considered separately.
+= 5/0.75*2*10 => 133.3
+= 5/0.75*2*10/10 => 13.33
+= 5/0.75*2*10/10/3.6 => 3.70
+
+## Accuracy and common mistakes
+- Converting depth to volume without including area.
+- Using gross rainfall as effective rainfall without justification.
+- Entering 75 rather than 0.75 as efficiency.
+- Planning with maximum pump flow rather than delivered flow.
+- Applying the whole volume to a field that is served in separately managed zones without checking each zone.
+- Forgetting that a plot-wide average may hide dry and waterlogged parts.
+
+Measure applied volume and inspect soil moisture. Update plans after weather, crop stage and equipment changes.
+
+## Frequently asked questions
+### How many litres is 10 mm on one hectare?
+100,000 L, or 100 m³.
+
+### Does one L/s water one hectare?
+It delivers 86.4 m³ in 24 h, equivalent to 8.64 mm gross over a hectare if run continuously. Whether that is sufficient depends on need and losses.
+
+### Is drip always 90 percent efficient?
+No. FAO gives an indicative value; poorly designed or maintained systems can perform differently.
+
+### Does rain always replace irrigation millimetre for millimetre?
+No. Only the effective fraction helps meet the root-zone water requirement.

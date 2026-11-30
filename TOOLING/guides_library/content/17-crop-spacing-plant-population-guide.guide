@@ -1,0 +1,140 @@
+---
+{"slug":"crop-spacing-plant-population-guide","modified":"2026-11-28","category":"agriculture",
+"title":"Crop Spacing and Plant Population Calculations",
+"seo_title":"Crop Spacing: Plants per Hectare and per Acre",
+"description":"Calculate plants per hectare and acre from row and plant spacing, handle borders, double rows and triangular patterns, and estimate stand from field counts.",
+"summary":"Plant population from spacing, borders and double rows, seed needs and in-field stand counts.",
+"keywords":"plant population row spacing intra-row plants per acre stand count triangular double row",
+"tools":[["/agriculture/","Agriculture converter"],["/area/","Area converter"],["/length/","Length converter"],["/acres-to-hectares/","Acres to hectares"]],
+"related":["agricultural-application-rates-guide","acre-vs-hectare","irrigation-calculations-guide","east-africa-land-measurement-guide"],
+"sources":[["fao-seed","Relationship of target population, row spacing, establishment, seed rate and emergence counts"],["nist811","Hectare, acre and length factors"]]}
+---
+Two growers can plant the same variety on equal fields and need very different numbers of seedlings, simply because one spaces rows a little closer. Plant population connects spacing to area and therefore affects seed orders, nursery planning, labour and input calculations. The right spacing depends on the crop and local conditions; the arithmetic for a chosen spacing is covered here.
+
+::: note
+All spacings below are **examples for calculation**, not recommendations. Use local variety, soil, water and extension guidance to choose spacing.
+:::
+
+## Who needs this information
+Farmers, orchard and nursery managers, input suppliers, horticulture students, field researchers and gardeners.
+
+## Terms
+**Inter-row spacing** is the distance between rows. **Intra-row spacing** is the distance between planting positions within a row. **Plant population** is plants per unit area. A planting position can contain more than one retained plant, so count positions and plants separately. A **target** population is what you want established, while **seed or seedling requirement** includes expected losses or replacements.
+
+## Formula for a rectangular pattern
+Each plant position occupies a rectangle:
+
+$ area per position (m²) = row spacing (m) × plant spacing (m)
+$ positions per hectare = 10,000 ÷ area per position
+$ plants per hectare = positions per hectare × plants retained per position
+$ plants per acre = plants per hectare × 0.40468564224
+
+Convert centimetres to metres before calculating. This is an average field density. It does not include space lost to paths, headlands or irregular edges.
+
+@figure crop-spacing | In a rectangular planting pattern, each position represents row spacing multiplied by in-row spacing.
+
+@calc Example populations at 75 cm row spacing || In-row spacing (cm) ; Positions per ha ; Positions per acre || 10000/(0.75*x/100):0 ; 10000/(0.75*x/100)*0.40468564224:0 || 10,15,20,25,30,40,50
+
+::: example A row crop on a measured field
+A grower plans 75 cm between rows and 25 cm between plants, one plant per position. Each occupies 0.75 × 0.25 = 0.1875 m². Population is 53,333 per ha. A rectangular 140 m by 95 m field is 1.33 ha, giving a theoretical 70,933 positions. This assumes the whole rectangle is planted with that pattern. Headlands and access strips reduce the cropped area.
+= 0.75*0.25 => 0.1875
+= 10000/0.1875 => 53,333
+= 10000/0.1875*1.33 => 70,933
+:::
+
+## Seeds, seedlings and establishment
+To reach a target number of established plants when each planted seed or seedling has an expected establishment fraction E:
+
+$ number to plant = target established plants ÷ E
+
+This is an average expectation. It does not ensure that exactly one plant remains at every position. Thinning, multiple seeds per hole and replanting policies change the result.
+
+::: example Ordering seed from expected establishment
+The field above targets 70,933 established plants. If the expected establishment from planted seeds is 85 percent, the average seed number is 83,451. With an illustrative thousand-seed weight of 300 g, seed mass is 25.0 kg. Record the assumptions and verify the seed lot and sowing method. Laboratory germination alone may overstate field establishment.
+= 70933/0.85 => 83,451
+= 83451*300/1000/1000 => 25.0
+:::
+
+## Working backward from a target density
+If target density D per hectare and row spacing R in metres are chosen, the theoretical in-row spacing is:
+
+$ in-row spacing (m) = 10,000 ÷ (D × R)
+
+For 50,000 plants/ha and 0.75 m rows, spacing is 0.267 m, or 26.7 cm. Seeding equipment may have discrete settings, so compute the density actually delivered by the chosen setting.
+= 10000/(50000*0.75) => 0.267
+
+## Rows and boundaries: why a count can differ
+Area-density arithmetic treats every position as owning a full rectangle. A finite plot with a plant starting on a boundary can fit one more position than simple division, while border clearances can fit fewer. For rows with a first and last position inside a usable length L and in-row spacing s:
+
+$ positions along a row = floor(L ÷ s) + 1
+
+That applies only when you allow plants at both usable endpoints. If border clearance is required at each end, first subtract both clearances.
+
+::: example Counting positions in a bed
+A rectangular bed is 20 m by 8 m. Keep 0.30 m clear on all sides. Usable dimensions are 19.4 m by 7.4 m. Space rows 0.60 m apart and positions 0.40 m apart, including positions on usable edges where they fit. Along length: floor(19.4 ÷ 0.4) + 1 = 49. Across width: floor(7.4 ÷ 0.6) + 1 = 13. The bed fits 637 positions. Dividing its full 160 m² by 0.24 m² gives about 667, which ignores the clearances and discrete rows.
+= floor(19.4/0.4)+1 => 49
+= floor(7.4/0.6)+1 => 13
+= 49*13 => 637
+= 160/0.24 => 667
+:::
+
+## Double rows
+For paired rows, calculate the repeating bed width. Suppose rows in a pair are 40 cm apart and the next pair begins 100 cm after the second row. The repeating width is 1.40 m and contains **two** rows. Effective average row spacing is 0.70 m. With 25 cm in-row spacing, the population is 10,000 ÷ (0.70 × 0.25) = 57,143 positions/ha. Using 0.40 m as row spacing across the entire field would greatly overcount.
+= (0.4+1)/2 => 0.70
+= 10000/(0.7*0.25) => 57,143
+
+## Triangular and hexagonal layouts
+In an ideal equilateral triangular pattern with spacing a between neighbouring plants, area per plant is:
+
+$ area per plant = √3 ÷ 2 × a²
+
+At a = 3 m, area is 7.794 m² and population about 1,283 per ha, compared with about 1,111 on a 3 m square grid. Edge effects mean small blocks will differ. Higher geometric density is not automatically better for access, light or growth.
+= sqrt(3)/2*9 => 7.794
+= 10000/(sqrt(3)/2*9) => 1,283
+= 10000/9 => 1,111
+
+## Checking the established stand
+For rows, choose representative sections, count established plants in a measured length and convert:
+
+$ plants/ha = count ÷ (sample row length × row spacing) × 10,000
+
+If 18 plants are counted in 5 m of a 75 cm row, density is 48,000 per hectare. Take samples across different parts of the field, including areas that differ in drainage or soil. Do not select only the best-looking rows. Report the count method and the spread among samples.
+= 18/(5*0.75)*10000 => 48,000
+
+## Accuracy and planning
+Spacing can vary with equipment slip, hand planting and uneven ground. Orchard layouts on slopes may follow contours rather than a flat rectangle. Round physical planting positions to whole numbers, but keep field densities and intermediate areas unrounded. For nursery orders, include a justified reserve based on expected transplant losses, not an arbitrary percentage added more than once.
+
+## From population to labour and materials
+Once the number of positions is known, other planning quantities follow. Total row length in a rectangular field is approximately field area divided by row spacing:
+
+$ row length per hectare (m) = 10,000 ÷ row spacing (m)
+
+At 0.75 m spacing there are about 13,333 m of row per hectare. This helps estimate drip line, mulch strips or the distance a planter must cover, before turns and overlaps. For drip tape, add the actual layout allowances and check roll lengths, since a theoretical length does not include headers, offcuts or damaged sections.
+= 10000/0.75 => 13,333
+
+For a labour estimate, use a rate observed on your own task. If a team plants 1,500 positions per hour and there are 70,933 positions, the planting time is about 47.3 team-hours. The rate here is invented; terrain, seedling handling, weather and breaks can change it substantially. Do a timed trial and update the estimate.
+= 70933/1500 => 47.3
+
+## Adjusting a plan to an irregular field
+Calculate the cropped area from measurements, then use density for a first estimate. Sketch representative rows to see where short rows, turning areas and boundaries lose positions. In narrow or very irregular fields, these edge effects form a larger share of the area. If the order is expensive, such as grafted fruit trees, count planned positions from a scaled layout or stake them in the field before buying. Record the layout so later replacement plants are placed consistently.
+
+## Common mistakes
+- Multiplying spacing in centimetres as if it were metres.
+- Using full parcel area when roads and field margins are unplanted.
+- Calling seeds sown "plant population" before establishment.
+- Forgetting multiple plants per position.
+- Treating paired-row spacing as if it repeated across the whole field.
+- Reporting a precise estimate from one unrepresentative sample.
+
+## Frequently asked questions
+### How do I calculate plants per acre directly?
+Use 4,046.8564224 m² divided by the area per position, then multiply by plants per position.
+
+### Does narrower spacing always mean more yield?
+No. Competition, water, nutrients, disease and variety can change the response.
+
+### Why does a layout count differ from area division?
+Borders, whole-row limits and starting positions affect finite fields.
+
+### Should I use planted or established plants for population?
+Label both. A harvested-field analysis usually needs the actual stand, while ordering begins with planned losses.

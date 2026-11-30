@@ -1,0 +1,121 @@
+---
+{"slug":"digital-storage-units-guide","modified":"2026-11-28","legacy":true,"category":"science",
+"title":"Digital Storage Units: Bits, Bytes, MB, GB and Binary Units",
+"seo_title":"Digital Storage Units: Bits, Bytes, MB, GB, MiB and GiB",
+"description":"Understand bits and bytes, decimal MB and GB versus binary MiB and GiB, drive capacity differences, download time and backup sizing.",
+"summary":"Why a 1 TB drive can look smaller, how Mbps differs from MB/s, and how to size downloads and backups.",
+"keywords":"bit byte MiB GiB TiB Mbps download time drive capacity backup",
+"tools":[["/digital/","Digital storage converter"],["/gb-to-mb/","GB to MB"],["/time/","Time converter"]],
+"related":["si-prefixes-scientific-notation-guide","unit-converter","online-calculator","energy-vs-power-guide"],
+"sources":[["nist-binary","IEC binary prefixes and their values compared with decimal prefixes"],["bipm-prefix","SI decimal prefixes"],["nist811","Unit symbol and rounding practice"]]}
+---
+A drive sold as 1 TB appears as about 931 "GB" on one computer. A 100 Mbps connection downloads at about 12 megabytes per second at best. Neither case necessarily involves missing storage or a broken connection. The units differ: bits are not bytes, and decimal multiples are not binary multiples.
+
+## Who needs this information
+Computer buyers, students, video editors, IT staff, developers and anyone estimating downloads, backups or cloud storage.
+
+## Bits and bytes
+A **bit** represents one of two values. In modern usage a **byte** is eight bits. The safest written forms are "bit" or "b" for bit and "B" for byte. Capitalisation changes the meaning: Mb is megabit, while MB is megabyte. Network speed is often advertised in bits per second; file sizes are often displayed in bytes.
+
+$ bytes = bits ÷ 8
+$ bits = bytes × 8
+
+## Two families of multiples
+SI prefixes are powers of 1,000. IEC binary prefixes are powers of 1,024 and have distinct names: kibi, mebi, gibi, tebi. NIST gives the examples 1 MB = 1,000,000 bytes and 1 MiB = 1,048,576 bytes.
+
+Table: Decimal and binary units in bytes
+| Decimal | Bytes | Binary | Bytes |
+| 1 kB | 1,000 | 1 KiB | 1,024 |
+| 1 MB | 1,000,000 | 1 MiB | 1,048,576 |
+| 1 GB | 1,000,000,000 | 1 GiB | 1,073,741,824 |
+| 1 TB | 1,000,000,000,000 | 1 TiB | 1,099,511,627,776 |
+
+Software has not always followed the distinction. Some operating systems and tools display powers of 1,024 using the labels KB, MB or GB; others use decimal values. Check documentation or the raw byte count. The percentage difference grows with each prefix step.
+
+@calc How far apart the families are || Step (1 = kilo, 2 = mega, 3 = giga, 4 = tera, 5 = peta) ; Binary unit larger than decimal by (%) || (1024**x/1000**x-1)*100:2 || 1,2,3,4,5
+
+## Conversion formulas
+$ bytes = value × unit size in bytes
+$ target value = bytes ÷ target unit size
+$ GiB = GB × 1,000,000,000 ÷ 1,073,741,824
+
+Converting through bytes avoids guessing whether to use 1,000 or 1,024.
+
+@calc Advertised decimal capacity in binary units || Drive (GB) ; GiB || x*1e9/1024**3:2 || 8,16,64,128,256,500,512,1000,2000,4000
+
+::: example Why a 1 TB drive appears smaller
+A manufacturer specifies 1 TB as 1,000,000,000,000 bytes. Divide by 1,073,741,824 to get 931.32 GiB, or by 1,099,511,627,776 to get 0.9095 TiB. If an operating system labels the first result "GB", the number looks smaller even though the byte count is unchanged. File-system structures, recovery partitions and preinstalled data can then reduce free space separately.
+= 1e12/1024**3 => 931.32
+= 1e12/1024**4 => 0.9095
+:::
+
+## Data transfer rates
+Rates use decimal bit prefixes in common networking practice: 100 Mbit/s is 100,000,000 bits per second. Divide by eight to get 12.5 MB/s.
+
+$ seconds = file bytes × 8 ÷ bits per second
+
+This is a theoretical time at the stated payload rate. Protocol overhead, wireless conditions, server limits, contention, encryption, disk speed and other traffic can lengthen it.
+
+::: example Estimating a large download
+A file is 4.5 GB decimal and the stated link is 100 Mbit/s. File bits are 36 billion. At the full rate, time is 360 seconds, or 6 minutes. If measured throughput averages an illustrative 72 Mbit/s, it takes 500 seconds, or 8 minutes 20 seconds. Use a sustained measurement from a comparable transfer for planning, not only the headline plan speed.
+= 4.5e9*8/100e6 => 360
+= 4.5e9*8/72e6 => 500
+= 100/8 => 12.5
+:::
+
+## Sizing recordings and backups
+Constant bit rate times duration gives an approximate media payload. Variable bit rate changes with content, and containers add overhead.
+
+$ gigabytes = megabits per second × seconds ÷ 8 ÷ 1,000
+
+::: example Video storage for a project
+A camera records at an illustrative 80 Mbit/s for 3 hours. Payload is 80 × 10,800 ÷ 8 = 108,000 MB, or 108 GB. Two complete copies need 216 GB before any extra versions, exports or free-space reserve. That is about 201.17 GiB. Check actual file sizes from a short test using your chosen codec and settings.
+= 80*10800/8 => 108,000
+= 2*108 => 216
+= 216e9/1024**3 => 201.17
+:::
+
+A backup design needs more than one capacity number. Consider how much data changes each day, how many versions are retained, whether compression applies, and whether the destination reports binary or decimal units. RAID redundancy is not a substitute for backup because deletion or corruption can affect the same array.
+
+## Capacity, memory and allocation
+RAM capacities are traditionally organised in powers of two and are frequently shown with decimal-looking symbols. File systems allocate space in blocks, so many tiny files can occupy more space on disk than the sum of their logical sizes. Compression can produce the opposite effect. Sparse files and cloud placeholders may have a logical size that differs greatly from local usage. "File size", "size on disk" and "used capacity" answer different questions.
+
+## Units in data plans
+A cloud or mobile provider may define GB according to its contract. Read the definition before using conversion to estimate overages. A monthly allowance measured in decimal GB is not numerically equal to a GiB allowance. Data transfer in both directions, background synchronisation and retries can count toward use depending on the service.
+
+## Accuracy and rounding
+Defined unit factors are exact. File sizes can be reported exactly in bytes, while transfer durations are estimates. Round capacity requirements upward and leave room for growth based on observed use. Do not round a transfer rate before multiplying across a very long duration. For purchasing, distinguish raw capacity, formatted capacity and usable capacity after redundancy.
+
+## Worked planning approach for shared storage
+Start with an inventory in raw bytes, measured by the system that will be backed up. Separate data that changes often from archives that rarely change, because they affect version storage differently. Then write down assumptions one by one: expected growth per month, number of full copies, retention of earlier versions, and the free space you want to keep. Each is a planning choice, not a unit conversion, and should be reviewed against real usage.
+
+For a simple illustration, 800 GB of current data growing by 20 GB each month reaches 1,040 GB after 12 months. If you assume two full copies at that size, they need 2,080 GB, before versions. Adding an assumed 25 percent working reserve on top gives 2,600 GB, or about 2,421 GiB. A device advertised as "2 TB" would not satisfy this plan. This model assumes linear growth and no compression; real data can behave differently.
+= 800+12*20 => 1,040
+= 2*1040 => 2,080
+= 2*1040*1.25 => 2,600
+= 2600e9/1024**3 => 2,421
+
+## Converting the other way
+Software may report a folder as 238 GiB while a cloud plan is sold in decimal gigabytes. Multiply 238 by 1,073,741,824 and divide by 1,000,000,000 to get about 255.55 GB. A plan advertised as 250 GB would be too small even though 238 looks lower than 250. Whenever two products or reports disagree by around seven percent at the giga level, check for this difference first. At the tera level, the gap between the prefix families is close to ten percent, so the consequences of mixing them grow with the size of the purchase.
+= 238*1024**3/1e9 => 255.55
+
+## Common mistakes
+- Reading Mb as MB, creating an eightfold error.
+- Assuming 1 GB always means 1,024 MB in every context.
+- Replacing 1 TB with 1 TiB on a specification.
+- Estimating downloads from a headline peak speed.
+- Treating usable RAID capacity as backed-up capacity.
+- Mixing decimal and binary prefixes in one spreadsheet column.
+
+## Frequently asked questions
+### Why use MiB instead of MB?
+MiB explicitly means 1,048,576 bytes, so it removes ambiguity.
+
+### How many MB are in 1 GB?
+In SI decimal units, 1,000 MB. In binary notation, 1 GiB is 1,024 MiB.
+
+### Is 100 Mbps the same as 100 MB/s?
+No. 100 Mbit/s is 12.5 MB/s.
+
+### Does a smaller displayed capacity mean part of my drive is missing?
+Not necessarily. Compare the raw byte count first, then investigate partitions and file-system use.

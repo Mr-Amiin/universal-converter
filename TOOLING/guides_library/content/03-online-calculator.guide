@@ -1,0 +1,128 @@
+---
+{"slug":"online-calculator","modified":"2026-11-28","legacy":true,"category":"general",
+"title":"How to Perform and Record Accurate Conversion Calculations",
+"seo_title":"How to Perform and Record Accurate Conversion Calculations",
+"description":"A repeatable method for conversion calculations: unit cancellation, order-of-magnitude checks, rounding, spreadsheets and records others can audit.",
+"summary":"A repeatable method with unit cancellation, sanity checks and a record that another person can audit.",
+"keywords":"dimensional analysis audit record spreadsheet rounding significant figures",
+"tools":[["/#converter","Open the unit converter"],["/#calculators","Calculators"],["/length/","Length converter"],["/weight/","Weight converter"],["/volume/","Volume converter"]],
+"related":["unit-converter","engineering-tolerances-measurement-precision-guide","si-prefixes-scientific-notation-guide","construction-material-quantities-guide"],
+"sources":[["nist811","Unit writing style, conversion factors and rounding rules"],["gum","Reference framework for expressing measurement uncertainty"],["sp330","Unit symbols and coherent derived units"]]}
+---
+A correct result that nobody can reproduce is fragile. Weeks later, a colleague asks why an order was 2.4 tonnes, or a client questions a floor area, and the only evidence is a final number in a message. This guide gives a practical routine for calculating a conversion and writing it down so that mistakes are caught early and the work can be checked later.
+
+## Who needs a calculation record
+Estimators, farm managers, laboratory students, procurement officers, technicians and anyone sharing a spreadsheet will find the routine useful. A kitchen conversion may need only one line. A purchase order or inspection result deserves the full record.
+
+## Start with the measurement, not the calculator
+Record the value exactly as obtained, with its unit, what was measured, the date and the instrument or document it came from. Distinguish four kinds of number:
+
+- **Measured values**, such as a tape reading, which carry uncertainty.
+- **Specified values**, such as a design dimension, which express a requirement.
+- **Defined factors**, such as 1 in = 25.4 mm, which are exact.
+- **Assumptions**, such as a density or waste allowance, which someone chose.
+
+Mixing these up is a common source of false confidence. An exact factor does not make a rough measurement precise.
+
+## Unit cancellation
+Write each factor as a fraction whose top and bottom describe the same amount. Arrange it so the unwanted unit cancels:
+
+$ result = starting value × (new unit amount ÷ equivalent old unit amount)
+
+To change 18 L/min into cubic metres per hour:
+
+$ 18 L/min × (1 m³ ÷ 1,000 L) × (60 min ÷ 1 h) = 1.08 m³/h
+
+Litres cancel, minutes cancel, and m³/h remains. If the units left over are not the ones requested, the setup is wrong even if the arithmetic is flawless.
+= 18/1000*60 => 1.08
+
+Table: Factors used in this guide
+| Relationship | Status |
+| 1 in = 25.4 mm | Exact |
+| 1 lb = 0.45359237 kg | Exact |
+| 1 acre = 4,046.8564224 m² (international) | Exact |
+| 1 m³ = 1,000 L | Exact |
+| 1 h = 3,600 s | Exact |
+| 1 psi ≈ 6.894757 kPa | Rounded |
+
+## A seven-step routine
+1. State the question and required output unit.
+2. Copy the input with its unit and source.
+3. Select the factor and note its authority and whether it is exact.
+4. Estimate the answer roughly before calculating.
+5. Calculate using unrounded intermediate values.
+6. Check units, size and, where practical, an independent method.
+7. Round once, then record the result, assumptions, name and date.
+
+## Estimating before calculating
+An estimate catches inverted factors and misplaced decimal points. Replace awkward numbers with simple ones. For psi to kPa, think "about 7". For kilograms to pounds, think "a bit more than double". For acres to hectares, think "about 0.4". If an estimate is 500 and the calculator says 5,000, stop and find the reason.
+
+::: example Auditing a supplier weight
+A delivery note states 1,850 lb and the purchase order is in kilograms. Estimate: a little less than half of 1,850, so roughly 840 kg. Calculate: 1,850 × 0.45359237 = 839.1459 kg. The note gives whole pounds, so record **839 kg** and keep "1,850 lb" beside it. Dividing by 0.45359237 instead would give about 4,079, which the estimate immediately rejects.
+= 1850*0.45359237 => 839.1459
+= 1850/0.45359237 => 4,079
+:::
+
+## Mixed units and compound expressions
+Convert mixed readings into one unit before using them. A dimension of 7 ft 4 1/2 in is 7 × 12 + 4.5 = 88.5 in. For time, 2 h 45 min is 2.75 h, not 2.45 h. For squared or cubed units, square or cube the factor. For divided units, convert the numerator and denominator separately.
+
+::: example Floor area from mixed dimensions
+A room measures 14 ft 6 in by 11 ft 3 in. In feet these are 14.5 ft and 11.25 ft. Area is 14.5 × 11.25 = 163.125 ft². Converting with the exact square factor 0.09290304 gives 15.155 m². As a second route, convert first: 4.4196 m × 3.429 m = 15.155 m². Agreement between two routes confirms the arithmetic. It does not confirm that the room was measured correctly or is truly rectangular.
+= 14+6/12 => 14.5
+= 14.5*11.25 => 163.125
+= 14.5*11.25*0.09290304 => 15.155
+= 14.5*0.3048 => 4.4196
+= 11.25*0.3048 => 3.429
+:::
+
+## Rounding and significant figures
+Carry extra digits during the work. NIST's guidance for converted values is to round so the result's precision is consistent with the original. Its rounding rules raise the last retained digit when the discarded part is more than half; when the discarded part is exactly 5 followed only by zeros, NIST SP 811 rounds to an even final digit. Spreadsheets and calculators often use a different tie rule, so a contract or laboratory procedure should state the required method.
+
+Multiplication and division are usually reported according to significant figures of the least precise measured input; addition and subtraction according to decimal places. These are shortcuts. When a decision is close to a limit, evaluate measurement uncertainty properly, as described in the GUM, instead of relying on digit counting.
+
+Never round a purchase requirement blindly. If 12.2 bags are needed and bags cannot be divided, order 13. That is a practical rounding decision, different from mathematical rounding, and the record should show both figures.
+
+::: example Rounding each step versus once
+Four containers each hold 2.5 US gallons, and the total is wanted in litres. Unrounded: 4 × 2.5 × 3.785411784 = 37.854 L. If each container is rounded first to 9 L, the total becomes 36 L. The early rounding lost 1.85 L, almost 5 percent.
+= 4*2.5*3.785411784 => 37.854
+= 4*2.5*3.785411784-36 => 1.85
+:::
+
+## A record template
+| Field | Example entry |
+| Purpose | Convert delivery mass for receiving record |
+| Input and source | 1,850 lb, delivery note |
+| Factor | 0.45359237 kg/lb, exact |
+| Unrounded result | 839.1459 kg |
+| Reported result | 839 kg |
+| Rounding basis | Note states whole pounds; confirm its resolution |
+| Checked by and date | Initials and date of actual check |
+
+Do not fill the "checked by" field until a check has occurred.
+
+## Spreadsheets
+Keep raw inputs, factors and results in separate columns. Put units in headers. Reference a factor cell rather than retyping the number. Avoid using displayed, rounded cells as inputs unless rounded values are required. Test the sheet with known anchors such as 1 in giving 25.4 mm. Lock formula cells, and keep a short change log when others rely on the file. If a tool converts on a web page, copy both the input unit and output unit, not just the number.
+
+## Checking someone else's calculation
+Review in the order errors are most costly. First confirm the question: was the required unit and purpose understood? Next trace each input back to its source. Then rebuild the unit cancellation without looking at the original working. Only after that compare numbers. If they differ, identify whether the cause is the input, factor, formula or rounding, and record the correction instead of silently overwriting the old figure. For safety-related or contractual values, use the review procedure your organisation requires; this routine does not replace it.
+
+## Common mistakes
+- Selecting the wrong version of a unit, such as US instead of imperial gallons.
+- Keeping an old unit label beside a converted number.
+- Entering percentages as whole numbers in one cell and fractions in another.
+- Converting an already converted value because the column header was unclear.
+- Calling a repeated calculation by the same method an independent check.
+- Presenting an assumption, such as material density, as a measurement.
+
+## Frequently asked questions
+### Should I keep the original unit?
+Yes. It is the evidence. A reader can verify the conversion and you avoid compounding rounding when converting again.
+
+### How many digits should an intermediate result have?
+Keep the calculator's full precision, or at least several digits beyond what you will report.
+
+### Is a screenshot of a converter enough?
+It may show the result, but not where the input came from, why that unit was chosen or how it was rounded. Add those notes.
+
+### What makes a check independent?
+A different method, factor source or person that does not simply reuse the first setup. Reversing a calculation is useful but can repeat the same wrong assumption.

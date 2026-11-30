@@ -1,0 +1,126 @@
+---
+{"slug":"pressure-units-guide","modified":"2026-11-28","legacy":true,"category":"pressure-flow","featured":true,
+"title":"Pressure Units Explained: Pa, kPa, Bar, PSI and mmHg",
+"seo_title":"Pressure Units Explained: Pa, kPa, Bar, PSI, atm and mmHg",
+"description":"Understand pascal, kilopascal, bar, PSI, atmosphere, torr and mmHg, with exact and rounded factors, tables, force-over-area and liquid head examples.",
+"summary":"What each pressure unit measures, how they relate, and how to read tyre, weather, vacuum and water figures.",
+"keywords":"pascal kpa bar psi atm mmhg torr gauge absolute head",
+"tools":[["/pressure/","Pressure converter"],["/psi-to-bar/","PSI to bar"],["/force/","Force converter"],["/area/","Area converter"],["/references.html","Unit source references"]],
+"related":["hydraulic-pneumatic-pressure-guide","force-torque-power-guide","industrial-flow-pump-guide","density-specific-gravity-guide"],
+"sources":[["sp330","The pascal as a derived SI unit"],["nist811","Bar, atmosphere, torr, mmHg, psi factors"],["water","Density of water at 20 °C used in the liquid-column example"]]}
+---
+A tyre label shows kPa and bar, a pump gauge reads psi, a weather map uses hectopascals and a blood pressure cuff reports mmHg. All describe pressure, which is force spread over area. The numbers differ widely because the units differ, and sometimes because they are measured from different zero points.
+
+## Who needs this information
+Vehicle owners, plumbers, technicians, HVAC and process workers, science students and anyone reading imported equipment manuals.
+
+## Pressure is force divided by area
+$ pressure = force ÷ area
+
+The SI unit is the **pascal** (Pa), one newton per square metre. One pascal is very small, so kilopascals (kPa) and megapascals (MPa) are common. The **bar** is exactly 100,000 Pa. A **standard atmosphere** (atm) is exactly 101,325 Pa, which is a defined reference and not the actual air pressure at your location. **psi** means pound-force per square inch. A **torr** is exactly 101,325 ÷ 760 Pa, and the conventional **millimetre of mercury** is very nearly equal to it, about 133.322 Pa.
+
+Table: Pressure factors
+| Unit | Pascals | Status |
+| 1 kPa | 1,000 | Exact |
+| 1 hPa (equals 1 millibar) | 100 | Exact |
+| 1 MPa | 1,000,000 | Exact |
+| 1 bar | 100,000 | Exact |
+| 1 atm | 101,325 | Exact |
+| 1 psi | 6,894.757 | Rounded |
+| 1 mmHg (conventional) | 133.322 | Rounded |
+
+## Conversion formulas
+Convert through pascals:
+
+$ pascals = value × source factor
+$ result = pascals ÷ target factor
+$ kPa = psi × 6.894757
+$ bar = psi × 0.06894757
+$ psi = bar × 14.50377
+
+@calc PSI to bar and kPa (rounded) || psi ; bar ; kPa || x*0.06894757:3 ; x*6.894757:1 || 1,10,14.7,30,32,50,100,150,1000,3000
+
+@calc Bar to psi and MPa || bar ; psi ; MPa || x*14.50377:1 ; x*0.1:2 || 1,2,2.5,6,10,100,250,350
+
+::: example A tyre pressure label
+A manual specifies 32 psi but your gauge reads bar. Multiply 32 × 0.06894757 = 2.206 bar, or 220.6 kPa. A gauge with 0.1 bar divisions would be set to about 2.2 bar. Use the figure on the vehicle's own placard or manual for the tyre and load condition; do not borrow this example value. Tyre figures are normally gauge pressures.
+= 32*0.06894757 => 2.206
+= 32*6.894757 => 220.6
+:::
+
+## Gauge, absolute and differential
+**Absolute pressure** is measured from a perfect vacuum. **Gauge pressure** is measured relative to local atmospheric pressure. **Differential pressure** is the difference between two points.
+
+$ absolute = gauge + local atmospheric
+
+A flat tyre open to the air reads zero gauge pressure, although the air inside is at atmospheric pressure. Suffixes such as psig and psia are common in industry; in SI writing, state "gauge" or "absolute" in words next to the quantity. A unit conversion does not change the reference. Details and equipment examples are in the [hydraulic and pneumatic pressure guide](/hydraulic-pneumatic-pressure-guide.html).
+
+## Force from pressure
+$ force (N) = pressure (Pa) × area (m²)
+
+::: example Force on a small access cover
+A uniform gauge pressure of 50 kPa acts on one side of a circular area 200 mm in diameter, with atmosphere on the other. Area is π × 0.1² = 0.031416 m². Force is 50,000 × 0.031416 = 1,570.8 N. That is a large load for a modest-looking pressure, roughly the weight of a 160 kg mass. This is why pressurised covers must never be loosened to "see if there is pressure". This example is not a design calculation for fixings or vessels.
+= 3.14159265*0.1**2 => 0.031416
+= 50000*3.14159265*0.1**2 => 1,570.8
+= 1570.8/9.80665 => 160
+:::
+
+## Pressure from a column of liquid
+A liquid at rest creates pressure that increases with depth:
+
+$ gauge pressure = density × g × height
+
+Here g is gravitational acceleration; standard gravity is 9.80665 m/s². The shape and horizontal size of the container do not enter.
+
+::: example A raised water tank
+Water at 20 °C has a density of about 998.2 kg/m³. For a free surface 12 m above an outlet, static pressure with no flow is 998.2 × 9.80665 × 12 = 117,468 Pa. This is about 117.5 kPa, 1.175 bar or 17.04 psi gauge. While water flows, friction and fittings reduce the pressure at the outlet. The tank's capacity does not change the static figure; height does.
+= 998.2*9.80665*12 => 117,468
+= 117468/100000 => 1.175
+= 117468/6894.757 => 17.04
+:::
+
+## Weather, vacuum and medicine
+Weather reports often give hectopascals; 1,013.25 hPa equals one standard atmosphere. A reading may be adjusted to sea level, so it is not always the pressure at the station height. Vacuum equipment may report absolute pressure, where a smaller number means a deeper vacuum, or a negative gauge value. Confirm which before comparing. Blood pressure is conventionally stated in mmHg as pressures above atmosphere. Converting them to kPa is simple arithmetic, but interpreting them is a clinical matter.
+
+## Accuracy and instrument range
+A gauge's accuracy statement often refers to a percentage of full scale. An illustrative ±1 percent of full scale on a 0–10 bar gauge is ±0.1 bar at any reading, which is 5 percent of a 2 bar reading. Choose a suitable range, check calibration where decisions depend on it and avoid reporting more digits than the instrument supports.
+= 0.01*10 => 0.1
+= 0.1/2*100 => 5
+
+## Reading documents from different industries
+**Water supply and plumbing** documents may use kPa, bar, psi or metres of head. Head describes the height of a water column; it becomes pressure only with a density and gravity. One metre of water at 20 °C is about 9.79 kPa.
+
+**HVAC** work deals with small differences, often in pascals or in inches of water. A filter pressure drop is a differential reading between two taps, so neither tap's absolute value is required to convert the difference.
+
+**Industrial equipment** plates may show maximum allowable, working and test pressures. They are different quantities even in the same unit. Copy the label wording along with the number, and never treat a test pressure as a working limit.
+
+**Science** calculations involving gas laws need absolute pressure, usually in pascals or kilopascals. Convert a gauge reading by adding the atmospheric pressure measured or stated for that situation.
+= 998.2*9.80665/1000 => 9.79
+
+## A conversion checklist
+Write the unit with its correct capitals, note whether the reading is gauge, absolute or differential, convert through pascals, and compare with an anchor: 100 kPa is 1 bar and about 14.5 psi. Finally, keep the instrument's resolution in mind when rounding, and round a limit in the cautious direction for its purpose: down for a maximum, up for a required minimum.
+
+## Adding and subtracting pressure readings
+Convert all readings to one unit and confirm they share a reference before subtracting. If an inlet reads 4.2 bar gauge and an outlet reads 365 kPa gauge, the inlet is 420 kPa and the pressure difference is 55 kPa. Subtracting 365 from 4.2 would be meaningless. When two gauges sit at different heights, part of the difference may come from the liquid column between them rather than from friction or a blocked component. Two separate gauges also bring two uncertainties; a single differential instrument is often better when a small difference between large pressures matters.
+= 4.2*100-365 => 55
+
+## Common mistakes
+- Treating 1 bar and 1 atm as exactly equal.
+- Mixing gauge and absolute values in a gas calculation.
+- Writing mPa (millipascal) when MPa (megapascal) is intended: a factor of one billion.
+- Using psi, which is pressure, where a force in lbf is required.
+- Treating mbar, hPa and kPa as the same size. mbar equals hPa; kPa is ten times larger.
+- Selecting a component from a conversion alone without checking its rated pressure and conditions.
+
+## Frequently asked questions
+### Is 1 bar equal to atmospheric pressure?
+It is close, about 1.3 percent below a standard atmosphere, and local atmospheric pressure varies.
+
+### How do I estimate psi from bar?
+Multiply by 14.5.
+
+### Why does a gauge show zero in open air?
+It compares the connected pressure with the surrounding atmosphere.
+
+### Is kg/cm² a pascal-based unit?
+No. Older gauges may mean kilogram-force per square centimetre, which equals 98,066.5 Pa. It is slightly less than a bar.

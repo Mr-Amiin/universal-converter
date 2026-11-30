@@ -1,0 +1,156 @@
+---
+{"slug":"electrical-units-explained-guide","modified":"2026-11-28","category":"energy","schema":"TechArticle",
+"title":"Electrical Units Explained: Volts, Amps, Ohms and Watts",
+"seo_title":"Electrical Units Explained: V, A, Ω, W, VA and Ah",
+"description":"Learn what volts, amps, ohms, watts, VA and amp-hours measure, and why unit conversions differ from electrical equations. With worked examples.",
+"summary":"What each electrical unit measures, prefix conversions, and where equations need circuit conditions.",
+"keywords":"volt amp ohm watt kva va ah wh power factor three phase ohms law voltage drop",
+"tools":[["/electricity/","Electricity converter"],["/power/","Power converter"],["/energy/","Energy converter"],["/length/","Length converter"]],
+"related":["energy-vs-power-guide","si-prefixes-scientific-notation-guide","force-torque-power-guide","online-calculator"],
+"sources":[["sp330","Definitions of the ampere, volt, ohm, watt, coulomb and joule as SI units"],["nist811","SI usage and conversion of derived units"]]}
+---
+Electrical labels mix volts, amps, watts, volt-amperes and amp-hours. Some conversions among them are simple prefix changes. Others are not conversions at all: they are **equations** that need extra information about the circuit. This guide shows which is which, with examples and the assumptions behind them.
+
+::: note
+This guide teaches units and arithmetic with **illustrative** values. It is not wiring guidance. Cable sizing, protection, earthing and installation must follow local codes and be done or checked by qualified people. Mains electricity can kill.
+:::
+
+## Who needs this information
+Students, technicians, equipment buyers, solar and battery system users reading specifications, and anyone comparing appliance labels.
+
+## What each unit measures
+Table: Core electrical units
+| Quantity | Unit | Symbol | SI relationship |
+| Electric current | ampere | A | SI base unit |
+| Electric charge | coulomb | C | 1 C = 1 A·s |
+| Potential difference | volt | V | 1 V = 1 W/A |
+| Resistance | ohm | Ω | 1 Ω = 1 V/A |
+| Power | watt | W | 1 W = 1 J/s |
+| Energy | joule | J | 1 J = 1 W·s |
+
+**Voltage** is the energy per unit charge between two points. **Current** is the rate of charge flow. **Resistance** is the ratio of voltage to current for a component at a given condition. **Power** is the rate of energy transfer.
+
+A water-pipe analogy can help at first, with pressure like voltage and flow like current, but it breaks down for alternating current, inductance and many real devices.
+
+## Real unit conversions
+These involve only prefixes and need no circuit information.
+
+$ 1 kV = 1,000 V
+$ 1 A = 1,000 mA
+$ 1 MΩ = 1,000,000 Ω
+$ 1 kW = 1,000 W
+$ 1 Ah = 3,600 C (exact)
+
+The two tables below keep the quantities apart. The first converts a current from amperes to milliamperes. The second converts a voltage from kilovolts to volts. Both use a factor of 1,000, but neither turns a current into a voltage or a voltage into a current.
+
+@calc Current: amperes to milliamperes || Current (A) ; Current (mA) || x*1000:0 || 0.02,0.5,1,2.5,13
+
+@calc Voltage: kilovolts to volts || Voltage (kV) ; Voltage (V) || x*1000:0 || 0.23,0.4,3.3,11,33
+
+Case matters: **mΩ** is milliohm and **MΩ** is megohm, a factor of one billion apart. Likewise mW and MW.
+
+## Equations that are not conversions
+You cannot convert volts into amps. For a resistor obeying **Ohm's law** at the stated condition:
+
+$ V = I × R
+$ P = V × I
+$ P = I² × R = V² ÷ R
+
+The last two forms apply when V, I and R describe the same resistive element. Many devices, including motors, LEDs and electronic power supplies, do not behave as a fixed resistance.
+
+::: example A resistive heater
+A heater rated 2,000 W at 230 V, treated as a resistive load at rated temperature, draws 2,000 ÷ 230 = 8.70 A. Its resistance is 230² ÷ 2,000 = 26.45 Ω. At 207 V, 90 percent of rating, and assuming unchanged resistance, power would be about 1,620 W, which is 81 percent. A real element's resistance changes with temperature, and a thermostat changes how long it runs.
+= 2000/230 => 8.70
+= 230**2/2000 => 26.45
+= 207**2/26.45 => 1,620
+:::
+
+::: example A resistor for an indicator LED
+An illustrative LED needs about 10 mA with a forward voltage of about 2.0 V from a 5 V supply. The resistor drops 5 − 2 = 3 V, so R = 3 ÷ 0.010 = 300 Ω. The resistor dissipates 3 × 0.010 = 0.030 W, or 30 mW. In practice, choose a standard resistor value, check the LED's data sheet range and tolerance, and allow a margin in power rating.
+= (5-2)/0.01 => 300
+= 3*0.01 => 0.030
+:::
+
+## Alternating current: W, VA and power factor
+In AC circuits, voltage and current need not be in step, and current waveforms may be distorted. **Apparent power** in volt-amperes is RMS voltage times RMS current. **Real power** in watts is the average rate of energy transfer. **Power factor** is the ratio.
+
+$ power factor = real power ÷ apparent power
+$ single phase: P = V_rms × I_rms × PF
+$ balanced three phase: P = √3 × V_line × I_line × PF
+
+You cannot convert kVA to kW without the power factor.
+
+::: example A three-phase load
+A balanced three-phase load draws 10 A line current at 400 V line-to-line with power factor 0.82. Apparent power is √3 × 400 × 10 = 6,928 VA, or 6.93 kVA. Real input power is 6.93 × 0.82 = 5.68 kW. If the load is a motor, its **shaft output** is lower than electrical input by its efficiency. A motor nameplate kW rating commonly refers to mechanical output, so check the plate and data sheet before using it as input power.
+= 3**0.5*400*10 => 6,928
+= 3**0.5*400*10*0.82/1000 => 5.68
+:::
+
+## Amp-hours and watt-hours
+Amp-hour is charge, watt-hour is energy.
+
+$ nominal Wh = nominal voltage × Ah
+
+A "12 V, 100 Ah" battery has a **nominal** 1,200 Wh. Usable energy depends on chemistry, discharge rate, temperature, age, depth-of-discharge limit and converter losses. With an assumed 80 percent usable fraction and 90 percent inverter efficiency, available AC energy would be about 864 Wh. A 100 W load would run about 8.6 hours under those assumptions, not a guaranteed time. Two batteries with the same Ah but different voltages store different nominal energy. A phone power bank's mAh is usually referenced to its internal cell voltage, not the 5 V output, so compare Wh where possible.
+= 12*100 => 1,200
+= 1200*0.8*0.9 => 864
+= 864/100 => 8.6
+
+## Series and parallel quantities
+How components are connected changes which quantity they share. In a **series** path the same current passes through each element, and their voltage drops add. In **parallel** branches each has the same voltage across it, and their currents add. For ideal resistors, series resistance is the sum, while parallel resistance is found from the sum of reciprocals.
+
+$ series: R_total = R1 + R2 + …
+$ parallel: 1 ÷ R_total = 1 ÷ R1 + 1 ÷ R2 + …
+
+::: example Two resistors, two arrangements
+Take 100 Ω and 300 Ω across an ideal 12 V DC source. In series, total resistance is 400 Ω and current is 0.030 A; the voltage drops are 3 V and 9 V. In parallel, total resistance is 75 Ω and total current is 0.160 A, made of 0.120 A and 0.040 A. The same two parts draw more than five times as much current in parallel. Source power rises from 0.36 W to 1.92 W, so check each resistor's power rating.
+= 12/400 => 0.030
+= 1/(1/100+1/300) => 75
+= 12/75 => 0.160
+= 12*12/400 => 0.36
+= 12*12/75 => 1.92
+:::
+
+## Why cable length shows up
+Conductors have resistance: R = resistivity × length ÷ area. Current through them causes a **voltage drop** and heating. As an illustrative estimate, using copper resistivity of 1.68 × 10⁻⁸ Ω·m near 20 °C, a 20 m run with 40 m total conductor length and 2.5 mm² cross-section has about 0.269 Ω. At 8.70 A DC or unity-power-factor load, the drop is about 2.34 V, around 1.0 percent of 230 V. Temperature, connections, reactance and installation affect real results. This is **not** a cable selection method; current capacity and fault protection are separate requirements.
+= 1.68e-8*40/2.5e-6 => 0.269
+= 8.7*1.68e-8*40/2.5e-6 => 2.34
+= 8.7*1.68e-8*40/2.5e-6/230*100 => 1.0
+
+## Reading a power supply label
+A label often shows an input range, such as an AC voltage range and a maximum input current, and one or more DC outputs. The maximum input current is not necessarily the current under your load, and multiplying it by input voltage does not give typical consumption. On the output side, voltage must suit the device, polarity and connector must match, and the supply's current rating should cover the load's demand. A device normally draws only what it needs at the correct voltage from a voltage-regulated supply, but constant-current supplies, such as some LED drivers, behave differently. Follow the equipment maker's specification rather than matching numbers alone.
+
+Useful records for a measurement include the instrument, its range, whether readings were AC RMS or DC, where probes were placed and the operating state. Many inexpensive meters assume a sine wave when reporting AC values, so distorted waveforms may need a true-RMS instrument with adequate bandwidth. Only trained people should measure inside energised equipment, using suitably rated instruments.
+
+## Choosing the right equation
+Write down known quantities with their basis: DC or AC, RMS or peak, line or phase, input or output. Identify the model, then convert prefixes to base units before substituting. A quick check is whether units reduce correctly, for instance V × A giving W for DC power. Unit agreement does not prove the model applies.
+
+Table: Questions before calculating
+| Need | Missing information that can change it |
+| A from W | Voltage, AC or DC, power factor, phases, efficiency |
+| kW from kVA | Power factor |
+| Wh from Ah | Voltage basis and usable fraction |
+| Ω from V | Current at the same condition |
+
+## Accuracy and common mistakes
+Nameplate values may be maximum or rated values, not typical consumption. Meter category and rating matter for safety. Common errors are:
+- Treating volts-to-amps as a conversion.
+- Assuming kVA equals kW.
+- Using phase voltage in a line-voltage formula.
+- Using peak values where RMS is required.
+- Confusing Ah with Wh.
+- Mixing mΩ and MΩ.
+- Calculating current from a motor's shaft rating while ignoring efficiency and power factor.
+
+## Frequently asked questions
+### How many watts is 1 amp?
+It depends on voltage and, in AC, power factor and phase arrangement.
+
+### Is a kVA the same as a kW?
+Both have the same dimensions, but kVA describes apparent power and kW real power.
+
+### Why does a charger say both volts and amps?
+They describe its output ratings. The device draws what its design allows within compatible standards.
+
+### Can I use this to pick a fuse?
+No. Protection selection depends on codes, cable, fault current and equipment instructions.

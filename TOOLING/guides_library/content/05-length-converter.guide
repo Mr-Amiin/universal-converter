@@ -1,0 +1,113 @@
+---
+{"slug":"length-converter","modified":"2026-11-28","legacy":true,"category":"length-area","featured":true,
+"title":"Length Conversion for Construction, Fabrication and Travel",
+"seo_title":"Length Conversion for Construction, Fabrication and Travel",
+"description":"Convert millimetres, metres, inches, feet and miles for building, fabrication and trip planning, with feet-and-inch fractions and worked layouts.",
+"summary":"Millimetres to miles, feet-and-inch fractions, cut lists, nominal sizes and cumulative layout error.",
+"keywords":"feet inches fractions millimetres cut list kerf nautical mile",
+"tools":[["/length/","Length converter"],["/inches-to-cm/","Inches to centimetres"],["/feet-to-meters/","Feet to metres"],["/meters-to-feet/","Metres to feet"]],
+"related":["what-is-a-kilometer","construction-material-quantities-guide","engineering-tolerances-measurement-precision-guide","metric-vs-imperial"],
+"sources":[["nist811","Inch, foot, US survey foot factors and the 5,280-foot mile"],["uk-act","The yard defined as 0.9144 metre"],["iso1","The 20 °C reference temperature for dimensional specifications"]]}
+---
+A kitchen fitter reads 96 inches on an appliance sheet while the room drawing is in millimetres. A welder receives a cut list in feet and fractions. A driver compares a road distance in miles with a vehicle display in kilometres. All three are length conversions, yet each needs a different level of care, because the cost of a small error is very different.
+
+## Who needs this guide
+Builders, joiners, metal fabricators, installers, surveying students and travellers all move between unit systems. The aim here is not only to get the right number, but to express it in a form the next person can measure and use.
+
+## The units and their exact links
+Metric length uses the metre with decimal prefixes: 1 m = 100 cm = 1,000 mm, and 1 km = 1,000 m. In the US customary and imperial systems, 12 inches make a foot, 3 feet make a yard and 5,280 feet make a mile. The international inch is exactly 25.4 mm. A nautical mile, used at sea and in aviation, is exactly 1,852 m and is not the same as a land mile.
+
+Table: Exact length factors
+| From | To metres |
+| 1 mm | 0.001 |
+| 1 in | 0.0254 |
+| 1 ft | 0.3048 |
+| 1 yd | 0.9144 |
+| 1 mile | 1,609.344 |
+| 1 nautical mile | 1,852 |
+
+## Core formulas
+$ mm = inches × 25.4
+$ m = feet × 0.3048
+$ inches = mm ÷ 25.4
+$ total inches = feet × 12 + inches + (numerator ÷ denominator)
+
+The final formula matters because tape measures show mixed units. Collapse the reading into one unit before multiplying.
+
+@calc Inches to millimetres || Inches ; Millimetres (exact) || x*25.4:4 || 0.0625,0.125,0.25,0.5,0.75,1,6,12,24,48,96
+
+@calc Metres to feet (rounded) || Metres ; Feet || x/0.3048:3 || 1,2,2.4,3,5,10,30,50,100
+
+::: example A mixed fraction for fabrication
+Convert 7 ft 4 3/8 in to millimetres. Total inches are 7 × 12 + 4 + 3 ÷ 8 = 88.375 in. Multiply by 25.4 to get 2,244.725 mm. This is the exact arithmetic result. If the shop works to the nearest millimetre and the drawing permits it, the cutting figure is 2,245 mm. If the drawing gives a tighter tolerance, retain the decimals required by that tolerance.
+= 7*12+4+3/8 => 88.375
+= (7*12+4+3/8)*25.4 => 2,244.725
+:::
+
+## Going back to feet and inches
+To turn metric lengths into a tape reading, divide millimetres by 25.4 to find total inches. Divide by 12: the whole number is feet and the remainder is inches. Multiply the decimal part of an inch by the tape's smallest division, such as 16, and round to the nearest count.
+
+::: example A metric dimension on an inch tape
+For 3,650 mm, total inches are 3,650 ÷ 25.4 = 143.701 in. That is 11 feet, with 143.701 − 132 = 11.701 in remaining. The fraction 0.701 × 16 = 11.21 sixteenths, which rounds to 11. The reading is 11 ft 11 11/16 in. Converting that reading back gives (143 + 11 ÷ 16) × 25.4 = 3,649.7 mm, so the rounding changed the length by about 0.3 mm.
+= 3650/25.4 => 143.701
+= 3650/25.4-132 => 11.701
+= (3650/25.4-143)*16 => 11.21
+= (143+11/16)*25.4 => 3,649.7
+:::
+
+## Cut lists and saw kerf
+When several parts come from one bar or board, the saw removes material at every cut. The width removed is the **kerf**. Converting the finished lengths correctly is not enough if the kerf is ignored.
+
+$ stock required = sum of finished parts + (number of cuts × kerf) + end trimming
+
+::: example Will four parts fit one stock length?
+Four parts of 1,495 mm are to be cut from a 6,000 mm bar. Parts total 5,980 mm. Assume four cuts are needed because a small offcut remains, with an illustrative 3 mm kerf, and no end trimming. Required length is 5,980 + 4 × 3 = 5,992 mm. They fit with 8 mm spare. If 10 mm must be trimmed to square the end, the requirement becomes 6,002 mm and they no longer fit. Check the real kerf and the real bar length.
+= 4*1495 => 5,980
+= 4*1495+4*3 => 5,992
+= 4*1495+4*3+10 => 6,002
+:::
+
+## Nominal size is not measured size
+Many products carry names rather than dimensions. Pipe sizes, some timber sizes and screen formats are examples. A "2 by 4" piece of dressed lumber sold in North America does not measure 2 by 4 inches. Converting the name gives a number that may describe no physical feature. Use the actual dimensions in the relevant product standard or manufacturer's data sheet, and identify whether a figure is nominal, actual, minimum or finished.
+
+## Layout: avoid adding rounded segments
+If each of many repeated spaces is rounded and then stepped off one after another, the errors accumulate. Mark positions as **running dimensions** from a single datum: calculate each position from the exact spacing, then round that position only. For 12 spaces of 16 inches, the exact spacing is 406.4 mm. Stepping a rounded 406 mm twelve times reaches 4,872 mm instead of 4,876.8 mm, a shortfall of 4.8 mm.
+= 12*406 => 4,872
+= 12*406.4 => 4,876.8
+= 12*(406.4-406) => 4.8
+
+## Squares, diagonals and unit consistency
+A rectangle's diagonal is the square root of the sum of the squared sides. A 3 m by 4 m setting-out rectangle should have a 5 m diagonal. Use the same unit for all three sides. Equal diagonals are a useful squareness check when opposite sides are also equal.
+
+## Travel distances
+For road travel, 1 mile = 1.609344 km. A mental estimate of 1.6 is usually adequate for planning. Marine and aviation charts use nautical miles, so applying the land-mile factor to them understates the distance by about 13 percent. Odometer readings, map routes and straight-line distances can all differ for reasons unrelated to conversion. See [kilometers vs miles](/what-is-a-kilometer.html) for trip calculations.
+
+## US survey measurements
+NIST lists a US survey foot slightly different from the international foot: approximately 0.3048006 m against exactly 0.3048 m. The difference is about two parts per million. It is invisible on a door frame but can amount to measurable offsets in large map coordinates. Survey and GIS work should use the foot named in the datum or project metadata.
+
+## Accuracy in practice
+The conversion factor is exact, while your tape has limited resolution, can sag or stretch, and may be read at an angle. Materials also change length with temperature and, for timber, with moisture. ISO 1 sets 20 °C as the reference temperature for dimensional specifications; precision work should account for conditions that differ. For site work, record where the measurement was taken, because walls and openings are rarely perfectly parallel. Measure several widths when fit matters.
+
+## Taking a site measurement someone else can use
+Agree the unit before measuring. Hook the tape the same way each time, keep it straight and level for horizontal dimensions, and read it square to the scale. If the hook end is worn or bent, measure from the 100 mm mark and subtract 100 mm, saying aloud that you have done so. Write each value on a sketch showing exactly which faces or points it spans: inside, outside or centre to centre. For rooms and openings, measure at more than one height and width, and keep every reading. Do not average away a difference that affects fit; a cabinet has to pass the narrowest point.
+
+## Common mistakes
+- Entering 7.4 ft when the reading is 7 ft 4 in.
+- Rounding a fraction before multiplying.
+- Converting nominal product names as actual dimensions.
+- Ignoring kerf, joints, laps or clearances.
+- Using a linear factor for area or volume.
+- Dropping the unit on a drawing or message, so 2400 is read in the wrong unit.
+
+## Frequently asked questions
+### Is 25 mm the same as 1 inch?
+No. An inch is 25.4 mm. Over 20 inches, using 25 creates an 8 mm difference.
+
+### Should construction drawings show both units?
+Follow the project standard. Dual dimensions can help readers, but one unit system should be identified as controlling to prevent conflicting rounded values.
+
+### How precise should I be?
+As precise as the fit, tolerance and measuring tool require. Extra decimals do not improve an imprecise site measurement.
+
+### Is a metre longer than a yard?
+Yes. A metre is about 1.0936 yards.

@@ -1,4 +1,4 @@
-const CACHE_NAME = "universal-converter-v22";
+const CACHE_NAME = "universal-converter-v24";
 const APP_SHELL = [
 "/",
 "/index.html",
@@ -56,8 +56,27 @@ const APP_SHELL = [
 "/watts-to-horsepower/"
 ];
 
+// REQUIRED: the homepage and everything its converter needs to initialise. If any of these
+// cannot be stored, installation fails and the previously active worker (and its cache) stays
+// in charge, instead of activating a worker with an incomplete offline shell.
+const CORE_ASSETS = [
+  "/",
+  "/styles.css",
+  "/app.js",
+  "/search-engine.js",
+  "/offline.html",
+  "/logo.svg?v=2",
+  "/logo-dark.svg?v=2",
+  "/logo-icon.svg?v=2",
+  "/logo-icon-dark.svg?v=2",
+  "/favicon.svg?v=2",
+  "/site.webmanifest?v=2"
+];
+
 // BEST EFFORT: stored individually, so one failing file never blocks installation.
 const OPTIONAL_ASSETS = [
+  "/guides-library.css?v=1",
+  "/guides.js?v=3",
   "/logo.svg",
   "/adsense-config.js",
   "/adsense.js",
@@ -107,6 +126,43 @@ const HOME_URL = "/";
 const OFFLINE_URL = "/offline.html";
 const RATES_URL = "/rates.json";
 const SEARCH_INDEX_DIR = "/search-index/";
+
+// Guide pages use network-first navigation; cache is the offline fallback.
+// The guide builder checks this list against the generated article inventory.
+const AUTHORS_DIR = "/authors/";
+const GUIDE_PAGES = new Set([
+  "/guides.html",
+  "/unit-converter.html",
+  "/metric-vs-imperial.html",
+  "/online-calculator.html",
+  "/currency-measurement-converter.html",
+  "/length-converter.html",
+  "/what-is-a-kilometer.html",
+  "/acre-vs-hectare.html",
+  "/pressure-units-guide.html",
+  "/weight-converter.html",
+  "/temperature-converter.html",
+  "/celsius-vs-fahrenheit.html",
+  "/digital-storage-units-guide.html",
+  "/east-africa-land-measurement-guide.html",
+  "/south-asia-land-units-guide.html",
+  "/agricultural-application-rates-guide.html",
+  "/irrigation-calculations-guide.html",
+  "/crop-spacing-plant-population-guide.html",
+  "/cups-to-grams-ingredient-guide.html",
+  "/recipe-scaling-guide.html",
+  "/construction-material-quantities-guide.html",
+  "/engineering-tolerances-measurement-precision-guide.html",
+  "/hydraulic-pneumatic-pressure-guide.html",
+  "/industrial-flow-pump-guide.html",
+  "/density-specific-gravity-guide.html",
+  "/force-torque-power-guide.html",
+  "/electrical-units-explained-guide.html",
+  "/energy-vs-power-guide.html",
+  "/fuel-economy-mpg-l-100km-guide.html",
+  "/si-prefixes-scientific-notation-guide.html",
+  "/astronomical-distance-units-guide.html"
+]);
 
 // A redirected response cannot be used to answer a navigation, so store a clean copy instead.
 function cleanResponse(response) {
@@ -207,7 +263,7 @@ self.addEventListener("install", (event) => {
         ));
     }).then(() => self.skipWaiting()).catch((error) => {
       // Never leave a half-filled cache behind: an older worker that is still active looks up
-      // every cache by name, so partial v21 entries could otherwise leak into it.
+      // every cache by name, so partial v24 entries could otherwise leak into it.
       return caches.delete(CACHE_NAME).then(() => { throw error; });
     })
   );
@@ -258,6 +314,14 @@ function offlineNavigationFallback(request) {
 
 function handleNavigation(event) {
   const request = event.request;
+  const path = new URL(request.url).pathname;
+  // Guide and author pages check the network before using cached copies.
+  if (GUIDE_PAGES.has(path) || GUIDE_PAGES.has(path + ".html") || path.indexOf(AUTHORS_DIR) === 0) {
+    return fetch(request).then((response) => {
+      storeInBackground(event, request, response);
+      return response;
+    }).catch(() => offlineNavigationFallback(request));
+  }
   return caches.match(request).then((cached) => {
     if (cached) return cached;
     return fetch(request).then((response) => {
