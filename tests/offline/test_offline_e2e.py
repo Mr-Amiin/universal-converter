@@ -1016,7 +1016,10 @@ def s3_currency(pw):
         card = ui_currency(env.page, 100, "USD", "EUR")
         check("offline: currency calculator card gives a result with offline-rates note", "EUR" in card, card)
         note = env.page.inner_text("#currencyResult") + " " + (env.page.locator("#currencyTool").inner_text())
-        check("offline: UI states that offline reference rates are in use", re.search(r"offline|snapshot|reference|saved", note, re.I) is not None, note[-200:])
+        # The currency UI no longer announces offline/fallback rates: rates still come from the cached /rates.json
+        # snapshot (checked above), but no offline/fallback/snapshot status wording may be visible to the visitor.
+        shown = env.page.evaluate("""() => ['conversionNote', 'currencyFreshness', 'currencyRateNotes'].map((id) => { const n = document.getElementById(id); return n && !n.hidden ? n.textContent : ''; }).join(' ')""")
+        check("offline: no offline/fallback rate status message is shown (old wording removed)", re.search(r"offline|fallback|snapshot|backup|stale|cached|built-in|saved|not live", note + " " + shown, re.I) is None, (note + " " + shown)[-200:])
         check("offline: no uncaught errors", not env.page_errors, env.page_errors[:2])
         # ---- snapshot missing from the cache too -> built-in rates in app.js still work
         env.page.evaluate("""async () => { const c = await caches.open('%s'); await c.delete('/rates.json'); }""" % CACHE_V24)
