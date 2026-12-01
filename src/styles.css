@@ -347,6 +347,30 @@ white-space: nowrap;
 .nav-dropdown-menu a:focus-visible {
 background: color-mix(in srgb, var(--accent) 14%, transparent);
 }
+/* Category navigation icons (desktop Categories dropdown + mobile drawer rows): small, unboxed
+   line icons reused from iconFor() in app.js. The stroke is currentColor, so it follows the
+   theme via var(--muted) (and var(--text) on hover/focus). Only #categoriesNavMenu rows become
+   flex, because the language dropdown shares .nav-dropdown-menu. Flex also keeps the
+   icon-before-label order correct in RTL languages automatically. */
+.nav-cat-icon {
+display: block;
+flex: none;
+width: 17px;
+height: 17px;
+color: var(--muted);
+}
+#categoriesNavMenu .nav-cat-link,
+#categoriesNavMenuMobile .nav-cat-link {
+display: flex;
+align-items: center;
+gap: 8px;
+}
+#categoriesNavMenu .nav-cat-link:hover .nav-cat-icon,
+#categoriesNavMenu .nav-cat-link:focus-visible .nav-cat-icon,
+#categoriesNavMenuMobile .nav-cat-link:hover .nav-cat-icon,
+#categoriesNavMenuMobile .nav-cat-link:focus-visible .nav-cat-icon {
+color: var(--text);
+}
 @media (min-width: 821px) {
 .nav-dropdown:hover .nav-dropdown-menu,
 .nav-dropdown:focus-within .nav-dropdown-menu {
