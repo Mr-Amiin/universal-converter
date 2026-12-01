@@ -133,8 +133,8 @@
     },
     "currency": {
       "name": "Valuta",
-      "description": "Converti le principali valute mondiali con tassi di riserva offline.",
-      "note": "I tassi di cambio sono stime offline, a meno che non siano stati caricati tassi API in tempo reale."
+      "description": "Converti le principali valute mondiali.",
+      "note": "I risultati si aggiornano istantaneamente mentre digiti."
     }
   },
   "prefixes": {

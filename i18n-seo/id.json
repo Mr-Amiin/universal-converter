@@ -133,8 +133,8 @@
     },
     "currency": {
       "name": "Mata Uang",
-      "description": "Konversi mata uang dunia utama dengan kurs cadangan luring.",
-      "note": "Kurs mata uang adalah estimasi offline kecuali kurs API langsung telah dimuat."
+      "description": "Konversi mata uang dunia utama.",
+      "note": "Hasil diperbarui secara instan saat Anda mengetik."
     }
   },
   "prefixes": {

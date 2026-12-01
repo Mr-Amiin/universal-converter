@@ -133,8 +133,8 @@
     },
     "currency": {
       "name": "Lacagta",
-      "description": "U beddel lacagaha ugu waaweyn adduunka iyadoo la adeegsanayo qiimayaal khadka-ka-baxsan.",
-      "note": "Qiimayaasha lacagtu waa qiyaasyo offline-ka ah illaa iyo inta aan la soo geli qiimayaasha API-ga toos ah."
+      "description": "U beddel lacagaha ugu waaweyn adduunka.",
+      "note": "Natiijooyinku si degdeg ah ayey u cusboonaysiiyaan marka aad qorto."
     }
   },
   "prefixes": {
