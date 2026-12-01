@@ -458,7 +458,7 @@
       <div>
         <p class="eyebrow" data-i18n="homepage.launchStatusEyebrow">Launch status</p>
         <h2 id="trustTitle" data-i18n="homepage.launchStatusHeading">Accurate, transparent, and ready for daily use</h2>
-        <p id="launchStatusUpdated" data-i18n-date="June 25, 2026">Last updated: June 25, 2026. Core SI, metric, imperial, and US customary factors are documented in the converter definitions. Currency rates use offline sample values unless a live API endpoint is connected.</p>
+        <p id="launchStatusUpdated" data-i18n-date="June 25, 2026">Last updated: June 25, 2026. Core SI, metric, imperial, and US customary factors are documented in the converter definitions.</p>
       </div>
       <div class="trust-grid">
         <article>
@@ -497,7 +497,7 @@
       <div class="calculator-grid">
         <section class="calculator-card" id="currencyTool">
           <h3 data-i18n="calculators.currencyTitle">Currency converter</h3>
-          <p data-i18n="calculators.currencyDesc">API-ready exchange calculator with offline fallback rates.</p>
+          <p data-i18n="calculators.currencyDesc">API-ready exchange calculator.</p>
           <div class="calc-row">
             <input id="currencyAmount" type="number" value="100" min="0" step="any" aria-label="Currency amount">
             <select id="currencyFrom" aria-label="Currency from"></select>
@@ -873,7 +873,6 @@
     ];
     var caption = "";
     if (usable && m.source === "live" && m.observationDate) caption = "Reference rates \u00b7 observed " + m.observationDate + (m.providerName ? " \u00b7 " + m.providerName : "");
-    else if (usable && m.source === "offline" && m.generatedAt) caption = "Offline snapshot \u00b7 " + String(m.generatedAt).slice(0, 10);
     return { scene: "Currency", rows: rows, caption: caption };
   }
 
@@ -1026,7 +1025,7 @@
     }
     if (tick) {
       var c2 = data.caption || "";
-      tickCap = !b.currency ? "" : /^Offline/.test(c2) ? "snapshot " + c2.slice(-10) : /observed (\d{4}-\d\d-\d\d)/.test(c2) ? c2.match(/observed (\d{4}-\d\d-\d\d)/)[1] : "";
+      tickCap = !b.currency ? "" : /observed (\d{4}-\d\d-\d\d)/.test(c2) ? c2.match(/observed (\d{4}-\d\d-\d\d)/)[1] : "";
       tickRows = data.rows; tickIdx = 0; showTick(false);
     }
     pills.forEach(function (s, i) {

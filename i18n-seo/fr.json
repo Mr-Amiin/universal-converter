@@ -133,8 +133,8 @@
     },
     "currency": {
       "name": "Devise",
-      "description": "Convertissez les principales devises mondiales avec des taux de secours hors ligne.",
-      "note": "Les taux de change sont des estimations hors ligne, sauf si des taux en direct de l'API ont été chargés."
+      "description": "Convertissez les principales devises mondiales.",
+      "note": "Les résultats se mettent à jour instantanément pendant que vous tapez."
     }
   },
   "prefixes": {

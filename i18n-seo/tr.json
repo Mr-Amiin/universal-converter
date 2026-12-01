@@ -133,8 +133,8 @@
     },
     "currency": {
       "name": "Para Birimi",
-      "description": "Çevrimdışı yedek kurlarla başlıca dünya para birimlerini dönüştürün.",
-      "note": "Canlı API kurları yüklenmediği sürece döviz kurları çevrimdışı tahminlerdir."
+      "description": "Başlıca dünya para birimlerini dönüştürün.",
+      "note": "Sonuçlar siz yazarken anında güncellenir."
     }
   },
   "prefixes": {
