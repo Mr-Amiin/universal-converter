@@ -1,4 +1,2 @@
-https://www.theuniversalconverter.com/STATIC/about.html
-https://www.theuniversalconverter.com/STATIC/contact.html
 https://www.theuniversalconverter.com/about.html
 https://www.theuniversalconverter.com/contact.html

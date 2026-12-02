@@ -1,7 +1,4 @@
 https://www.theuniversalconverter.com/
-https://www.theuniversalconverter.com/STATIC/guides.html
-https://www.theuniversalconverter.com/STATIC/privacy.html
-https://www.theuniversalconverter.com/STATIC/terms.html
 https://www.theuniversalconverter.com/guides.html
 https://www.theuniversalconverter.com/privacy.html
 https://www.theuniversalconverter.com/terms.html
