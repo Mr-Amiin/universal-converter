@@ -1,0 +1,1845 @@
+{
+  "schemaVersion": 1,
+  "units": [
+    {
+      "i": "quettavolt",
+      "n": "Quettavolt",
+      "s": "QV",
+      "d": "voltage",
+      "f": 1e+30,
+      "t": "Quettavolt is 1e+30 volt units."
+    },
+    {
+      "i": "ronnavolt",
+      "n": "Ronnavolt",
+      "s": "RV",
+      "d": "voltage",
+      "f": 1e+27,
+      "t": "Ronnavolt is 1e+27 volt units."
+    },
+    {
+      "i": "yottavolt",
+      "n": "Yottavolt",
+      "s": "YV",
+      "d": "voltage",
+      "f": 1e+24,
+      "t": "Yottavolt is 1e+24 volt units."
+    },
+    {
+      "i": "zettavolt",
+      "n": "Zettavolt",
+      "s": "ZV",
+      "d": "voltage",
+      "f": 1e+21,
+      "t": "Zettavolt is 1e+21 volt units."
+    },
+    {
+      "i": "exavolt",
+      "n": "Exavolt",
+      "s": "EV",
+      "d": "voltage",
+      "f": 1000000000000000000,
+      "t": "Exavolt is 1000000000000000000 volt units."
+    },
+    {
+      "i": "petavolt",
+      "n": "Petavolt",
+      "s": "PV",
+      "d": "voltage",
+      "f": 1000000000000000,
+      "t": "Petavolt is 1000000000000000 volt units."
+    },
+    {
+      "i": "teravolt",
+      "n": "Teravolt",
+      "s": "TV",
+      "d": "voltage",
+      "f": 1000000000000,
+      "t": "Teravolt is 1000000000000 volt units."
+    },
+    {
+      "i": "gigavolt",
+      "n": "Gigavolt",
+      "s": "GV",
+      "d": "voltage",
+      "f": 1000000000,
+      "t": "Gigavolt is 1000000000 volt units."
+    },
+    {
+      "i": "megavolt",
+      "n": "Megavolt",
+      "s": "MV",
+      "d": "voltage",
+      "f": 1000000,
+      "t": "Megavolt is 1000000 volt units."
+    },
+    {
+      "i": "kilovolt",
+      "n": "Kilovolt",
+      "s": "kV",
+      "d": "voltage",
+      "f": 1000,
+      "t": "Kilovolt is 1000 volt units."
+    },
+    {
+      "i": "hectovolt",
+      "n": "Hectovolt",
+      "s": "hV",
+      "d": "voltage",
+      "f": 100,
+      "t": "Hectovolt is 100 volt units."
+    },
+    {
+      "i": "decavolt",
+      "n": "Decavolt",
+      "s": "daV",
+      "d": "voltage",
+      "f": 10,
+      "t": "Decavolt is 10 volt units."
+    },
+    {
+      "i": "volt",
+      "n": "Volt",
+      "s": "V",
+      "d": "voltage",
+      "f": 1,
+      "t": "Volt is the SI unit of electric potential."
+    },
+    {
+      "i": "decivolt",
+      "n": "Decivolt",
+      "s": "dV",
+      "d": "voltage",
+      "f": 0.1,
+      "t": "Decivolt is 0.1 volt units."
+    },
+    {
+      "i": "centivolt",
+      "n": "Centivolt",
+      "s": "cV",
+      "d": "voltage",
+      "f": 0.01,
+      "t": "Centivolt is 0.01 volt units."
+    },
+    {
+      "i": "millivolt",
+      "n": "Millivolt",
+      "s": "mV",
+      "d": "voltage",
+      "f": 0.001,
+      "t": "Millivolt is 0.001 volt units."
+    },
+    {
+      "i": "microvolt",
+      "n": "Microvolt",
+      "s": "uV",
+      "d": "voltage",
+      "f": 0.000001,
+      "t": "Microvolt is 0.000001 volt units."
+    },
+    {
+      "i": "nanovolt",
+      "n": "Nanovolt",
+      "s": "nV",
+      "d": "voltage",
+      "f": 1e-9,
+      "t": "Nanovolt is 1e-9 volt units."
+    },
+    {
+      "i": "picovolt",
+      "n": "Picovolt",
+      "s": "pV",
+      "d": "voltage",
+      "f": 1e-12,
+      "t": "Picovolt is 1e-12 volt units."
+    },
+    {
+      "i": "femtovolt",
+      "n": "Femtovolt",
+      "s": "fV",
+      "d": "voltage",
+      "f": 1e-15,
+      "t": "Femtovolt is 1e-15 volt units."
+    },
+    {
+      "i": "attovolt",
+      "n": "Attovolt",
+      "s": "aV",
+      "d": "voltage",
+      "f": 1e-18,
+      "t": "Attovolt is 1e-18 volt units."
+    },
+    {
+      "i": "zeptovolt",
+      "n": "Zeptovolt",
+      "s": "zV",
+      "d": "voltage",
+      "f": 1e-21,
+      "t": "Zeptovolt is 1e-21 volt units."
+    },
+    {
+      "i": "yoctovolt",
+      "n": "Yoctovolt",
+      "s": "yV",
+      "d": "voltage",
+      "f": 1e-24,
+      "t": "Yoctovolt is 1e-24 volt units."
+    },
+    {
+      "i": "rontovolt",
+      "n": "Rontovolt",
+      "s": "rV",
+      "d": "voltage",
+      "f": 1e-27,
+      "t": "Rontovolt is 1e-27 volt units."
+    },
+    {
+      "i": "quectovolt",
+      "n": "Quectovolt",
+      "s": "qV",
+      "d": "voltage",
+      "f": 1e-30,
+      "t": "Quectovolt is 1e-30 volt units."
+    },
+    {
+      "i": "quettaampere",
+      "n": "Quettaampere",
+      "s": "QA",
+      "d": "current",
+      "f": 1e+30,
+      "t": "Quettaampere is 1e+30 ampere units."
+    },
+    {
+      "i": "ronnaampere",
+      "n": "Ronnaampere",
+      "s": "RA",
+      "d": "current",
+      "f": 1e+27,
+      "t": "Ronnaampere is 1e+27 ampere units."
+    },
+    {
+      "i": "yottaampere",
+      "n": "Yottaampere",
+      "s": "YA",
+      "d": "current",
+      "f": 1e+24,
+      "t": "Yottaampere is 1e+24 ampere units."
+    },
+    {
+      "i": "zettaampere",
+      "n": "Zettaampere",
+      "s": "ZA",
+      "d": "current",
+      "f": 1e+21,
+      "t": "Zettaampere is 1e+21 ampere units."
+    },
+    {
+      "i": "exaampere",
+      "n": "Exaampere",
+      "s": "EA",
+      "d": "current",
+      "f": 1000000000000000000,
+      "t": "Exaampere is 1000000000000000000 ampere units."
+    },
+    {
+      "i": "petaampere",
+      "n": "Petaampere",
+      "s": "PA",
+      "d": "current",
+      "f": 1000000000000000,
+      "t": "Petaampere is 1000000000000000 ampere units."
+    },
+    {
+      "i": "teraampere",
+      "n": "Teraampere",
+      "s": "TA",
+      "d": "current",
+      "f": 1000000000000,
+      "t": "Teraampere is 1000000000000 ampere units."
+    },
+    {
+      "i": "gigaampere",
+      "n": "Gigaampere",
+      "s": "GA",
+      "d": "current",
+      "f": 1000000000,
+      "t": "Gigaampere is 1000000000 ampere units."
+    },
+    {
+      "i": "megaampere",
+      "n": "Megaampere",
+      "s": "MA",
+      "d": "current",
+      "f": 1000000,
+      "t": "Megaampere is 1000000 ampere units."
+    },
+    {
+      "i": "kiloampere",
+      "n": "Kiloampere",
+      "s": "kA",
+      "d": "current",
+      "f": 1000,
+      "t": "Kiloampere is 1000 ampere units."
+    },
+    {
+      "i": "hectoampere",
+      "n": "Hectoampere",
+      "s": "hA",
+      "d": "current",
+      "f": 100,
+      "t": "Hectoampere is 100 ampere units."
+    },
+    {
+      "i": "decaampere",
+      "n": "Decaampere",
+      "s": "daA",
+      "d": "current",
+      "f": 10,
+      "t": "Decaampere is 10 ampere units."
+    },
+    {
+      "i": "ampere",
+      "n": "Ampere",
+      "s": "A",
+      "d": "current",
+      "f": 1,
+      "t": "Ampere is the SI unit of electric current."
+    },
+    {
+      "i": "deciampere",
+      "n": "Deciampere",
+      "s": "dA",
+      "d": "current",
+      "f": 0.1,
+      "t": "Deciampere is 0.1 ampere units."
+    },
+    {
+      "i": "centiampere",
+      "n": "Centiampere",
+      "s": "cA",
+      "d": "current",
+      "f": 0.01,
+      "t": "Centiampere is 0.01 ampere units."
+    },
+    {
+      "i": "milliampere",
+      "n": "Milliampere",
+      "s": "mA",
+      "d": "current",
+      "f": 0.001,
+      "t": "Milliampere is 0.001 ampere units."
+    },
+    {
+      "i": "microampere",
+      "n": "Microampere",
+      "s": "uA",
+      "d": "current",
+      "f": 0.000001,
+      "t": "Microampere is 0.000001 ampere units."
+    },
+    {
+      "i": "nanoampere",
+      "n": "Nanoampere",
+      "s": "nA",
+      "d": "current",
+      "f": 1e-9,
+      "t": "Nanoampere is 1e-9 ampere units."
+    },
+    {
+      "i": "picoampere",
+      "n": "Picoampere",
+      "s": "pA",
+      "d": "current",
+      "f": 1e-12,
+      "t": "Picoampere is 1e-12 ampere units."
+    },
+    {
+      "i": "femtoampere",
+      "n": "Femtoampere",
+      "s": "fA",
+      "d": "current",
+      "f": 1e-15,
+      "t": "Femtoampere is 1e-15 ampere units."
+    },
+    {
+      "i": "attoampere",
+      "n": "Attoampere",
+      "s": "aA",
+      "d": "current",
+      "f": 1e-18,
+      "t": "Attoampere is 1e-18 ampere units."
+    },
+    {
+      "i": "zeptoampere",
+      "n": "Zeptoampere",
+      "s": "zA",
+      "d": "current",
+      "f": 1e-21,
+      "t": "Zeptoampere is 1e-21 ampere units."
+    },
+    {
+      "i": "yoctoampere",
+      "n": "Yoctoampere",
+      "s": "yA",
+      "d": "current",
+      "f": 1e-24,
+      "t": "Yoctoampere is 1e-24 ampere units."
+    },
+    {
+      "i": "rontoampere",
+      "n": "Rontoampere",
+      "s": "rA",
+      "d": "current",
+      "f": 1e-27,
+      "t": "Rontoampere is 1e-27 ampere units."
+    },
+    {
+      "i": "quectoampere",
+      "n": "Quectoampere",
+      "s": "qA",
+      "d": "current",
+      "f": 1e-30,
+      "t": "Quectoampere is 1e-30 ampere units."
+    },
+    {
+      "i": "quettaohm",
+      "n": "Quettaohm",
+      "s": "QOhm",
+      "d": "resistance",
+      "f": 1e+30,
+      "t": "Quettaohm is 1e+30 ohm units."
+    },
+    {
+      "i": "ronnaohm",
+      "n": "Ronnaohm",
+      "s": "ROhm",
+      "d": "resistance",
+      "f": 1e+27,
+      "t": "Ronnaohm is 1e+27 ohm units."
+    },
+    {
+      "i": "yottaohm",
+      "n": "Yottaohm",
+      "s": "YOhm",
+      "d": "resistance",
+      "f": 1e+24,
+      "t": "Yottaohm is 1e+24 ohm units."
+    },
+    {
+      "i": "zettaohm",
+      "n": "Zettaohm",
+      "s": "ZOhm",
+      "d": "resistance",
+      "f": 1e+21,
+      "t": "Zettaohm is 1e+21 ohm units."
+    },
+    {
+      "i": "exaohm",
+      "n": "Exaohm",
+      "s": "EOhm",
+      "d": "resistance",
+      "f": 1000000000000000000,
+      "t": "Exaohm is 1000000000000000000 ohm units."
+    },
+    {
+      "i": "petaohm",
+      "n": "Petaohm",
+      "s": "POhm",
+      "d": "resistance",
+      "f": 1000000000000000,
+      "t": "Petaohm is 1000000000000000 ohm units."
+    },
+    {
+      "i": "teraohm",
+      "n": "Teraohm",
+      "s": "TOhm",
+      "d": "resistance",
+      "f": 1000000000000,
+      "t": "Teraohm is 1000000000000 ohm units."
+    },
+    {
+      "i": "gigaohm",
+      "n": "Gigaohm",
+      "s": "GOhm",
+      "d": "resistance",
+      "f": 1000000000,
+      "t": "Gigaohm is 1000000000 ohm units."
+    },
+    {
+      "i": "megaohm",
+      "n": "Megaohm",
+      "s": "MOhm",
+      "d": "resistance",
+      "f": 1000000,
+      "t": "Megaohm is 1000000 ohm units."
+    },
+    {
+      "i": "kiloohm",
+      "n": "Kiloohm",
+      "s": "kOhm",
+      "d": "resistance",
+      "f": 1000,
+      "t": "Kiloohm is 1000 ohm units."
+    },
+    {
+      "i": "hectoohm",
+      "n": "Hectoohm",
+      "s": "hOhm",
+      "d": "resistance",
+      "f": 100,
+      "t": "Hectoohm is 100 ohm units."
+    },
+    {
+      "i": "decaohm",
+      "n": "Decaohm",
+      "s": "daOhm",
+      "d": "resistance",
+      "f": 10,
+      "t": "Decaohm is 10 ohm units."
+    },
+    {
+      "i": "ohm",
+      "n": "Ohm",
+      "s": "Ohm",
+      "d": "resistance",
+      "f": 1,
+      "t": "Ohm is the SI unit of electrical resistance."
+    },
+    {
+      "i": "deciohm",
+      "n": "Deciohm",
+      "s": "dOhm",
+      "d": "resistance",
+      "f": 0.1,
+      "t": "Deciohm is 0.1 ohm units."
+    },
+    {
+      "i": "centiohm",
+      "n": "Centiohm",
+      "s": "cOhm",
+      "d": "resistance",
+      "f": 0.01,
+      "t": "Centiohm is 0.01 ohm units."
+    },
+    {
+      "i": "milliohm",
+      "n": "Milliohm",
+      "s": "mOhm",
+      "d": "resistance",
+      "f": 0.001,
+      "t": "Milliohm is 0.001 ohm units."
+    },
+    {
+      "i": "microohm",
+      "n": "Microohm",
+      "s": "uOhm",
+      "d": "resistance",
+      "f": 0.000001,
+      "t": "Microohm is 0.000001 ohm units."
+    },
+    {
+      "i": "nanoohm",
+      "n": "Nanoohm",
+      "s": "nOhm",
+      "d": "resistance",
+      "f": 1e-9,
+      "t": "Nanoohm is 1e-9 ohm units."
+    },
+    {
+      "i": "picoohm",
+      "n": "Picoohm",
+      "s": "pOhm",
+      "d": "resistance",
+      "f": 1e-12,
+      "t": "Picoohm is 1e-12 ohm units."
+    },
+    {
+      "i": "femtoohm",
+      "n": "Femtoohm",
+      "s": "fOhm",
+      "d": "resistance",
+      "f": 1e-15,
+      "t": "Femtoohm is 1e-15 ohm units."
+    },
+    {
+      "i": "attoohm",
+      "n": "Attoohm",
+      "s": "aOhm",
+      "d": "resistance",
+      "f": 1e-18,
+      "t": "Attoohm is 1e-18 ohm units."
+    },
+    {
+      "i": "zeptoohm",
+      "n": "Zeptoohm",
+      "s": "zOhm",
+      "d": "resistance",
+      "f": 1e-21,
+      "t": "Zeptoohm is 1e-21 ohm units."
+    },
+    {
+      "i": "yoctoohm",
+      "n": "Yoctoohm",
+      "s": "yOhm",
+      "d": "resistance",
+      "f": 1e-24,
+      "t": "Yoctoohm is 1e-24 ohm units."
+    },
+    {
+      "i": "rontoohm",
+      "n": "Rontoohm",
+      "s": "rOhm",
+      "d": "resistance",
+      "f": 1e-27,
+      "t": "Rontoohm is 1e-27 ohm units."
+    },
+    {
+      "i": "quectoohm",
+      "n": "Quectoohm",
+      "s": "qOhm",
+      "d": "resistance",
+      "f": 1e-30,
+      "t": "Quectoohm is 1e-30 ohm units."
+    },
+    {
+      "i": "quettacoulomb",
+      "n": "Quettacoulomb",
+      "s": "QC",
+      "d": "charge",
+      "f": 1e+30,
+      "t": "Quettacoulomb is 1e+30 coulomb units."
+    },
+    {
+      "i": "ronnacoulomb",
+      "n": "Ronnacoulomb",
+      "s": "RC",
+      "d": "charge",
+      "f": 1e+27,
+      "t": "Ronnacoulomb is 1e+27 coulomb units."
+    },
+    {
+      "i": "yottacoulomb",
+      "n": "Yottacoulomb",
+      "s": "YC",
+      "d": "charge",
+      "f": 1e+24,
+      "t": "Yottacoulomb is 1e+24 coulomb units."
+    },
+    {
+      "i": "zettacoulomb",
+      "n": "Zettacoulomb",
+      "s": "ZC",
+      "d": "charge",
+      "f": 1e+21,
+      "t": "Zettacoulomb is 1e+21 coulomb units."
+    },
+    {
+      "i": "exacoulomb",
+      "n": "Exacoulomb",
+      "s": "EC",
+      "d": "charge",
+      "f": 1000000000000000000,
+      "t": "Exacoulomb is 1000000000000000000 coulomb units."
+    },
+    {
+      "i": "petacoulomb",
+      "n": "Petacoulomb",
+      "s": "PC",
+      "d": "charge",
+      "f": 1000000000000000,
+      "t": "Petacoulomb is 1000000000000000 coulomb units."
+    },
+    {
+      "i": "teracoulomb",
+      "n": "Teracoulomb",
+      "s": "TC",
+      "d": "charge",
+      "f": 1000000000000,
+      "t": "Teracoulomb is 1000000000000 coulomb units."
+    },
+    {
+      "i": "gigacoulomb",
+      "n": "Gigacoulomb",
+      "s": "GC",
+      "d": "charge",
+      "f": 1000000000,
+      "t": "Gigacoulomb is 1000000000 coulomb units."
+    },
+    {
+      "i": "megacoulomb",
+      "n": "Megacoulomb",
+      "s": "MC",
+      "d": "charge",
+      "f": 1000000,
+      "t": "Megacoulomb is 1000000 coulomb units."
+    },
+    {
+      "i": "kilocoulomb",
+      "n": "Kilocoulomb",
+      "s": "kC",
+      "d": "charge",
+      "f": 1000,
+      "t": "Kilocoulomb is 1000 coulomb units."
+    },
+    {
+      "i": "hectocoulomb",
+      "n": "Hectocoulomb",
+      "s": "hC",
+      "d": "charge",
+      "f": 100,
+      "t": "Hectocoulomb is 100 coulomb units."
+    },
+    {
+      "i": "decacoulomb",
+      "n": "Decacoulomb",
+      "s": "daC",
+      "d": "charge",
+      "f": 10,
+      "t": "Decacoulomb is 10 coulomb units."
+    },
+    {
+      "i": "coulomb",
+      "n": "Coulomb",
+      "s": "C",
+      "d": "charge",
+      "f": 1,
+      "t": "Coulomb is the SI unit of electric charge."
+    },
+    {
+      "i": "decicoulomb",
+      "n": "Decicoulomb",
+      "s": "dC",
+      "d": "charge",
+      "f": 0.1,
+      "t": "Decicoulomb is 0.1 coulomb units."
+    },
+    {
+      "i": "centicoulomb",
+      "n": "Centicoulomb",
+      "s": "cC",
+      "d": "charge",
+      "f": 0.01,
+      "t": "Centicoulomb is 0.01 coulomb units."
+    },
+    {
+      "i": "millicoulomb",
+      "n": "Millicoulomb",
+      "s": "mC",
+      "d": "charge",
+      "f": 0.001,
+      "t": "Millicoulomb is 0.001 coulomb units."
+    },
+    {
+      "i": "microcoulomb",
+      "n": "Microcoulomb",
+      "s": "uC",
+      "d": "charge",
+      "f": 0.000001,
+      "t": "Microcoulomb is 0.000001 coulomb units."
+    },
+    {
+      "i": "nanocoulomb",
+      "n": "Nanocoulomb",
+      "s": "nC",
+      "d": "charge",
+      "f": 1e-9,
+      "t": "Nanocoulomb is 1e-9 coulomb units."
+    },
+    {
+      "i": "picocoulomb",
+      "n": "Picocoulomb",
+      "s": "pC",
+      "d": "charge",
+      "f": 1e-12,
+      "t": "Picocoulomb is 1e-12 coulomb units."
+    },
+    {
+      "i": "femtocoulomb",
+      "n": "Femtocoulomb",
+      "s": "fC",
+      "d": "charge",
+      "f": 1e-15,
+      "t": "Femtocoulomb is 1e-15 coulomb units."
+    },
+    {
+      "i": "attocoulomb",
+      "n": "Attocoulomb",
+      "s": "aC",
+      "d": "charge",
+      "f": 1e-18,
+      "t": "Attocoulomb is 1e-18 coulomb units."
+    },
+    {
+      "i": "zeptocoulomb",
+      "n": "Zeptocoulomb",
+      "s": "zC",
+      "d": "charge",
+      "f": 1e-21,
+      "t": "Zeptocoulomb is 1e-21 coulomb units."
+    },
+    {
+      "i": "yoctocoulomb",
+      "n": "Yoctocoulomb",
+      "s": "yC",
+      "d": "charge",
+      "f": 1e-24,
+      "t": "Yoctocoulomb is 1e-24 coulomb units."
+    },
+    {
+      "i": "rontocoulomb",
+      "n": "Rontocoulomb",
+      "s": "rC",
+      "d": "charge",
+      "f": 1e-27,
+      "t": "Rontocoulomb is 1e-27 coulomb units."
+    },
+    {
+      "i": "quectocoulomb",
+      "n": "Quectocoulomb",
+      "s": "qC",
+      "d": "charge",
+      "f": 1e-30,
+      "t": "Quectocoulomb is 1e-30 coulomb units."
+    },
+    {
+      "i": "quettafarad",
+      "n": "Quettafarad",
+      "s": "QF",
+      "d": "capacitance",
+      "f": 1e+30,
+      "t": "Quettafarad is 1e+30 farad units."
+    },
+    {
+      "i": "ronnafarad",
+      "n": "Ronnafarad",
+      "s": "RF",
+      "d": "capacitance",
+      "f": 1e+27,
+      "t": "Ronnafarad is 1e+27 farad units."
+    },
+    {
+      "i": "yottafarad",
+      "n": "Yottafarad",
+      "s": "YF",
+      "d": "capacitance",
+      "f": 1e+24,
+      "t": "Yottafarad is 1e+24 farad units."
+    },
+    {
+      "i": "zettafarad",
+      "n": "Zettafarad",
+      "s": "ZF",
+      "d": "capacitance",
+      "f": 1e+21,
+      "t": "Zettafarad is 1e+21 farad units."
+    },
+    {
+      "i": "exafarad",
+      "n": "Exafarad",
+      "s": "EF",
+      "d": "capacitance",
+      "f": 1000000000000000000,
+      "t": "Exafarad is 1000000000000000000 farad units."
+    },
+    {
+      "i": "petafarad",
+      "n": "Petafarad",
+      "s": "PF",
+      "d": "capacitance",
+      "f": 1000000000000000,
+      "t": "Petafarad is 1000000000000000 farad units."
+    },
+    {
+      "i": "terafarad",
+      "n": "Terafarad",
+      "s": "TF",
+      "d": "capacitance",
+      "f": 1000000000000,
+      "t": "Terafarad is 1000000000000 farad units."
+    },
+    {
+      "i": "gigafarad",
+      "n": "Gigafarad",
+      "s": "GF",
+      "d": "capacitance",
+      "f": 1000000000,
+      "t": "Gigafarad is 1000000000 farad units."
+    },
+    {
+      "i": "megafarad",
+      "n": "Megafarad",
+      "s": "MF",
+      "d": "capacitance",
+      "f": 1000000,
+      "t": "Megafarad is 1000000 farad units."
+    },
+    {
+      "i": "kilofarad",
+      "n": "Kilofarad",
+      "s": "kF",
+      "d": "capacitance",
+      "f": 1000,
+      "t": "Kilofarad is 1000 farad units."
+    },
+    {
+      "i": "hectofarad",
+      "n": "Hectofarad",
+      "s": "hF",
+      "d": "capacitance",
+      "f": 100,
+      "t": "Hectofarad is 100 farad units."
+    },
+    {
+      "i": "decafarad",
+      "n": "Decafarad",
+      "s": "daF",
+      "d": "capacitance",
+      "f": 10,
+      "t": "Decafarad is 10 farad units."
+    },
+    {
+      "i": "farad",
+      "n": "Farad",
+      "s": "F",
+      "d": "capacitance",
+      "f": 1,
+      "t": "Farad is the SI unit of capacitance."
+    },
+    {
+      "i": "decifarad",
+      "n": "Decifarad",
+      "s": "dF",
+      "d": "capacitance",
+      "f": 0.1,
+      "t": "Decifarad is 0.1 farad units."
+    },
+    {
+      "i": "centifarad",
+      "n": "Centifarad",
+      "s": "cF",
+      "d": "capacitance",
+      "f": 0.01,
+      "t": "Centifarad is 0.01 farad units."
+    },
+    {
+      "i": "millifarad",
+      "n": "Millifarad",
+      "s": "mF",
+      "d": "capacitance",
+      "f": 0.001,
+      "t": "Millifarad is 0.001 farad units."
+    },
+    {
+      "i": "microfarad",
+      "n": "Microfarad",
+      "s": "uF",
+      "d": "capacitance",
+      "f": 0.000001,
+      "t": "Microfarad is 0.000001 farad units."
+    },
+    {
+      "i": "nanofarad",
+      "n": "Nanofarad",
+      "s": "nF",
+      "d": "capacitance",
+      "f": 1e-9,
+      "t": "Nanofarad is 1e-9 farad units."
+    },
+    {
+      "i": "picofarad",
+      "n": "Picofarad",
+      "s": "pF",
+      "d": "capacitance",
+      "f": 1e-12,
+      "t": "Picofarad is 1e-12 farad units."
+    },
+    {
+      "i": "femtofarad",
+      "n": "Femtofarad",
+      "s": "fF",
+      "d": "capacitance",
+      "f": 1e-15,
+      "t": "Femtofarad is 1e-15 farad units."
+    },
+    {
+      "i": "attofarad",
+      "n": "Attofarad",
+      "s": "aF",
+      "d": "capacitance",
+      "f": 1e-18,
+      "t": "Attofarad is 1e-18 farad units."
+    },
+    {
+      "i": "zeptofarad",
+      "n": "Zeptofarad",
+      "s": "zF",
+      "d": "capacitance",
+      "f": 1e-21,
+      "t": "Zeptofarad is 1e-21 farad units."
+    },
+    {
+      "i": "yoctofarad",
+      "n": "Yoctofarad",
+      "s": "yF",
+      "d": "capacitance",
+      "f": 1e-24,
+      "t": "Yoctofarad is 1e-24 farad units."
+    },
+    {
+      "i": "rontofarad",
+      "n": "Rontofarad",
+      "s": "rF",
+      "d": "capacitance",
+      "f": 1e-27,
+      "t": "Rontofarad is 1e-27 farad units."
+    },
+    {
+      "i": "quectofarad",
+      "n": "Quectofarad",
+      "s": "qF",
+      "d": "capacitance",
+      "f": 1e-30,
+      "t": "Quectofarad is 1e-30 farad units."
+    },
+    {
+      "i": "quettasiemens",
+      "n": "Quettasiemens",
+      "s": "QS",
+      "d": "conductance",
+      "f": 1e+30,
+      "t": "Quettasiemens is 1e+30 siemens units."
+    },
+    {
+      "i": "ronnasiemens",
+      "n": "Ronnasiemens",
+      "s": "RS",
+      "d": "conductance",
+      "f": 1e+27,
+      "t": "Ronnasiemens is 1e+27 siemens units."
+    },
+    {
+      "i": "yottasiemens",
+      "n": "Yottasiemens",
+      "s": "YS",
+      "d": "conductance",
+      "f": 1e+24,
+      "t": "Yottasiemens is 1e+24 siemens units."
+    },
+    {
+      "i": "zettasiemens",
+      "n": "Zettasiemens",
+      "s": "ZS",
+      "d": "conductance",
+      "f": 1e+21,
+      "t": "Zettasiemens is 1e+21 siemens units."
+    },
+    {
+      "i": "exasiemens",
+      "n": "Exasiemens",
+      "s": "ES",
+      "d": "conductance",
+      "f": 1000000000000000000,
+      "t": "Exasiemens is 1000000000000000000 siemens units."
+    },
+    {
+      "i": "petasiemens",
+      "n": "Petasiemens",
+      "s": "PS",
+      "d": "conductance",
+      "f": 1000000000000000,
+      "t": "Petasiemens is 1000000000000000 siemens units."
+    },
+    {
+      "i": "terasiemens",
+      "n": "Terasiemens",
+      "s": "TS",
+      "d": "conductance",
+      "f": 1000000000000,
+      "t": "Terasiemens is 1000000000000 siemens units."
+    },
+    {
+      "i": "gigasiemens",
+      "n": "Gigasiemens",
+      "s": "GS",
+      "d": "conductance",
+      "f": 1000000000,
+      "t": "Gigasiemens is 1000000000 siemens units."
+    },
+    {
+      "i": "megasiemens",
+      "n": "Megasiemens",
+      "s": "MS",
+      "d": "conductance",
+      "f": 1000000,
+      "t": "Megasiemens is 1000000 siemens units."
+    },
+    {
+      "i": "kilosiemens",
+      "n": "Kilosiemens",
+      "s": "kS",
+      "d": "conductance",
+      "f": 1000,
+      "t": "Kilosiemens is 1000 siemens units."
+    },
+    {
+      "i": "hectosiemens",
+      "n": "Hectosiemens",
+      "s": "hS",
+      "d": "conductance",
+      "f": 100,
+      "t": "Hectosiemens is 100 siemens units."
+    },
+    {
+      "i": "decasiemens",
+      "n": "Decasiemens",
+      "s": "daS",
+      "d": "conductance",
+      "f": 10,
+      "t": "Decasiemens is 10 siemens units."
+    },
+    {
+      "i": "siemens",
+      "n": "Siemens",
+      "s": "S",
+      "d": "conductance",
+      "f": 1,
+      "t": "Siemens is the SI unit of conductance."
+    },
+    {
+      "i": "decisiemens",
+      "n": "Decisiemens",
+      "s": "dS",
+      "d": "conductance",
+      "f": 0.1,
+      "t": "Decisiemens is 0.1 siemens units."
+    },
+    {
+      "i": "centisiemens",
+      "n": "Centisiemens",
+      "s": "cS",
+      "d": "conductance",
+      "f": 0.01,
+      "t": "Centisiemens is 0.01 siemens units."
+    },
+    {
+      "i": "millisiemens",
+      "n": "Millisiemens",
+      "s": "mS",
+      "d": "conductance",
+      "f": 0.001,
+      "t": "Millisiemens is 0.001 siemens units."
+    },
+    {
+      "i": "microsiemens",
+      "n": "Microsiemens",
+      "s": "uS",
+      "d": "conductance",
+      "f": 0.000001,
+      "t": "Microsiemens is 0.000001 siemens units."
+    },
+    {
+      "i": "nanosiemens",
+      "n": "Nanosiemens",
+      "s": "nS",
+      "d": "conductance",
+      "f": 1e-9,
+      "t": "Nanosiemens is 1e-9 siemens units."
+    },
+    {
+      "i": "picosiemens",
+      "n": "Picosiemens",
+      "s": "pS",
+      "d": "conductance",
+      "f": 1e-12,
+      "t": "Picosiemens is 1e-12 siemens units."
+    },
+    {
+      "i": "femtosiemens",
+      "n": "Femtosiemens",
+      "s": "fS",
+      "d": "conductance",
+      "f": 1e-15,
+      "t": "Femtosiemens is 1e-15 siemens units."
+    },
+    {
+      "i": "attosiemens",
+      "n": "Attosiemens",
+      "s": "aS",
+      "d": "conductance",
+      "f": 1e-18,
+      "t": "Attosiemens is 1e-18 siemens units."
+    },
+    {
+      "i": "zeptosiemens",
+      "n": "Zeptosiemens",
+      "s": "zS",
+      "d": "conductance",
+      "f": 1e-21,
+      "t": "Zeptosiemens is 1e-21 siemens units."
+    },
+    {
+      "i": "yoctosiemens",
+      "n": "Yoctosiemens",
+      "s": "yS",
+      "d": "conductance",
+      "f": 1e-24,
+      "t": "Yoctosiemens is 1e-24 siemens units."
+    },
+    {
+      "i": "rontosiemens",
+      "n": "Rontosiemens",
+      "s": "rS",
+      "d": "conductance",
+      "f": 1e-27,
+      "t": "Rontosiemens is 1e-27 siemens units."
+    },
+    {
+      "i": "quectosiemens",
+      "n": "Quectosiemens",
+      "s": "qS",
+      "d": "conductance",
+      "f": 1e-30,
+      "t": "Quectosiemens is 1e-30 siemens units."
+    },
+    {
+      "i": "quettahenry",
+      "n": "Quettahenry",
+      "s": "QH",
+      "d": "inductance",
+      "f": 1e+30,
+      "t": "Quettahenry is 1e+30 henry units."
+    },
+    {
+      "i": "ronnahenry",
+      "n": "Ronnahenry",
+      "s": "RH",
+      "d": "inductance",
+      "f": 1e+27,
+      "t": "Ronnahenry is 1e+27 henry units."
+    },
+    {
+      "i": "yottahenry",
+      "n": "Yottahenry",
+      "s": "YH",
+      "d": "inductance",
+      "f": 1e+24,
+      "t": "Yottahenry is 1e+24 henry units."
+    },
+    {
+      "i": "zettahenry",
+      "n": "Zettahenry",
+      "s": "ZH",
+      "d": "inductance",
+      "f": 1e+21,
+      "t": "Zettahenry is 1e+21 henry units."
+    },
+    {
+      "i": "exahenry",
+      "n": "Exahenry",
+      "s": "EH",
+      "d": "inductance",
+      "f": 1000000000000000000,
+      "t": "Exahenry is 1000000000000000000 henry units."
+    },
+    {
+      "i": "petahenry",
+      "n": "Petahenry",
+      "s": "PH",
+      "d": "inductance",
+      "f": 1000000000000000,
+      "t": "Petahenry is 1000000000000000 henry units."
+    },
+    {
+      "i": "terahenry",
+      "n": "Terahenry",
+      "s": "TH",
+      "d": "inductance",
+      "f": 1000000000000,
+      "t": "Terahenry is 1000000000000 henry units."
+    },
+    {
+      "i": "gigahenry",
+      "n": "Gigahenry",
+      "s": "GH",
+      "d": "inductance",
+      "f": 1000000000,
+      "t": "Gigahenry is 1000000000 henry units."
+    },
+    {
+      "i": "megahenry",
+      "n": "Megahenry",
+      "s": "MH",
+      "d": "inductance",
+      "f": 1000000,
+      "t": "Megahenry is 1000000 henry units."
+    },
+    {
+      "i": "kilohenry",
+      "n": "Kilohenry",
+      "s": "kH",
+      "d": "inductance",
+      "f": 1000,
+      "t": "Kilohenry is 1000 henry units."
+    },
+    {
+      "i": "hectohenry",
+      "n": "Hectohenry",
+      "s": "hH",
+      "d": "inductance",
+      "f": 100,
+      "t": "Hectohenry is 100 henry units."
+    },
+    {
+      "i": "decahenry",
+      "n": "Decahenry",
+      "s": "daH",
+      "d": "inductance",
+      "f": 10,
+      "t": "Decahenry is 10 henry units."
+    },
+    {
+      "i": "henry",
+      "n": "Henry",
+      "s": "H",
+      "d": "inductance",
+      "f": 1,
+      "t": "Henry is the SI unit of inductance."
+    },
+    {
+      "i": "decihenry",
+      "n": "Decihenry",
+      "s": "dH",
+      "d": "inductance",
+      "f": 0.1,
+      "t": "Decihenry is 0.1 henry units."
+    },
+    {
+      "i": "centihenry",
+      "n": "Centihenry",
+      "s": "cH",
+      "d": "inductance",
+      "f": 0.01,
+      "t": "Centihenry is 0.01 henry units."
+    },
+    {
+      "i": "millihenry",
+      "n": "Millihenry",
+      "s": "mH",
+      "d": "inductance",
+      "f": 0.001,
+      "t": "Millihenry is 0.001 henry units."
+    },
+    {
+      "i": "microhenry",
+      "n": "Microhenry",
+      "s": "uH",
+      "d": "inductance",
+      "f": 0.000001,
+      "t": "Microhenry is 0.000001 henry units."
+    },
+    {
+      "i": "nanohenry",
+      "n": "Nanohenry",
+      "s": "nH",
+      "d": "inductance",
+      "f": 1e-9,
+      "t": "Nanohenry is 1e-9 henry units."
+    },
+    {
+      "i": "picohenry",
+      "n": "Picohenry",
+      "s": "pH",
+      "d": "inductance",
+      "f": 1e-12,
+      "t": "Picohenry is 1e-12 henry units."
+    },
+    {
+      "i": "femtohenry",
+      "n": "Femtohenry",
+      "s": "fH",
+      "d": "inductance",
+      "f": 1e-15,
+      "t": "Femtohenry is 1e-15 henry units."
+    },
+    {
+      "i": "attohenry",
+      "n": "Attohenry",
+      "s": "aH",
+      "d": "inductance",
+      "f": 1e-18,
+      "t": "Attohenry is 1e-18 henry units."
+    },
+    {
+      "i": "zeptohenry",
+      "n": "Zeptohenry",
+      "s": "zH",
+      "d": "inductance",
+      "f": 1e-21,
+      "t": "Zeptohenry is 1e-21 henry units."
+    },
+    {
+      "i": "yoctohenry",
+      "n": "Yoctohenry",
+      "s": "yH",
+      "d": "inductance",
+      "f": 1e-24,
+      "t": "Yoctohenry is 1e-24 henry units."
+    },
+    {
+      "i": "rontohenry",
+      "n": "Rontohenry",
+      "s": "rH",
+      "d": "inductance",
+      "f": 1e-27,
+      "t": "Rontohenry is 1e-27 henry units."
+    },
+    {
+      "i": "quectohenry",
+      "n": "Quectohenry",
+      "s": "qH",
+      "d": "inductance",
+      "f": 1e-30,
+      "t": "Quectohenry is 1e-30 henry units."
+    },
+    {
+      "i": "quettawatt",
+      "n": "Quettawatt",
+      "s": "QW",
+      "d": "power",
+      "f": 1e+30,
+      "t": "Quettawatt is 1e+30 watt units."
+    },
+    {
+      "i": "ronnawatt",
+      "n": "Ronnawatt",
+      "s": "RW",
+      "d": "power",
+      "f": 1e+27,
+      "t": "Ronnawatt is 1e+27 watt units."
+    },
+    {
+      "i": "yottawatt",
+      "n": "Yottawatt",
+      "s": "YW",
+      "d": "power",
+      "f": 1e+24,
+      "t": "Yottawatt is 1e+24 watt units."
+    },
+    {
+      "i": "zettawatt",
+      "n": "Zettawatt",
+      "s": "ZW",
+      "d": "power",
+      "f": 1e+21,
+      "t": "Zettawatt is 1e+21 watt units."
+    },
+    {
+      "i": "exawatt",
+      "n": "Exawatt",
+      "s": "EW",
+      "d": "power",
+      "f": 1000000000000000000,
+      "t": "Exawatt is 1000000000000000000 watt units."
+    },
+    {
+      "i": "petawatt",
+      "n": "Petawatt",
+      "s": "PW",
+      "d": "power",
+      "f": 1000000000000000,
+      "t": "Petawatt is 1000000000000000 watt units."
+    },
+    {
+      "i": "terawatt",
+      "n": "Terawatt",
+      "s": "TW",
+      "d": "power",
+      "f": 1000000000000,
+      "t": "Terawatt is 1000000000000 watt units."
+    },
+    {
+      "i": "gigawatt",
+      "n": "Gigawatt",
+      "s": "GW",
+      "d": "power",
+      "f": 1000000000,
+      "t": "Gigawatt is 1000000000 watt units."
+    },
+    {
+      "i": "megawatt",
+      "n": "Megawatt",
+      "s": "MW",
+      "d": "power",
+      "f": 1000000,
+      "t": "Megawatt is 1000000 watt units."
+    },
+    {
+      "i": "kilowatt",
+      "n": "Kilowatt",
+      "s": "kW",
+      "d": "power",
+      "f": 1000,
+      "t": "Kilowatt is 1000 watt units."
+    },
+    {
+      "i": "hectowatt",
+      "n": "Hectowatt",
+      "s": "hW",
+      "d": "power",
+      "f": 100,
+      "t": "Hectowatt is 100 watt units."
+    },
+    {
+      "i": "decawatt",
+      "n": "Decawatt",
+      "s": "daW",
+      "d": "power",
+      "f": 10,
+      "t": "Decawatt is 10 watt units."
+    },
+    {
+      "i": "watt",
+      "n": "Watt",
+      "s": "W",
+      "d": "power",
+      "f": 1,
+      "t": "Watt is one joule per second."
+    },
+    {
+      "i": "deciwatt",
+      "n": "Deciwatt",
+      "s": "dW",
+      "d": "power",
+      "f": 0.1,
+      "t": "Deciwatt is 0.1 watt units."
+    },
+    {
+      "i": "centiwatt",
+      "n": "Centiwatt",
+      "s": "cW",
+      "d": "power",
+      "f": 0.01,
+      "t": "Centiwatt is 0.01 watt units."
+    },
+    {
+      "i": "milliwatt",
+      "n": "Milliwatt",
+      "s": "mW",
+      "d": "power",
+      "f": 0.001,
+      "t": "Milliwatt is 0.001 watt units."
+    },
+    {
+      "i": "microwatt",
+      "n": "Microwatt",
+      "s": "uW",
+      "d": "power",
+      "f": 0.000001,
+      "t": "Microwatt is 0.000001 watt units."
+    },
+    {
+      "i": "nanowatt",
+      "n": "Nanowatt",
+      "s": "nW",
+      "d": "power",
+      "f": 1e-9,
+      "t": "Nanowatt is 1e-9 watt units."
+    },
+    {
+      "i": "picowatt",
+      "n": "Picowatt",
+      "s": "pW",
+      "d": "power",
+      "f": 1e-12,
+      "t": "Picowatt is 1e-12 watt units."
+    },
+    {
+      "i": "femtowatt",
+      "n": "Femtowatt",
+      "s": "fW",
+      "d": "power",
+      "f": 1e-15,
+      "t": "Femtowatt is 1e-15 watt units."
+    },
+    {
+      "i": "attowatt",
+      "n": "Attowatt",
+      "s": "aW",
+      "d": "power",
+      "f": 1e-18,
+      "t": "Attowatt is 1e-18 watt units."
+    },
+    {
+      "i": "zeptowatt",
+      "n": "Zeptowatt",
+      "s": "zW",
+      "d": "power",
+      "f": 1e-21,
+      "t": "Zeptowatt is 1e-21 watt units."
+    },
+    {
+      "i": "yoctowatt",
+      "n": "Yoctowatt",
+      "s": "yW",
+      "d": "power",
+      "f": 1e-24,
+      "t": "Yoctowatt is 1e-24 watt units."
+    },
+    {
+      "i": "rontowatt",
+      "n": "Rontowatt",
+      "s": "rW",
+      "d": "power",
+      "f": 1e-27,
+      "t": "Rontowatt is 1e-27 watt units."
+    },
+    {
+      "i": "quectowatt",
+      "n": "Quectowatt",
+      "s": "qW",
+      "d": "power",
+      "f": 1e-30,
+      "t": "Quectowatt is 1e-30 watt units."
+    },
+    {
+      "i": "watt_hour",
+      "n": "Watt-hour",
+      "s": "Wh",
+      "d": "energy",
+      "f": 3600,
+      "t": "Electrical energy over time."
+    },
+    {
+      "i": "kilowatt_hour",
+      "n": "kWh",
+      "s": "kWh",
+      "d": "energy",
+      "f": 3600000,
+      "t": "Kilowatt-hour electrical energy."
+    },
+    {
+      "i": "ampere_hour",
+      "n": "Ampere-hour",
+      "s": "Ah",
+      "d": "charge",
+      "a": [
+        "amp-hours",
+        "amp hour"
+      ],
+      "f": 3600,
+      "t": "An ampere-hour is the charge carried by one ampere for one hour: 3,600 coulombs."
+    },
+    {
+      "i": "milliampere_hour",
+      "n": "Milliampere-hour",
+      "s": "mAh",
+      "d": "charge",
+      "a": [
+        "milliamp-hours",
+        "milliamp hour"
+      ],
+      "f": 3.6,
+      "t": "A milliampere-hour is one thousandth of an ampere-hour: 3.6 coulombs."
+    },
+    {
+      "i": "tesla",
+      "n": "Tesla",
+      "s": "T",
+      "d": "magnetic_flux_density",
+      "f": 1,
+      "t": "The tesla is the SI unit of magnetic flux density: one weber per square meter."
+    },
+    {
+      "i": "millitesla",
+      "n": "Millitesla",
+      "s": "mT",
+      "d": "magnetic_flux_density",
+      "f": 0.001,
+      "t": "A millitesla is one thousandth of a tesla."
+    },
+    {
+      "i": "gauss",
+      "n": "Gauss",
+      "s": "G",
+      "d": "magnetic_flux_density",
+      "f": 0.0001,
+      "t": "The gauss is the CGS unit of magnetic flux density: 10⁻⁴ tesla."
+    },
+    {
+      "i": "weber",
+      "n": "Weber",
+      "s": "Wb",
+      "d": "magnetic_flux",
+      "f": 1,
+      "t": "The weber is the SI unit of magnetic flux: one volt-second."
+    },
+    {
+      "i": "maxwell",
+      "n": "Maxwell",
+      "s": "Mx",
+      "d": "magnetic_flux",
+      "f": 1e-8,
+      "t": "The maxwell is the CGS unit of magnetic flux: 10⁻⁸ weber."
+    }
+  ],
+  "electricity": {
+    "contextDefaults": {
+      "voltage": 120,
+      "current": 10,
+      "resistance": 12,
+      "hours": 1
+    },
+    "sameFamilyConversion": "direct-factor",
+    "crossFamilyRules": [
+      {
+        "from": "voltage",
+        "to": "current",
+        "requires": [
+          "resistance"
+        ]
+      },
+      {
+        "from": "voltage",
+        "to": "resistance",
+        "requires": [
+          "current"
+        ]
+      },
+      {
+        "from": "voltage",
+        "to": "power",
+        "requires": [
+          "current"
+        ]
+      },
+      {
+        "from": "voltage",
+        "to": "energy",
+        "requires": [
+          "current",
+          "hours"
+        ]
+      },
+      {
+        "from": "current",
+        "to": "voltage",
+        "requires": [
+          "resistance"
+        ]
+      },
+      {
+        "from": "current",
+        "to": "resistance",
+        "requires": [
+          "voltage"
+        ]
+      },
+      {
+        "from": "current",
+        "to": "power",
+        "requires": [
+          "voltage"
+        ]
+      },
+      {
+        "from": "current",
+        "to": "energy",
+        "requires": [
+          "voltage",
+          "hours"
+        ]
+      },
+      {
+        "from": "resistance",
+        "to": "voltage",
+        "requires": [
+          "current"
+        ]
+      },
+      {
+        "from": "resistance",
+        "to": "current",
+        "requires": [
+          "voltage"
+        ]
+      },
+      {
+        "from": "resistance",
+        "to": "power",
+        "alternatives": [
+          [
+            "current"
+          ],
+          [
+            "voltage"
+          ]
+        ],
+        "preference": [
+          "current",
+          "voltage"
+        ]
+      },
+      {
+        "from": "resistance",
+        "to": "energy",
+        "alternatives": [
+          [
+            "current",
+            "hours"
+          ],
+          [
+            "voltage",
+            "hours"
+          ]
+        ],
+        "preference": [
+          "current",
+          "voltage"
+        ]
+      },
+      {
+        "from": "power",
+        "to": "voltage",
+        "requires": [
+          "current"
+        ]
+      },
+      {
+        "from": "power",
+        "to": "current",
+        "requires": [
+          "voltage"
+        ]
+      },
+      {
+        "from": "power",
+        "to": "resistance",
+        "requires": [
+          "voltage"
+        ]
+      },
+      {
+        "from": "power",
+        "to": "energy",
+        "requires": [
+          "hours"
+        ]
+      },
+      {
+        "from": "energy",
+        "to": "power",
+        "requires": [
+          "hours"
+        ]
+      }
+    ],
+    "crossFamilyRuleCount": 17,
+    "neverComputableFamilyPairs": 93,
+    "defaultsNotice": "Using default values; adjust to match your calculation.",
+    "inputValidation": "Each required context value must be finite and greater than zero.",
+    "precedence": {
+      "resistanceToPower": "current overrides voltage when both are present",
+      "resistanceToEnergy": "current overrides voltage when both are present"
+    }
+  }
+}

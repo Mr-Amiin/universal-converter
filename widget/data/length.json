@@ -1,0 +1,383 @@
+{
+  "schemaVersion": 1,
+  "units": [
+    {
+      "i": "quettameter",
+      "n": "Quettameter",
+      "s": "Qm",
+      "d": "value",
+      "f": 1e+30,
+      "t": "Quettameter is 1e+30 meter units."
+    },
+    {
+      "i": "ronnameter",
+      "n": "Ronnameter",
+      "s": "Rm",
+      "d": "value",
+      "f": 1e+27,
+      "t": "Ronnameter is 1e+27 meter units."
+    },
+    {
+      "i": "yottameter",
+      "n": "Yottameter",
+      "s": "Ym",
+      "d": "value",
+      "f": 1e+24,
+      "t": "Yottameter is 1e+24 meter units."
+    },
+    {
+      "i": "zettameter",
+      "n": "Zettameter",
+      "s": "Zm",
+      "d": "value",
+      "f": 1e+21,
+      "t": "Zettameter is 1e+21 meter units."
+    },
+    {
+      "i": "exameter",
+      "n": "Exameter",
+      "s": "Em",
+      "d": "value",
+      "f": 1000000000000000000,
+      "t": "Exameter is 1000000000000000000 meter units."
+    },
+    {
+      "i": "petameter",
+      "n": "Petameter",
+      "s": "Pm",
+      "d": "value",
+      "f": 1000000000000000,
+      "t": "Petameter is 1000000000000000 meter units."
+    },
+    {
+      "i": "terameter",
+      "n": "Terameter",
+      "s": "Tm",
+      "d": "value",
+      "f": 1000000000000,
+      "t": "Terameter is 1000000000000 meter units."
+    },
+    {
+      "i": "gigameter",
+      "n": "Gigameter",
+      "s": "Gm",
+      "d": "value",
+      "f": 1000000000,
+      "t": "Gigameter is 1000000000 meter units."
+    },
+    {
+      "i": "megameter",
+      "n": "Megameter",
+      "s": "Mm",
+      "d": "value",
+      "f": 1000000,
+      "t": "Megameter is 1000000 meter units."
+    },
+    {
+      "i": "kilometer",
+      "n": "Kilometer",
+      "s": "km",
+      "d": "value",
+      "b": [
+        "kilometre",
+        "kilometres"
+      ],
+      "f": 1000,
+      "t": "Kilometer is 1000 meter units."
+    },
+    {
+      "i": "hectometer",
+      "n": "Hectometer",
+      "s": "hm",
+      "d": "value",
+      "f": 100,
+      "t": "Hectometer is 100 meter units."
+    },
+    {
+      "i": "decameter",
+      "n": "Decameter",
+      "s": "dam",
+      "d": "value",
+      "f": 10,
+      "t": "Decameter is 10 meter units."
+    },
+    {
+      "i": "meter",
+      "n": "Meter",
+      "s": "m",
+      "d": "value",
+      "b": [
+        "metre",
+        "metres"
+      ],
+      "f": 1,
+      "t": "The meter is the SI base unit of length."
+    },
+    {
+      "i": "decimeter",
+      "n": "Decimeter",
+      "s": "dm",
+      "d": "value",
+      "f": 0.1,
+      "t": "Decimeter is 0.1 meter units."
+    },
+    {
+      "i": "centimeter",
+      "n": "Centimeter",
+      "s": "cm",
+      "d": "value",
+      "f": 0.01,
+      "t": "Centimeter is 0.01 meter units."
+    },
+    {
+      "i": "millimeter",
+      "n": "Millimeter",
+      "s": "mm",
+      "d": "value",
+      "f": 0.001,
+      "t": "Millimeter is 0.001 meter units."
+    },
+    {
+      "i": "micrometer",
+      "n": "Micrometer",
+      "s": "um",
+      "d": "value",
+      "f": 0.000001,
+      "t": "Micrometer is 0.000001 meter units."
+    },
+    {
+      "i": "nanometer",
+      "n": "Nanometer",
+      "s": "nm",
+      "d": "value",
+      "f": 1e-9,
+      "t": "Nanometer is 1e-9 meter units."
+    },
+    {
+      "i": "picometer",
+      "n": "Picometer",
+      "s": "pm",
+      "d": "value",
+      "f": 1e-12,
+      "t": "Picometer is 1e-12 meter units."
+    },
+    {
+      "i": "femtometer",
+      "n": "Femtometer",
+      "s": "fm",
+      "d": "value",
+      "f": 1e-15,
+      "t": "Femtometer is 1e-15 meter units."
+    },
+    {
+      "i": "attometer",
+      "n": "Attometer",
+      "s": "am",
+      "d": "value",
+      "f": 1e-18,
+      "t": "Attometer is 1e-18 meter units."
+    },
+    {
+      "i": "zeptometer",
+      "n": "Zeptometer",
+      "s": "zm",
+      "d": "value",
+      "f": 1e-21,
+      "t": "Zeptometer is 1e-21 meter units."
+    },
+    {
+      "i": "yoctometer",
+      "n": "Yoctometer",
+      "s": "ym",
+      "d": "value",
+      "f": 1e-24,
+      "t": "Yoctometer is 1e-24 meter units."
+    },
+    {
+      "i": "rontometer",
+      "n": "Rontometer",
+      "s": "rm",
+      "d": "value",
+      "f": 1e-27,
+      "t": "Rontometer is 1e-27 meter units."
+    },
+    {
+      "i": "quectometer",
+      "n": "Quectometer",
+      "s": "qm",
+      "d": "value",
+      "f": 1e-30,
+      "t": "Quectometer is 1e-30 meter units."
+    },
+    {
+      "i": "inch",
+      "n": "Inch",
+      "s": "in",
+      "d": "value",
+      "b": [
+        "inches"
+      ],
+      "f": 0.0254,
+      "t": "An inch is exactly 0.0254 meters."
+    },
+    {
+      "i": "foot",
+      "n": "Foot",
+      "s": "ft",
+      "d": "value",
+      "b": [
+        "feet"
+      ],
+      "f": 0.3048,
+      "t": "A foot is exactly 0.3048 meters."
+    },
+    {
+      "i": "yard",
+      "n": "Yard",
+      "s": "yd",
+      "d": "value",
+      "f": 0.9144,
+      "t": "A yard is exactly 0.9144 meters."
+    },
+    {
+      "i": "mile",
+      "n": "Mile",
+      "s": "mi",
+      "d": "value",
+      "f": 1609.344,
+      "t": "A statute mile is exactly 1,609.344 meters."
+    },
+    {
+      "i": "nautical_mile",
+      "n": "Nautical mile",
+      "s": "nmi",
+      "d": "value",
+      "f": 1852,
+      "t": "A nautical mile is exactly 1,852 meters."
+    },
+    {
+      "i": "survey_foot_us",
+      "n": "US survey foot",
+      "s": "ftUS",
+      "d": "value",
+      "a": [
+        "survey foot",
+        "us survey feet"
+      ],
+      "f": 0.3048006096012192,
+      "t": "The US survey foot is 1200/3937 meters and is retained for legacy land records."
+    },
+    {
+      "i": "angstrom",
+      "n": "Angstrom",
+      "s": "A",
+      "d": "value",
+      "f": 1e-10,
+      "t": "An angstrom is 1e-10 meters."
+    },
+    {
+      "i": "fathom",
+      "n": "Fathom",
+      "s": "ftm",
+      "d": "value",
+      "f": 1.8288,
+      "t": "A fathom is six feet."
+    },
+    {
+      "i": "chain",
+      "n": "Chain",
+      "s": "ch",
+      "d": "value",
+      "f": 20.1168,
+      "t": "A surveyor's chain is 66 feet."
+    },
+    {
+      "i": "link",
+      "n": "Link",
+      "s": "li",
+      "d": "value",
+      "f": 0.201168,
+      "t": "A surveyor's link is 1/100 of a chain."
+    },
+    {
+      "i": "rod",
+      "n": "Rod",
+      "s": "rd",
+      "d": "value",
+      "f": 5.0292,
+      "t": "A rod is 16.5 feet."
+    },
+    {
+      "i": "furlong",
+      "n": "Furlong",
+      "s": "fur",
+      "d": "value",
+      "f": 201.168,
+      "t": "A furlong is 660 feet."
+    },
+    {
+      "i": "league",
+      "n": "League",
+      "s": "lea",
+      "d": "value",
+      "f": 4828.032,
+      "t": "A league is commonly treated as three statute miles."
+    },
+    {
+      "i": "hand",
+      "n": "Hand",
+      "s": "hh",
+      "d": "value",
+      "f": 0.1016,
+      "t": "A hand is four inches, often used for horse height."
+    },
+    {
+      "i": "cubit",
+      "n": "Cubit",
+      "s": "cubit",
+      "d": "value",
+      "f": 0.4572,
+      "t": "A common cubit is approximated as 18 inches."
+    },
+    {
+      "i": "point",
+      "n": "Point",
+      "s": "pt",
+      "d": "value",
+      "f": 0.0003527777778,
+      "t": "A desktop publishing point is 1/72 inch."
+    },
+    {
+      "i": "pica",
+      "n": "Pica",
+      "s": "pc",
+      "d": "value",
+      "f": 0.004233333333,
+      "t": "A pica is 12 points."
+    },
+    {
+      "i": "astronomical_unit",
+      "n": "Astronomical unit",
+      "s": "AU",
+      "d": "value",
+      "f": 149597870700,
+      "t": "An astronomical unit is the mean Earth-Sun distance."
+    },
+    {
+      "i": "light_year",
+      "n": "Light-year",
+      "s": "ly",
+      "d": "value",
+      "f": 9460730472580800,
+      "t": "A light-year is the distance light travels in a Julian year."
+    },
+    {
+      "i": "parsec",
+      "n": "Parsec",
+      "s": "pc",
+      "d": "value",
+      "f": 30856775814913670,
+      "t": "A parsec is about 3.26156 light-years."
+    }
+  ]
+}

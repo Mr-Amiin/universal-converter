@@ -1,0 +1,646 @@
+{
+  "schemaVersion": 1,
+  "units": [
+    {
+      "i": "kilogram_per_cubic_meter",
+      "n": "Kilogram per Cubic Meter",
+      "s": "kg/m3",
+      "d": "mass_concentration",
+      "f": 1,
+      "t": "Mass concentration."
+    },
+    {
+      "i": "kilogram_per_liter",
+      "n": "Kilogram per Liter",
+      "s": "kg/L",
+      "d": "mass_concentration",
+      "f": 1000,
+      "t": "Mass concentration."
+    },
+    {
+      "i": "kilogram_per_milliliter",
+      "n": "Kilogram per Milliliter",
+      "s": "kg/mL",
+      "d": "mass_concentration",
+      "f": 1000000,
+      "t": "Mass concentration."
+    },
+    {
+      "i": "kilogram_per_microliter",
+      "n": "Kilogram per Microliter",
+      "s": "kg/uL",
+      "d": "mass_concentration",
+      "f": 999999999.9999999,
+      "t": "Mass concentration."
+    },
+    {
+      "i": "kilogram_per_gallon_us",
+      "n": "Kilogram per Gallon",
+      "s": "kg/gal",
+      "d": "mass_concentration",
+      "f": 264.1720523581484,
+      "t": "Mass concentration."
+    },
+    {
+      "i": "kilogram_per_fluid_ounce_us",
+      "n": "Kilogram per Fluid ounce",
+      "s": "kg/fl oz",
+      "d": "mass_concentration",
+      "f": 33814.022701842994,
+      "t": "Mass concentration."
+    },
+    {
+      "i": "gram_per_cubic_meter",
+      "n": "Gram per Cubic Meter",
+      "s": "g/m3",
+      "d": "mass_concentration",
+      "f": 0.001,
+      "t": "Mass concentration."
+    },
+    {
+      "i": "gram_per_liter",
+      "n": "Gram per Liter",
+      "s": "g/L",
+      "d": "mass_concentration",
+      "f": 1,
+      "t": "Mass concentration."
+    },
+    {
+      "i": "gram_per_milliliter",
+      "n": "Gram per Milliliter",
+      "s": "g/mL",
+      "d": "mass_concentration",
+      "f": 1000.0000000000001,
+      "t": "Mass concentration."
+    },
+    {
+      "i": "gram_per_microliter",
+      "n": "Gram per Microliter",
+      "s": "g/uL",
+      "d": "mass_concentration",
+      "f": 1000000,
+      "t": "Mass concentration."
+    },
+    {
+      "i": "gram_per_gallon_us",
+      "n": "Gram per Gallon",
+      "s": "g/gal",
+      "d": "mass_concentration",
+      "f": 0.2641720523581484,
+      "t": "Mass concentration."
+    },
+    {
+      "i": "gram_per_fluid_ounce_us",
+      "n": "Gram per Fluid ounce",
+      "s": "g/fl oz",
+      "d": "mass_concentration",
+      "f": 33.814022701842994,
+      "t": "Mass concentration."
+    },
+    {
+      "i": "milligram_per_cubic_meter",
+      "n": "Milligram per Cubic Meter",
+      "s": "mg/m3",
+      "d": "mass_concentration",
+      "f": 0.000001,
+      "t": "Mass concentration."
+    },
+    {
+      "i": "milligram_per_liter",
+      "n": "Milligram per Liter",
+      "s": "mg/L",
+      "d": "mass_concentration",
+      "f": 0.001,
+      "t": "Mass concentration."
+    },
+    {
+      "i": "milligram_per_milliliter",
+      "n": "Milligram per Milliliter",
+      "s": "mg/mL",
+      "d": "mass_concentration",
+      "f": 1,
+      "t": "Mass concentration."
+    },
+    {
+      "i": "milligram_per_microliter",
+      "n": "Milligram per Microliter",
+      "s": "mg/uL",
+      "d": "mass_concentration",
+      "f": 999.9999999999999,
+      "t": "Mass concentration."
+    },
+    {
+      "i": "milligram_per_gallon_us",
+      "n": "Milligram per Gallon",
+      "s": "mg/gal",
+      "d": "mass_concentration",
+      "f": 0.0002641720523581484,
+      "t": "Mass concentration."
+    },
+    {
+      "i": "milligram_per_fluid_ounce_us",
+      "n": "Milligram per Fluid ounce",
+      "s": "mg/fl oz",
+      "d": "mass_concentration",
+      "f": 0.03381402270184299,
+      "t": "Mass concentration."
+    },
+    {
+      "i": "microgram_per_cubic_meter",
+      "n": "Microgram per Cubic Meter",
+      "s": "ug/m3",
+      "d": "mass_concentration",
+      "f": 1e-9,
+      "t": "Mass concentration."
+    },
+    {
+      "i": "microgram_per_liter",
+      "n": "Microgram per Liter",
+      "s": "ug/L",
+      "d": "mass_concentration",
+      "f": 0.000001,
+      "t": "Mass concentration."
+    },
+    {
+      "i": "microgram_per_milliliter",
+      "n": "Microgram per Milliliter",
+      "s": "ug/mL",
+      "d": "mass_concentration",
+      "f": 0.001,
+      "t": "Mass concentration."
+    },
+    {
+      "i": "microgram_per_microliter",
+      "n": "Microgram per Microliter",
+      "s": "ug/uL",
+      "d": "mass_concentration",
+      "f": 1,
+      "t": "Mass concentration."
+    },
+    {
+      "i": "microgram_per_gallon_us",
+      "n": "Microgram per Gallon",
+      "s": "ug/gal",
+      "d": "mass_concentration",
+      "f": 2.6417205235814845e-7,
+      "t": "Mass concentration."
+    },
+    {
+      "i": "microgram_per_fluid_ounce_us",
+      "n": "Microgram per Fluid ounce",
+      "s": "ug/fl oz",
+      "d": "mass_concentration",
+      "f": 0.000033814022701843,
+      "t": "Mass concentration."
+    },
+    {
+      "i": "pound_per_cubic_meter",
+      "n": "Pound per Cubic Meter",
+      "s": "lb/m3",
+      "d": "mass_concentration",
+      "f": 0.45359237,
+      "t": "Mass concentration."
+    },
+    {
+      "i": "pound_per_liter",
+      "n": "Pound per Liter",
+      "s": "lb/L",
+      "d": "mass_concentration",
+      "f": 453.59237,
+      "t": "Mass concentration."
+    },
+    {
+      "i": "pound_per_milliliter",
+      "n": "Pound per Milliliter",
+      "s": "lb/mL",
+      "d": "mass_concentration",
+      "f": 453592.37000000005,
+      "t": "Mass concentration."
+    },
+    {
+      "i": "pound_per_microliter",
+      "n": "Pound per Microliter",
+      "s": "lb/uL",
+      "d": "mass_concentration",
+      "f": 453592370,
+      "t": "Mass concentration."
+    },
+    {
+      "i": "pound_per_gallon_us",
+      "n": "Pound per Gallon",
+      "s": "lb/gal",
+      "d": "mass_concentration",
+      "f": 119.82642731689663,
+      "t": "Mass concentration."
+    },
+    {
+      "i": "pound_per_fluid_ounce_us",
+      "n": "Pound per Fluid ounce",
+      "s": "lb/fl oz",
+      "d": "mass_concentration",
+      "f": 15337.782696562768,
+      "t": "Mass concentration."
+    },
+    {
+      "i": "ounce_per_cubic_meter",
+      "n": "Ounce per Cubic Meter",
+      "s": "oz/m3",
+      "d": "mass_concentration",
+      "f": 0.028349523125,
+      "t": "Mass concentration."
+    },
+    {
+      "i": "ounce_per_liter",
+      "n": "Ounce per Liter",
+      "s": "oz/L",
+      "d": "mass_concentration",
+      "f": 28.349523125,
+      "t": "Mass concentration."
+    },
+    {
+      "i": "ounce_per_milliliter",
+      "n": "Ounce per Milliliter",
+      "s": "oz/mL",
+      "d": "mass_concentration",
+      "f": 28349.523125000003,
+      "t": "Mass concentration."
+    },
+    {
+      "i": "ounce_per_microliter",
+      "n": "Ounce per Microliter",
+      "s": "oz/uL",
+      "d": "mass_concentration",
+      "f": 28349523.125,
+      "t": "Mass concentration."
+    },
+    {
+      "i": "ounce_per_gallon_us",
+      "n": "Ounce per Gallon",
+      "s": "oz/gal",
+      "d": "mass_concentration",
+      "f": 7.489151707306039,
+      "t": "Mass concentration."
+    },
+    {
+      "i": "ounce_per_fluid_ounce_us",
+      "n": "Ounce per Fluid ounce",
+      "s": "oz/fl oz",
+      "d": "mass_concentration",
+      "f": 958.611418535173,
+      "t": "Mass concentration."
+    },
+    {
+      "i": "mole",
+      "n": "Mole",
+      "s": "mol",
+      "d": "amount",
+      "f": 1,
+      "t": "Mole is the SI amount of substance unit."
+    },
+    {
+      "i": "quettamole",
+      "n": "Quettamole",
+      "s": "Qmol",
+      "d": "amount",
+      "f": 1e+30,
+      "t": "Quettamole is 1e+30 mole units."
+    },
+    {
+      "i": "ronnamole",
+      "n": "Ronnamole",
+      "s": "Rmol",
+      "d": "amount",
+      "f": 1e+27,
+      "t": "Ronnamole is 1e+27 mole units."
+    },
+    {
+      "i": "yottamole",
+      "n": "Yottamole",
+      "s": "Ymol",
+      "d": "amount",
+      "f": 1e+24,
+      "t": "Yottamole is 1e+24 mole units."
+    },
+    {
+      "i": "zettamole",
+      "n": "Zettamole",
+      "s": "Zmol",
+      "d": "amount",
+      "f": 1e+21,
+      "t": "Zettamole is 1e+21 mole units."
+    },
+    {
+      "i": "examole",
+      "n": "Examole",
+      "s": "Emol",
+      "d": "amount",
+      "f": 1000000000000000000,
+      "t": "Examole is 1000000000000000000 mole units."
+    },
+    {
+      "i": "petamole",
+      "n": "Petamole",
+      "s": "Pmol",
+      "d": "amount",
+      "f": 1000000000000000,
+      "t": "Petamole is 1000000000000000 mole units."
+    },
+    {
+      "i": "teramole",
+      "n": "Teramole",
+      "s": "Tmol",
+      "d": "amount",
+      "f": 1000000000000,
+      "t": "Teramole is 1000000000000 mole units."
+    },
+    {
+      "i": "gigamole",
+      "n": "Gigamole",
+      "s": "Gmol",
+      "d": "amount",
+      "f": 1000000000,
+      "t": "Gigamole is 1000000000 mole units."
+    },
+    {
+      "i": "megamole",
+      "n": "Megamole",
+      "s": "Mmol",
+      "d": "amount",
+      "f": 1000000,
+      "t": "Megamole is 1000000 mole units."
+    },
+    {
+      "i": "kilomole",
+      "n": "Kilomole",
+      "s": "kmol",
+      "d": "amount",
+      "f": 1000,
+      "t": "Kilomole is 1000 mole units."
+    },
+    {
+      "i": "hectomole",
+      "n": "Hectomole",
+      "s": "hmol",
+      "d": "amount",
+      "f": 100,
+      "t": "Hectomole is 100 mole units."
+    },
+    {
+      "i": "decamole",
+      "n": "Decamole",
+      "s": "damol",
+      "d": "amount",
+      "f": 10,
+      "t": "Decamole is 10 mole units."
+    },
+    {
+      "i": "decimole",
+      "n": "Decimole",
+      "s": "dmol",
+      "d": "amount",
+      "f": 0.1,
+      "t": "Decimole is 0.1 mole units."
+    },
+    {
+      "i": "centimole",
+      "n": "Centimole",
+      "s": "cmol",
+      "d": "amount",
+      "f": 0.01,
+      "t": "Centimole is 0.01 mole units."
+    },
+    {
+      "i": "millimole",
+      "n": "Millimole",
+      "s": "mmol",
+      "d": "amount",
+      "f": 0.001,
+      "t": "Millimole is 0.001 mole units."
+    },
+    {
+      "i": "micromole",
+      "n": "Micromole",
+      "s": "umol",
+      "d": "amount",
+      "f": 0.000001,
+      "t": "Micromole is 0.000001 mole units."
+    },
+    {
+      "i": "nanomole",
+      "n": "Nanomole",
+      "s": "nmol",
+      "d": "amount",
+      "f": 1e-9,
+      "t": "Nanomole is 1e-9 mole units."
+    },
+    {
+      "i": "picomole",
+      "n": "Picomole",
+      "s": "pmol",
+      "d": "amount",
+      "f": 1e-12,
+      "t": "Picomole is 1e-12 mole units."
+    },
+    {
+      "i": "femtomole",
+      "n": "Femtomole",
+      "s": "fmol",
+      "d": "amount",
+      "f": 1e-15,
+      "t": "Femtomole is 1e-15 mole units."
+    },
+    {
+      "i": "attomole",
+      "n": "Attomole",
+      "s": "amol",
+      "d": "amount",
+      "f": 1e-18,
+      "t": "Attomole is 1e-18 mole units."
+    },
+    {
+      "i": "zeptomole",
+      "n": "Zeptomole",
+      "s": "zmol",
+      "d": "amount",
+      "f": 1e-21,
+      "t": "Zeptomole is 1e-21 mole units."
+    },
+    {
+      "i": "yoctomole",
+      "n": "Yoctomole",
+      "s": "ymol",
+      "d": "amount",
+      "f": 1e-24,
+      "t": "Yoctomole is 1e-24 mole units."
+    },
+    {
+      "i": "rontomole",
+      "n": "Rontomole",
+      "s": "rmol",
+      "d": "amount",
+      "f": 1e-27,
+      "t": "Rontomole is 1e-27 mole units."
+    },
+    {
+      "i": "quectomole",
+      "n": "Quectomole",
+      "s": "qmol",
+      "d": "amount",
+      "f": 1e-30,
+      "t": "Quectomole is 1e-30 mole units."
+    },
+    {
+      "i": "mole_per_liter",
+      "n": "Mole per liter",
+      "s": "mol/L",
+      "d": "molarity",
+      "f": 1000,
+      "t": "Molar concentration."
+    },
+    {
+      "i": "millimole_per_liter",
+      "n": "Millimole per liter",
+      "s": "mmol/L",
+      "d": "molarity",
+      "f": 1,
+      "t": "Millimolar concentration."
+    },
+    {
+      "i": "micromole_per_liter",
+      "n": "Micromole per liter",
+      "s": "umol/L",
+      "d": "molarity",
+      "f": 0.001,
+      "t": "Micromolar concentration."
+    },
+    {
+      "i": "parts_per_million_water",
+      "n": "Parts per million water",
+      "s": "ppm",
+      "d": "mass_concentration",
+      "f": 0.001,
+      "t": "Approximate mg/L in water."
+    },
+    {
+      "i": "parts_per_billion_water",
+      "n": "Parts per billion water",
+      "s": "ppb",
+      "d": "mass_concentration",
+      "f": 0.000001,
+      "t": "Approximate ug/L in water."
+    },
+    {
+      "i": "nanomole_per_liter",
+      "n": "Nanomolar",
+      "s": "nmol/L",
+      "d": "molarity",
+      "a": [
+        "nM"
+      ],
+      "f": 0.000001,
+      "t": "Nanomolar is 10⁻⁹ moles of solute per liter of solution."
+    },
+    {
+      "i": "percent_weight_volume",
+      "n": "Percent weight/volume",
+      "s": "% w/v",
+      "d": "mass_concentration",
+      "a": [
+        "percent w/v"
+      ],
+      "f": 10,
+      "t": "Percent weight/volume is grams of solute per 100 milliliters of solution: 1 % w/v = 10 g/L."
+    },
+    {
+      "i": "parts_per_million",
+      "n": "Parts per million",
+      "s": "ppm",
+      "d": "fraction",
+      "f": 0.000001,
+      "t": "One part per million is a dimensionless ratio of 10⁻⁶."
+    },
+    {
+      "i": "parts_per_billion",
+      "n": "Parts per billion",
+      "s": "ppb",
+      "d": "fraction",
+      "a": [
+        "ppb (fraction)"
+      ],
+      "f": 1e-9,
+      "t": "One part per billion is a dimensionless ratio of 10⁻⁹."
+    },
+    {
+      "i": "parts_per_trillion",
+      "n": "Parts per trillion",
+      "s": "ppt",
+      "d": "fraction",
+      "f": 1e-12,
+      "t": "One part per trillion is a dimensionless ratio of 10⁻¹²."
+    },
+    {
+      "i": "percent",
+      "n": "Percent",
+      "s": "%",
+      "d": "fraction",
+      "f": 0.01,
+      "t": "One percent is one part in a hundred: a dimensionless ratio of 0.01."
+    },
+    {
+      "i": "molecule",
+      "n": "Molecule",
+      "s": "molecule",
+      "d": "amount",
+      "a": [
+        "molecules (avogadro)",
+        "molecule (avogadro)"
+      ],
+      "f": 1.6605390671738466e-24,
+      "t": "One molecule, counted as an amount of substance, is 1/N_A mole, where the Avogadro constant N_A = 6.02214076 × 10²³ per mole (exact)."
+    },
+    {
+      "i": "mole_per_kilogram",
+      "n": "Mole per kilogram",
+      "s": "mol/kg",
+      "d": "molality",
+      "a": [
+        "moles per kilogram"
+      ],
+      "f": 1,
+      "t": "One mole per kilogram is a molality of one mole of solute per kilogram of solvent."
+    },
+    {
+      "i": "millimole_per_kilogram",
+      "n": "Millimole per kilogram",
+      "s": "mmol/kg",
+      "d": "molality",
+      "a": [
+        "millimoles per kilogram"
+      ],
+      "f": 0.001,
+      "t": "A millimole per kilogram is 10⁻³ mol of solute per kilogram of solvent."
+    },
+    {
+      "i": "milliequivalent_per_liter",
+      "n": "Milliequivalent per liter",
+      "s": "mEq/L",
+      "d": "molarity",
+      "a": [
+        "milliequivalents per liter"
+      ],
+      "f": 1,
+      "t": "A milliequivalent per liter is one thousandth of an equivalent of solute per liter of solution."
+    },
+    {
+      "i": "nanogram_per_milliliter",
+      "n": "Nanogram per milliliter",
+      "s": "ng/mL",
+      "d": "mass_concentration",
+      "a": [
+        "nanograms per milliliter"
+      ],
+      "f": 0.000001,
+      "t": "One nanogram per milliliter is 10⁻⁹ grams per 10⁻³ liters, or 10⁻⁶ g/L."
+    }
+  ]
+}

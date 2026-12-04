@@ -1,0 +1,317 @@
+{
+  "schemaVersion": 1,
+  "units": [
+    {
+      "i": "quettajoule",
+      "n": "Quettajoule",
+      "s": "QJ",
+      "d": "value",
+      "f": 1e+30,
+      "t": "Quettajoule is 1e+30 joule units."
+    },
+    {
+      "i": "ronnajoule",
+      "n": "Ronnajoule",
+      "s": "RJ",
+      "d": "value",
+      "f": 1e+27,
+      "t": "Ronnajoule is 1e+27 joule units."
+    },
+    {
+      "i": "yottajoule",
+      "n": "Yottajoule",
+      "s": "YJ",
+      "d": "value",
+      "f": 1e+24,
+      "t": "Yottajoule is 1e+24 joule units."
+    },
+    {
+      "i": "zettajoule",
+      "n": "Zettajoule",
+      "s": "ZJ",
+      "d": "value",
+      "f": 1e+21,
+      "t": "Zettajoule is 1e+21 joule units."
+    },
+    {
+      "i": "exajoule",
+      "n": "Exajoule",
+      "s": "EJ",
+      "d": "value",
+      "f": 1000000000000000000,
+      "t": "Exajoule is 1000000000000000000 joule units."
+    },
+    {
+      "i": "petajoule",
+      "n": "Petajoule",
+      "s": "PJ",
+      "d": "value",
+      "f": 1000000000000000,
+      "t": "Petajoule is 1000000000000000 joule units."
+    },
+    {
+      "i": "terajoule",
+      "n": "Terajoule",
+      "s": "TJ",
+      "d": "value",
+      "f": 1000000000000,
+      "t": "Terajoule is 1000000000000 joule units."
+    },
+    {
+      "i": "gigajoule",
+      "n": "Gigajoule",
+      "s": "GJ",
+      "d": "value",
+      "f": 1000000000,
+      "t": "Gigajoule is 1000000000 joule units."
+    },
+    {
+      "i": "megajoule",
+      "n": "Megajoule",
+      "s": "MJ",
+      "d": "value",
+      "f": 1000000,
+      "t": "Megajoule is 1000000 joule units."
+    },
+    {
+      "i": "kilojoule",
+      "n": "Kilojoule",
+      "s": "kJ",
+      "d": "value",
+      "f": 1000,
+      "t": "Kilojoule is 1000 joule units."
+    },
+    {
+      "i": "hectojoule",
+      "n": "Hectojoule",
+      "s": "hJ",
+      "d": "value",
+      "f": 100,
+      "t": "Hectojoule is 100 joule units."
+    },
+    {
+      "i": "decajoule",
+      "n": "Decajoule",
+      "s": "daJ",
+      "d": "value",
+      "f": 10,
+      "t": "Decajoule is 10 joule units."
+    },
+    {
+      "i": "joule",
+      "n": "Joule",
+      "s": "J",
+      "d": "value",
+      "f": 1,
+      "t": "The joule is the SI derived unit of energy."
+    },
+    {
+      "i": "decijoule",
+      "n": "Decijoule",
+      "s": "dJ",
+      "d": "value",
+      "f": 0.1,
+      "t": "Decijoule is 0.1 joule units."
+    },
+    {
+      "i": "centijoule",
+      "n": "Centijoule",
+      "s": "cJ",
+      "d": "value",
+      "f": 0.01,
+      "t": "Centijoule is 0.01 joule units."
+    },
+    {
+      "i": "millijoule",
+      "n": "Millijoule",
+      "s": "mJ",
+      "d": "value",
+      "f": 0.001,
+      "t": "Millijoule is 0.001 joule units."
+    },
+    {
+      "i": "microjoule",
+      "n": "Microjoule",
+      "s": "uJ",
+      "d": "value",
+      "f": 0.000001,
+      "t": "Microjoule is 0.000001 joule units."
+    },
+    {
+      "i": "nanojoule",
+      "n": "Nanojoule",
+      "s": "nJ",
+      "d": "value",
+      "f": 1e-9,
+      "t": "Nanojoule is 1e-9 joule units."
+    },
+    {
+      "i": "picojoule",
+      "n": "Picojoule",
+      "s": "pJ",
+      "d": "value",
+      "f": 1e-12,
+      "t": "Picojoule is 1e-12 joule units."
+    },
+    {
+      "i": "femtojoule",
+      "n": "Femtojoule",
+      "s": "fJ",
+      "d": "value",
+      "f": 1e-15,
+      "t": "Femtojoule is 1e-15 joule units."
+    },
+    {
+      "i": "attojoule",
+      "n": "Attojoule",
+      "s": "aJ",
+      "d": "value",
+      "f": 1e-18,
+      "t": "Attojoule is 1e-18 joule units."
+    },
+    {
+      "i": "zeptojoule",
+      "n": "Zeptojoule",
+      "s": "zJ",
+      "d": "value",
+      "f": 1e-21,
+      "t": "Zeptojoule is 1e-21 joule units."
+    },
+    {
+      "i": "yoctojoule",
+      "n": "Yoctojoule",
+      "s": "yJ",
+      "d": "value",
+      "f": 1e-24,
+      "t": "Yoctojoule is 1e-24 joule units."
+    },
+    {
+      "i": "rontojoule",
+      "n": "Rontojoule",
+      "s": "rJ",
+      "d": "value",
+      "f": 1e-27,
+      "t": "Rontojoule is 1e-27 joule units."
+    },
+    {
+      "i": "quectojoule",
+      "n": "Quectojoule",
+      "s": "qJ",
+      "d": "value",
+      "f": 1e-30,
+      "t": "Quectojoule is 1e-30 joule units."
+    },
+    {
+      "i": "calorie",
+      "n": "Calorie",
+      "s": "cal",
+      "d": "value",
+      "f": 4.184,
+      "t": "A thermochemical calorie is 4.184 joules."
+    },
+    {
+      "i": "kilocalorie",
+      "n": "Kilocalorie",
+      "s": "kcal",
+      "d": "value",
+      "f": 4184,
+      "t": "A kilocalorie is 1,000 calories."
+    },
+    {
+      "i": "watt_hour",
+      "n": "Watt-hour",
+      "s": "Wh",
+      "d": "value",
+      "f": 3600,
+      "t": "A watt-hour is 3,600 joules."
+    },
+    {
+      "i": "kilowatt_hour",
+      "n": "kWh",
+      "s": "kWh",
+      "d": "value",
+      "f": 3600000,
+      "t": "A kilowatt-hour is 3.6 million joules."
+    },
+    {
+      "i": "btu",
+      "n": "BTU",
+      "s": "BTU",
+      "d": "value",
+      "f": 1055.05585262,
+      "t": "British thermal unit."
+    },
+    {
+      "i": "therm_us",
+      "n": "US therm",
+      "s": "therm",
+      "d": "value",
+      "f": 105480400,
+      "t": "US therm used for natural gas energy."
+    },
+    {
+      "i": "electronvolt",
+      "n": "Electronvolt",
+      "s": "eV",
+      "d": "value",
+      "f": 1.602176634e-19,
+      "t": "An electronvolt is the energy gained by an electron across one volt."
+    },
+    {
+      "i": "erg",
+      "n": "Erg",
+      "s": "erg",
+      "d": "value",
+      "f": 1e-7,
+      "t": "An erg is a CGS energy unit."
+    },
+    {
+      "i": "foot_pound",
+      "n": "Foot-pound",
+      "s": "ft-lb",
+      "d": "value",
+      "f": 1.3558179483314003,
+      "t": "Work from one pound-force over one foot."
+    },
+    {
+      "i": "megawatt_hour",
+      "n": "Megawatt-hour",
+      "s": "MWh",
+      "d": "value",
+      "f": 3600000000,
+      "t": "A megawatt-hour is one million watt-hours, or 3.6 gigajoules."
+    },
+    {
+      "i": "ton_tnt",
+      "n": "Ton of TNT",
+      "s": "tTNT",
+      "d": "value",
+      "f": 4184000000,
+      "t": "A ton of TNT is defined by convention as exactly 4.184 gigajoules."
+    },
+    {
+      "i": "barrel_oil_equivalent",
+      "n": "Barrel of oil equivalent",
+      "s": "boe",
+      "d": "value",
+      "f": 6117863200,
+      "t": "A barrel of oil equivalent is the energy released by burning one barrel of crude oil, about 6.1179 gigajoules."
+    },
+    {
+      "i": "calorie_it",
+      "n": "Calorie (IT)",
+      "s": "cal IT",
+      "d": "value",
+      "f": 4.1868,
+      "t": "The International Table calorie is exactly 4.1868 joules."
+    },
+    {
+      "i": "hartree",
+      "n": "Hartree",
+      "s": "Eh",
+      "d": "value",
+      "f": 4.359744722206e-18,
+      "t": "The hartree is the atomic unit of energy, about 4.3597447 × 10⁻¹⁸ joules (27.211386 electronvolts)."
+    }
+  ]
+}

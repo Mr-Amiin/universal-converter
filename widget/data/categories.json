@@ -1,0 +1,714 @@
+{
+  "schemaVersion": 1,
+  "origin": "https://www.theuniversalconverter.com",
+  "unitRecordSchema": {
+    "keys": {
+      "i": "id",
+      "n": "name",
+      "s": "symbol",
+      "f": "factor (omitted for currency)",
+      "d": "dimension",
+      "m": "mode",
+      "x": "special",
+      "c": "cropBushel flag",
+      "b": "built-in dictionary alias additions",
+      "a": "unit-specific alias additions",
+      "t": "definition",
+      "z": "source aliases intentionally empty"
+    },
+    "aliases": "When z=1 use no aliases; otherwise rebuild generic aliases from id/name/symbol, then append b and a. Search id/name/symbol separately; do not treat symbols as unique identifiers.",
+    "familyMembership": "Use dimension as the default family; category files may provide familyOverrides keyed by unit id.",
+    "identity": "Use the pair (category id, unit id) as the stable identity; symbols are not unique."
+  },
+  "source": {
+    "file": "src/app.js",
+    "sha256": "05e40674e69fd3bfc90ce3fa690705b282c83ef86b1faa9f0a3277e6b5ef2f1c",
+    "extraction": "Node vm with inert DOM; source file evaluated without DOMContentLoaded callbacks"
+  },
+  "categoryCount": 27,
+  "categories": [
+    {
+      "id": "length",
+      "name": "Length Converter",
+      "description": "Convert SI, imperial, US customary, astronomical, scientific, and historical length units.",
+      "type": "linear",
+      "defaultFrom": "meter",
+      "defaultTo": "foot",
+      "note": "Length uses the meter as the base unit.",
+      "unitCount": 45,
+      "dataFile": "length.json",
+      "dataKind": "units"
+    },
+    {
+      "id": "area",
+      "name": "Area Converter",
+      "description": "Convert land, construction, mapping, survey, and scientific area units.",
+      "type": "linear",
+      "defaultFrom": "square_meter",
+      "defaultTo": "acre",
+      "note": "Area uses the square meter as the base unit.",
+      "unitCount": 37,
+      "dataFile": "area.json",
+      "dataKind": "units"
+    },
+    {
+      "id": "volume",
+      "name": "Volume Converter",
+      "description": "Convert metric, US customary, imperial, cooking, dry, and industrial volume units.",
+      "type": "linear",
+      "defaultFrom": "liter",
+      "defaultTo": "gallon_us",
+      "note": "Volume uses the cubic meter as the base unit.",
+      "unitCount": 70,
+      "dataFile": "volume.json",
+      "dataKind": "units"
+    },
+    {
+      "id": "weight",
+      "name": "Mass/Weight Converter",
+      "description": "Convert SI mass, imperial weight, jewelry, atomic, and astronomy mass units.",
+      "type": "linear",
+      "defaultFrom": "kilogram",
+      "defaultTo": "pound",
+      "note": "Mass uses the kilogram as the base unit.",
+      "unitCount": 41,
+      "dataFile": "weight.json",
+      "dataKind": "units"
+    },
+    {
+      "id": "temperature",
+      "name": "Temperature Converter",
+      "description": "Convert Celsius, Fahrenheit, Kelvin, Rankine, Delisle, Newton, Reaumur, and Romer.",
+      "type": "temperature",
+      "defaultFrom": "celsius",
+      "defaultTo": "fahrenheit",
+      "note": "Temperature conversions use absolute Kelvin internally.",
+      "unitCount": 8,
+      "dataFile": "temperature.json",
+      "dataKind": "units"
+    },
+    {
+      "id": "time",
+      "name": "Time Converter",
+      "description": "Convert SI time, civil time, historical durations, months, and years.",
+      "type": "linear",
+      "defaultFrom": "hour",
+      "defaultTo": "day",
+      "note": "Months and years use the average Gregorian year.",
+      "unitCount": 34,
+      "dataFile": "time.json",
+      "dataKind": "units"
+    },
+    {
+      "id": "speed",
+      "name": "Speed Converter",
+      "description": "Convert road, aviation, marine, lab, and scientific speed units.",
+      "type": "linear",
+      "defaultFrom": "kilometer_per_hour",
+      "defaultTo": "mile_per_hour",
+      "note": "Speed uses meters per second as the base unit.",
+      "unitCount": 38,
+      "dataFile": "speed.json",
+      "dataKind": "units"
+    },
+    {
+      "id": "pressure",
+      "name": "Pressure Converter",
+      "description": "Convert pascals, bars, PSI, atmospheres, mercury columns, water columns, and engineering pressure units.",
+      "type": "linear",
+      "defaultFrom": "pascal",
+      "defaultTo": "psi",
+      "note": "Pressure uses the pascal as the base unit.",
+      "unitCount": 37,
+      "dataFile": "pressure.json",
+      "dataKind": "units"
+    },
+    {
+      "id": "energy",
+      "name": "Energy Converter",
+      "description": "Convert joules, calories, kilowatt-hours, BTU, electronvolts, therms, and mechanical work units.",
+      "type": "linear",
+      "defaultFrom": "joule",
+      "defaultTo": "kilowatt_hour",
+      "note": "Energy uses the joule as the base unit.",
+      "unitCount": 39,
+      "dataFile": "energy.json",
+      "dataKind": "units"
+    },
+    {
+      "id": "power",
+      "name": "Power Converter",
+      "description": "Convert watts, horsepower, refrigeration tons, BTU per hour, and engineering power units.",
+      "type": "linear",
+      "defaultFrom": "watt",
+      "defaultTo": "horsepower_mechanical",
+      "note": "Power uses the watt as the base unit.",
+      "unitCount": 34,
+      "dataFile": "power.json",
+      "dataKind": "units"
+    },
+    {
+      "id": "force",
+      "name": "Force Converter",
+      "description": "Convert newtons, dynes, pound-force, kilogram-force, kips, and ounce-force.",
+      "type": "linear",
+      "defaultFrom": "newton",
+      "defaultTo": "pound_force",
+      "note": "Force uses the newton as the base unit.",
+      "unitCount": 34,
+      "dataFile": "force.json",
+      "dataKind": "units"
+    },
+    {
+      "id": "torque",
+      "name": "Torque Converter",
+      "description": "Convert newton meters, pound-feet, pound-inches, ounce-inches, and kilogram-force meters.",
+      "type": "linear",
+      "defaultFrom": "newton_meter",
+      "defaultTo": "pound_foot",
+      "note": "Torque uses the newton meter as the base unit.",
+      "unitCount": 34,
+      "dataFile": "torque.json",
+      "dataKind": "units"
+    },
+    {
+      "id": "electricity",
+      "name": "Electricity Converter",
+      "description": "Convert electrical units by family and calculate voltage, current, resistance, power, and energy with context values.",
+      "type": "electricity",
+      "defaultFrom": "volt",
+      "defaultTo": "kilovolt",
+      "note": "Electrical units convert directly within the same family; cross-family results use Ohm's law and time context.",
+      "unitCount": 209,
+      "families": [
+        {
+          "id": "voltage",
+          "label": "Voltage",
+          "unitCount": 25
+        },
+        {
+          "id": "charge",
+          "label": "Charge",
+          "unitCount": 27
+        },
+        {
+          "id": "capacitance",
+          "label": "Capacitance",
+          "unitCount": 25
+        },
+        {
+          "id": "conductance",
+          "label": "Conductance",
+          "unitCount": 25
+        },
+        {
+          "id": "current",
+          "label": "Current",
+          "unitCount": 25
+        },
+        {
+          "id": "inductance",
+          "label": "Inductance",
+          "unitCount": 25
+        },
+        {
+          "id": "power",
+          "label": "Power",
+          "unitCount": 25
+        },
+        {
+          "id": "resistance",
+          "label": "Resistance",
+          "unitCount": 25
+        },
+        {
+          "id": "magnetic_flux_density",
+          "label": "Magnetic Flux Density",
+          "unitCount": 3
+        },
+        {
+          "id": "energy",
+          "label": "Energy",
+          "unitCount": 2
+        },
+        {
+          "id": "magnetic_flux",
+          "label": "Magnetic Flux",
+          "unitCount": 2
+        }
+      ],
+      "defaultFamilyId": "voltage",
+      "dataFile": "electricity.json",
+      "dataKind": "units"
+    },
+    {
+      "id": "frequency",
+      "name": "Frequency Converter",
+      "description": "Convert hertz, SI frequency prefixes, RPM, beats per minute, and angular frequency.",
+      "type": "linear",
+      "defaultFrom": "hertz",
+      "defaultTo": "rpm",
+      "note": "Frequency uses hertz as the base unit.",
+      "unitCount": 35,
+      "dataFile": "frequency.json",
+      "dataKind": "units"
+    },
+    {
+      "id": "digital",
+      "name": "Digital Storage Converter",
+      "description": "Convert bits, bytes, decimal storage, binary storage, nibbles, and word sizes.",
+      "type": "linear",
+      "defaultFrom": "byte",
+      "defaultTo": "megabyte",
+      "note": "Digital storage uses bits as the base unit.",
+      "unitCount": 26,
+      "dataFile": "digital.json",
+      "dataKind": "units"
+    },
+    {
+      "id": "angle",
+      "name": "Angle Converter",
+      "description": "Convert radians, degrees, gradians, turns, arcminutes, arcseconds, and milliradians.",
+      "type": "linear",
+      "defaultFrom": "degree",
+      "defaultTo": "radian",
+      "note": "Angle uses radians as the base unit.",
+      "unitCount": 9,
+      "dataFile": "angle.json",
+      "dataKind": "units"
+    },
+    {
+      "id": "density",
+      "name": "Density Converter",
+      "description": "Convert thousands of mass-per-volume density combinations for science, engineering, agriculture, and fluids.",
+      "type": "linear",
+      "defaultFrom": "kilogram_per_cubic_meter",
+      "defaultTo": "pound_per_cubic_foot",
+      "note": "Density uses kilograms per cubic meter as the base unit.",
+      "unitCount": 2760,
+      "dataFile": "density.json",
+      "dataKind": "ratio-descriptor"
+    },
+    {
+      "id": "flow",
+      "name": "Flow Rate Converter",
+      "description": "Convert volumetric flow rates across metric, US, imperial, industrial, and scientific units.",
+      "type": "linear",
+      "defaultFrom": "liter_per_second",
+      "defaultTo": "gallon_us_per_minute",
+      "note": "Flow rate uses cubic meters per second as the base unit.",
+      "unitCount": 2349,
+      "dataFile": "flow.json",
+      "dataKind": "ratio-descriptor"
+    },
+    {
+      "id": "fuel_economy",
+      "name": "Fuel Economy Converter",
+      "description": "Convert MPG, km/L, L/100 km, and related transport fuel economy units.",
+      "type": "fuel",
+      "defaultFrom": "mile_per_gallon_us",
+      "defaultTo": "liter_per_100_kilometer",
+      "note": "Fuel economy converts between distance-per-volume and volume-per-distance formats.",
+      "unitCount": 9,
+      "dataFile": "fuel_economy.json",
+      "dataKind": "units"
+    },
+    {
+      "id": "radiation",
+      "name": "Radiation Converter",
+      "description": "Convert radioactivity, absorbed dose, and equivalent dose units by compatible radiation family.",
+      "type": "multi",
+      "defaultFrom": "gray",
+      "defaultTo": "rad_absorbed",
+      "note": "Radiation conversions are dimension-aware.",
+      "unitCount": 69,
+      "families": [
+        {
+          "id": "absorbed_dose",
+          "label": "Absorbed Dose",
+          "unitCount": 26
+        },
+        {
+          "id": "equivalent_dose",
+          "label": "Equivalent Dose",
+          "unitCount": 27
+        },
+        {
+          "id": "activity",
+          "label": "Activity",
+          "unitCount": 10
+        },
+        {
+          "id": "equivalent_dose_rate",
+          "label": "Equivalent Dose Rate",
+          "unitCount": 3
+        },
+        {
+          "id": "exposure",
+          "label": "Exposure",
+          "unitCount": 3
+        }
+      ],
+      "defaultFamilyId": "absorbed_dose",
+      "dataFile": "radiation.json",
+      "dataKind": "units"
+    },
+    {
+      "id": "chemistry",
+      "name": "Chemistry Converter",
+      "description": "Convert concentration, molarity, amount, and laboratory scientific units by compatible family.",
+      "type": "multi",
+      "defaultFrom": "gram_per_liter",
+      "defaultTo": "milligram_per_liter",
+      "note": "Chemistry conversions are dimension-aware.",
+      "unitCount": 77,
+      "families": [
+        {
+          "id": "mass_concentration",
+          "label": "Mass Concentration",
+          "unitCount": 40
+        },
+        {
+          "id": "amount",
+          "label": "Amount",
+          "unitCount": 26
+        },
+        {
+          "id": "molarity",
+          "label": "Molarity",
+          "unitCount": 5
+        },
+        {
+          "id": "fraction",
+          "label": "Fraction",
+          "unitCount": 4
+        },
+        {
+          "id": "molality",
+          "label": "Molality",
+          "unitCount": 2
+        }
+      ],
+      "defaultFamilyId": "mass_concentration",
+      "dataFile": "chemistry.json",
+      "dataKind": "units"
+    },
+    {
+      "id": "agriculture",
+      "name": "Agriculture Converter",
+      "description": "Convert acres, hectares, yield, seed, fertilizer, irrigation, and application-rate units.",
+      "type": "multi",
+      "defaultFrom": "acre",
+      "defaultTo": "hectare",
+      "note": "Agriculture conversions are grouped by area, mass rate, liquid rate, and yield rate.",
+      "unitCount": 111,
+      "families": [
+        {
+          "id": "area",
+          "label": "Area",
+          "unitCount": 6
+        },
+        {
+          "id": "mass_application_rate",
+          "label": "Mass Application Rate",
+          "unitCount": 45
+        },
+        {
+          "id": "liquid_application_rate",
+          "label": "Liquid Application Rate",
+          "unitCount": 43
+        },
+        {
+          "id": "yield_rate",
+          "label": "Yield Rate",
+          "unitCount": 6
+        },
+        {
+          "id": "mass",
+          "label": "Mass",
+          "unitCount": 4
+        },
+        {
+          "id": "volume",
+          "label": "Volume",
+          "unitCount": 4
+        },
+        {
+          "id": "seed_rate",
+          "label": "Seed Rate",
+          "unitCount": 3
+        }
+      ],
+      "defaultFamilyId": "area",
+      "dataFile": "agriculture.json",
+      "dataKind": "units"
+    },
+    {
+      "id": "cooking",
+      "name": "Cooking Converter",
+      "description": "Convert cooking volume and mass units used in recipes and nutrition workflows.",
+      "type": "multi",
+      "defaultFrom": "cup_us",
+      "defaultTo": "milliliter",
+      "note": "Cooking units are dimension-aware because volume and mass require density to mix.",
+      "unitCount": 22,
+      "families": [
+        {
+          "id": "volume",
+          "label": "Volume",
+          "unitCount": 17
+        },
+        {
+          "id": "mass",
+          "label": "Mass",
+          "unitCount": 5
+        }
+      ],
+      "defaultFamilyId": "volume",
+      "dataFile": "cooking.json",
+      "dataKind": "units"
+    },
+    {
+      "id": "astronomy",
+      "name": "Astronomy Converter",
+      "description": "Convert astronomical length, mass, time, and distance units by compatible family.",
+      "type": "multi",
+      "defaultFrom": "astronomical_unit",
+      "defaultTo": "light_year",
+      "note": "Astronomy conversions are dimension-aware.",
+      "unitCount": 25,
+      "families": [
+        {
+          "id": "distance",
+          "label": "Distance",
+          "unitCount": 13
+        },
+        {
+          "id": "time",
+          "label": "Time",
+          "unitCount": 7
+        },
+        {
+          "id": "mass",
+          "label": "Mass",
+          "unitCount": 5
+        }
+      ],
+      "defaultFamilyId": "distance",
+      "dataFile": "astronomy.json",
+      "dataKind": "units"
+    },
+    {
+      "id": "engineering",
+      "name": "Engineering Converter",
+      "description": "Convert common stress, force, torque, power, and energy units used in engineering.",
+      "type": "multi",
+      "defaultFrom": "psi",
+      "defaultTo": "pascal",
+      "note": "Engineering units are grouped by compatible dimensions.",
+      "unitCount": 191,
+      "families": [
+        {
+          "id": "stress_pressure",
+          "label": "Stress Pressure",
+          "unitCount": 35
+        },
+        {
+          "id": "energy",
+          "label": "Energy",
+          "unitCount": 34
+        },
+        {
+          "id": "force",
+          "label": "Force",
+          "unitCount": 30
+        },
+        {
+          "id": "power",
+          "label": "Power",
+          "unitCount": 30
+        },
+        {
+          "id": "torque",
+          "label": "Torque",
+          "unitCount": 29
+        },
+        {
+          "id": "area_moment_of_inertia",
+          "label": "Area Moment Of Inertia",
+          "unitCount": 4
+        },
+        {
+          "id": "kinematic_viscosity",
+          "label": "Kinematic Viscosity",
+          "unitCount": 4
+        },
+        {
+          "id": "dynamic_viscosity",
+          "label": "Dynamic Viscosity",
+          "unitCount": 3
+        },
+        {
+          "id": "specific_heat",
+          "label": "Specific Heat",
+          "unitCount": 3
+        },
+        {
+          "id": "thermal_conductivity",
+          "label": "Thermal Conductivity",
+          "unitCount": 3
+        },
+        {
+          "id": "fracture_toughness",
+          "label": "Fracture Toughness",
+          "unitCount": 2
+        },
+        {
+          "id": "heat_flux",
+          "label": "Heat Flux",
+          "unitCount": 2
+        },
+        {
+          "id": "heat_transfer_coefficient",
+          "label": "Heat Transfer Coefficient",
+          "unitCount": 2
+        },
+        {
+          "id": "mass_flow",
+          "label": "Mass Flow",
+          "unitCount": 2
+        },
+        {
+          "id": "mass_moment_of_inertia",
+          "label": "Mass Moment Of Inertia",
+          "unitCount": 2
+        },
+        {
+          "id": "stiffness",
+          "label": "Stiffness",
+          "unitCount": 2
+        },
+        {
+          "id": "torsional_stiffness",
+          "label": "Torsional Stiffness",
+          "unitCount": 2
+        },
+        {
+          "id": "unit_weight",
+          "label": "Unit Weight",
+          "unitCount": 2
+        }
+      ],
+      "defaultFamilyId": "stress_pressure",
+      "dataFile": "engineering.json",
+      "dataKind": "units"
+    },
+    {
+      "id": "scientific",
+      "name": "Scientific Units Converter",
+      "description": "Convert SI derived units, scientific notation-friendly units, atomic units, and lab measurements.",
+      "type": "multi",
+      "defaultFrom": "angstrom",
+      "defaultTo": "nanometer",
+      "note": "Scientific units are grouped by compatible dimensions.",
+      "unitCount": 79,
+      "families": [
+        {
+          "id": "length",
+          "label": "Length",
+          "unitCount": 8
+        },
+        {
+          "id": "frequency",
+          "label": "Frequency",
+          "unitCount": 29
+        },
+        {
+          "id": "energy",
+          "label": "Energy",
+          "unitCount": 10
+        },
+        {
+          "id": "mass",
+          "label": "Mass",
+          "unitCount": 5
+        },
+        {
+          "id": "pressure",
+          "label": "Pressure",
+          "unitCount": 4
+        },
+        {
+          "id": "illuminance",
+          "label": "Illuminance",
+          "unitCount": 3
+        },
+        {
+          "id": "luminance",
+          "label": "Luminance",
+          "unitCount": 3
+        },
+        {
+          "id": "area",
+          "label": "Area",
+          "unitCount": 2
+        },
+        {
+          "id": "dipole_moment",
+          "label": "Dipole Moment",
+          "unitCount": 2
+        },
+        {
+          "id": "dynamic_viscosity",
+          "label": "Dynamic Viscosity",
+          "unitCount": 2
+        },
+        {
+          "id": "force",
+          "label": "Force",
+          "unitCount": 2
+        },
+        {
+          "id": "magnetic_field_strength",
+          "label": "Magnetic Field Strength",
+          "unitCount": 2
+        },
+        {
+          "id": "magnetic_flux",
+          "label": "Magnetic Flux",
+          "unitCount": 2
+        },
+        {
+          "id": "magnetic_flux_density",
+          "label": "Magnetic Flux Density",
+          "unitCount": 2
+        },
+        {
+          "id": "molar_mass",
+          "label": "Molar Mass",
+          "unitCount": 2
+        },
+        {
+          "id": "time",
+          "label": "Time",
+          "unitCount": 2
+        }
+      ],
+      "defaultFamilyId": "length",
+      "dataFile": "scientific.json",
+      "dataKind": "units"
+    },
+    {
+      "id": "currency",
+      "name": "Currency Converter",
+      "description": "Convert major world currencies.",
+      "type": "currency",
+      "defaultFrom": "USD",
+      "defaultTo": "EUR",
+      "note": "Results update instantly as you type.",
+      "unitCount": 156,
+      "dataFile": "currency.json",
+      "dataKind": "units"
+    }
+  ]
+}

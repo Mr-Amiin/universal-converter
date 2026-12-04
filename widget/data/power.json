@@ -1,0 +1,278 @@
+{
+  "schemaVersion": 1,
+  "units": [
+    {
+      "i": "quettawatt",
+      "n": "Quettawatt",
+      "s": "QW",
+      "d": "value",
+      "f": 1e+30,
+      "t": "Quettawatt is 1e+30 watt units."
+    },
+    {
+      "i": "ronnawatt",
+      "n": "Ronnawatt",
+      "s": "RW",
+      "d": "value",
+      "f": 1e+27,
+      "t": "Ronnawatt is 1e+27 watt units."
+    },
+    {
+      "i": "yottawatt",
+      "n": "Yottawatt",
+      "s": "YW",
+      "d": "value",
+      "f": 1e+24,
+      "t": "Yottawatt is 1e+24 watt units."
+    },
+    {
+      "i": "zettawatt",
+      "n": "Zettawatt",
+      "s": "ZW",
+      "d": "value",
+      "f": 1e+21,
+      "t": "Zettawatt is 1e+21 watt units."
+    },
+    {
+      "i": "exawatt",
+      "n": "Exawatt",
+      "s": "EW",
+      "d": "value",
+      "f": 1000000000000000000,
+      "t": "Exawatt is 1000000000000000000 watt units."
+    },
+    {
+      "i": "petawatt",
+      "n": "Petawatt",
+      "s": "PW",
+      "d": "value",
+      "f": 1000000000000000,
+      "t": "Petawatt is 1000000000000000 watt units."
+    },
+    {
+      "i": "terawatt",
+      "n": "Terawatt",
+      "s": "TW",
+      "d": "value",
+      "f": 1000000000000,
+      "t": "Terawatt is 1000000000000 watt units."
+    },
+    {
+      "i": "gigawatt",
+      "n": "Gigawatt",
+      "s": "GW",
+      "d": "value",
+      "f": 1000000000,
+      "t": "Gigawatt is 1000000000 watt units."
+    },
+    {
+      "i": "megawatt",
+      "n": "Megawatt",
+      "s": "MW",
+      "d": "value",
+      "f": 1000000,
+      "t": "Megawatt is 1000000 watt units."
+    },
+    {
+      "i": "kilowatt",
+      "n": "Kilowatt",
+      "s": "kW",
+      "d": "value",
+      "f": 1000,
+      "t": "Kilowatt is 1000 watt units."
+    },
+    {
+      "i": "hectowatt",
+      "n": "Hectowatt",
+      "s": "hW",
+      "d": "value",
+      "f": 100,
+      "t": "Hectowatt is 100 watt units."
+    },
+    {
+      "i": "decawatt",
+      "n": "Decawatt",
+      "s": "daW",
+      "d": "value",
+      "f": 10,
+      "t": "Decawatt is 10 watt units."
+    },
+    {
+      "i": "watt",
+      "n": "Watt",
+      "s": "W",
+      "d": "value",
+      "f": 1,
+      "t": "The watt is one joule per second."
+    },
+    {
+      "i": "deciwatt",
+      "n": "Deciwatt",
+      "s": "dW",
+      "d": "value",
+      "f": 0.1,
+      "t": "Deciwatt is 0.1 watt units."
+    },
+    {
+      "i": "centiwatt",
+      "n": "Centiwatt",
+      "s": "cW",
+      "d": "value",
+      "f": 0.01,
+      "t": "Centiwatt is 0.01 watt units."
+    },
+    {
+      "i": "milliwatt",
+      "n": "Milliwatt",
+      "s": "mW",
+      "d": "value",
+      "f": 0.001,
+      "t": "Milliwatt is 0.001 watt units."
+    },
+    {
+      "i": "microwatt",
+      "n": "Microwatt",
+      "s": "uW",
+      "d": "value",
+      "f": 0.000001,
+      "t": "Microwatt is 0.000001 watt units."
+    },
+    {
+      "i": "nanowatt",
+      "n": "Nanowatt",
+      "s": "nW",
+      "d": "value",
+      "f": 1e-9,
+      "t": "Nanowatt is 1e-9 watt units."
+    },
+    {
+      "i": "picowatt",
+      "n": "Picowatt",
+      "s": "pW",
+      "d": "value",
+      "f": 1e-12,
+      "t": "Picowatt is 1e-12 watt units."
+    },
+    {
+      "i": "femtowatt",
+      "n": "Femtowatt",
+      "s": "fW",
+      "d": "value",
+      "f": 1e-15,
+      "t": "Femtowatt is 1e-15 watt units."
+    },
+    {
+      "i": "attowatt",
+      "n": "Attowatt",
+      "s": "aW",
+      "d": "value",
+      "f": 1e-18,
+      "t": "Attowatt is 1e-18 watt units."
+    },
+    {
+      "i": "zeptowatt",
+      "n": "Zeptowatt",
+      "s": "zW",
+      "d": "value",
+      "f": 1e-21,
+      "t": "Zeptowatt is 1e-21 watt units."
+    },
+    {
+      "i": "yoctowatt",
+      "n": "Yoctowatt",
+      "s": "yW",
+      "d": "value",
+      "f": 1e-24,
+      "t": "Yoctowatt is 1e-24 watt units."
+    },
+    {
+      "i": "rontowatt",
+      "n": "Rontowatt",
+      "s": "rW",
+      "d": "value",
+      "f": 1e-27,
+      "t": "Rontowatt is 1e-27 watt units."
+    },
+    {
+      "i": "quectowatt",
+      "n": "Quectowatt",
+      "s": "qW",
+      "d": "value",
+      "f": 1e-30,
+      "t": "Quectowatt is 1e-30 watt units."
+    },
+    {
+      "i": "horsepower_mechanical",
+      "n": "Horsepower",
+      "s": "hp",
+      "d": "value",
+      "f": 745.6998715822702,
+      "t": "Mechanical horsepower."
+    },
+    {
+      "i": "horsepower_metric",
+      "n": "Metric horsepower",
+      "s": "PS",
+      "d": "value",
+      "f": 735.49875,
+      "t": "Metric horsepower."
+    },
+    {
+      "i": "btu_hour",
+      "n": "BTU per hour",
+      "s": "BTU/h",
+      "d": "value",
+      "f": 0.2930710701722222,
+      "t": "Power rate using BTU per hour."
+    },
+    {
+      "i": "ton_refrigeration",
+      "n": "Ton of refrigeration",
+      "s": "TR",
+      "d": "value",
+      "f": 3516.8528420667,
+      "t": "Cooling power equal to 12,000 BTU/h."
+    },
+    {
+      "i": "foot_pound_second",
+      "n": "Foot-pound per second",
+      "s": "ft-lb/s",
+      "d": "value",
+      "f": 1.3558179483314003,
+      "t": "Mechanical power rate."
+    },
+    {
+      "i": "joule_per_second",
+      "n": "Joule per second",
+      "s": "J/s",
+      "d": "value",
+      "f": 1,
+      "t": "One joule per second is one watt."
+    },
+    {
+      "i": "kilocalorie_per_hour",
+      "n": "Kilocalorie per hour",
+      "s": "kcal/h",
+      "d": "value",
+      "f": 1.163,
+      "t": "One International Table kilocalorie per hour is 1.163 watts."
+    },
+    {
+      "i": "boiler_horsepower",
+      "n": "Boiler horsepower",
+      "s": "bhp",
+      "d": "value",
+      "f": 9810.55407401514,
+      "t": "A boiler horsepower is 33,475 BTU per hour, about 9.81 kilowatts."
+    },
+    {
+      "i": "dbm",
+      "n": "dBm",
+      "s": "dBm",
+      "d": "value",
+      "f": 1,
+      "x": "dbm",
+      "t": "dBm is a logarithmic power level referenced to one milliwatt: P(dBm) = 10 · log₁₀(P / 1 mW)."
+    }
+  ]
+}

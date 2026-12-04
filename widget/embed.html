@@ -1,0 +1,112 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="robots" content="noindex">
+  <meta name="description" content="How to embed The Universal Converter unit-conversion widget on your website.">
+  <meta name="color-scheme" content="light dark">
+  <title>Embed the Unit Converter | The Universal Converter</title>
+  <style>
+    :root { color-scheme: light dark; font-family: system-ui, -apple-system, BlinkMacSystemFont, "Segoe UI", sans-serif; }
+    * { box-sizing: border-box; }
+    body { margin: 0; background: #f5f7fa; color: #172033; line-height: 1.6; }
+    main { width: min(900px, calc(100% - 32px)); margin: 0 auto; padding: 36px 0 56px; }
+    h1, h2 { line-height: 1.2; }
+    h1 { margin: 0 0 12px; font-size: clamp(1.9rem, 5vw, 2.8rem); }
+    h2 { margin: 32px 0 10px; font-size: 1.35rem; }
+    p { margin: 10px 0; }
+    a { color: #1459b8; }
+    .intro { color: #46536a; font-size: 1.08rem; }
+    .panel { margin-top: 22px; padding: 20px; border: 1px solid #d6deea; border-radius: 14px; background: #fff; }
+    pre { overflow-x: auto; margin: 12px 0 0; padding: 16px; border-radius: 9px; background: #101827; color: #e7edf8; font: 0.9rem/1.55 ui-monospace, SFMono-Regular, Consolas, monospace; white-space: pre; }
+    code { font-family: ui-monospace, SFMono-Regular, Consolas, monospace; }
+    .demo-button { margin-top: 12px; padding: 11px 17px; border: 0; border-radius: 8px; background: #1559b7; color: #fff; font: inherit; font-weight: 650; cursor: pointer; }
+    .demo-button:focus-visible { outline: 3px solid #f0b429; outline-offset: 3px; }
+    .demo-frame { min-height: 68px; margin-top: 14px; overflow: hidden; border: 1px dashed #a8b6ca; border-radius: 10px; background: #f8fafc; }
+    .demo-status { min-height: 24px; color: #46536a; }
+    .note { padding-left: 14px; border-left: 3px solid #9aa9bd; color: #46536a; }
+    footer { margin-top: 34px; padding-top: 16px; border-top: 1px solid #d6deea; color: #526078; font-size: 0.92rem; }
+    @media (prefers-color-scheme: dark) {
+      body { background: #101722; color: #e8edf5; }
+      .intro, .note, .demo-status, footer { color: #b3c0d2; }
+      .panel { background: #182331; border-color: #354459; }
+      .demo-frame { background: #131e2b; border-color: #53647d; }
+      a { color: #91bdff; }
+      footer { border-color: #354459; }
+    }
+  </style>
+</head>
+<body>
+  <main>
+    <h1>Embed the unit converter</h1>
+    <p class="intro">Add The Universal Converter to a page on your website with a small script snippet. The converter runs in an isolated iframe and does not add advertisements, ad placeholders or analytics to your page.</p>
+
+    <section class="panel" aria-labelledby="loader-heading">
+      <h2 id="loader-heading">Recommended: loader snippet</h2>
+      <p>Add an empty container where the converter should appear, then include the loader once for that container.</p>
+      <pre><code>&lt;div id="uc-converter"&gt;&lt;/div&gt;
+&lt;script
+  src="https://www.theuniversalconverter.com/widget/embed.v1.js?v=1.0.0"
+  data-target="uc-converter"
+  defer
+&gt;&lt;/script&gt;</code></pre>
+      <p>The only loader setting is <code>data-target</code>, which names the container element. The loader reads its own script URL to determine the widget host.</p>
+    </section>
+
+    <section class="panel" aria-labelledby="direct-heading">
+      <h2 id="direct-heading">Direct iframe option</h2>
+      <p>Use this when you prefer to create the iframe yourself. Keep the trailing slash after <code>/widget/</code>.</p>
+      <pre><code>&lt;iframe
+  src="https://www.theuniversalconverter.com/widget/?v=5.0.0"
+  title="Unit converter from The Universal Converter"
+  width="100%"
+  height="900"
+  loading="lazy"
+  referrerpolicy="strict-origin-when-cross-origin"
+&gt;&lt;/iframe&gt;</code></pre>
+      <p>Start with a height of 900 pixels and adjust it to suit your page. The widget remains usable with its own scrolling when its content is taller than the frame.</p>
+    </section>
+
+    <section class="panel" aria-labelledby="sandbox-heading">
+      <h2 id="sandbox-heading">Optional iframe sandbox</h2>
+      <p>For a widget hosted on a different origin from the page containing the iframe, you may add this restricted sandbox attribute to the direct iframe:</p>
+      <pre><code>sandbox="allow-scripts allow-same-origin allow-popups allow-popups-to-escape-sandbox"</code></pre>
+      <p class="note"><strong>Same-origin warning:</strong> do not use the combination of <code>allow-scripts</code> and <code>allow-same-origin</code> when the parent page and the widget have the same origin. In that situation, the framed page may be able to remove its sandbox. The live demo below is same-origin and therefore intentionally does not set a sandbox attribute.</p>
+      <p>Sandboxing can restrict browser features. Test any sandbox configuration on your own host page before publishing it.</p>
+    </section>
+
+    <section class="panel" aria-labelledby="demo-heading">
+      <h2 id="demo-heading">Live demo</h2>
+      <p>The converter iframe is not requested until you activate the button.</p>
+      <button class="demo-button" id="loadDemo" type="button" aria-controls="demoFrame">Load converter demo</button>
+      <p class="demo-status" id="demoStatus" role="status" aria-live="polite">Demo not loaded.</p>
+      <div class="demo-frame" id="demoFrame"></div>
+    </section>
+
+    <footer>
+      <a href="https://www.theuniversalconverter.com/">The Universal Converter</a>
+      <span> · Free unit conversion</span>
+    </footer>
+  </main>
+  <script>
+    (function () {
+      'use strict';
+      var button = document.getElementById('loadDemo');
+      var target = document.getElementById('demoFrame');
+      var status = document.getElementById('demoStatus');
+      button.addEventListener('click', function () {
+        if (target.querySelector('iframe')) return;
+        status.textContent = 'Loading the converter demo…';
+        var loader = document.createElement('script');
+        loader.src = 'embed.v1.js?v=1.0.0';
+        loader.setAttribute('data-target', 'demoFrame');
+        loader.onload = function () { status.textContent = 'Converter iframe added. The converter is loading inside the frame.'; };
+        loader.onerror = function () { status.textContent = 'The demo could not be loaded. Please try again later.'; };
+        document.body.appendChild(loader);
+        button.disabled = true;
+      });
+    })();
+  </script>
+</body>
+</html>

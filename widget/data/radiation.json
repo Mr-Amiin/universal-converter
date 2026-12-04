@@ -1,0 +1,570 @@
+{
+  "schemaVersion": 1,
+  "units": [
+    {
+      "i": "becquerel",
+      "n": "Becquerel",
+      "s": "Bq",
+      "d": "activity",
+      "f": 1,
+      "t": "Becquerel is one radioactive decay per second."
+    },
+    {
+      "i": "curie",
+      "n": "Curie",
+      "s": "Ci",
+      "d": "activity",
+      "f": 37000000000,
+      "t": "Curie is 3.7e10 becquerels."
+    },
+    {
+      "i": "gray",
+      "n": "Gray",
+      "s": "Gy",
+      "d": "absorbed_dose",
+      "f": 1,
+      "t": "Gray is absorbed dose in joules per kilogram."
+    },
+    {
+      "i": "rad_absorbed",
+      "n": "Rad",
+      "s": "rad",
+      "d": "absorbed_dose",
+      "f": 0.01,
+      "t": "Rad is 0.01 gray."
+    },
+    {
+      "i": "sievert",
+      "n": "Sievert",
+      "s": "Sv",
+      "d": "equivalent_dose",
+      "f": 1,
+      "t": "Sievert is equivalent dose."
+    },
+    {
+      "i": "rem",
+      "n": "Rem",
+      "s": "rem",
+      "d": "equivalent_dose",
+      "f": 0.01,
+      "t": "Rem is 0.01 sievert."
+    },
+    {
+      "i": "quettagray",
+      "n": "Quettagray",
+      "s": "QGy",
+      "d": "absorbed_dose",
+      "f": 1e+30,
+      "t": "Quettagray is 1e+30 gray units."
+    },
+    {
+      "i": "ronnagray",
+      "n": "Ronnagray",
+      "s": "RGy",
+      "d": "absorbed_dose",
+      "f": 1e+27,
+      "t": "Ronnagray is 1e+27 gray units."
+    },
+    {
+      "i": "yottagray",
+      "n": "Yottagray",
+      "s": "YGy",
+      "d": "absorbed_dose",
+      "f": 1e+24,
+      "t": "Yottagray is 1e+24 gray units."
+    },
+    {
+      "i": "zettagray",
+      "n": "Zettagray",
+      "s": "ZGy",
+      "d": "absorbed_dose",
+      "f": 1e+21,
+      "t": "Zettagray is 1e+21 gray units."
+    },
+    {
+      "i": "exagray",
+      "n": "Exagray",
+      "s": "EGy",
+      "d": "absorbed_dose",
+      "f": 1000000000000000000,
+      "t": "Exagray is 1000000000000000000 gray units."
+    },
+    {
+      "i": "petagray",
+      "n": "Petagray",
+      "s": "PGy",
+      "d": "absorbed_dose",
+      "f": 1000000000000000,
+      "t": "Petagray is 1000000000000000 gray units."
+    },
+    {
+      "i": "teragray",
+      "n": "Teragray",
+      "s": "TGy",
+      "d": "absorbed_dose",
+      "f": 1000000000000,
+      "t": "Teragray is 1000000000000 gray units."
+    },
+    {
+      "i": "gigagray",
+      "n": "Gigagray",
+      "s": "GGy",
+      "d": "absorbed_dose",
+      "f": 1000000000,
+      "t": "Gigagray is 1000000000 gray units."
+    },
+    {
+      "i": "megagray",
+      "n": "Megagray",
+      "s": "MGy",
+      "d": "absorbed_dose",
+      "f": 1000000,
+      "t": "Megagray is 1000000 gray units."
+    },
+    {
+      "i": "kilogray",
+      "n": "Kilogray",
+      "s": "kGy",
+      "d": "absorbed_dose",
+      "f": 1000,
+      "t": "Kilogray is 1000 gray units."
+    },
+    {
+      "i": "hectogray",
+      "n": "Hectogray",
+      "s": "hGy",
+      "d": "absorbed_dose",
+      "f": 100,
+      "t": "Hectogray is 100 gray units."
+    },
+    {
+      "i": "decagray",
+      "n": "Decagray",
+      "s": "daGy",
+      "d": "absorbed_dose",
+      "f": 10,
+      "t": "Decagray is 10 gray units."
+    },
+    {
+      "i": "decigray",
+      "n": "Decigray",
+      "s": "dGy",
+      "d": "absorbed_dose",
+      "f": 0.1,
+      "t": "Decigray is 0.1 gray units."
+    },
+    {
+      "i": "centigray",
+      "n": "Centigray",
+      "s": "cGy",
+      "d": "absorbed_dose",
+      "f": 0.01,
+      "t": "Centigray is 0.01 gray units."
+    },
+    {
+      "i": "milligray",
+      "n": "Milligray",
+      "s": "mGy",
+      "d": "absorbed_dose",
+      "f": 0.001,
+      "t": "Milligray is 0.001 gray units."
+    },
+    {
+      "i": "microgray",
+      "n": "Microgray",
+      "s": "uGy",
+      "d": "absorbed_dose",
+      "f": 0.000001,
+      "t": "Microgray is 0.000001 gray units."
+    },
+    {
+      "i": "nanogray",
+      "n": "Nanogray",
+      "s": "nGy",
+      "d": "absorbed_dose",
+      "f": 1e-9,
+      "t": "Nanogray is 1e-9 gray units."
+    },
+    {
+      "i": "picogray",
+      "n": "Picogray",
+      "s": "pGy",
+      "d": "absorbed_dose",
+      "f": 1e-12,
+      "t": "Picogray is 1e-12 gray units."
+    },
+    {
+      "i": "femtogray",
+      "n": "Femtogray",
+      "s": "fGy",
+      "d": "absorbed_dose",
+      "f": 1e-15,
+      "t": "Femtogray is 1e-15 gray units."
+    },
+    {
+      "i": "attogray",
+      "n": "Attogray",
+      "s": "aGy",
+      "d": "absorbed_dose",
+      "f": 1e-18,
+      "t": "Attogray is 1e-18 gray units."
+    },
+    {
+      "i": "zeptogray",
+      "n": "Zeptogray",
+      "s": "zGy",
+      "d": "absorbed_dose",
+      "f": 1e-21,
+      "t": "Zeptogray is 1e-21 gray units."
+    },
+    {
+      "i": "yoctogray",
+      "n": "Yoctogray",
+      "s": "yGy",
+      "d": "absorbed_dose",
+      "f": 1e-24,
+      "t": "Yoctogray is 1e-24 gray units."
+    },
+    {
+      "i": "rontogray",
+      "n": "Rontogray",
+      "s": "rGy",
+      "d": "absorbed_dose",
+      "f": 1e-27,
+      "t": "Rontogray is 1e-27 gray units."
+    },
+    {
+      "i": "quectogray",
+      "n": "Quectogray",
+      "s": "qGy",
+      "d": "absorbed_dose",
+      "f": 1e-30,
+      "t": "Quectogray is 1e-30 gray units."
+    },
+    {
+      "i": "quettasievert",
+      "n": "Quettasievert",
+      "s": "QSv",
+      "d": "equivalent_dose",
+      "f": 1e+30,
+      "t": "Quettasievert is 1e+30 sievert units."
+    },
+    {
+      "i": "ronnasievert",
+      "n": "Ronnasievert",
+      "s": "RSv",
+      "d": "equivalent_dose",
+      "f": 1e+27,
+      "t": "Ronnasievert is 1e+27 sievert units."
+    },
+    {
+      "i": "yottasievert",
+      "n": "Yottasievert",
+      "s": "YSv",
+      "d": "equivalent_dose",
+      "f": 1e+24,
+      "t": "Yottasievert is 1e+24 sievert units."
+    },
+    {
+      "i": "zettasievert",
+      "n": "Zettasievert",
+      "s": "ZSv",
+      "d": "equivalent_dose",
+      "f": 1e+21,
+      "t": "Zettasievert is 1e+21 sievert units."
+    },
+    {
+      "i": "exasievert",
+      "n": "Exasievert",
+      "s": "ESv",
+      "d": "equivalent_dose",
+      "f": 1000000000000000000,
+      "t": "Exasievert is 1000000000000000000 sievert units."
+    },
+    {
+      "i": "petasievert",
+      "n": "Petasievert",
+      "s": "PSv",
+      "d": "equivalent_dose",
+      "f": 1000000000000000,
+      "t": "Petasievert is 1000000000000000 sievert units."
+    },
+    {
+      "i": "terasievert",
+      "n": "Terasievert",
+      "s": "TSv",
+      "d": "equivalent_dose",
+      "f": 1000000000000,
+      "t": "Terasievert is 1000000000000 sievert units."
+    },
+    {
+      "i": "gigasievert",
+      "n": "Gigasievert",
+      "s": "GSv",
+      "d": "equivalent_dose",
+      "f": 1000000000,
+      "t": "Gigasievert is 1000000000 sievert units."
+    },
+    {
+      "i": "megasievert",
+      "n": "Megasievert",
+      "s": "MSv",
+      "d": "equivalent_dose",
+      "f": 1000000,
+      "t": "Megasievert is 1000000 sievert units."
+    },
+    {
+      "i": "kilosievert",
+      "n": "Kilosievert",
+      "s": "kSv",
+      "d": "equivalent_dose",
+      "f": 1000,
+      "t": "Kilosievert is 1000 sievert units."
+    },
+    {
+      "i": "hectosievert",
+      "n": "Hectosievert",
+      "s": "hSv",
+      "d": "equivalent_dose",
+      "f": 100,
+      "t": "Hectosievert is 100 sievert units."
+    },
+    {
+      "i": "decasievert",
+      "n": "Decasievert",
+      "s": "daSv",
+      "d": "equivalent_dose",
+      "f": 10,
+      "t": "Decasievert is 10 sievert units."
+    },
+    {
+      "i": "decisievert",
+      "n": "Decisievert",
+      "s": "dSv",
+      "d": "equivalent_dose",
+      "f": 0.1,
+      "t": "Decisievert is 0.1 sievert units."
+    },
+    {
+      "i": "centisievert",
+      "n": "Centisievert",
+      "s": "cSv",
+      "d": "equivalent_dose",
+      "f": 0.01,
+      "t": "Centisievert is 0.01 sievert units."
+    },
+    {
+      "i": "millisievert",
+      "n": "Millisievert",
+      "s": "mSv",
+      "d": "equivalent_dose",
+      "f": 0.001,
+      "t": "Millisievert is 0.001 sievert units."
+    },
+    {
+      "i": "microsievert",
+      "n": "Microsievert",
+      "s": "uSv",
+      "d": "equivalent_dose",
+      "f": 0.000001,
+      "t": "Microsievert is 0.000001 sievert units."
+    },
+    {
+      "i": "nanosievert",
+      "n": "Nanosievert",
+      "s": "nSv",
+      "d": "equivalent_dose",
+      "f": 1e-9,
+      "t": "Nanosievert is 1e-9 sievert units."
+    },
+    {
+      "i": "picosievert",
+      "n": "Picosievert",
+      "s": "pSv",
+      "d": "equivalent_dose",
+      "f": 1e-12,
+      "t": "Picosievert is 1e-12 sievert units."
+    },
+    {
+      "i": "femtosievert",
+      "n": "Femtosievert",
+      "s": "fSv",
+      "d": "equivalent_dose",
+      "f": 1e-15,
+      "t": "Femtosievert is 1e-15 sievert units."
+    },
+    {
+      "i": "attosievert",
+      "n": "Attosievert",
+      "s": "aSv",
+      "d": "equivalent_dose",
+      "f": 1e-18,
+      "t": "Attosievert is 1e-18 sievert units."
+    },
+    {
+      "i": "zeptosievert",
+      "n": "Zeptosievert",
+      "s": "zSv",
+      "d": "equivalent_dose",
+      "f": 1e-21,
+      "t": "Zeptosievert is 1e-21 sievert units."
+    },
+    {
+      "i": "yoctosievert",
+      "n": "Yoctosievert",
+      "s": "ySv",
+      "d": "equivalent_dose",
+      "f": 1e-24,
+      "t": "Yoctosievert is 1e-24 sievert units."
+    },
+    {
+      "i": "rontosievert",
+      "n": "Rontosievert",
+      "s": "rSv",
+      "d": "equivalent_dose",
+      "f": 1e-27,
+      "t": "Rontosievert is 1e-27 sievert units."
+    },
+    {
+      "i": "quectosievert",
+      "n": "Quectosievert",
+      "s": "qSv",
+      "d": "equivalent_dose",
+      "f": 1e-30,
+      "t": "Quectosievert is 1e-30 sievert units."
+    },
+    {
+      "i": "millirem",
+      "n": "Millirem",
+      "s": "mrem",
+      "d": "equivalent_dose",
+      "f": 0.00001,
+      "t": "A millirem is one thousandth of a rem, or 10⁻⁵ sievert (10 microsieverts)."
+    },
+    {
+      "i": "megabecquerel",
+      "n": "Megabecquerel",
+      "s": "MBq",
+      "d": "activity",
+      "f": 1000000,
+      "t": "A megabecquerel is one million becquerels (10⁶ decays per second)."
+    },
+    {
+      "i": "gigabecquerel",
+      "n": "Gigabecquerel",
+      "s": "GBq",
+      "d": "activity",
+      "f": 1000000000,
+      "t": "A gigabecquerel is one billion becquerels (10⁹ decays per second)."
+    },
+    {
+      "i": "kilobecquerel",
+      "n": "Kilobecquerel",
+      "s": "kBq",
+      "d": "activity",
+      "f": 1000,
+      "t": "A kilobecquerel is one thousand becquerels."
+    },
+    {
+      "i": "millicurie",
+      "n": "Millicurie",
+      "s": "mCi",
+      "d": "activity",
+      "f": 37000000,
+      "t": "A millicurie is one thousandth of a curie: 3.7 × 10⁷ becquerels."
+    },
+    {
+      "i": "microcurie",
+      "n": "Microcurie",
+      "s": "µCi",
+      "d": "activity",
+      "a": [
+        "uCi"
+      ],
+      "f": 37000,
+      "t": "A microcurie is one millionth of a curie: 3.7 × 10⁴ becquerels."
+    },
+    {
+      "i": "disintegration_per_minute",
+      "n": "Disintegration per minute",
+      "s": "dpm",
+      "d": "activity",
+      "a": [
+        "disintegrations per minute"
+      ],
+      "f": 0.016666666666666666,
+      "t": "One disintegration per minute is 1/60 becquerel."
+    },
+    {
+      "i": "disintegration_per_second",
+      "n": "Disintegration per second",
+      "s": "dps",
+      "d": "activity",
+      "a": [
+        "disintegrations per second"
+      ],
+      "f": 1,
+      "t": "One disintegration per second is one becquerel."
+    },
+    {
+      "i": "rutherford",
+      "n": "Rutherford",
+      "s": "Rd",
+      "d": "activity",
+      "f": 1000000,
+      "t": "A rutherford is one million disintegrations per second: 10⁶ becquerels."
+    },
+    {
+      "i": "roentgen",
+      "n": "Roentgen",
+      "s": "R",
+      "d": "exposure",
+      "f": 0.000258,
+      "t": "The roentgen is the unit of ionizing-radiation exposure in air: exactly 2.58 × 10⁻⁴ coulombs per kilogram."
+    },
+    {
+      "i": "milliroentgen",
+      "n": "Milliroentgen",
+      "s": "mR",
+      "d": "exposure",
+      "f": 2.58e-7,
+      "t": "A milliroentgen is one thousandth of a roentgen: 2.58 × 10⁻⁷ C/kg."
+    },
+    {
+      "i": "coulomb_per_kilogram",
+      "n": "Coulomb per kilogram",
+      "s": "C/kg",
+      "d": "exposure",
+      "f": 1,
+      "t": "One coulomb per kilogram is the SI unit of radiation exposure."
+    },
+    {
+      "i": "microsievert_per_hour",
+      "n": "Microsievert per hour",
+      "s": "µSv/h",
+      "d": "equivalent_dose_rate",
+      "a": [
+        "uSv/h",
+        "microsieverts per hour"
+      ],
+      "f": 2.7777777777777777e-10,
+      "t": "A microsievert per hour is an equivalent dose rate of 10⁻⁶ sievert in one hour."
+    },
+    {
+      "i": "millisievert_per_hour",
+      "n": "Millisievert per hour",
+      "s": "mSv/h",
+      "d": "equivalent_dose_rate",
+      "f": 2.7777777777777776e-7,
+      "t": "A millisievert per hour is an equivalent dose rate of 10⁻³ sievert in one hour."
+    },
+    {
+      "i": "millirem_per_hour",
+      "n": "Millirem per hour",
+      "s": "mrem/h",
+      "d": "equivalent_dose_rate",
+      "f": 2.777777777777778e-9,
+      "t": "A millirem per hour is an equivalent dose rate of 10⁻⁵ sievert in one hour."
+    }
+  ]
+}

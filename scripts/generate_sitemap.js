@@ -11,6 +11,9 @@ function findIndexFiles(dir) {
     } else if (e.isFile() && e.name.toLowerCase() === 'index.html') {
       // exclude root index.html
       if (path.resolve(full) === path.join(root, 'index.html')) continue;
+      // The embedded converter is a noindex utility endpoint, not a sitemap landing page.
+      const rel = path.relative(root, full).replace(/\\/g, '/').toLowerCase();
+      if (rel === 'widget/index.html') continue;
       results.push(full);
     }
   }
@@ -27,7 +30,6 @@ try {
 } catch (err) {
   // ignore registry errors and fall back to filename-based titles
 }
-
 const links = files.map(f => {
   const rel = path.relative(root, f).replace(/\\/g, '/');
   // Use the actual file path (including index.html) as the href so file:// links resolve locally.

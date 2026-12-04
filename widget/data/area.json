@@ -1,0 +1,309 @@
+{
+  "schemaVersion": 1,
+  "units": [
+    {
+      "i": "square_quettameter",
+      "n": "Square Quettameter",
+      "s": "Qm2",
+      "d": "area",
+      "f": 1.0000000000000001e+60,
+      "t": "Square metric area unit."
+    },
+    {
+      "i": "square_ronnameter",
+      "n": "Square Ronnameter",
+      "s": "Rm2",
+      "d": "area",
+      "f": 1e+54,
+      "t": "Square metric area unit."
+    },
+    {
+      "i": "square_yottameter",
+      "n": "Square Yottameter",
+      "s": "Ym2",
+      "d": "area",
+      "f": 1e+48,
+      "t": "Square metric area unit."
+    },
+    {
+      "i": "square_zettameter",
+      "n": "Square Zettameter",
+      "s": "Zm2",
+      "d": "area",
+      "f": 1e+42,
+      "t": "Square metric area unit."
+    },
+    {
+      "i": "square_exameter",
+      "n": "Square Exameter",
+      "s": "Em2",
+      "d": "area",
+      "f": 1e+36,
+      "t": "Square metric area unit."
+    },
+    {
+      "i": "square_petameter",
+      "n": "Square Petameter",
+      "s": "Pm2",
+      "d": "area",
+      "f": 1e+30,
+      "t": "Square metric area unit."
+    },
+    {
+      "i": "square_terameter",
+      "n": "Square Terameter",
+      "s": "Tm2",
+      "d": "area",
+      "f": 1e+24,
+      "t": "Square metric area unit."
+    },
+    {
+      "i": "square_gigameter",
+      "n": "Square Gigameter",
+      "s": "Gm2",
+      "d": "area",
+      "f": 1000000000000000000,
+      "t": "Square metric area unit."
+    },
+    {
+      "i": "square_megameter",
+      "n": "Square Megameter",
+      "s": "Mm2",
+      "d": "area",
+      "f": 1000000000000,
+      "t": "Square metric area unit."
+    },
+    {
+      "i": "square_kilometer",
+      "n": "Square Kilometer",
+      "s": "km2",
+      "d": "area",
+      "f": 1000000,
+      "t": "Square metric area unit."
+    },
+    {
+      "i": "square_hectometer",
+      "n": "Square Hectometer",
+      "s": "hm2",
+      "d": "area",
+      "f": 10000,
+      "t": "Square metric area unit."
+    },
+    {
+      "i": "square_decameter",
+      "n": "Square Decameter",
+      "s": "dam2",
+      "d": "area",
+      "f": 100,
+      "t": "Square metric area unit."
+    },
+    {
+      "i": "square_meter",
+      "n": "Square Meter",
+      "s": "m2",
+      "d": "area",
+      "b": [
+        "sq m",
+        "square metres"
+      ],
+      "f": 1,
+      "t": "Square metric area unit."
+    },
+    {
+      "i": "square_decimeter",
+      "n": "Square Decimeter",
+      "s": "dm2",
+      "d": "area",
+      "f": 0.010000000000000002,
+      "t": "Square metric area unit."
+    },
+    {
+      "i": "square_centimeter",
+      "n": "Square Centimeter",
+      "s": "cm2",
+      "d": "area",
+      "f": 0.0001,
+      "t": "Square metric area unit."
+    },
+    {
+      "i": "square_millimeter",
+      "n": "Square Millimeter",
+      "s": "mm2",
+      "d": "area",
+      "f": 0.000001,
+      "t": "Square metric area unit."
+    },
+    {
+      "i": "square_micrometer",
+      "n": "Square Micrometer",
+      "s": "um2",
+      "d": "area",
+      "f": 1e-12,
+      "t": "Square metric area unit."
+    },
+    {
+      "i": "square_nanometer",
+      "n": "Square Nanometer",
+      "s": "nm2",
+      "d": "area",
+      "f": 1e-18,
+      "t": "Square metric area unit."
+    },
+    {
+      "i": "square_picometer",
+      "n": "Square Picometer",
+      "s": "pm2",
+      "d": "area",
+      "f": 1e-24,
+      "t": "Square metric area unit."
+    },
+    {
+      "i": "square_femtometer",
+      "n": "Square Femtometer",
+      "s": "fm2",
+      "d": "area",
+      "f": 1e-30,
+      "t": "Square metric area unit."
+    },
+    {
+      "i": "square_attometer",
+      "n": "Square Attometer",
+      "s": "am2",
+      "d": "area",
+      "f": 1.0000000000000001e-36,
+      "t": "Square metric area unit."
+    },
+    {
+      "i": "square_zeptometer",
+      "n": "Square Zeptometer",
+      "s": "zm2",
+      "d": "area",
+      "f": 9.999999999999999e-43,
+      "t": "Square metric area unit."
+    },
+    {
+      "i": "square_yoctometer",
+      "n": "Square Yoctometer",
+      "s": "ym2",
+      "d": "area",
+      "f": 9.999999999999998e-49,
+      "t": "Square metric area unit."
+    },
+    {
+      "i": "square_rontometer",
+      "n": "Square Rontometer",
+      "s": "rm2",
+      "d": "area",
+      "f": 1e-54,
+      "t": "Square metric area unit."
+    },
+    {
+      "i": "square_quectometer",
+      "n": "Square Quectometer",
+      "s": "qm2",
+      "d": "area",
+      "f": 1.0000000000000001e-60,
+      "t": "Square metric area unit."
+    },
+    {
+      "i": "hectare",
+      "n": "Hectare",
+      "s": "ha",
+      "d": "value",
+      "f": 10000,
+      "t": "A hectare is 10,000 square meters."
+    },
+    {
+      "i": "acre",
+      "n": "Acre",
+      "s": "ac",
+      "d": "value",
+      "f": 4046.8564224,
+      "t": "An international acre is 4,046.8564224 square meters."
+    },
+    {
+      "i": "section",
+      "n": "Section",
+      "s": "section",
+      "d": "value",
+      "f": 2589988.110336,
+      "t": "A US public land survey section is one square mile or 640 acres."
+    },
+    {
+      "i": "township",
+      "n": "Township",
+      "s": "twp",
+      "d": "value",
+      "f": 93239571.972096,
+      "t": "A survey township is 36 square miles."
+    },
+    {
+      "i": "square_inch",
+      "n": "Square inch",
+      "s": "in2",
+      "d": "value",
+      "f": 0.00064516,
+      "t": "A square inch is the area of a one-inch square."
+    },
+    {
+      "i": "square_foot",
+      "n": "Square foot",
+      "s": "ft2",
+      "d": "value",
+      "b": [
+        "sq ft",
+        "square feet"
+      ],
+      "f": 0.09290304,
+      "t": "A square foot is exactly 0.09290304 square meters."
+    },
+    {
+      "i": "square_yard",
+      "n": "Square yard",
+      "s": "yd2",
+      "d": "value",
+      "f": 0.83612736,
+      "t": "A square yard is exactly 0.83612736 square meters."
+    },
+    {
+      "i": "square_mile",
+      "n": "Square mile",
+      "s": "mi2",
+      "d": "value",
+      "f": 2589988.110336,
+      "t": "A square mile is 640 acres."
+    },
+    {
+      "i": "are",
+      "n": "Are",
+      "s": "a",
+      "d": "value",
+      "f": 100,
+      "t": "An are is 100 square meters."
+    },
+    {
+      "i": "barn",
+      "n": "Barn",
+      "s": "b",
+      "d": "value",
+      "f": 1e-28,
+      "t": "A barn is a nuclear cross-section unit equal to 1e-28 square meters."
+    },
+    {
+      "i": "rood",
+      "n": "Rood",
+      "s": "rood",
+      "d": "value",
+      "f": 1011.7141056,
+      "t": "A rood is one quarter of an acre."
+    },
+    {
+      "i": "dunam",
+      "n": "Dunam",
+      "s": "dunam",
+      "d": "value",
+      "f": 1000,
+      "t": "A dunam is 1,000 square meters (0.1 hectare) in its standardized metric form."
+    }
+  ]
+}

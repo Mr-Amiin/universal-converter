@@ -1,0 +1,239 @@
+{
+  "schemaVersion": 1,
+  "units": [
+    {
+      "i": "bit",
+      "n": "Bit",
+      "s": "bit",
+      "d": "storage",
+      "f": 1,
+      "t": "Bit digital storage unit."
+    },
+    {
+      "i": "byte",
+      "n": "Byte",
+      "s": "B",
+      "d": "storage",
+      "f": 8,
+      "t": "Byte digital storage unit."
+    },
+    {
+      "i": "kilobyte",
+      "n": "KB",
+      "s": "KB",
+      "d": "storage",
+      "f": 8000,
+      "t": "KB digital storage unit."
+    },
+    {
+      "i": "kilobit",
+      "n": "Kilobit",
+      "s": "kb",
+      "d": "storage",
+      "a": [
+        "kbit"
+      ],
+      "f": 1000,
+      "t": "Kilobit digital storage unit."
+    },
+    {
+      "i": "megabyte",
+      "n": "MB",
+      "s": "MB",
+      "d": "storage",
+      "f": 8000000,
+      "t": "MB digital storage unit."
+    },
+    {
+      "i": "megabit",
+      "n": "Megabit",
+      "s": "Mb",
+      "d": "storage",
+      "a": [
+        "mbit"
+      ],
+      "f": 1000000,
+      "t": "Megabit digital storage unit."
+    },
+    {
+      "i": "gigabyte",
+      "n": "GB",
+      "s": "GB",
+      "d": "storage",
+      "f": 8000000000,
+      "t": "GB digital storage unit."
+    },
+    {
+      "i": "gigabit",
+      "n": "Gigabit",
+      "s": "Gb",
+      "d": "storage",
+      "a": [
+        "gbit"
+      ],
+      "f": 1000000000,
+      "t": "Gigabit digital storage unit."
+    },
+    {
+      "i": "terabyte",
+      "n": "TB",
+      "s": "TB",
+      "d": "storage",
+      "f": 8000000000000,
+      "t": "TB digital storage unit."
+    },
+    {
+      "i": "terabit",
+      "n": "Terabit",
+      "s": "Tb",
+      "d": "storage",
+      "a": [
+        "tbit"
+      ],
+      "f": 1000000000000,
+      "t": "Terabit digital storage unit."
+    },
+    {
+      "i": "petabyte",
+      "n": "PB",
+      "s": "PB",
+      "d": "storage",
+      "f": 8000000000000000,
+      "t": "PB digital storage unit."
+    },
+    {
+      "i": "petabit",
+      "n": "Petabit",
+      "s": "Pb",
+      "d": "storage",
+      "a": [
+        "pbit"
+      ],
+      "f": 1000000000000000,
+      "t": "Petabit digital storage unit."
+    },
+    {
+      "i": "exabyte",
+      "n": "EB",
+      "s": "EB",
+      "d": "storage",
+      "f": 8000000000000000000,
+      "t": "EB digital storage unit."
+    },
+    {
+      "i": "exabit",
+      "n": "Exabit",
+      "s": "Eb",
+      "d": "storage",
+      "a": [
+        "ebit"
+      ],
+      "f": 1000000000000000000,
+      "t": "Exabit digital storage unit."
+    },
+    {
+      "i": "zettabyte",
+      "n": "ZB",
+      "s": "ZB",
+      "d": "storage",
+      "f": 8e+21,
+      "t": "ZB digital storage unit."
+    },
+    {
+      "i": "yottabyte",
+      "n": "YB",
+      "s": "YB",
+      "d": "storage",
+      "f": 8e+24,
+      "t": "YB digital storage unit."
+    },
+    {
+      "i": "kibibyte",
+      "n": "KiB",
+      "s": "KiB",
+      "d": "storage",
+      "f": 8192,
+      "t": "KiB digital storage unit."
+    },
+    {
+      "i": "mebibyte",
+      "n": "MiB",
+      "s": "MiB",
+      "d": "storage",
+      "f": 8388608,
+      "t": "MiB digital storage unit."
+    },
+    {
+      "i": "gibibyte",
+      "n": "GiB",
+      "s": "GiB",
+      "d": "storage",
+      "f": 8589934592,
+      "t": "GiB digital storage unit."
+    },
+    {
+      "i": "tebibyte",
+      "n": "TiB",
+      "s": "TiB",
+      "d": "storage",
+      "f": 8796093022208,
+      "t": "TiB digital storage unit."
+    },
+    {
+      "i": "pebibyte",
+      "n": "PiB",
+      "s": "PiB",
+      "d": "storage",
+      "f": 9007199254740992,
+      "t": "PiB digital storage unit."
+    },
+    {
+      "i": "exbibyte",
+      "n": "EiB",
+      "s": "EiB",
+      "d": "storage",
+      "f": 9223372036854776000,
+      "t": "EiB digital storage unit."
+    },
+    {
+      "i": "nibble",
+      "n": "Nibble",
+      "s": "nibble",
+      "d": "value",
+      "f": 4,
+      "t": "A nibble is four bits."
+    },
+    {
+      "i": "word_16",
+      "n": "16-bit word",
+      "s": "word",
+      "d": "value",
+      "f": 16,
+      "t": "A common word size of 16 bits."
+    },
+    {
+      "i": "word_32",
+      "n": "32-bit double word",
+      "s": "dword",
+      "d": "value",
+      "a": [
+        "double words",
+        "double word"
+      ],
+      "f": 32,
+      "t": "A double word (DWORD) is 32 bits, or 4 bytes."
+    },
+    {
+      "i": "word_64",
+      "n": "64-bit quad word",
+      "s": "qword",
+      "d": "value",
+      "a": [
+        "quad words",
+        "quad word"
+      ],
+      "f": 64,
+      "t": "A quad word (QWORD) is 64 bits, or 8 bytes."
+    }
+  ]
+}

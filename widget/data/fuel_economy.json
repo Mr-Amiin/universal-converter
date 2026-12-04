@@ -1,0 +1,93 @@
+{
+  "schemaVersion": 1,
+  "units": [
+    {
+      "i": "mile_per_gallon_us",
+      "n": "Miles per US gallon",
+      "s": "mpg",
+      "d": "fuel",
+      "z": 1,
+      "f": 425143.707430272,
+      "m": "efficiency",
+      "t": "Miles per US gallon fuel economy unit."
+    },
+    {
+      "i": "mile_per_gallon_imperial",
+      "n": "Miles per imperial gallon",
+      "s": "mpg imp",
+      "d": "fuel",
+      "z": 1,
+      "f": 354006.1899346471,
+      "m": "efficiency",
+      "t": "Miles per imperial gallon fuel economy unit."
+    },
+    {
+      "i": "kilometer_per_liter",
+      "n": "Kilometers per liter",
+      "s": "km/L",
+      "d": "fuel",
+      "z": 1,
+      "f": 1000000,
+      "m": "efficiency",
+      "t": "Kilometers per liter fuel economy unit."
+    },
+    {
+      "i": "meter_per_liter",
+      "n": "Meters per liter",
+      "s": "m/L",
+      "d": "fuel",
+      "z": 1,
+      "f": 1000,
+      "m": "efficiency",
+      "t": "Meters per liter fuel economy unit."
+    },
+    {
+      "i": "liter_per_100_kilometer",
+      "n": "Liters per 100 kilometers",
+      "s": "L/100 km",
+      "d": "fuel",
+      "z": 1,
+      "f": 1e-8,
+      "m": "consumption",
+      "t": "Liters per 100 kilometers fuel economy unit."
+    },
+    {
+      "i": "liter_per_kilometer",
+      "n": "Liters per kilometer",
+      "s": "L/km",
+      "d": "fuel",
+      "z": 1,
+      "f": 0.000001,
+      "m": "consumption",
+      "t": "Liters per kilometer fuel economy unit."
+    },
+    {
+      "i": "gallon_us_per_100_mile",
+      "n": "US gallons per 100 miles",
+      "s": "gal/100 mi",
+      "d": "fuel",
+      "z": 1,
+      "f": 2.3521458333333335e-8,
+      "m": "consumption",
+      "t": "US gallons per 100 miles fuel economy unit."
+    },
+    {
+      "i": "mile_per_liter",
+      "n": "Miles per liter",
+      "s": "mi/L",
+      "d": "fuel",
+      "f": 1609344,
+      "m": "efficiency",
+      "t": "Miles per liter is the distance in statute miles travelled per liter of fuel."
+    },
+    {
+      "i": "liter_per_100_mile",
+      "n": "Liters per 100 miles",
+      "s": "L/100 mi",
+      "d": "fuel",
+      "f": 6.21371192237334e-9,
+      "m": "consumption",
+      "t": "Liters per 100 miles is the fuel volume in liters used to travel 100 statute miles."
+    }
+  ]
+}

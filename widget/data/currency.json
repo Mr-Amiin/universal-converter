@@ -1,0 +1,1131 @@
+{
+  "schemaVersion": 1,
+  "units": [
+    {
+      "i": "USD",
+      "n": "US Dollar",
+      "s": "$",
+      "d": "currency",
+      "t": "The US Dollar (USD) is the official currency of United States."
+    },
+    {
+      "i": "EUR",
+      "n": "Euro",
+      "s": "€",
+      "d": "currency",
+      "t": "The Euro (EUR) is the official currency of Eurozone."
+    },
+    {
+      "i": "GBP",
+      "n": "Pound Sterling",
+      "s": "£",
+      "d": "currency",
+      "t": "The Pound Sterling (GBP) is the official currency of United Kingdom."
+    },
+    {
+      "i": "JPY",
+      "n": "Japanese Yen",
+      "s": "¥",
+      "d": "currency",
+      "t": "The Japanese Yen (JPY) is the official currency of Japan."
+    },
+    {
+      "i": "CHF",
+      "n": "Swiss Franc",
+      "s": "CHF",
+      "d": "currency",
+      "t": "The Swiss Franc (CHF) is the official currency of Switzerland."
+    },
+    {
+      "i": "CAD",
+      "n": "Canadian Dollar",
+      "s": "$",
+      "d": "currency",
+      "t": "The Canadian Dollar (CAD) is the official currency of Canada."
+    },
+    {
+      "i": "AUD",
+      "n": "Australian Dollar",
+      "s": "$",
+      "d": "currency",
+      "t": "The Australian Dollar (AUD) is the official currency of Australia."
+    },
+    {
+      "i": "NZD",
+      "n": "New Zealand Dollar",
+      "s": "$",
+      "d": "currency",
+      "t": "The New Zealand Dollar (NZD) is the official currency of New Zealand."
+    },
+    {
+      "i": "CNY",
+      "n": "Chinese Yuan",
+      "s": "¥",
+      "d": "currency",
+      "t": "The Chinese Yuan (CNY) is the official currency of China."
+    },
+    {
+      "i": "HKD",
+      "n": "Hong Kong Dollar",
+      "s": "$",
+      "d": "currency",
+      "t": "The Hong Kong Dollar (HKD) is the official currency of Hong Kong."
+    },
+    {
+      "i": "SGD",
+      "n": "Singapore Dollar",
+      "s": "$",
+      "d": "currency",
+      "t": "The Singapore Dollar (SGD) is the official currency of Singapore."
+    },
+    {
+      "i": "KRW",
+      "n": "South Korean Won",
+      "s": "₩",
+      "d": "currency",
+      "t": "The South Korean Won (KRW) is the official currency of South Korea."
+    },
+    {
+      "i": "INR",
+      "n": "Indian Rupee",
+      "s": "₹",
+      "d": "currency",
+      "t": "The Indian Rupee (INR) is the official currency of India."
+    },
+    {
+      "i": "IDR",
+      "n": "Indonesian Rupiah",
+      "s": "Rp",
+      "d": "currency",
+      "t": "The Indonesian Rupiah (IDR) is the official currency of Indonesia."
+    },
+    {
+      "i": "MYR",
+      "n": "Malaysian Ringgit",
+      "s": "RM",
+      "d": "currency",
+      "t": "The Malaysian Ringgit (MYR) is the official currency of Malaysia."
+    },
+    {
+      "i": "THB",
+      "n": "Thai Baht",
+      "s": "฿",
+      "d": "currency",
+      "t": "The Thai Baht (THB) is the official currency of Thailand."
+    },
+    {
+      "i": "PHP",
+      "n": "Philippine Peso",
+      "s": "₱",
+      "d": "currency",
+      "t": "The Philippine Peso (PHP) is the official currency of Philippines."
+    },
+    {
+      "i": "VND",
+      "n": "Vietnamese Dong",
+      "s": "₫",
+      "d": "currency",
+      "t": "The Vietnamese Dong (VND) is the official currency of Vietnam."
+    },
+    {
+      "i": "PKR",
+      "n": "Pakistani Rupee",
+      "s": "₨",
+      "d": "currency",
+      "t": "The Pakistani Rupee (PKR) is the official currency of Pakistan."
+    },
+    {
+      "i": "BDT",
+      "n": "Bangladeshi Taka",
+      "s": "৳",
+      "d": "currency",
+      "t": "The Bangladeshi Taka (BDT) is the official currency of Bangladesh."
+    },
+    {
+      "i": "LKR",
+      "n": "Sri Lankan Rupee",
+      "s": "Rs",
+      "d": "currency",
+      "t": "The Sri Lankan Rupee (LKR) is the official currency of Sri Lanka."
+    },
+    {
+      "i": "NPR",
+      "n": "Nepalese Rupee",
+      "s": "Rs",
+      "d": "currency",
+      "t": "The Nepalese Rupee (NPR) is the official currency of Nepal."
+    },
+    {
+      "i": "MMK",
+      "n": "Myanmar Kyat",
+      "s": "K",
+      "d": "currency",
+      "t": "The Myanmar Kyat (MMK) is the official currency of Myanmar."
+    },
+    {
+      "i": "KHR",
+      "n": "Cambodian Riel",
+      "s": "៛",
+      "d": "currency",
+      "t": "The Cambodian Riel (KHR) is the official currency of Cambodia."
+    },
+    {
+      "i": "LAK",
+      "n": "Lao Kip",
+      "s": "₭",
+      "d": "currency",
+      "t": "The Lao Kip (LAK) is the official currency of Laos."
+    },
+    {
+      "i": "BND",
+      "n": "Brunei Dollar",
+      "s": "$",
+      "d": "currency",
+      "t": "The Brunei Dollar (BND) is the official currency of Brunei."
+    },
+    {
+      "i": "MOP",
+      "n": "Macanese Pataca",
+      "s": "MOP$",
+      "d": "currency",
+      "t": "The Macanese Pataca (MOP) is the official currency of Macao."
+    },
+    {
+      "i": "TWD",
+      "n": "New Taiwan Dollar",
+      "s": "NT$",
+      "d": "currency",
+      "t": "The New Taiwan Dollar (TWD) is the official currency of Taiwan."
+    },
+    {
+      "i": "MNT",
+      "n": "Mongolian Tugrik",
+      "s": "₮",
+      "d": "currency",
+      "t": "The Mongolian Tugrik (MNT) is the official currency of Mongolia."
+    },
+    {
+      "i": "KZT",
+      "n": "Kazakhstani Tenge",
+      "s": "₸",
+      "d": "currency",
+      "t": "The Kazakhstani Tenge (KZT) is the official currency of Kazakhstan."
+    },
+    {
+      "i": "UZS",
+      "n": "Uzbekistani Som",
+      "s": "so'm",
+      "d": "currency",
+      "t": "The Uzbekistani Som (UZS) is the official currency of Uzbekistan."
+    },
+    {
+      "i": "KGS",
+      "n": "Kyrgyzstani Som",
+      "s": "с",
+      "d": "currency",
+      "t": "The Kyrgyzstani Som (KGS) is the official currency of Kyrgyzstan."
+    },
+    {
+      "i": "TJS",
+      "n": "Tajikistani Somoni",
+      "s": "SM",
+      "d": "currency",
+      "t": "The Tajikistani Somoni (TJS) is the official currency of Tajikistan."
+    },
+    {
+      "i": "TMT",
+      "n": "Turkmenistani Manat",
+      "s": "m",
+      "d": "currency",
+      "t": "The Turkmenistani Manat (TMT) is the official currency of Turkmenistan."
+    },
+    {
+      "i": "AFN",
+      "n": "Afghan Afghani",
+      "s": "؋",
+      "d": "currency",
+      "t": "The Afghan Afghani (AFN) is the official currency of Afghanistan."
+    },
+    {
+      "i": "AMD",
+      "n": "Armenian Dram",
+      "s": "֏",
+      "d": "currency",
+      "t": "The Armenian Dram (AMD) is the official currency of Armenia."
+    },
+    {
+      "i": "AZN",
+      "n": "Azerbaijani Manat",
+      "s": "₼",
+      "d": "currency",
+      "t": "The Azerbaijani Manat (AZN) is the official currency of Azerbaijan."
+    },
+    {
+      "i": "GEL",
+      "n": "Georgian Lari",
+      "s": "₾",
+      "d": "currency",
+      "t": "The Georgian Lari (GEL) is the official currency of Georgia."
+    },
+    {
+      "i": "RUB",
+      "n": "Russian Ruble",
+      "s": "₽",
+      "d": "currency",
+      "t": "The Russian Ruble (RUB) is the official currency of Russia."
+    },
+    {
+      "i": "BYN",
+      "n": "Belarusian Ruble",
+      "s": "Br",
+      "d": "currency",
+      "t": "The Belarusian Ruble (BYN) is the official currency of Belarus."
+    },
+    {
+      "i": "UAH",
+      "n": "Ukrainian Hryvnia",
+      "s": "₴",
+      "d": "currency",
+      "t": "The Ukrainian Hryvnia (UAH) is the official currency of Ukraine."
+    },
+    {
+      "i": "MDL",
+      "n": "Moldovan Leu",
+      "s": "L",
+      "d": "currency",
+      "t": "The Moldovan Leu (MDL) is the official currency of Moldova."
+    },
+    {
+      "i": "PLN",
+      "n": "Polish Zloty",
+      "s": "zł",
+      "d": "currency",
+      "t": "The Polish Zloty (PLN) is the official currency of Poland."
+    },
+    {
+      "i": "CZK",
+      "n": "Czech Koruna",
+      "s": "Kč",
+      "d": "currency",
+      "t": "The Czech Koruna (CZK) is the official currency of Czechia."
+    },
+    {
+      "i": "HUF",
+      "n": "Hungarian Forint",
+      "s": "Ft",
+      "d": "currency",
+      "t": "The Hungarian Forint (HUF) is the official currency of Hungary."
+    },
+    {
+      "i": "RON",
+      "n": "Romanian Leu",
+      "s": "lei",
+      "d": "currency",
+      "t": "The Romanian Leu (RON) is the official currency of Romania."
+    },
+    {
+      "i": "BGN",
+      "n": "Bulgarian Lev",
+      "s": "лв",
+      "d": "currency",
+      "t": "The Bulgarian Lev (BGN) is the official currency of Bulgaria."
+    },
+    {
+      "i": "HRK",
+      "n": "Croatian Kuna",
+      "s": "kn",
+      "d": "currency",
+      "t": "The Croatian Kuna (HRK) is the official currency of Croatia (legacy)."
+    },
+    {
+      "i": "RSD",
+      "n": "Serbian Dinar",
+      "s": "дин",
+      "d": "currency",
+      "t": "The Serbian Dinar (RSD) is the official currency of Serbia."
+    },
+    {
+      "i": "ALL",
+      "n": "Albanian Lek",
+      "s": "L",
+      "d": "currency",
+      "t": "The Albanian Lek (ALL) is the official currency of Albania."
+    },
+    {
+      "i": "MKD",
+      "n": "Macedonian Denar",
+      "s": "ден",
+      "d": "currency",
+      "t": "The Macedonian Denar (MKD) is the official currency of North Macedonia."
+    },
+    {
+      "i": "BAM",
+      "n": "Bosnia-Herzegovina Mark",
+      "s": "KM",
+      "d": "currency",
+      "t": "The Bosnia-Herzegovina Mark (BAM) is the official currency of Bosnia and Herzegovina."
+    },
+    {
+      "i": "ISK",
+      "n": "Icelandic Krona",
+      "s": "kr",
+      "d": "currency",
+      "t": "The Icelandic Krona (ISK) is the official currency of Iceland."
+    },
+    {
+      "i": "NOK",
+      "n": "Norwegian Krone",
+      "s": "kr",
+      "d": "currency",
+      "t": "The Norwegian Krone (NOK) is the official currency of Norway."
+    },
+    {
+      "i": "SEK",
+      "n": "Swedish Krona",
+      "s": "kr",
+      "d": "currency",
+      "t": "The Swedish Krona (SEK) is the official currency of Sweden."
+    },
+    {
+      "i": "DKK",
+      "n": "Danish Krone",
+      "s": "kr",
+      "d": "currency",
+      "t": "The Danish Krone (DKK) is the official currency of Denmark."
+    },
+    {
+      "i": "TRY",
+      "n": "Turkish Lira",
+      "s": "₺",
+      "d": "currency",
+      "t": "The Turkish Lira (TRY) is the official currency of Turkiye."
+    },
+    {
+      "i": "ILS",
+      "n": "Israeli New Shekel",
+      "s": "₪",
+      "d": "currency",
+      "t": "The Israeli New Shekel (ILS) is the official currency of Israel."
+    },
+    {
+      "i": "JOD",
+      "n": "Jordanian Dinar",
+      "s": "د.ا",
+      "d": "currency",
+      "t": "The Jordanian Dinar (JOD) is the official currency of Jordan."
+    },
+    {
+      "i": "LBP",
+      "n": "Lebanese Pound",
+      "s": "ل.ل",
+      "d": "currency",
+      "t": "The Lebanese Pound (LBP) is the official currency of Lebanon."
+    },
+    {
+      "i": "SYP",
+      "n": "Syrian Pound",
+      "s": "£S",
+      "d": "currency",
+      "t": "The Syrian Pound (SYP) is the official currency of Syria."
+    },
+    {
+      "i": "IQD",
+      "n": "Iraqi Dinar",
+      "s": "ع.د",
+      "d": "currency",
+      "t": "The Iraqi Dinar (IQD) is the official currency of Iraq."
+    },
+    {
+      "i": "IRR",
+      "n": "Iranian Rial",
+      "s": "﷼",
+      "d": "currency",
+      "t": "The Iranian Rial (IRR) is the official currency of Iran."
+    },
+    {
+      "i": "SAR",
+      "n": "Saudi Riyal",
+      "s": "﷼",
+      "d": "currency",
+      "t": "The Saudi Riyal (SAR) is the official currency of Saudi Arabia."
+    },
+    {
+      "i": "AED",
+      "n": "UAE Dirham",
+      "s": "د.إ",
+      "d": "currency",
+      "t": "The UAE Dirham (AED) is the official currency of United Arab Emirates."
+    },
+    {
+      "i": "QAR",
+      "n": "Qatari Riyal",
+      "s": "﷼",
+      "d": "currency",
+      "t": "The Qatari Riyal (QAR) is the official currency of Qatar."
+    },
+    {
+      "i": "KWD",
+      "n": "Kuwaiti Dinar",
+      "s": "د.ك",
+      "d": "currency",
+      "t": "The Kuwaiti Dinar (KWD) is the official currency of Kuwait."
+    },
+    {
+      "i": "BHD",
+      "n": "Bahraini Dinar",
+      "s": ".د.ب",
+      "d": "currency",
+      "t": "The Bahraini Dinar (BHD) is the official currency of Bahrain."
+    },
+    {
+      "i": "OMR",
+      "n": "Omani Rial",
+      "s": "﷼",
+      "d": "currency",
+      "t": "The Omani Rial (OMR) is the official currency of Oman."
+    },
+    {
+      "i": "YER",
+      "n": "Yemeni Rial",
+      "s": "﷼",
+      "d": "currency",
+      "t": "The Yemeni Rial (YER) is the official currency of Yemen."
+    },
+    {
+      "i": "EGP",
+      "n": "Egyptian Pound",
+      "s": "£",
+      "d": "currency",
+      "t": "The Egyptian Pound (EGP) is the official currency of Egypt."
+    },
+    {
+      "i": "LYD",
+      "n": "Libyan Dinar",
+      "s": "ل.د",
+      "d": "currency",
+      "t": "The Libyan Dinar (LYD) is the official currency of Libya."
+    },
+    {
+      "i": "TND",
+      "n": "Tunisian Dinar",
+      "s": "د.ت",
+      "d": "currency",
+      "t": "The Tunisian Dinar (TND) is the official currency of Tunisia."
+    },
+    {
+      "i": "DZD",
+      "n": "Algerian Dinar",
+      "s": "د.ج",
+      "d": "currency",
+      "t": "The Algerian Dinar (DZD) is the official currency of Algeria."
+    },
+    {
+      "i": "MAD",
+      "n": "Moroccan Dirham",
+      "s": "د.م.",
+      "d": "currency",
+      "t": "The Moroccan Dirham (MAD) is the official currency of Morocco."
+    },
+    {
+      "i": "MRU",
+      "n": "Mauritanian Ouguiya",
+      "s": "UM",
+      "d": "currency",
+      "t": "The Mauritanian Ouguiya (MRU) is the official currency of Mauritania."
+    },
+    {
+      "i": "XOF",
+      "n": "West African CFA Franc",
+      "s": "CFA",
+      "d": "currency",
+      "t": "The West African CFA Franc (XOF) is the official currency of West African Economic and Monetary Union."
+    },
+    {
+      "i": "XAF",
+      "n": "Central African CFA Franc",
+      "s": "FCFA",
+      "d": "currency",
+      "t": "The Central African CFA Franc (XAF) is the official currency of Central African Economic and Monetary Community."
+    },
+    {
+      "i": "GHS",
+      "n": "Ghanaian Cedi",
+      "s": "₵",
+      "d": "currency",
+      "t": "The Ghanaian Cedi (GHS) is the official currency of Ghana."
+    },
+    {
+      "i": "NGN",
+      "n": "Nigerian Naira",
+      "s": "₦",
+      "d": "currency",
+      "t": "The Nigerian Naira (NGN) is the official currency of Nigeria."
+    },
+    {
+      "i": "XPF",
+      "n": "CFP Franc",
+      "s": "₣",
+      "d": "currency",
+      "t": "The CFP Franc (XPF) is the official currency of French Polynesia / New Caledonia."
+    },
+    {
+      "i": "KES",
+      "n": "Kenyan Shilling",
+      "s": "KSh",
+      "d": "currency",
+      "t": "The Kenyan Shilling (KES) is the official currency of Kenya."
+    },
+    {
+      "i": "TZS",
+      "n": "Tanzanian Shilling",
+      "s": "TSh",
+      "d": "currency",
+      "t": "The Tanzanian Shilling (TZS) is the official currency of Tanzania."
+    },
+    {
+      "i": "UGX",
+      "n": "Ugandan Shilling",
+      "s": "USh",
+      "d": "currency",
+      "t": "The Ugandan Shilling (UGX) is the official currency of Uganda."
+    },
+    {
+      "i": "RWF",
+      "n": "Rwandan Franc",
+      "s": "FRw",
+      "d": "currency",
+      "t": "The Rwandan Franc (RWF) is the official currency of Rwanda."
+    },
+    {
+      "i": "BIF",
+      "n": "Burundian Franc",
+      "s": "FBu",
+      "d": "currency",
+      "t": "The Burundian Franc (BIF) is the official currency of Burundi."
+    },
+    {
+      "i": "ETB",
+      "n": "Ethiopian Birr",
+      "s": "Br",
+      "d": "currency",
+      "t": "The Ethiopian Birr (ETB) is the official currency of Ethiopia."
+    },
+    {
+      "i": "SOS",
+      "n": "Somali Shilling",
+      "s": "Sh",
+      "d": "currency",
+      "t": "The Somali Shilling (SOS) is the official currency of Somalia."
+    },
+    {
+      "i": "DJF",
+      "n": "Djiboutian Franc",
+      "s": "Fdj",
+      "d": "currency",
+      "t": "The Djiboutian Franc (DJF) is the official currency of Djibouti."
+    },
+    {
+      "i": "SDG",
+      "n": "Sudanese Pound",
+      "s": "£SD",
+      "d": "currency",
+      "t": "The Sudanese Pound (SDG) is the official currency of Sudan."
+    },
+    {
+      "i": "SSP",
+      "n": "South Sudanese Pound",
+      "s": "£",
+      "d": "currency",
+      "t": "The South Sudanese Pound (SSP) is the official currency of South Sudan."
+    },
+    {
+      "i": "ERN",
+      "n": "Eritrean Nakfa",
+      "s": "Nfk",
+      "d": "currency",
+      "t": "The Eritrean Nakfa (ERN) is the official currency of Eritrea."
+    },
+    {
+      "i": "ZAR",
+      "n": "South African Rand",
+      "s": "R",
+      "d": "currency",
+      "t": "The South African Rand (ZAR) is the official currency of South Africa."
+    },
+    {
+      "i": "NAD",
+      "n": "Namibian Dollar",
+      "s": "$",
+      "d": "currency",
+      "t": "The Namibian Dollar (NAD) is the official currency of Namibia."
+    },
+    {
+      "i": "BWP",
+      "n": "Botswana Pula",
+      "s": "P",
+      "d": "currency",
+      "t": "The Botswana Pula (BWP) is the official currency of Botswana."
+    },
+    {
+      "i": "SZL",
+      "n": "Eswatini Lilangeni",
+      "s": "L",
+      "d": "currency",
+      "t": "The Eswatini Lilangeni (SZL) is the official currency of Eswatini."
+    },
+    {
+      "i": "LSL",
+      "n": "Lesotho Loti",
+      "s": "L",
+      "d": "currency",
+      "t": "The Lesotho Loti (LSL) is the official currency of Lesotho."
+    },
+    {
+      "i": "ZMW",
+      "n": "Zambian Kwacha",
+      "s": "ZK",
+      "d": "currency",
+      "t": "The Zambian Kwacha (ZMW) is the official currency of Zambia."
+    },
+    {
+      "i": "MWK",
+      "n": "Malawian Kwacha",
+      "s": "MK",
+      "d": "currency",
+      "t": "The Malawian Kwacha (MWK) is the official currency of Malawi."
+    },
+    {
+      "i": "MZN",
+      "n": "Mozambican Metical",
+      "s": "MT",
+      "d": "currency",
+      "t": "The Mozambican Metical (MZN) is the official currency of Mozambique."
+    },
+    {
+      "i": "AOA",
+      "n": "Angolan Kwanza",
+      "s": "Kz",
+      "d": "currency",
+      "t": "The Angolan Kwanza (AOA) is the official currency of Angola."
+    },
+    {
+      "i": "CDF",
+      "n": "Congolese Franc",
+      "s": "FC",
+      "d": "currency",
+      "t": "The Congolese Franc (CDF) is the official currency of DR Congo."
+    },
+    {
+      "i": "MGA",
+      "n": "Malagasy Ariary",
+      "s": "Ar",
+      "d": "currency",
+      "t": "The Malagasy Ariary (MGA) is the official currency of Madagascar."
+    },
+    {
+      "i": "MUR",
+      "n": "Mauritian Rupee",
+      "s": "₨",
+      "d": "currency",
+      "t": "The Mauritian Rupee (MUR) is the official currency of Mauritius."
+    },
+    {
+      "i": "SCR",
+      "n": "Seychellois Rupee",
+      "s": "₨",
+      "d": "currency",
+      "t": "The Seychellois Rupee (SCR) is the official currency of Seychelles."
+    },
+    {
+      "i": "KMF",
+      "n": "Comorian Franc",
+      "s": "CF",
+      "d": "currency",
+      "t": "The Comorian Franc (KMF) is the official currency of Comoros."
+    },
+    {
+      "i": "CVE",
+      "n": "Cape Verdean Escudo",
+      "s": "$",
+      "d": "currency",
+      "t": "The Cape Verdean Escudo (CVE) is the official currency of Cabo Verde."
+    },
+    {
+      "i": "STN",
+      "n": "Sao Tome and Principe Dobra",
+      "s": "Db",
+      "d": "currency",
+      "t": "The Sao Tome and Principe Dobra (STN) is the official currency of Sao Tome and Principe."
+    },
+    {
+      "i": "GMD",
+      "n": "Gambian Dalasi",
+      "s": "D",
+      "d": "currency",
+      "t": "The Gambian Dalasi (GMD) is the official currency of The Gambia."
+    },
+    {
+      "i": "GNF",
+      "n": "Guinean Franc",
+      "s": "FG",
+      "d": "currency",
+      "t": "The Guinean Franc (GNF) is the official currency of Guinea."
+    },
+    {
+      "i": "SLE",
+      "n": "Sierra Leonean Leone",
+      "s": "Le",
+      "d": "currency",
+      "t": "The Sierra Leonean Leone (SLE) is the official currency of Sierra Leone."
+    },
+    {
+      "i": "LRD",
+      "n": "Liberian Dollar",
+      "s": "$",
+      "d": "currency",
+      "t": "The Liberian Dollar (LRD) is the official currency of Liberia."
+    },
+    {
+      "i": "MXN",
+      "n": "Mexican Peso",
+      "s": "$",
+      "d": "currency",
+      "t": "The Mexican Peso (MXN) is the official currency of Mexico."
+    },
+    {
+      "i": "BRL",
+      "n": "Brazilian Real",
+      "s": "R$",
+      "d": "currency",
+      "t": "The Brazilian Real (BRL) is the official currency of Brazil."
+    },
+    {
+      "i": "ARS",
+      "n": "Argentine Peso",
+      "s": "$",
+      "d": "currency",
+      "t": "The Argentine Peso (ARS) is the official currency of Argentina."
+    },
+    {
+      "i": "CLP",
+      "n": "Chilean Peso",
+      "s": "$",
+      "d": "currency",
+      "t": "The Chilean Peso (CLP) is the official currency of Chile."
+    },
+    {
+      "i": "COP",
+      "n": "Colombian Peso",
+      "s": "$",
+      "d": "currency",
+      "t": "The Colombian Peso (COP) is the official currency of Colombia."
+    },
+    {
+      "i": "PEN",
+      "n": "Peruvian Sol",
+      "s": "S/",
+      "d": "currency",
+      "t": "The Peruvian Sol (PEN) is the official currency of Peru."
+    },
+    {
+      "i": "BOB",
+      "n": "Bolivian Boliviano",
+      "s": "Bs",
+      "d": "currency",
+      "t": "The Bolivian Boliviano (BOB) is the official currency of Bolivia."
+    },
+    {
+      "i": "PYG",
+      "n": "Paraguayan Guarani",
+      "s": "₲",
+      "d": "currency",
+      "t": "The Paraguayan Guarani (PYG) is the official currency of Paraguay."
+    },
+    {
+      "i": "UYU",
+      "n": "Uruguayan Peso",
+      "s": "$U",
+      "d": "currency",
+      "t": "The Uruguayan Peso (UYU) is the official currency of Uruguay."
+    },
+    {
+      "i": "VES",
+      "n": "Venezuelan Bolivar",
+      "s": "Bs.S",
+      "d": "currency",
+      "t": "The Venezuelan Bolivar (VES) is the official currency of Venezuela."
+    },
+    {
+      "i": "GYD",
+      "n": "Guyanese Dollar",
+      "s": "$",
+      "d": "currency",
+      "t": "The Guyanese Dollar (GYD) is the official currency of Guyana."
+    },
+    {
+      "i": "SRD",
+      "n": "Surinamese Dollar",
+      "s": "$",
+      "d": "currency",
+      "t": "The Surinamese Dollar (SRD) is the official currency of Suriname."
+    },
+    {
+      "i": "TTD",
+      "n": "Trinidad and Tobago Dollar",
+      "s": "$",
+      "d": "currency",
+      "t": "The Trinidad and Tobago Dollar (TTD) is the official currency of Trinidad and Tobago."
+    },
+    {
+      "i": "JMD",
+      "n": "Jamaican Dollar",
+      "s": "$",
+      "d": "currency",
+      "t": "The Jamaican Dollar (JMD) is the official currency of Jamaica."
+    },
+    {
+      "i": "BSD",
+      "n": "Bahamian Dollar",
+      "s": "$",
+      "d": "currency",
+      "t": "The Bahamian Dollar (BSD) is the official currency of The Bahamas."
+    },
+    {
+      "i": "BBD",
+      "n": "Barbadian Dollar",
+      "s": "$",
+      "d": "currency",
+      "t": "The Barbadian Dollar (BBD) is the official currency of Barbados."
+    },
+    {
+      "i": "BZD",
+      "n": "Belize Dollar",
+      "s": "$",
+      "d": "currency",
+      "t": "The Belize Dollar (BZD) is the official currency of Belize."
+    },
+    {
+      "i": "XCD",
+      "n": "East Caribbean Dollar",
+      "s": "$",
+      "d": "currency",
+      "t": "The East Caribbean Dollar (XCD) is the official currency of Organisation of Eastern Caribbean States."
+    },
+    {
+      "i": "HTG",
+      "n": "Haitian Gourde",
+      "s": "G",
+      "d": "currency",
+      "t": "The Haitian Gourde (HTG) is the official currency of Haiti."
+    },
+    {
+      "i": "DOP",
+      "n": "Dominican Peso",
+      "s": "RD$",
+      "d": "currency",
+      "t": "The Dominican Peso (DOP) is the official currency of Dominican Republic."
+    },
+    {
+      "i": "CUP",
+      "n": "Cuban Peso",
+      "s": "$",
+      "d": "currency",
+      "t": "The Cuban Peso (CUP) is the official currency of Cuba."
+    },
+    {
+      "i": "HNL",
+      "n": "Honduran Lempira",
+      "s": "L",
+      "d": "currency",
+      "t": "The Honduran Lempira (HNL) is the official currency of Honduras."
+    },
+    {
+      "i": "GTQ",
+      "n": "Guatemalan Quetzal",
+      "s": "Q",
+      "d": "currency",
+      "t": "The Guatemalan Quetzal (GTQ) is the official currency of Guatemala."
+    },
+    {
+      "i": "NIO",
+      "n": "Nicaraguan Cordoba",
+      "s": "C$",
+      "d": "currency",
+      "t": "The Nicaraguan Cordoba (NIO) is the official currency of Nicaragua."
+    },
+    {
+      "i": "CRC",
+      "n": "Costa Rican Colon",
+      "s": "₡",
+      "d": "currency",
+      "t": "The Costa Rican Colon (CRC) is the official currency of Costa Rica."
+    },
+    {
+      "i": "PAB",
+      "n": "Panamanian Balboa",
+      "s": "B/.",
+      "d": "currency",
+      "t": "The Panamanian Balboa (PAB) is the official currency of Panama."
+    },
+    {
+      "i": "PGK",
+      "n": "Papua New Guinea Kina",
+      "s": "K",
+      "d": "currency",
+      "t": "The Papua New Guinea Kina (PGK) is the official currency of Papua New Guinea."
+    },
+    {
+      "i": "FJD",
+      "n": "Fijian Dollar",
+      "s": "$",
+      "d": "currency",
+      "t": "The Fijian Dollar (FJD) is the official currency of Fiji."
+    },
+    {
+      "i": "SBD",
+      "n": "Solomon Islands Dollar",
+      "s": "$",
+      "d": "currency",
+      "t": "The Solomon Islands Dollar (SBD) is the official currency of Solomon Islands."
+    },
+    {
+      "i": "TOP",
+      "n": "Tongan Paʻanga",
+      "s": "T$",
+      "d": "currency",
+      "t": "The Tongan Paʻanga (TOP) is the official currency of Tonga."
+    },
+    {
+      "i": "VUV",
+      "n": "Vanuatu Vatu",
+      "s": "VT",
+      "d": "currency",
+      "t": "The Vanuatu Vatu (VUV) is the official currency of Vanuatu."
+    },
+    {
+      "i": "WST",
+      "n": "Samoan Tala",
+      "s": "T",
+      "d": "currency",
+      "t": "The Samoan Tala (WST) is the official currency of Samoa."
+    },
+    {
+      "i": "BTN",
+      "n": "Bhutanese Ngultrum",
+      "s": "Nu.",
+      "d": "currency",
+      "t": "The Bhutanese Ngultrum (BTN) is the official currency of Bhutan."
+    },
+    {
+      "i": "MVR",
+      "n": "Maldivian Rufiyaa",
+      "s": "Rf",
+      "d": "currency",
+      "t": "The Maldivian Rufiyaa (MVR) is the official currency of Maldives."
+    },
+    {
+      "i": "BMD",
+      "n": "Bermudian Dollar",
+      "s": "$",
+      "d": "currency",
+      "t": "The Bermudian Dollar (BMD) is the official currency of Bermuda."
+    },
+    {
+      "i": "KYD",
+      "n": "Cayman Islands Dollar",
+      "s": "$",
+      "d": "currency",
+      "t": "The Cayman Islands Dollar (KYD) is the official currency of Cayman Islands."
+    },
+    {
+      "i": "ANG",
+      "n": "Netherlands Antillean Guilder",
+      "s": "ƒ",
+      "d": "currency",
+      "t": "The Netherlands Antillean Guilder (ANG) is the official currency of Curacao and Sint Maarten (legacy; superseded by Caribbean Guilder, XCG, in 2025)."
+    },
+    {
+      "i": "AWG",
+      "n": "Aruban Florin",
+      "s": "ƒ",
+      "d": "currency",
+      "t": "The Aruban Florin (AWG) is the official currency of Aruba."
+    },
+    {
+      "i": "SHP",
+      "n": "Saint Helena Pound",
+      "s": "£",
+      "d": "currency",
+      "t": "The Saint Helena Pound (SHP) is the official currency of Saint Helena."
+    },
+    {
+      "i": "FKP",
+      "n": "Falkland Islands Pound",
+      "s": "£",
+      "d": "currency",
+      "t": "The Falkland Islands Pound (FKP) is the official currency of Falkland Islands."
+    },
+    {
+      "i": "GIP",
+      "n": "Gibraltar Pound",
+      "s": "£",
+      "d": "currency",
+      "t": "The Gibraltar Pound (GIP) is the official currency of Gibraltar."
+    },
+    {
+      "i": "ZWG",
+      "n": "Zimbabwe Gold",
+      "s": "ZiG",
+      "d": "currency",
+      "t": "The Zimbabwe Gold (ZWG) is the official currency of Zimbabwe."
+    },
+    {
+      "i": "KPW",
+      "n": "North Korean Won",
+      "s": "₩",
+      "d": "currency",
+      "t": "The North Korean Won (KPW) is the official currency of North Korea."
+    },
+    {
+      "i": "XCG",
+      "n": "Caribbean Guilder",
+      "s": "Cg",
+      "d": "currency",
+      "t": "The Caribbean Guilder (XCG) is the official currency of Curacao and Sint Maarten."
+    }
+  ],
+  "currency": {
+    "ratesUrl": "https://raw.githubusercontent.com/Mr-Amiin/universal-converter/data/rates.json",
+    "attributionUrl": "https://frankfurter.dev",
+    "rateSchemaVersion": 2,
+    "freshnessPolicy": {
+      "base": "USD",
+      "schemaVersion": 2,
+      "pipelineWarningHours": 36,
+      "pipelineRefuseHours": 72,
+      "observationWarningDays": 5,
+      "observationRefuseDays": 7,
+      "futureRetrievedAllowedMinutes": 10,
+      "dateComparison": "UTC calendar dates; negative ages clamp to zero",
+      "refuseOnMissingOrInvalidData": true,
+      "allowSeedFallback": false,
+      "allowBuiltinFallback": false,
+      "persistRatesBetweenVisits": false
+    },
+    "rateFieldsUsed": [
+      "rates",
+      "retrieved_at",
+      "observation_date",
+      "meta.date",
+      "meta.status",
+      "meta.flags",
+      "meta.fixed_units_per_eur"
+    ],
+    "ignoredFields": [
+      "providers"
+    ],
+    "sourceMode": "blended-reference-rates-only",
+    "fallbackPolicy": "never-use-seed-or-builtin-rates",
+    "persistence": "do-not-store-rates-between-visits"
+  }
+}

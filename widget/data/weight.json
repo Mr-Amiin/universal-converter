@@ -1,0 +1,343 @@
+{
+  "schemaVersion": 1,
+  "units": [
+    {
+      "i": "quettagram",
+      "n": "Quettagram",
+      "s": "Qg",
+      "d": "value",
+      "f": 1e+27,
+      "t": "Quettagram is 1e+30 gram units."
+    },
+    {
+      "i": "ronnagram",
+      "n": "Ronnagram",
+      "s": "Rg",
+      "d": "value",
+      "f": 1e+24,
+      "t": "Ronnagram is 1e+27 gram units."
+    },
+    {
+      "i": "yottagram",
+      "n": "Yottagram",
+      "s": "Yg",
+      "d": "value",
+      "f": 1e+21,
+      "t": "Yottagram is 1e+24 gram units."
+    },
+    {
+      "i": "zettagram",
+      "n": "Zettagram",
+      "s": "Zg",
+      "d": "value",
+      "f": 1000000000000000000,
+      "t": "Zettagram is 1e+21 gram units."
+    },
+    {
+      "i": "exagram",
+      "n": "Exagram",
+      "s": "Eg",
+      "d": "value",
+      "f": 1000000000000000,
+      "t": "Exagram is 1000000000000000000 gram units."
+    },
+    {
+      "i": "petagram",
+      "n": "Petagram",
+      "s": "Pg",
+      "d": "value",
+      "f": 1000000000000,
+      "t": "Petagram is 1000000000000000 gram units."
+    },
+    {
+      "i": "teragram",
+      "n": "Teragram",
+      "s": "Tg",
+      "d": "value",
+      "f": 1000000000,
+      "t": "Teragram is 1000000000000 gram units."
+    },
+    {
+      "i": "gigagram",
+      "n": "Gigagram",
+      "s": "Gg",
+      "d": "value",
+      "f": 1000000,
+      "t": "Gigagram is 1000000000 gram units."
+    },
+    {
+      "i": "megagram",
+      "n": "Megagram",
+      "s": "Mg",
+      "d": "value",
+      "f": 1000,
+      "t": "Megagram is 1000000 gram units."
+    },
+    {
+      "i": "kilogram",
+      "n": "Kilogram",
+      "s": "kg",
+      "d": "value",
+      "b": [
+        "kilo",
+        "kilos"
+      ],
+      "f": 1,
+      "t": "Kilogram is 1000 gram units."
+    },
+    {
+      "i": "hectogram",
+      "n": "Hectogram",
+      "s": "hg",
+      "d": "value",
+      "f": 0.1,
+      "t": "Hectogram is 100 gram units."
+    },
+    {
+      "i": "decagram",
+      "n": "Decagram",
+      "s": "dag",
+      "d": "value",
+      "f": 0.01,
+      "t": "Decagram is 10 gram units."
+    },
+    {
+      "i": "gram",
+      "n": "Gram",
+      "s": "g",
+      "d": "value",
+      "f": 0.001,
+      "t": "A gram is one thousandth of a kilogram."
+    },
+    {
+      "i": "decigram",
+      "n": "Decigram",
+      "s": "dg",
+      "d": "value",
+      "f": 0.0001,
+      "t": "Decigram is 0.1 gram units."
+    },
+    {
+      "i": "centigram",
+      "n": "Centigram",
+      "s": "cg",
+      "d": "value",
+      "f": 0.00001,
+      "t": "Centigram is 0.01 gram units."
+    },
+    {
+      "i": "milligram",
+      "n": "Milligram",
+      "s": "mg",
+      "d": "value",
+      "f": 0.000001,
+      "t": "Milligram is 0.001 gram units."
+    },
+    {
+      "i": "microgram",
+      "n": "Microgram",
+      "s": "ug",
+      "d": "value",
+      "f": 1e-9,
+      "t": "Microgram is 0.000001 gram units."
+    },
+    {
+      "i": "nanogram",
+      "n": "Nanogram",
+      "s": "ng",
+      "d": "value",
+      "f": 1.0000000000000002e-12,
+      "t": "Nanogram is 1e-9 gram units."
+    },
+    {
+      "i": "picogram",
+      "n": "Picogram",
+      "s": "pg",
+      "d": "value",
+      "f": 1e-15,
+      "t": "Picogram is 1e-12 gram units."
+    },
+    {
+      "i": "femtogram",
+      "n": "Femtogram",
+      "s": "fg",
+      "d": "value",
+      "f": 1e-18,
+      "t": "Femtogram is 1e-15 gram units."
+    },
+    {
+      "i": "attogram",
+      "n": "Attogram",
+      "s": "ag",
+      "d": "value",
+      "f": 1.0000000000000001e-21,
+      "t": "Attogram is 1e-18 gram units."
+    },
+    {
+      "i": "zeptogram",
+      "n": "Zeptogram",
+      "s": "zg",
+      "d": "value",
+      "f": 1e-24,
+      "t": "Zeptogram is 1e-21 gram units."
+    },
+    {
+      "i": "yoctogram",
+      "n": "Yoctogram",
+      "s": "yg",
+      "d": "value",
+      "f": 9.999999999999999e-28,
+      "t": "Yoctogram is 1e-24 gram units."
+    },
+    {
+      "i": "rontogram",
+      "n": "Rontogram",
+      "s": "rg",
+      "d": "value",
+      "f": 1e-30,
+      "t": "Rontogram is 1e-27 gram units."
+    },
+    {
+      "i": "quectogram",
+      "n": "Quectogram",
+      "s": "qg",
+      "d": "value",
+      "f": 1e-33,
+      "t": "Quectogram is 1e-30 gram units."
+    },
+    {
+      "i": "tonne",
+      "n": "Metric ton",
+      "s": "t",
+      "d": "value",
+      "a": [
+        "metric tonne"
+      ],
+      "f": 1000,
+      "t": "A metric ton is 1,000 kilograms."
+    },
+    {
+      "i": "pound",
+      "n": "Pound",
+      "s": "lb",
+      "d": "value",
+      "b": [
+        "lbs"
+      ],
+      "f": 0.45359237,
+      "t": "An avoirdupois pound is exactly 0.45359237 kilograms."
+    },
+    {
+      "i": "ounce",
+      "n": "Ounce",
+      "s": "oz",
+      "d": "value",
+      "f": 0.028349523125,
+      "t": "An avoirdupois ounce is 1/16 pound."
+    },
+    {
+      "i": "troy_ounce",
+      "n": "Troy ounce",
+      "s": "oz t",
+      "d": "value",
+      "f": 0.0311034768,
+      "t": "A troy ounce is exactly 31.1034768 grams."
+    },
+    {
+      "i": "dram",
+      "n": "Dram",
+      "s": "dr",
+      "d": "value",
+      "f": 0.0017718451953125,
+      "t": "An avoirdupois dram is 1/16 ounce."
+    },
+    {
+      "i": "stone",
+      "n": "Stone",
+      "s": "st",
+      "d": "value",
+      "f": 6.35029318,
+      "t": "A stone is 14 pounds."
+    },
+    {
+      "i": "short_ton",
+      "n": "Short ton",
+      "s": "ton",
+      "d": "value",
+      "f": 907.18474,
+      "t": "A US short ton is 2,000 pounds."
+    },
+    {
+      "i": "long_ton",
+      "n": "Long ton",
+      "s": "long ton",
+      "d": "value",
+      "f": 1016.0469088,
+      "t": "A British long ton is 2,240 pounds."
+    },
+    {
+      "i": "hundredweight_us",
+      "n": "US hundredweight",
+      "s": "cwt",
+      "d": "value",
+      "f": 45.359237,
+      "t": "A US short hundredweight is 100 pounds."
+    },
+    {
+      "i": "hundredweight_imperial",
+      "n": "Imperial hundredweight",
+      "s": "long cwt",
+      "d": "value",
+      "f": 50.80234544,
+      "t": "An imperial long hundredweight is 112 pounds."
+    },
+    {
+      "i": "grain",
+      "n": "Grain",
+      "s": "gr",
+      "d": "value",
+      "f": 0.00006479891,
+      "t": "A grain is exactly 64.79891 milligrams."
+    },
+    {
+      "i": "carat",
+      "n": "Carat",
+      "s": "ct",
+      "d": "value",
+      "f": 0.0002,
+      "t": "A metric carat is exactly 200 milligrams."
+    },
+    {
+      "i": "slug",
+      "n": "Slug",
+      "s": "slug",
+      "d": "value",
+      "f": 14.5939029372,
+      "t": "A slug is an imperial mass unit."
+    },
+    {
+      "i": "atomic_mass_unit",
+      "n": "Atomic mass unit",
+      "s": "u",
+      "d": "value",
+      "f": 1.6605390666e-27,
+      "t": "The unified atomic mass unit is used in atomic physics."
+    },
+    {
+      "i": "solar_mass",
+      "n": "Solar mass",
+      "s": "Msun",
+      "d": "value",
+      "f": 1.98847e+30,
+      "t": "Solar mass is used in astronomy."
+    },
+    {
+      "i": "quintal",
+      "n": "Quintal",
+      "s": "q",
+      "d": "value",
+      "f": 100,
+      "t": "A metric quintal is 100 kilograms (0.1 metric ton)."
+    }
+  ]
+}

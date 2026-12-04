@@ -1,0 +1,277 @@
+{
+  "schemaVersion": 1,
+  "units": [
+    {
+      "i": "quettanewton_meter",
+      "n": "Quettanewton meter",
+      "s": "QN m",
+      "d": "value",
+      "f": 1e+30,
+      "t": "Quettanewton meter is 1e+30 newton meter units."
+    },
+    {
+      "i": "ronnanewton_meter",
+      "n": "Ronnanewton meter",
+      "s": "RN m",
+      "d": "value",
+      "f": 1e+27,
+      "t": "Ronnanewton meter is 1e+27 newton meter units."
+    },
+    {
+      "i": "yottanewton_meter",
+      "n": "Yottanewton meter",
+      "s": "YN m",
+      "d": "value",
+      "f": 1e+24,
+      "t": "Yottanewton meter is 1e+24 newton meter units."
+    },
+    {
+      "i": "zettanewton_meter",
+      "n": "Zettanewton meter",
+      "s": "ZN m",
+      "d": "value",
+      "f": 1e+21,
+      "t": "Zettanewton meter is 1e+21 newton meter units."
+    },
+    {
+      "i": "exanewton_meter",
+      "n": "Exanewton meter",
+      "s": "EN m",
+      "d": "value",
+      "f": 1000000000000000000,
+      "t": "Exanewton meter is 1000000000000000000 newton meter units."
+    },
+    {
+      "i": "petanewton_meter",
+      "n": "Petanewton meter",
+      "s": "PN m",
+      "d": "value",
+      "f": 1000000000000000,
+      "t": "Petanewton meter is 1000000000000000 newton meter units."
+    },
+    {
+      "i": "teranewton_meter",
+      "n": "Teranewton meter",
+      "s": "TN m",
+      "d": "value",
+      "f": 1000000000000,
+      "t": "Teranewton meter is 1000000000000 newton meter units."
+    },
+    {
+      "i": "giganewton_meter",
+      "n": "Giganewton meter",
+      "s": "GN m",
+      "d": "value",
+      "f": 1000000000,
+      "t": "Giganewton meter is 1000000000 newton meter units."
+    },
+    {
+      "i": "meganewton_meter",
+      "n": "Meganewton meter",
+      "s": "MN m",
+      "d": "value",
+      "f": 1000000,
+      "t": "Meganewton meter is 1000000 newton meter units."
+    },
+    {
+      "i": "kilonewton_meter",
+      "n": "Kilonewton meter",
+      "s": "kN m",
+      "d": "value",
+      "f": 1000,
+      "t": "Kilonewton meter is 1000 newton meter units."
+    },
+    {
+      "i": "hectonewton_meter",
+      "n": "Hectonewton meter",
+      "s": "hN m",
+      "d": "value",
+      "f": 100,
+      "t": "Hectonewton meter is 100 newton meter units."
+    },
+    {
+      "i": "decanewton_meter",
+      "n": "Decanewton meter",
+      "s": "daN m",
+      "d": "value",
+      "f": 10,
+      "t": "Decanewton meter is 10 newton meter units."
+    },
+    {
+      "i": "newton_meter",
+      "n": "Newton meter",
+      "s": "N m",
+      "d": "value",
+      "f": 1,
+      "t": "Newton meter is the SI torque unit."
+    },
+    {
+      "i": "decinewton_meter",
+      "n": "Decinewton meter",
+      "s": "dN m",
+      "d": "value",
+      "f": 0.1,
+      "t": "Decinewton meter is 0.1 newton meter units."
+    },
+    {
+      "i": "centinewton_meter",
+      "n": "Centinewton meter",
+      "s": "cN m",
+      "d": "value",
+      "f": 0.01,
+      "t": "Centinewton meter is 0.01 newton meter units."
+    },
+    {
+      "i": "millinewton_meter",
+      "n": "Millinewton meter",
+      "s": "mN m",
+      "d": "value",
+      "f": 0.001,
+      "t": "Millinewton meter is 0.001 newton meter units."
+    },
+    {
+      "i": "micronewton_meter",
+      "n": "Micronewton meter",
+      "s": "uN m",
+      "d": "value",
+      "f": 0.000001,
+      "t": "Micronewton meter is 0.000001 newton meter units."
+    },
+    {
+      "i": "nanonewton_meter",
+      "n": "Nanonewton meter",
+      "s": "nN m",
+      "d": "value",
+      "f": 1e-9,
+      "t": "Nanonewton meter is 1e-9 newton meter units."
+    },
+    {
+      "i": "piconewton_meter",
+      "n": "Piconewton meter",
+      "s": "pN m",
+      "d": "value",
+      "f": 1e-12,
+      "t": "Piconewton meter is 1e-12 newton meter units."
+    },
+    {
+      "i": "femtonewton_meter",
+      "n": "Femtonewton meter",
+      "s": "fN m",
+      "d": "value",
+      "f": 1e-15,
+      "t": "Femtonewton meter is 1e-15 newton meter units."
+    },
+    {
+      "i": "attonewton_meter",
+      "n": "Attonewton meter",
+      "s": "aN m",
+      "d": "value",
+      "f": 1e-18,
+      "t": "Attonewton meter is 1e-18 newton meter units."
+    },
+    {
+      "i": "zeptonewton_meter",
+      "n": "Zeptonewton meter",
+      "s": "zN m",
+      "d": "value",
+      "f": 1e-21,
+      "t": "Zeptonewton meter is 1e-21 newton meter units."
+    },
+    {
+      "i": "yoctonewton_meter",
+      "n": "Yoctonewton meter",
+      "s": "yN m",
+      "d": "value",
+      "f": 1e-24,
+      "t": "Yoctonewton meter is 1e-24 newton meter units."
+    },
+    {
+      "i": "rontonewton_meter",
+      "n": "Rontonewton meter",
+      "s": "rN m",
+      "d": "value",
+      "f": 1e-27,
+      "t": "Rontonewton meter is 1e-27 newton meter units."
+    },
+    {
+      "i": "quectonewton_meter",
+      "n": "Quectonewton meter",
+      "s": "qN m",
+      "d": "value",
+      "f": 1e-30,
+      "t": "Quectonewton meter is 1e-30 newton meter units."
+    },
+    {
+      "i": "pound_foot",
+      "n": "Pound-foot",
+      "s": "lb ft",
+      "d": "value",
+      "f": 1.3558179483314003,
+      "t": "Torque from one pound-force at one foot."
+    },
+    {
+      "i": "pound_inch",
+      "n": "Pound-inch",
+      "s": "lb in",
+      "d": "value",
+      "f": 0.1129848290276167,
+      "t": "Torque from one pound-force at one inch."
+    },
+    {
+      "i": "ounce_inch",
+      "n": "Ounce-inch",
+      "s": "oz in",
+      "d": "value",
+      "f": 0.007061551814226042,
+      "t": "Torque from one ounce-force at one inch."
+    },
+    {
+      "i": "kilogram_force_meter",
+      "n": "Kilogram-force meter",
+      "s": "kgf m",
+      "d": "value",
+      "f": 9.80665,
+      "t": "Torque from one kilogram-force at one meter."
+    },
+    {
+      "i": "kilogram_force_centimeter",
+      "n": "Kilogram-force centimeter",
+      "s": "kgf cm",
+      "d": "value",
+      "f": 0.0980665,
+      "t": "One kilogram-force centimeter is 0.0980665 newton meters."
+    },
+    {
+      "i": "gram_force_centimeter",
+      "n": "Gram-force centimeter",
+      "s": "gf cm",
+      "d": "value",
+      "f": 0.0000980665,
+      "t": "One gram-force centimeter is 0.0000980665 newton meters."
+    },
+    {
+      "i": "newton_centimeter",
+      "n": "Newton centimeter",
+      "s": "N cm",
+      "d": "value",
+      "f": 0.01,
+      "t": "One newton centimeter is 0.01 newton meters."
+    },
+    {
+      "i": "dyne_centimeter",
+      "n": "Dyne centimeter",
+      "s": "dyn cm",
+      "d": "value",
+      "f": 1e-7,
+      "t": "One dyne centimeter is 10⁻⁷ newton meters."
+    },
+    {
+      "i": "kip_foot",
+      "n": "Kip-foot",
+      "s": "kip ft",
+      "d": "value",
+      "f": 1355.8179483314004,
+      "t": "A kip-foot is the moment of 1,000 pound-force acting at one foot: 1,355.8179 newton meters."
+    }
+  ]
+}
