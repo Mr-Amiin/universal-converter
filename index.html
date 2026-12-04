@@ -90,7 +90,29 @@
         order: 1;
       }
     }
-  </style>
+
+    /* Keep the two homepage statistics cards side by side on wider screens. */
+    .stats-section .trust-grid {
+      display: grid;
+      grid-template-columns: repeat(2, minmax(0, 1fr));
+      gap: 1rem;
+      align-items: stretch;
+    }
+    .stats-section .stats-embed-card h3 a {
+      color: inherit;
+      text-decoration: none;
+    }
+    .stats-section .stats-embed-card h3 a:hover,
+    .stats-section .stats-embed-card h3 a:focus-visible {
+      text-decoration: underline;
+      text-underline-offset: 0.15em;
+    }
+    @media (max-width: 600px) {
+      .stats-section .trust-grid {
+        grid-template-columns: 1fr;
+      }
+    }
+</style>
   <script type="application/ld+json">
   {
     "@context": "https://schema.org",
@@ -439,6 +461,10 @@
         <article>
           <h3>27</h3>
           <p data-i18n="homepage.statsCategoriesDescription">Measurement categories, spanning everyday length and weight through agriculture, astronomy, and engineering.</p>
+        </article>
+        <article class="stats-embed-card">
+          <h3><a href="https://www.theuniversalconverter.com/widget/index.html">Try Our Embeddable Converter</a></h3>
+          <p>A compact, standalone converter you can also add to your own website.</p>
         </article>
       </div>
     </section>
