@@ -44,3 +44,28 @@
 .currency-retry:hover:not(:disabled){background:var(--strong)}
 .currency-retry:disabled{opacity:.65;cursor:wait}
 @media(max-width:360px){.currency-panel{padding:9px}.currency-metadata-line{font-size:9px}}
+
+
+/* Phase 5.1: copyable embed snippets below the converter. */
+.embed-panel{min-width:0;margin-top:13px;border:1px solid var(--border);border-radius:10px;background:var(--muted);color:var(--text)}
+.embed-summary{display:flex;align-items:center;justify-content:space-between;gap:10px;min-height:58px;padding:11px 12px;cursor:pointer;list-style:none}
+.embed-summary::-webkit-details-marker{display:none}
+.embed-summary:focus-visible{outline:3px solid var(--focus);outline-offset:2px;border-radius:8px}
+.embed-summary-copy{display:grid;gap:3px;min-width:0}
+.embed-summary-title{color:var(--text);font-size:12px;font-weight:760}
+.embed-summary-description{color:var(--text-muted);font-size:10px;line-height:1.35}
+.embed-summary-chevron{flex:0 0 auto;color:var(--accent);font-size:20px;line-height:1;transition:transform .15s ease}
+.embed-panel[open] .embed-summary-chevron{transform:rotate(180deg)}
+.embed-content{display:grid;gap:11px;padding:0 11px 12px;border-top:1px solid var(--border)}
+.embed-intro{margin:10px 0 0;color:var(--text-muted);font-size:11px}
+.embed-choice{display:grid;gap:7px;min-width:0}
+.embed-choice h2{margin:0;color:var(--text);font-size:11px;font-weight:750}
+.embed-code{max-width:100%;max-height:170px;overflow:auto;margin:0;padding:10px;border:1px solid var(--border);border-radius:7px;background:var(--strong);color:var(--text);font:10px/1.5 ui-monospace,SFMono-Regular,Consolas,monospace;white-space:pre;tab-size:2;user-select:all}
+.embed-code code{font:inherit;color:inherit}
+.embed-copy-button{justify-self:start;min-height:34px;padding:6px 11px;border:1px solid var(--border-strong);border-radius:7px;background:var(--surface);color:var(--text);font-size:11px;font-weight:700;cursor:pointer}
+.embed-copy-button:hover{background:var(--accent-soft)}
+.embed-copy-button:focus-visible,.embed-doc-link:focus-visible{outline:3px solid var(--focus);outline-offset:3px}
+.embed-copy-status{min-height:16px;margin:0;color:var(--subtle);font-size:10px;line-height:1.4}
+.embed-doc-link{justify-self:start;color:var(--accent);font-size:11px;font-weight:700;text-decoration:underline;text-underline-offset:2px}
+@media(max-width:320px){.embed-summary{padding:10px}.embed-content{padding-right:9px;padding-left:9px}.embed-code{font-size:9px}}
+@media(prefers-reduced-motion:reduce){.embed-summary-chevron{transition:none}}

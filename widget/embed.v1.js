@@ -44,7 +44,7 @@
   }
 
   var widgetUrl = new URL('/widget/', loaderUrl.origin);
-  widgetUrl.searchParams.set('v', '5.0.0');
+  widgetUrl.searchParams.set('v', '5.1.0');
 
   var frame = document.createElement('iframe');
   frame.setAttribute('data-uc-embed', 'v1');

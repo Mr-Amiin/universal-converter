@@ -83,13 +83,13 @@ function runLoader({ scriptSrc, targetId = 'mount', targetExists = true, existin
 }
 
 test('loader mounts one accessible iframe into the data-target element', () => {
-  const { target, warnings } = runLoader({ scriptSrc: 'https://cdn.example.test/widget/embed.v1.js?v=1.0.0' });
+  const { target, warnings } = runLoader({ scriptSrc: 'https://cdn.example.test/widget/embed.v1.js?v=1.1.0' });
   assert.equal(warnings.length, 0);
   assert.equal(target.children.length, 1);
   const frame = target.children[0];
   assert.equal(frame.tagName, 'IFRAME');
   assert.equal(frame.title, 'Unit converter from The Universal Converter');
-  assert.equal(frame.src, 'https://cdn.example.test/widget/?v=5.0.0');
+  assert.equal(frame.src, 'https://cdn.example.test/widget/?v=5.1.0');
   assert.equal(frame.width, '100%');
   assert.equal(frame.height, '900');
   assert.equal(frame.loading, 'lazy');
@@ -99,9 +99,9 @@ test('loader mounts one accessible iframe into the data-target element', () => {
 });
 
 test('loader derives the widget host from its own script URL, including a local test origin', () => {
-  const { target, warnings } = runLoader({ scriptSrc: 'http://127.0.0.1:8123/widget/embed.v1.js?v=1.0.0' });
+  const { target, warnings } = runLoader({ scriptSrc: 'http://127.0.0.1:8123/widget/embed.v1.js?v=1.1.0' });
   assert.equal(warnings.length, 0);
-  assert.equal(target.children[0].src, 'http://127.0.0.1:8123/widget/?v=5.0.0');
+  assert.equal(target.children[0].src, 'http://127.0.0.1:8123/widget/?v=5.1.0');
 });
 
 test('loader warns and exits for a missing data-target attribute', () => {
@@ -139,17 +139,17 @@ test('widget and embed documentation pages both declare noindex', () => {
 });
 
 test('widget CSS, runtime, and category JSON use a release cache key', () => {
-  assert.match(widgetIndex, /widget\.css\?v=5\.0\.0/);
-  assert.match(widgetIndex, /widget\.js\?v=5\.0\.0/);
-  assert.match(widgetRuntime, /WIDGET_ASSET_VERSION\s*=\s*'5\.0\.0'/);
+  assert.match(widgetIndex, /widget\.css\?v=5\.1\.0/);
+  assert.match(widgetIndex, /widget\.js\?v=5\.1\.0/);
+  assert.match(widgetRuntime, /WIDGET_ASSET_VERSION\s*=\s*'5\.1\.0'/);
   assert.match(widgetRuntime, /url\.searchParams\.set\('v',\s*WIDGET_ASSET_VERSION\)/);
-  assert.match(loaderSource, /widgetUrl\.searchParams\.set\('v',\s*'5\.0\.0'\)/);
+  assert.match(loaderSource, /widgetUrl\.searchParams\.set\('v',\s*'5\.1\.0'\)/);
 });
 
 test('embed documentation provides a trailing-slash iframe and loader snippets on the www host', () => {
-  assert.match(docsSource, /https:\/\/www\.theuniversalconverter\.com\/widget\/embed\.v1\.js\?v=1\.0\.0/);
+  assert.match(docsSource, /https:\/\/www\.theuniversalconverter\.com\/widget\/embed\.v1\.js\?v=1\.1\.0/);
   assert.match(docsSource, /data-target="uc-converter"/);
-  assert.match(docsSource, /https:\/\/www\.theuniversalconverter\.com\/widget\/\?v=5\.0\.0/);
+  assert.match(docsSource, /https:\/\/www\.theuniversalconverter\.com\/widget\/\?v=5\.1\.0/);
   assert.match(docsSource, /height="900"/);
   assert.match(docsSource, /Same-origin warning/);
 });
@@ -157,7 +157,7 @@ test('embed documentation provides a trailing-slash iframe and loader snippets o
 test('documentation demo defers the loader script until a user click', () => {
   assert.match(docsSource, /button\.addEventListener\('click'/);
   assert.match(docsSource, /document\.createElement\('script'\)/);
-  assert.match(docsSource, /loader\.src\s*=\s*'embed\.v1\.js\?v=1\.0\.0'/);
+  assert.match(docsSource, /loader\.src\s*=\s*'embed\.v1\.js\?v=1\.1\.0'/);
   assert.doesNotMatch(docsSource, /<iframe\b/i);
 });
 
@@ -165,6 +165,25 @@ test('widget and embed loader/docs assets contain no ad or analytics integration
   for (const [name, source] of [['widget/index.html', widgetIndex], ['widget/embed.html', docsSource], ['widget/embed.v1.js', loaderSource]]) {
     assert.doesNotMatch(source, /adsbygoogle|adsense|googletagmanager|google-analytics|analytics-config|data-ad-client/i, `${name} contains an ad/analytics token`);
   }
+});
+
+
+test('widget page includes a collapsed embed panel below the converter with two usable snippets', () => {
+  const panelAt = widgetIndex.indexOf('<details class="embed-panel" id="embedPanel">');
+  const footerAt = widgetIndex.indexOf('<footer class="widget-footer">');
+  assert.ok(panelAt > 0 && footerAt > panelAt, 'embed panel should appear immediately before the widget footer');
+  assert.match(widgetIndex, /id="embedLoaderCode"[\s\S]*?embed\.v1\.js\?v=1\.1\.0/);
+  assert.match(widgetIndex, /id="embedIframeCode"[\s\S]*?\/widget\/\?v=5\.1\.0/);
+  assert.match(widgetIndex, /data-copy-target="embedLoaderCode"/);
+  assert.match(widgetIndex, /data-copy-target="embedIframeCode"/);
+  assert.match(widgetIndex, /href="\/widget\/embed\.html"/);
+});
+
+test('widget runtime supports clipboard API and a manual-copy fallback for restricted iframes', () => {
+  assert.match(widgetRuntime, /navigator\.clipboard[\s\S]*?writeText\(value\)/);
+  assert.match(widgetRuntime, /document\.execCommand\('copy'\)/);
+  assert.match(widgetRuntime, /selection\.addRange\(range\)/);
+  assert.match(widgetRuntime, /embedCopyStatus/);
 });
 
 test('HTML sitemap generator contains an explicit widget/index.html exclusion', () => {

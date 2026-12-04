@@ -1,6 +1,6 @@
 (function (global) {
 'use strict';
-const WIDGET_ASSET_VERSION = '5.0.0';
+const WIDGET_ASSET_VERSION = '5.1.0';
 const PHASE2_CATEGORY_IDS = Object.freeze(['length','area','volume','weight','temperature','time','speed','pressure','energy','power','force','torque','frequency','digital','angle','fuel_economy','density','flow']);
 const MAX_INITIAL_RATIO_RESULTS = 60;
 const MAX_SEARCH_RESULTS = 100;
@@ -427,7 +427,8 @@ function boot(){
     },
     cropPanel: $('cropPanel'), cropSelect: $('cropStandardSelect'),
     currencyPanel: $('currencyPanel'), currencyDisclosure: $('currencyDisclosure'), currencyStatus: $('currencyStatus'),
-    currencyMetadata: $('currencyMetadata'), currencyNotes: $('currencyNotes'), currencyRetry: $('currencyRetry')
+    currencyMetadata: $('currencyMetadata'), currencyNotes: $('currencyNotes'), currencyRetry: $('currencyRetry'),
+    embedPanel: $('embedPanel'), embedCopyStatus: $('embedCopyStatus')
   };
   if (Object.values(el).some(x => !x) || Object.values(el.contextInputs).some(x => !x)) {
     console.error('Universal Converter widget: missing interface element.');
@@ -998,6 +999,48 @@ function boot(){
 
   el.category.addEventListener('change', () => changeCategory(el.category.value));
   el.currencyRetry.addEventListener('click', () => { void loadCurrencyRates(true); });
+  el.embedPanel.addEventListener('click', async event => {
+    const button = event.target.closest('.embed-copy-button');
+    if (!button) return;
+    const code = $(button.dataset.copyTarget);
+    if (!code) {
+      el.embedCopyStatus.textContent = 'That embed snippet could not be found. Select the code manually.';
+      return;
+    }
+    const value = code.textContent || '';
+    let copied = false;
+    if (navigator.clipboard && typeof navigator.clipboard.writeText === 'function' && window.isSecureContext) {
+      try {
+        await navigator.clipboard.writeText(value);
+        copied = true;
+      } catch (_) { /* Use the selection-based fallback below. */ }
+    }
+    if (!copied) {
+      const textarea = document.createElement('textarea');
+      textarea.value = value;
+      textarea.setAttribute('readonly', '');
+      textarea.style.position = 'fixed';
+      textarea.style.left = '-9999px';
+      document.body.appendChild(textarea);
+      textarea.select();
+      try { copied = document.execCommand('copy') === true; } catch (_) { copied = false; }
+      textarea.remove();
+    }
+    if (copied) {
+      const originalLabel = button.dataset.originalLabel || button.textContent;
+      button.dataset.originalLabel = originalLabel;
+      button.textContent = 'Copied';
+      el.embedCopyStatus.textContent = 'Code copied. Paste it into your website’s HTML or Custom Code block.';
+      window.setTimeout(() => { button.textContent = originalLabel; }, 1800);
+    } else {
+      const selection = window.getSelection();
+      const range = document.createRange();
+      range.selectNodeContents(code);
+      selection.removeAllRanges();
+      selection.addRange(range);
+      el.embedCopyStatus.textContent = 'Automatic copy was blocked. The code is selected; use Ctrl+C or Cmd+C to copy it.';
+    }
+  });
   el.familySelect.addEventListener('change', () => {
     if (!state.category || state.category.type !== 'multi') return;
     resetMultiFamily(el.familySelect.value);
