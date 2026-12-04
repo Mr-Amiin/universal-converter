@@ -1,0 +1,117 @@
+﻿row_id,unit_id,english_name,language_code,language_name,approved_localized_name,reviewer_decision,reviewer_name,reviewer_notes,native_review_status
+13,XCG,Caribbean Guilder,so,Somali,Gulderka Kariibiyaanka,APPROVED,Owner,User approved Batch 1 wording on 2026-12-02,APPROVED
+26,acre_foot,Acre-foot,so,Somali,Eeker-fuudh,APPROVED,Owner,User approved Batch 1 wording on 2026-12-02,APPROVED
+39,acre_foot_per_day,Acre-foot per day,so,Somali,Eeker-fuudh maalintii,APPROVED,Owner,User approved Batch 1 wording on 2026-12-02,APPROVED
+52,acre_inch,Acre-inch,so,Somali,Eeker-inji,APPROVED,Owner,User approved Batch 1 wording on 2026-12-02,APPROVED
+65,ampere_hour,Ampere-hour,so,Somali,Ampere-saacad,APPROVED,Owner,User approved Batch 1 wording on 2026-12-02,APPROVED
+78,barrel_oil_equivalent,Barrel of oil equivalent,so,Somali,Barmiil saliid u dhigma,APPROVED,Owner,User approved Batch 1 wording on 2026-12-02,APPROVED
+91,bohr_radius,Bohr radius,so,Somali,Raadiyaha Bohr,APPROVED,Owner,User approved Batch 1 wording on 2026-12-02,APPROVED
+104,boiler_horsepower,Boiler horsepower,so,Somali,Awoodda faraska kuleyliyaha,APPROVED,Owner,User approved Batch 1 wording on 2026-12-02,APPROVED
+117,btu_per_hour_foot_f,BTU per hour-foot-°F,so,Somali,BTU halkii saacad-fuudh-°F,APPROVED,Owner,User approved Batch 1 wording on 2026-12-02,APPROVED
+130,btu_per_hour_sqft,BTU per hour-sq ft,so,Somali,BTU saacad-fuudh laba jibbaarankiiba,APPROVED,Owner,User approved Batch 1 wording on 2026-12-02,APPROVED
+143,btu_per_hour_sqft_f,BTU per hour-sq ft-°F,so,Somali,BTU halkii saacad-fuudh laba jibbaaran-°F,APPROVED,Owner,User approved Batch 1 wording on 2026-12-02,APPROVED
+156,btu_per_pound_f,BTU per pound-°F,so,Somali,BTU halkii rodol-°F,APPROVED,Owner,User approved Batch 1 wording on 2026-12-02,APPROVED
+169,bushel_per_acre,Bushel per acre,so,Somali,Bushel eekerkiiba,APPROVED,Owner,User approved Batch 1 wording on 2026-12-02,APPROVED
+182,bushel_wheat_per_acre,Bushel wheat per Acre,so,Somali,Bushel sarreen eekerkiiba,APPROVED,Owner,User approved Batch 1 wording on 2026-12-02,APPROVED
+195,bushel_wheat_per_hectare,Bushel wheat per Hectare,so,Somali,Bushel sarreen hektarkiiba,APPROVED,Owner,User approved Batch 1 wording on 2026-12-02,APPROVED
+208,bushel_wheat_per_square_foot,Bushel wheat per Square foot,so,Somali,Bushel sarreen fuudh laba jibbaarankiiba,APPROVED,Owner,User approved Batch 1 wording on 2026-12-02,APPROVED
+221,bushel_wheat_per_square_kilometer,Bushel wheat per Square Kilometer,so,Somali,Bushel sarreen kiiloomitir laba jibbaarankiiba,APPROVED,Owner,User approved Batch 1 wording on 2026-12-02,APPROVED
+234,bushel_wheat_per_square_meter,Bushel wheat per Square Meter,so,Somali,Bushel sarreen mitir laba jibbaarankiiba,APPROVED,Owner,User approved Batch 1 wording on 2026-12-02,APPROVED
+247,bushel_wheat_per_square_mile,Bushel wheat per Square mile,so,Somali,Bushel sarreen mayl laba jibbaarankiiba,APPROVED,Owner,User approved Batch 1 wording on 2026-12-02,APPROVED
+260,bushel_wheat_soy,Bushel (crop standard),so,Somali,Bushel (halbeegga dalagga),APPROVED,Owner,User approved Batch 1 wording on 2026-12-02,APPROVED
+273,calorie_it,Calorie (IT),so,Somali,Kaloori (IT),APPROVED,Owner,Approved as proposed; no edits supplied.,APPROVED
+286,calorie_thermochemical,Calorie (thermochemical),so,Somali,Kaloori (kulayl-kiimikaad),APPROVED,Owner,Approved as proposed; no edits supplied.,APPROVED
+299,candela_per_square_meter,Candela per square meter,so,Somali,Kandela mitir laba jibbaarankiiba,APPROVED,Owner,Approved as proposed; no edits supplied.,APPROVED
+312,centimeter_4,Centimeter to the 4th,so,Somali,Sentimitir darajada afraad,APPROVED,Owner,Approved as proposed; no edits supplied.,APPROVED
+325,centipoise,Centipoise,so,Somali,Sentipoise,APPROVED,Owner,Approved as proposed; no edits supplied.,APPROVED
+338,centistokes,Centistokes,so,Somali,Sentistokes,APPROVED,Owner,Approved as proposed; no edits supplied.,APPROVED
+351,coulomb_meter,Coulomb-meter,so,Somali,Coulomb-mitir,APPROVED,Owner,Approved as proposed; no edits supplied.,APPROVED
+364,cycle_per_second,Cycle per second,so,Somali,Wareeg ilbiriqsigiiba,APPROVED,Owner,Approved as proposed; no edits supplied.,APPROVED
+377,dalton,Dalton,so,Somali,Dalton,APPROVED,Owner,Approved as proposed; no edits supplied.,APPROVED
+390,dbm,dBm,so,Somali,dBm,APPROVED,Owner,Approved as proposed; no edits supplied.,APPROVED
+403,debye,Debye,so,Somali,Debye,APPROVED,Owner,Approved as proposed; no edits supplied.,APPROVED
+416,dessertspoon,Dessertspoon,so,Somali,Qaaddada macmacaanka,APPROVED,Owner,Approved as proposed; no edits supplied.,APPROVED
+429,disintegration_per_minute,Disintegration per minute,so,Somali,Kala-daadasho daqiiqaddiiba,APPROVED,Owner,Approved as proposed; no edits supplied.,APPROVED
+442,disintegration_per_second,Disintegration per second,so,Somali,Kala-daadasho ilbiriqsigiiba,APPROVED,Owner,Approved as proposed; no edits supplied.,APPROVED
+455,dunam,Dunam,so,Somali,Dunam,APPROVED,Owner,Approved as proposed; no edits supplied.,APPROVED
+468,dyne_centimeter,Dyne centimeter,so,Somali,Dyne-sentimitir,APPROVED,Owner,Approved as proposed; no edits supplied.,APPROVED
+481,earth_radius,Earth radius,so,Somali,Raadiyaska Dhulka,APPROVED,Owner,Approved as proposed; no edits supplied.,APPROVED
+494,foot_candle,Foot-candle,so,Somali,Fuudh-shumac,APPROVED,Owner,Approved as proposed; no edits supplied.,APPROVED
+507,foot_lambert,Foot-lambert,so,Somali,Fuudh-lambert,APPROVED,Owner,Approved as proposed; no edits supplied.,APPROVED
+520,frame_per_second,Frame per second,so,Somali,Fireem ilbiriqsigiiba,APPROVED,Owner,Approved as proposed; no edits supplied.,APPROVED
+533,gallon_us_per_100_mile,US gallons per 100 miles,so,Somali,Galaan (Mareykan) 100 maylkiiba,APPROVED,Owner,Approved as proposed; no corrections supplied.,APPROVED
+546,gauss,Gauss,so,Somali,Gauss,APPROVED,Owner,Approved as proposed; no corrections supplied.,APPROVED
+559,gram_force,Gram-force,so,Somali,Garaam-xoog,APPROVED,Owner,Approved as proposed; no corrections supplied.,APPROVED
+572,gram_force_centimeter,Gram-force centimeter,so,Somali,Sentimitir garaam-xoog,APPROVED,Owner,Approved as proposed; no corrections supplied.,APPROVED
+585,hartree,Hartree,so,Somali,Hartree,APPROVED,Owner,Approved as proposed; no corrections supplied.,APPROVED
+598,inch_4,Inch to the 4th,so,Somali,Inji darajada afraad,APPROVED,Owner,Approved as proposed; no corrections supplied.,APPROVED
+611,inch_of_water,Inch of water,so,Somali,Inji-biyo,APPROVED,Owner,Approved as proposed; no corrections supplied.,APPROVED
+624,joule_per_kilogram_kelvin,Joule per kilogram-kelvin,so,Somali,Joule halkii kiilogaraam-kelvin,APPROVED,Owner,Approved as proposed; no corrections supplied.,APPROVED
+637,julian_year,Julian year,so,Somali,Sannadka Julian,APPROVED,Owner,Approved as proposed; no corrections supplied.,APPROVED
+650,kelvin_energy,Kelvin,so,Somali,Kelvin,APPROVED,Owner,Approved as proposed; no corrections supplied.,APPROVED
+663,kilocalorie_per_hour_meter_c,Kilocalorie per hour-meter-°C,so,Somali,Kiilokaloori halkii saacad-mitir-°C,APPROVED,Owner,Approved as proposed; no corrections supplied.,APPROVED
+676,kilogram_force_centimeter,Kilogram-force centimeter,so,Somali,Sentimitir kiiloogaraam-xoog,APPROVED,Owner,Approved as proposed; no corrections supplied.,APPROVED
+689,kilogram_meter_squared,Kilogram-meter squared,so,Somali,Kiilogaraam-mitir laba jibbaaran,APPROVED,Owner,Approved as proposed; no corrections supplied.,APPROVED
+702,kilojoule_per_kilogram_kelvin,Kilojoule per kilogram-kelvin,so,Somali,Kiilojoule halkii kiilogaraam-kelvin,APPROVED,Owner,Approved as proposed; no corrections supplied.,APPROVED
+715,kip_foot,Kip-foot,so,Somali,Kip-fuudh,APPROVED,Owner,Approved as proposed; no corrections supplied.,APPROVED
+728,ksi_sqrt_inch,KSI square root inch,so,Somali,KSI xididka laba-jibbaaran ee inji,APPROVED,Owner,Approved as proposed; no corrections supplied.,APPROVED
+741,light_minute,Light-minute,so,Somali,Daqiiqad iftiin,APPROVED,Owner,Approved as proposed; no corrections supplied.,APPROVED
+754,light_second,Light-second,so,Somali,Ilbiriqsi iftiin,APPROVED,Owner,Approved as proposed; no corrections supplied.,APPROVED
+767,liter_per_100_mile,Liters per 100 miles,so,Somali,Litir 100 maylkiiba,APPROVED,Owner,Approved as proposed; no corrections supplied.,APPROVED
+780,lumen_per_square_meter,Lumen per square meter,so,Somali,Lumen mitir laba jibbaarankiiba,APPROVED,Owner,Approved as proposed; no corrections supplied.,APPROVED
+793,lunar_distance,Lunar distance,so,Somali,Masaafada Dayaxa,APPROVED,Owner,User approved Batches 4–6 on 2026-12-02; no corrections supplied.,APPROVED
+806,lux,Lux,so,Somali,Lux,APPROVED,Owner,User approved Batches 4–6 on 2026-12-02; no corrections supplied.,APPROVED
+819,maxwell,Maxwell,so,Somali,Maxwell,APPROVED,Owner,User approved Batches 4–6 on 2026-12-02; no corrections supplied.,APPROVED
+832,megapascal_sqrt_meter,Megapascal square root meter,so,Somali,Megapascal xididka laba-jibbaaran ee mitirka,APPROVED,Owner,User approved Batches 4–6 on 2026-12-02; no corrections supplied.,APPROVED
+845,meter_4,Meter to the 4th,so,Somali,Mitir darajada afraad,APPROVED,Owner,User approved Batches 4–6 on 2026-12-02; no corrections supplied.,APPROVED
+858,milliampere_hour,Milliampere-hour,so,Somali,Miliampere-saacad,APPROVED,Owner,User approved Batches 4–6 on 2026-12-02; no corrections supplied.,APPROVED
+871,milliequivalent_per_liter,Milliequivalent per liter,so,Somali,Milliequivalent halkii litir,APPROVED,Owner,User approved Batches 4–6 on 2026-12-02; no corrections supplied.,APPROVED
+884,millimeter_4,Millimeter to the 4th,so,Somali,Milimitir darajada afraad,APPROVED,Owner,User approved Batches 4–6 on 2026-12-02; no corrections supplied.,APPROVED
+897,millimeter_depth,Millimeter (depth),so,Somali,Milimitir (qoto-dheer),APPROVED,Owner,User approved Batches 4–6 on 2026-12-02; no corrections supplied.,APPROVED
+910,millimeter_irrigation,Millimeter (irrigation),so,Somali,Milimitir (waraab),APPROVED,Owner,User approved Batches 4–6 on 2026-12-02; no corrections supplied.,APPROVED
+923,million_gallon_us_per_day,Million US gallons per day,so,Somali,Milyan galaan (Mareykan) maalintii,APPROVED,Owner,User approved Batches 4–6 on 2026-12-02; no corrections supplied.,APPROVED
+936,millipascal_second,Millipascal-second,so,Somali,Milipascal-ilbiriqsi,APPROVED,Owner,User approved Batches 4–6 on 2026-12-02; no corrections supplied.,APPROVED
+949,milliroentgen,Milliroentgen,so,Somali,Miliroentgen,APPROVED,Owner,User approved Batches 4–6 on 2026-12-02; no corrections supplied.,APPROVED
+962,millitesla,Millitesla,so,Somali,Militesla,APPROVED,Owner,User approved Batches 4–6 on 2026-12-02; no corrections supplied.,APPROVED
+975,molecule,Molecule,so,Somali,Molekiyuul,APPROVED,Owner,User approved Batches 4–6 on 2026-12-02; no corrections supplied.,APPROVED
+988,newton_centimeter,Newton centimeter,so,Somali,Newton-sentimitir,APPROVED,Owner,User approved Batches 4–6 on 2026-12-02; no corrections supplied.,APPROVED
+1001,nit,Nit,so,Somali,Nit,APPROVED,Owner,User approved Batches 4–6 on 2026-12-02; no corrections supplied.,APPROVED
+1014,oersted,Oersted,so,Somali,Oersted,APPROVED,Owner,User approved Batches 4–6 on 2026-12-02; no corrections supplied.,APPROVED
+1027,parts_per_billion,Parts per billion,so,Somali,Qaybood halkii bilyan (10⁹),APPROVED,Owner,User approved Batches 4–6 on 2026-12-02; no corrections supplied.,APPROVED
+1040,parts_per_billion_water,Parts per billion water,so,Somali,"Qaybood halkii bilyan (10⁹, biyo)",APPROVED,Owner,User approved Batches 4–6 on 2026-12-02; no corrections supplied.,APPROVED
+1053,parts_per_million,Parts per million,so,Somali,Qaybood halkii milyan (10⁶),APPROVED,Owner,User approved Batches 4–6 on 2026-12-02; no corrections supplied.,APPROVED
+1066,parts_per_million_water,Parts per million water,so,Somali,"Qaybood halkii milyan (10⁶, biyo)",APPROVED,Owner,User approved Batches 4–6 on 2026-12-02; no corrections supplied.,APPROVED
+1079,parts_per_trillion,Parts per trillion,so,Somali,Qaybood halkii tiriliyan (10¹²),APPROVED,Owner,User approved Batches 4–6 on 2026-12-02; no corrections supplied.,APPROVED
+1092,pascal_second,Pascal-second,so,Somali,Pascal-ilbiriqsi,APPROVED,Owner,User approved Batches 4–6 on 2026-12-02; no corrections supplied.,APPROVED
+1105,percent,Percent,so,Somali,Boqolkiiba,APPROVED,Owner,User approved Batches 4–6 on 2026-12-02; no corrections supplied.,APPROVED
+1118,percent_weight_volume,Percent weight/volume,so,Somali,Boqolkiiba miisaan/mug,APPROVED,Owner,User approved Batches 4–6 on 2026-12-02; no corrections supplied.,APPROVED
+1131,poise,Poise,so,Somali,Poise,APPROVED,Owner,User approved Batches 4–6 on 2026-12-02; no corrections supplied.,APPROVED
+1144,pound_foot_squared,Pound-foot squared,so,Somali,Rodol-fuudh laba jibbaaran,APPROVED,Owner,User approved Batches 4–6 on 2026-12-02; no corrections supplied.,APPROVED
+1157,pound_per_1000_square_foot,"Pound per 1,000 square feet",so,Somali,"Rodol halkii 1,000 fuudh laba jibbaaran",APPROVED,Owner,User approved Batches 4–6 on 2026-12-02; no corrections supplied.,APPROVED
+1170,poundal,Poundal,so,Somali,Poundal,APPROVED,Owner,User approved Batches 4–6 on 2026-12-02; no corrections supplied.,APPROVED
+1183,quadrant,Quadrant,so,Somali,Rubuc-wareeg,APPROVED,Owner,User approved Batches 4–6 on 2026-12-02; no corrections supplied.,APPROVED
+1196,quintal,Quintal,so,Somali,Quintal,APPROVED,Owner,User approved Batches 4–6 on 2026-12-02; no corrections supplied.,APPROVED
+1209,quintal_per_hectare,Quintal per hectare,so,Somali,Quintal hektarkiiba,APPROVED,Owner,User approved Batches 4–6 on 2026-12-02; no corrections supplied.,APPROVED
+1222,reciprocal_centimeter,Reciprocal centimeter,so,Somali,Sentimitir rogan,APPROVED,Owner,User approved Batches 4–6 on 2026-12-02; no corrections supplied.,APPROVED
+1235,revolution_per_hour,Revolution per hour,so,Somali,Wareeg saacaddiiba,APPROVED,Owner,User approved Batches 4–6 on 2026-12-02; no corrections supplied.,APPROVED
+1248,roentgen,Roentgen,so,Somali,Roentgen,APPROVED,Owner,User approved Batches 4–6 on 2026-12-02; no corrections supplied.,APPROVED
+1261,rutherford,Rutherford,so,Somali,Rutherford,APPROVED,Owner,User approved Batches 4–6 on 2026-12-02; no corrections supplied.,APPROVED
+1274,seed_per_acre,Seed per acre,so,Somali,Abuur eekerkiiba,APPROVED,Owner,User approved Batches 4–6 on 2026-12-02; no corrections supplied.,APPROVED
+1287,seed_per_hectare,Seed per hectare,so,Somali,Abuur hektarkiiba,APPROVED,Owner,User approved Batches 4–6 on 2026-12-02; no corrections supplied.,APPROVED
+1300,seed_per_square_meter,Seed per square meter,so,Somali,Abuur mitir laba jibbaarankiiba,APPROVED,Owner,User approved Batches 4–6 on 2026-12-02; no corrections supplied.,APPROVED
+1313,sidereal_day,Sidereal day,so,Somali,Maalin xiddigeed,APPROVED,Owner,User approved Batches 4–6 on 2026-12-02; no corrections supplied.,APPROVED
+1326,solar_hour,Solar hour,so,Somali,Saacad qorraxeed,APPROVED,Owner,User approved Batches 4–6 on 2026-12-02; no corrections supplied.,APPROVED
+1339,solar_radius,Solar radius,so,Somali,Raadiyaska Qorraxda,APPROVED,Owner,User approved Batches 4–6 on 2026-12-02; no corrections supplied.,APPROVED
+1352,standard_cubic_foot_per_minute,Standard cubic foot per minute,so,Somali,Fuudh saddex-jibbaaran oo halbeeg ah daqiiqaddiiba,APPROVED,Owner,User approved Batches 4–6 on 2026-12-02; no corrections supplied.,APPROVED
+1365,stokes,Stokes,so,Somali,Stokes,APPROVED,Owner,User approved Batches 4–6 on 2026-12-02; no corrections supplied.,APPROVED
+1378,svedberg,Svedberg,so,Somali,Svedberg,APPROVED,Owner,User approved Batches 4–6 on 2026-12-02; no corrections supplied.,APPROVED
+1391,tablespoon_uk,UK tablespoon,so,Somali,Qaaddo weyn (UK),APPROVED,Owner,User approved Batches 4–6 on 2026-12-02; no corrections supplied.,APPROVED
+1404,tesla,Tesla,so,Somali,Tesla,APPROVED,Owner,User approved Batches 4–6 on 2026-12-02; no corrections supplied.,APPROVED
+1417,ton_force_metric,Ton-force (metric),so,Somali,Tan-xoog (mitrik),APPROVED,Owner,User approved Batches 4–6 on 2026-12-02; no corrections supplied.,APPROVED
+1430,ton_force_us,Ton-force (US),so,Somali,Tan-xoog (Mareykan),APPROVED,Owner,User approved Batches 4–6 on 2026-12-02; no corrections supplied.,APPROVED
+1443,ton_tnt,Ton of TNT,so,Somali,Tan oo TNT ah,APPROVED,Owner,User approved Batches 4–6 on 2026-12-02; no corrections supplied.,APPROVED
+1456,watt_per_meter_kelvin,Watt per meter-kelvin,so,Somali,Watt halkii mitir-kelvin,APPROVED,Owner,User approved Batches 4–6 on 2026-12-02; no corrections supplied.,APPROVED
+1469,watt_per_square_meter_kelvin,Watt per square meter-kelvin,so,Somali,Watt halkii mitir laba jibbaaran-kelvin,APPROVED,Owner,User approved Batches 4–6 on 2026-12-02; no corrections supplied.,APPROVED
+1482,weber,Weber,so,Somali,Weber,APPROVED,Owner,User approved Batches 4–6 on 2026-12-02; no corrections supplied.,APPROVED
+1495,word_32,32-bit double word,so,Somali,Eray laba-laaban (32-bit),APPROVED,Owner,User approved Batches 4–6 on 2026-12-02; no corrections supplied.,APPROVED
+1508,word_64,64-bit quad word,so,Somali,Eray afar-laaban (64-bit),APPROVED,Owner,User approved Batches 4–6 on 2026-12-02; no corrections supplied.,APPROVED
