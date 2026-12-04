@@ -7,8 +7,8 @@
 <meta name="description" content="A lightweight unit converter from The Universal Converter.">
 <meta name="color-scheme" content="light dark">
 <title>Universal Converter — Unit Converter</title>
-<link rel="stylesheet" href="widget.css?v=5.0.0">
-<script src="widget.js?v=5.0.0" defer></script>
+<link rel="stylesheet" href="widget.css?v=5.1.0">
+<script src="widget.js?v=5.1.0" defer></script>
 </head>
 <body>
 <main class="widget-shell" id="ucWidget" aria-busy="true">
@@ -51,6 +51,43 @@
   <button class="currency-retry" id="currencyRetry" type="button" hidden>Retry reference rates</button>
 </section>
 </section>
+<details class="embed-panel" id="embedPanel">
+  <summary class="embed-summary">
+    <span class="embed-summary-copy">
+      <span class="embed-summary-title">Add this converter to your website</span>
+      <span class="embed-summary-description">Copy a ready-to-use embed snippet or iframe code.</span>
+    </span>
+    <span class="embed-summary-chevron" aria-hidden="true">⌄</span>
+  </summary>
+  <div class="embed-content">
+    <p class="embed-intro">Choose one method and paste the code into an HTML or Custom Code block on your website.</p>
+    <section class="embed-choice" aria-labelledby="embedLoaderHeading">
+      <h2 id="embedLoaderHeading">Recommended: script embed</h2>
+      <pre class="embed-code"><code id="embedLoaderCode">&lt;div id="uc-converter"&gt;&lt;/div&gt;
+&lt;script
+  src="https://www.theuniversalconverter.com/widget/embed.v1.js?v=1.1.0"
+  data-target="uc-converter"
+  defer
+&gt;&lt;/script&gt;</code></pre>
+      <button class="embed-copy-button" type="button" data-copy-target="embedLoaderCode">Copy script code</button>
+    </section>
+    <section class="embed-choice" aria-labelledby="embedIframeHeading">
+      <h2 id="embedIframeHeading">Alternative: direct iframe</h2>
+      <pre class="embed-code"><code id="embedIframeCode">&lt;iframe
+  src="https://www.theuniversalconverter.com/widget/?v=5.1.0"
+  title="Unit converter from The Universal Converter"
+  width="100%"
+  height="900"
+  loading="lazy"
+  referrerpolicy="strict-origin-when-cross-origin"
+  style="border:0;max-width:100%"
+&gt;&lt;/iframe&gt;</code></pre>
+      <button class="embed-copy-button" type="button" data-copy-target="embedIframeCode">Copy iframe code</button>
+    </section>
+    <p class="embed-copy-status" id="embedCopyStatus" role="status" aria-live="polite">Choose a snippet to copy. You can also select the code and copy it manually.</p>
+    <a class="embed-doc-link" href="/widget/embed.html" target="_blank" rel="noopener">Full embedding instructions and live demo</a>
+  </div>
+</details>
 <footer class="widget-footer"><span>Free unit conversion</span><a href="https://www.theuniversalconverter.com/" target="_blank" rel="noopener">Powered by The Universal Converter</a></footer>
 </main>
 <section class="picker-menu" id="pickerMenu" role="dialog" aria-label="Choose a unit" hidden><div class="picker-search-wrap"><label class="visually-hidden" for="pickerSearch" id="pickerTitle">Search units</label><input id="pickerSearch" class="picker-search" type="search" autocomplete="off" spellcheck="false" placeholder="Search name, symbol or alias…"></div><div id="pickerResults" class="picker-results" role="listbox" aria-label="Matching units"></div><p id="pickerHint" class="picker-hint"></p></section>

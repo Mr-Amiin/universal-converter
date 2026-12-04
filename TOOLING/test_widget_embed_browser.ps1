@@ -96,7 +96,7 @@ try {
 
     $directFixture = @'
 <!doctype html><html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>Widget browser test</title><style>html,body{margin:0;padding:0}#widgetFrame{display:block;width:100%;height:1050px;border:0}</style></head><body>
-<iframe id="widgetFrame" title="Widget browser test frame" src="http://127.0.0.1:__PORT__/widget/?v=5.0.0"></iframe>
+<iframe id="widgetFrame" title="Widget browser test frame" src="http://127.0.0.1:__PORT__/widget/?v=5.1.0"></iframe>
 <pre id="report">RUNNING</pre>
 <script>
 (async function () {
@@ -128,6 +128,12 @@ try {
     add('no ad or analytics script', !doc.querySelector('script[src*="adsense"],script[src*="analytics"],script[src*="googletagmanager"]'));
     add('noindex meta present', !!doc.querySelector('meta[name="robots"][content~="noindex"]'));
     add('theme preference is inherited by iframe', frame.contentWindow.matchMedia('(prefers-color-scheme: dark)').matches === window.matchMedia('(prefers-color-scheme: dark)').matches);
+    const embedPanel = doc.getElementById('embedPanel');
+    const widgetFooter = doc.querySelector('.widget-footer');
+    add('embed instructions appear directly below the converter', !!embedPanel && !!widgetFooter && embedPanel.nextElementSibling === widgetFooter);
+    add('copyable loader snippet is present', !!doc.getElementById('embedLoaderCode') && doc.getElementById('embedLoaderCode').textContent.includes('embed.v1.js?v=1.1.0'));
+    add('direct iframe snippet is present', !!doc.getElementById('embedIframeCode') && doc.getElementById('embedIframeCode').textContent.includes('/widget/?v=5.1.0'));
+    add('both copy buttons are present', !!doc.querySelector('[data-copy-target="embedLoaderCode"]') && !!doc.querySelector('[data-copy-target="embedIframeCode"]'));
     if (new URLSearchParams(location.search).get('currency') === '1') {
       const select = doc.getElementById('categorySelect');
       const EventType = frame.contentWindow.Event;
@@ -235,13 +241,13 @@ try {
     if (!event.target || event.target.tagName !== 'IFRAME') return;
     const frame = event.target;
     checks.push({ name: 'third-party iframe load event', ok: true });
-    checks.push({ name: 'iframe URL has /widget/ trailing slash', ok: /\/widget\/\?v=5\.0\.0/.test(frame.src), detail: frame.src });
+    checks.push({ name: 'iframe URL has /widget/ trailing slash', ok: new URL(frame.src).pathname === '/widget/', detail: frame.src });
     checks.push({ name: 'iframe title and fixed starting height', ok: !!frame.title && frame.height === '900' });
     checks.push({ name: 'third-party parent cannot read cross-origin widget document', ok: frame.contentDocument === null });
     done();
   }, true);
   const loader = document.createElement('script');
-  loader.src = 'http://127.0.0.1:PORT_TOKEN/widget/embed.v1.js?v=1.0.0';
+  loader.src = 'http://127.0.0.1:PORT_TOKEN/widget/embed.v1.js?v=1.1.0';
   loader.setAttribute('data-target', 'embedTarget');
   loader.onerror = function () { checks.push({ name: 'loader script loaded from second origin', ok: false }); done(); };
   document.head.appendChild(loader);

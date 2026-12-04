@@ -47,7 +47,7 @@
       <p>Add an empty container where the converter should appear, then include the loader once for that container.</p>
       <pre><code>&lt;div id="uc-converter"&gt;&lt;/div&gt;
 &lt;script
-  src="https://www.theuniversalconverter.com/widget/embed.v1.js?v=1.0.0"
+  src="https://www.theuniversalconverter.com/widget/embed.v1.js?v=1.1.0"
   data-target="uc-converter"
   defer
 &gt;&lt;/script&gt;</code></pre>
@@ -58,7 +58,7 @@
       <h2 id="direct-heading">Direct iframe option</h2>
       <p>Use this when you prefer to create the iframe yourself. Keep the trailing slash after <code>/widget/</code>.</p>
       <pre><code>&lt;iframe
-  src="https://www.theuniversalconverter.com/widget/?v=5.0.0"
+  src="https://www.theuniversalconverter.com/widget/?v=5.1.0"
   title="Unit converter from The Universal Converter"
   width="100%"
   height="900"
@@ -99,7 +99,7 @@
         if (target.querySelector('iframe')) return;
         status.textContent = 'Loading the converter demo…';
         var loader = document.createElement('script');
-        loader.src = 'embed.v1.js?v=1.0.0';
+        loader.src = 'embed.v1.js?v=1.1.0';
         loader.setAttribute('data-target', 'demoFrame');
         loader.onload = function () { status.textContent = 'Converter iframe added. The converter is loading inside the frame.'; };
         loader.onerror = function () { status.textContent = 'The demo could not be loaded. Please try again later.'; };
