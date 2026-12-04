@@ -1,0 +1,963 @@
+{
+  "schemaVersion": 1,
+  "units": [
+    {
+      "i": "square_kilometer",
+      "n": "Square Kilometer",
+      "s": "km2",
+      "d": "area",
+      "f": 1000000,
+      "t": "Square metric area unit."
+    },
+    {
+      "i": "square_meter",
+      "n": "Square Meter",
+      "s": "m2",
+      "d": "area",
+      "b": [
+        "sq m",
+        "square metres"
+      ],
+      "f": 1,
+      "t": "Square metric area unit."
+    },
+    {
+      "i": "hectare",
+      "n": "Hectare",
+      "s": "ha",
+      "d": "area",
+      "f": 10000,
+      "t": "A hectare is 10,000 square meters."
+    },
+    {
+      "i": "acre",
+      "n": "Acre",
+      "s": "ac",
+      "d": "area",
+      "f": 4046.8564224,
+      "t": "An international acre is 4,046.8564224 square meters."
+    },
+    {
+      "i": "square_foot",
+      "n": "Square foot",
+      "s": "ft2",
+      "d": "area",
+      "b": [
+        "sq ft",
+        "square feet"
+      ],
+      "f": 0.09290304,
+      "t": "A square foot is exactly 0.09290304 square meters."
+    },
+    {
+      "i": "square_mile",
+      "n": "Square mile",
+      "s": "mi2",
+      "d": "area",
+      "f": 2589988.110336,
+      "t": "A square mile is 640 acres."
+    },
+    {
+      "i": "kilogram_per_square_kilometer",
+      "n": "Kilogram per Square Kilometer",
+      "s": "kg/km2",
+      "d": "mass_application_rate",
+      "f": 0.000001,
+      "t": "Mass application rate."
+    },
+    {
+      "i": "kilogram_per_square_meter",
+      "n": "Kilogram per Square Meter",
+      "s": "kg/m2",
+      "d": "mass_application_rate",
+      "f": 1,
+      "t": "Mass application rate."
+    },
+    {
+      "i": "kilogram_per_hectare",
+      "n": "Kilogram per Hectare",
+      "s": "kg/ha",
+      "d": "mass_application_rate",
+      "f": 0.0001,
+      "t": "Mass application rate."
+    },
+    {
+      "i": "kilogram_per_acre",
+      "n": "Kilogram per Acre",
+      "s": "kg/ac",
+      "d": "mass_application_rate",
+      "f": 0.0002471053814671653,
+      "t": "Mass application rate."
+    },
+    {
+      "i": "kilogram_per_square_foot",
+      "n": "Kilogram per Square foot",
+      "s": "kg/ft2",
+      "d": "mass_application_rate",
+      "f": 10.763910416709722,
+      "t": "Mass application rate."
+    },
+    {
+      "i": "kilogram_per_square_mile",
+      "n": "Kilogram per Square mile",
+      "s": "kg/mi2",
+      "d": "mass_application_rate",
+      "f": 3.861021585424458e-7,
+      "t": "Mass application rate."
+    },
+    {
+      "i": "gram_per_square_kilometer",
+      "n": "Gram per Square Kilometer",
+      "s": "g/km2",
+      "d": "mass_application_rate",
+      "f": 1e-9,
+      "t": "Mass application rate."
+    },
+    {
+      "i": "gram_per_square_meter",
+      "n": "Gram per Square Meter",
+      "s": "g/m2",
+      "d": "mass_application_rate",
+      "f": 0.001,
+      "t": "Mass application rate."
+    },
+    {
+      "i": "gram_per_hectare",
+      "n": "Gram per Hectare",
+      "s": "g/ha",
+      "d": "mass_application_rate",
+      "f": 1e-7,
+      "t": "Mass application rate."
+    },
+    {
+      "i": "gram_per_acre",
+      "n": "Gram per Acre",
+      "s": "g/ac",
+      "d": "mass_application_rate",
+      "f": 2.471053814671653e-7,
+      "t": "Mass application rate."
+    },
+    {
+      "i": "gram_per_square_foot",
+      "n": "Gram per Square foot",
+      "s": "g/ft2",
+      "d": "mass_application_rate",
+      "f": 0.010763910416709722,
+      "t": "Mass application rate."
+    },
+    {
+      "i": "gram_per_square_mile",
+      "n": "Gram per Square mile",
+      "s": "g/mi2",
+      "d": "mass_application_rate",
+      "f": 3.861021585424458e-10,
+      "t": "Mass application rate."
+    },
+    {
+      "i": "milligram_per_square_kilometer",
+      "n": "Milligram per Square Kilometer",
+      "s": "mg/km2",
+      "d": "mass_application_rate",
+      "f": 1e-12,
+      "t": "Mass application rate."
+    },
+    {
+      "i": "milligram_per_square_meter",
+      "n": "Milligram per Square Meter",
+      "s": "mg/m2",
+      "d": "mass_application_rate",
+      "f": 0.000001,
+      "t": "Mass application rate."
+    },
+    {
+      "i": "milligram_per_hectare",
+      "n": "Milligram per Hectare",
+      "s": "mg/ha",
+      "d": "mass_application_rate",
+      "f": 9.999999999999999e-11,
+      "t": "Mass application rate."
+    },
+    {
+      "i": "milligram_per_acre",
+      "n": "Milligram per Acre",
+      "s": "mg/ac",
+      "d": "mass_application_rate",
+      "f": 2.471053814671653e-10,
+      "t": "Mass application rate."
+    },
+    {
+      "i": "milligram_per_square_foot",
+      "n": "Milligram per Square foot",
+      "s": "mg/ft2",
+      "d": "mass_application_rate",
+      "f": 0.000010763910416709721,
+      "t": "Mass application rate."
+    },
+    {
+      "i": "milligram_per_square_mile",
+      "n": "Milligram per Square mile",
+      "s": "mg/mi2",
+      "d": "mass_application_rate",
+      "f": 3.861021585424458e-13,
+      "t": "Mass application rate."
+    },
+    {
+      "i": "tonne_per_square_kilometer",
+      "n": "Metric ton per Square Kilometer",
+      "s": "t/km2",
+      "d": "mass_application_rate",
+      "f": 0.001,
+      "t": "Mass application rate."
+    },
+    {
+      "i": "tonne_per_square_meter",
+      "n": "Metric ton per Square Meter",
+      "s": "t/m2",
+      "d": "mass_application_rate",
+      "f": 1000,
+      "t": "Mass application rate."
+    },
+    {
+      "i": "tonne_per_hectare",
+      "n": "Metric ton per Hectare",
+      "s": "t/ha",
+      "d": "mass_application_rate",
+      "f": 0.1,
+      "t": "Mass application rate."
+    },
+    {
+      "i": "tonne_per_acre",
+      "n": "Metric ton per Acre",
+      "s": "t/ac",
+      "d": "mass_application_rate",
+      "f": 0.24710538146716532,
+      "t": "Mass application rate."
+    },
+    {
+      "i": "tonne_per_square_foot",
+      "n": "Metric ton per Square foot",
+      "s": "t/ft2",
+      "d": "mass_application_rate",
+      "f": 10763.910416709721,
+      "t": "Mass application rate."
+    },
+    {
+      "i": "tonne_per_square_mile",
+      "n": "Metric ton per Square mile",
+      "s": "t/mi2",
+      "d": "mass_application_rate",
+      "f": 0.0003861021585424458,
+      "t": "Mass application rate."
+    },
+    {
+      "i": "pound_per_square_kilometer",
+      "n": "Pound per Square Kilometer",
+      "s": "lb/km2",
+      "d": "mass_application_rate",
+      "f": 4.5359237000000005e-7,
+      "t": "Mass application rate."
+    },
+    {
+      "i": "pound_per_square_meter",
+      "n": "Pound per Square Meter",
+      "s": "lb/m2",
+      "d": "mass_application_rate",
+      "f": 0.45359237,
+      "t": "Mass application rate."
+    },
+    {
+      "i": "pound_per_hectare",
+      "n": "Pound per Hectare",
+      "s": "lb/ha",
+      "d": "mass_application_rate",
+      "f": 0.000045359237,
+      "t": "Mass application rate."
+    },
+    {
+      "i": "pound_per_acre",
+      "n": "Pound per Acre",
+      "s": "lb/ac",
+      "d": "mass_application_rate",
+      "f": 0.00011208511561944561,
+      "t": "Mass application rate."
+    },
+    {
+      "i": "pound_per_square_foot",
+      "n": "Pound per Square foot",
+      "s": "lb/ft2",
+      "d": "mass_application_rate",
+      "f": 4.88242763638305,
+      "t": "Mass application rate."
+    },
+    {
+      "i": "pound_per_square_mile",
+      "n": "Pound per Square mile",
+      "s": "lb/mi2",
+      "d": "mass_application_rate",
+      "f": 1.7513299315538376e-7,
+      "t": "Mass application rate."
+    },
+    {
+      "i": "ounce_per_square_kilometer",
+      "n": "Ounce per Square Kilometer",
+      "s": "oz/km2",
+      "d": "mass_application_rate",
+      "f": 2.8349523125000003e-8,
+      "t": "Mass application rate."
+    },
+    {
+      "i": "ounce_per_square_meter",
+      "n": "Ounce per Square Meter",
+      "s": "oz/m2",
+      "d": "mass_application_rate",
+      "f": 0.028349523125,
+      "t": "Mass application rate."
+    },
+    {
+      "i": "ounce_per_hectare",
+      "n": "Ounce per Hectare",
+      "s": "oz/ha",
+      "d": "mass_application_rate",
+      "f": 0.0000028349523125,
+      "t": "Mass application rate."
+    },
+    {
+      "i": "ounce_per_acre",
+      "n": "Ounce per Acre",
+      "s": "oz/ac",
+      "d": "mass_application_rate",
+      "f": 0.000007005319726215351,
+      "t": "Mass application rate."
+    },
+    {
+      "i": "ounce_per_square_foot",
+      "n": "Ounce per Square foot",
+      "s": "oz/ft2",
+      "d": "mass_application_rate",
+      "f": 0.30515172727394063,
+      "t": "Mass application rate."
+    },
+    {
+      "i": "ounce_per_square_mile",
+      "n": "Ounce per Square mile",
+      "s": "oz/mi2",
+      "d": "mass_application_rate",
+      "f": 1.0945812072211485e-8,
+      "t": "Mass application rate."
+    },
+    {
+      "i": "short_ton_per_square_kilometer",
+      "n": "Short ton per Square Kilometer",
+      "s": "ton/km2",
+      "d": "mass_application_rate",
+      "f": 0.0009071847400000001,
+      "t": "Mass application rate."
+    },
+    {
+      "i": "short_ton_per_square_meter",
+      "n": "Short ton per Square Meter",
+      "s": "ton/m2",
+      "d": "mass_application_rate",
+      "f": 907.18474,
+      "t": "Mass application rate."
+    },
+    {
+      "i": "short_ton_per_hectare",
+      "n": "Short ton per Hectare",
+      "s": "ton/ha",
+      "d": "mass_application_rate",
+      "f": 0.09071847400000001,
+      "t": "Mass application rate."
+    },
+    {
+      "i": "short_ton_per_acre",
+      "n": "Short ton per Acre",
+      "s": "ton/ac",
+      "d": "mass_application_rate",
+      "f": 0.2241702312388912,
+      "t": "Mass application rate."
+    },
+    {
+      "i": "short_ton_per_square_foot",
+      "n": "Short ton per Square foot",
+      "s": "ton/ft2",
+      "d": "mass_application_rate",
+      "f": 9764.8552727661,
+      "t": "Mass application rate."
+    },
+    {
+      "i": "short_ton_per_square_mile",
+      "n": "Short ton per Square mile",
+      "s": "ton/mi2",
+      "d": "mass_application_rate",
+      "f": 0.00035026598631076754,
+      "t": "Mass application rate."
+    },
+    {
+      "i": "cubic_meter_per_square_kilometer",
+      "n": "Cubic Meter per Square Kilometer",
+      "s": "m3/km2",
+      "d": "liquid_application_rate",
+      "f": 0.000001,
+      "t": "Liquid application rate."
+    },
+    {
+      "i": "cubic_meter_per_square_meter",
+      "n": "Cubic Meter per Square Meter",
+      "s": "m3/m2",
+      "d": "liquid_application_rate",
+      "f": 1,
+      "t": "Liquid application rate."
+    },
+    {
+      "i": "cubic_meter_per_hectare",
+      "n": "Cubic Meter per Hectare",
+      "s": "m3/ha",
+      "d": "liquid_application_rate",
+      "f": 0.0001,
+      "t": "Liquid application rate."
+    },
+    {
+      "i": "cubic_meter_per_acre",
+      "n": "Cubic Meter per Acre",
+      "s": "m3/ac",
+      "d": "liquid_application_rate",
+      "f": 0.0002471053814671653,
+      "t": "Liquid application rate."
+    },
+    {
+      "i": "cubic_meter_per_square_foot",
+      "n": "Cubic Meter per Square foot",
+      "s": "m3/ft2",
+      "d": "liquid_application_rate",
+      "f": 10.763910416709722,
+      "t": "Liquid application rate."
+    },
+    {
+      "i": "cubic_meter_per_square_mile",
+      "n": "Cubic Meter per Square mile",
+      "s": "m3/mi2",
+      "d": "liquid_application_rate",
+      "f": 3.861021585424458e-7,
+      "t": "Liquid application rate."
+    },
+    {
+      "i": "liter_per_square_kilometer",
+      "n": "Liter per Square Kilometer",
+      "s": "L/km2",
+      "d": "liquid_application_rate",
+      "f": 1e-9,
+      "t": "Liquid application rate."
+    },
+    {
+      "i": "liter_per_square_meter",
+      "n": "Liter per Square Meter",
+      "s": "L/m2",
+      "d": "liquid_application_rate",
+      "f": 0.001,
+      "t": "Liquid application rate."
+    },
+    {
+      "i": "liter_per_hectare",
+      "n": "Liter per Hectare",
+      "s": "L/ha",
+      "d": "liquid_application_rate",
+      "f": 1e-7,
+      "t": "Liquid application rate."
+    },
+    {
+      "i": "liter_per_acre",
+      "n": "Liter per Acre",
+      "s": "L/ac",
+      "d": "liquid_application_rate",
+      "f": 2.471053814671653e-7,
+      "t": "Liquid application rate."
+    },
+    {
+      "i": "liter_per_square_foot",
+      "n": "Liter per Square foot",
+      "s": "L/ft2",
+      "d": "liquid_application_rate",
+      "f": 0.010763910416709722,
+      "t": "Liquid application rate."
+    },
+    {
+      "i": "liter_per_square_mile",
+      "n": "Liter per Square mile",
+      "s": "L/mi2",
+      "d": "liquid_application_rate",
+      "f": 3.861021585424458e-10,
+      "t": "Liquid application rate."
+    },
+    {
+      "i": "milliliter_per_square_kilometer",
+      "n": "Milliliter per Square Kilometer",
+      "s": "mL/km2",
+      "d": "liquid_application_rate",
+      "f": 1e-12,
+      "t": "Liquid application rate."
+    },
+    {
+      "i": "milliliter_per_square_meter",
+      "n": "Milliliter per Square Meter",
+      "s": "mL/m2",
+      "d": "liquid_application_rate",
+      "f": 0.000001,
+      "t": "Liquid application rate."
+    },
+    {
+      "i": "milliliter_per_hectare",
+      "n": "Milliliter per Hectare",
+      "s": "mL/ha",
+      "d": "liquid_application_rate",
+      "f": 9.999999999999999e-11,
+      "t": "Liquid application rate."
+    },
+    {
+      "i": "milliliter_per_acre",
+      "n": "Milliliter per Acre",
+      "s": "mL/ac",
+      "d": "liquid_application_rate",
+      "f": 2.471053814671653e-10,
+      "t": "Liquid application rate."
+    },
+    {
+      "i": "milliliter_per_square_foot",
+      "n": "Milliliter per Square foot",
+      "s": "mL/ft2",
+      "d": "liquid_application_rate",
+      "f": 0.000010763910416709721,
+      "t": "Liquid application rate."
+    },
+    {
+      "i": "milliliter_per_square_mile",
+      "n": "Milliliter per Square mile",
+      "s": "mL/mi2",
+      "d": "liquid_application_rate",
+      "f": 3.861021585424458e-13,
+      "t": "Liquid application rate."
+    },
+    {
+      "i": "gallon_us_per_square_kilometer",
+      "n": "Gallon per Square Kilometer",
+      "s": "gal/km2",
+      "d": "liquid_application_rate",
+      "f": 3.785411784e-9,
+      "t": "Liquid application rate."
+    },
+    {
+      "i": "gallon_us_per_square_meter",
+      "n": "Gallon per Square Meter",
+      "s": "gal/m2",
+      "d": "liquid_application_rate",
+      "f": 0.003785411784,
+      "t": "Liquid application rate."
+    },
+    {
+      "i": "gallon_us_per_hectare",
+      "n": "Gallon per Hectare",
+      "s": "gal/ha",
+      "d": "liquid_application_rate",
+      "f": 3.785411784e-7,
+      "t": "Liquid application rate."
+    },
+    {
+      "i": "gallon_us_per_acre",
+      "n": "Gallon per Acre",
+      "s": "gal/ac",
+      "d": "liquid_application_rate",
+      "f": 9.353956228956229e-7,
+      "t": "Liquid application rate."
+    },
+    {
+      "i": "gallon_us_per_square_foot",
+      "n": "Gallon per Square foot",
+      "s": "gal/ft2",
+      "d": "liquid_application_rate",
+      "f": 0.040745833333333335,
+      "t": "Liquid application rate."
+    },
+    {
+      "i": "gallon_us_per_square_mile",
+      "n": "Gallon per Square mile",
+      "s": "gal/mi2",
+      "d": "liquid_application_rate",
+      "f": 1.4615556607744108e-9,
+      "t": "Liquid application rate."
+    },
+    {
+      "i": "quart_us_per_square_kilometer",
+      "n": "Quart per Square Kilometer",
+      "s": "qt/km2",
+      "d": "liquid_application_rate",
+      "f": 9.46352946e-10,
+      "t": "Liquid application rate."
+    },
+    {
+      "i": "quart_us_per_square_meter",
+      "n": "Quart per Square Meter",
+      "s": "qt/m2",
+      "d": "liquid_application_rate",
+      "f": 0.000946352946,
+      "t": "Liquid application rate."
+    },
+    {
+      "i": "quart_us_per_hectare",
+      "n": "Quart per Hectare",
+      "s": "qt/ha",
+      "d": "liquid_application_rate",
+      "f": 9.46352946e-8,
+      "t": "Liquid application rate."
+    },
+    {
+      "i": "quart_us_per_acre",
+      "n": "Quart per Acre",
+      "s": "qt/ac",
+      "d": "liquid_application_rate",
+      "f": 2.3384890572390571e-7,
+      "t": "Liquid application rate."
+    },
+    {
+      "i": "quart_us_per_square_foot",
+      "n": "Quart per Square foot",
+      "s": "qt/ft2",
+      "d": "liquid_application_rate",
+      "f": 0.010186458333333334,
+      "t": "Liquid application rate."
+    },
+    {
+      "i": "quart_us_per_square_mile",
+      "n": "Quart per Square mile",
+      "s": "qt/mi2",
+      "d": "liquid_application_rate",
+      "f": 3.653889151936027e-10,
+      "t": "Liquid application rate."
+    },
+    {
+      "i": "pint_us_per_square_kilometer",
+      "n": "Pint per Square Kilometer",
+      "s": "pt/km2",
+      "d": "liquid_application_rate",
+      "f": 4.73176473e-10,
+      "t": "Liquid application rate."
+    },
+    {
+      "i": "pint_us_per_square_meter",
+      "n": "Pint per Square Meter",
+      "s": "pt/m2",
+      "d": "liquid_application_rate",
+      "f": 0.000473176473,
+      "t": "Liquid application rate."
+    },
+    {
+      "i": "pint_us_per_hectare",
+      "n": "Pint per Hectare",
+      "s": "pt/ha",
+      "d": "liquid_application_rate",
+      "f": 4.73176473e-8,
+      "t": "Liquid application rate."
+    },
+    {
+      "i": "pint_us_per_acre",
+      "n": "Pint per Acre",
+      "s": "pt/ac",
+      "d": "liquid_application_rate",
+      "f": 1.1692445286195286e-7,
+      "t": "Liquid application rate."
+    },
+    {
+      "i": "pint_us_per_square_foot",
+      "n": "Pint per Square foot",
+      "s": "pt/ft2",
+      "d": "liquid_application_rate",
+      "f": 0.005093229166666667,
+      "t": "Liquid application rate."
+    },
+    {
+      "i": "pint_us_per_square_mile",
+      "n": "Pint per Square mile",
+      "s": "pt/mi2",
+      "d": "liquid_application_rate",
+      "f": 1.8269445759680135e-10,
+      "t": "Liquid application rate."
+    },
+    {
+      "i": "fluid_ounce_us_per_square_kilometer",
+      "n": "Fluid ounce per Square Kilometer",
+      "s": "fl oz/km2",
+      "d": "liquid_application_rate",
+      "f": 2.95735295625e-11,
+      "t": "Liquid application rate."
+    },
+    {
+      "i": "fluid_ounce_us_per_square_meter",
+      "n": "Fluid ounce per Square Meter",
+      "s": "fl oz/m2",
+      "d": "liquid_application_rate",
+      "f": 0.0000295735295625,
+      "t": "Liquid application rate."
+    },
+    {
+      "i": "fluid_ounce_us_per_hectare",
+      "n": "Fluid ounce per Hectare",
+      "s": "fl oz/ha",
+      "d": "liquid_application_rate",
+      "f": 2.95735295625e-9,
+      "t": "Liquid application rate."
+    },
+    {
+      "i": "fluid_ounce_us_per_acre",
+      "n": "Fluid ounce per Acre",
+      "s": "fl oz/ac",
+      "d": "liquid_application_rate",
+      "f": 7.3077783038720536e-9,
+      "t": "Liquid application rate."
+    },
+    {
+      "i": "fluid_ounce_us_per_square_foot",
+      "n": "Fluid ounce per Square foot",
+      "s": "fl oz/ft2",
+      "d": "liquid_application_rate",
+      "f": 0.0003183268229166667,
+      "t": "Liquid application rate."
+    },
+    {
+      "i": "fluid_ounce_us_per_square_mile",
+      "n": "Fluid ounce per Square mile",
+      "s": "fl oz/mi2",
+      "d": "liquid_application_rate",
+      "f": 1.1418403599800084e-11,
+      "t": "Liquid application rate."
+    },
+    {
+      "i": "bushel_wheat_per_square_kilometer",
+      "n": "Bushel wheat per Square Kilometer",
+      "s": "bu wheat/km2",
+      "d": "yield_rate",
+      "f": 0.000027215499999999997,
+      "t": "Agricultural yield rate."
+    },
+    {
+      "i": "bushel_wheat_per_square_meter",
+      "n": "Bushel wheat per Square Meter",
+      "s": "bu wheat/m2",
+      "d": "yield_rate",
+      "f": 27.2155,
+      "t": "Agricultural yield rate."
+    },
+    {
+      "i": "bushel_wheat_per_hectare",
+      "n": "Bushel wheat per Hectare",
+      "s": "bu wheat/ha",
+      "d": "yield_rate",
+      "f": 0.0027215499999999997,
+      "t": "Agricultural yield rate."
+    },
+    {
+      "i": "bushel_wheat_per_acre",
+      "n": "Bushel wheat per Acre",
+      "s": "bu wheat/ac",
+      "d": "yield_rate",
+      "f": 0.0067250965093196375,
+      "t": "Agricultural yield rate."
+    },
+    {
+      "i": "bushel_wheat_per_square_foot",
+      "n": "Bushel wheat per Square foot",
+      "s": "bu wheat/ft2",
+      "d": "yield_rate",
+      "f": 292.94520394596344,
+      "t": "Agricultural yield rate."
+    },
+    {
+      "i": "bushel_wheat_per_square_mile",
+      "n": "Bushel wheat per Square mile",
+      "s": "bu wheat/mi2",
+      "d": "yield_rate",
+      "f": 0.000010507963295811934,
+      "t": "Agricultural yield rate."
+    },
+    {
+      "i": "quintal_per_hectare",
+      "n": "Quintal per hectare",
+      "s": "q/ha",
+      "d": "mass_application_rate",
+      "a": [
+        "quintals per hectare"
+      ],
+      "f": 0.01,
+      "t": "One quintal per hectare is 100 kilograms per hectare (10⁻² kg/m²)."
+    },
+    {
+      "i": "bushel_per_acre",
+      "n": "Bushel per acre",
+      "s": "bu/ac",
+      "d": "mass_application_rate",
+      "a": [
+        "bushels per acre",
+        "bushels per acre (corn/wheat std)"
+      ],
+      "f": 0.006725106937166736,
+      "c": 1,
+      "t": "A bushel per acre is a yield rate. Its mass depends on the crop standard selected on the page: wheat and soybeans at 60 lb per bushel (27.2155422 kg, about 67.25 kg/ha per bu/ac) or shelled corn at 56 lb per bushel (25.40117272 kg, about 62.77 kg/ha per bu/ac)."
+    },
+    {
+      "i": "seed_per_square_meter",
+      "n": "Seed per square meter",
+      "s": "seeds/m²",
+      "d": "seed_rate",
+      "a": [
+        "seeds per square meter"
+      ],
+      "f": 1,
+      "t": "One seed per square meter is a planting density of one seed on each square meter."
+    },
+    {
+      "i": "seed_per_acre",
+      "n": "Seed per acre",
+      "s": "seeds/ac",
+      "d": "seed_rate",
+      "a": [
+        "seeds per acre"
+      ],
+      "f": 0.0002471053814671653,
+      "t": "One seed per acre is a planting density of one seed on each acre (4,046.8564224 m²)."
+    },
+    {
+      "i": "seed_per_hectare",
+      "n": "Seed per hectare",
+      "s": "seeds/ha",
+      "d": "seed_rate",
+      "a": [
+        "seeds per hectare"
+      ],
+      "f": 0.0001,
+      "t": "One seed per hectare is a planting density of one seed on each 10,000 m²."
+    },
+    {
+      "i": "acre_inch",
+      "n": "Acre-inch",
+      "s": "ac in",
+      "d": "volume",
+      "f": 102.79015312896,
+      "t": "An acre-inch is the volume of water covering one acre to a depth of one inch: 102.790153128 cubic meters."
+    },
+    {
+      "i": "acre_foot",
+      "n": "Acre-foot",
+      "s": "ac ft",
+      "d": "volume",
+      "f": 1233.48183754752,
+      "t": "An acre-foot is the volume of water covering one acre to a depth of one foot: 1,233.48183754752 cubic meters."
+    },
+    {
+      "i": "cubic_meter",
+      "n": "Cubic meter",
+      "s": "m³",
+      "d": "volume",
+      "a": [
+        "m3"
+      ],
+      "f": 1,
+      "t": "The cubic meter is the SI unit of volume."
+    },
+    {
+      "i": "millimeter_depth",
+      "n": "Millimeter (depth)",
+      "s": "mm (depth)",
+      "d": "volume",
+      "a": [
+        "millimeters (depth)",
+        "mm depth"
+      ],
+      "f": 4.0468564224,
+      "t": "A millimeter of depth over one acre is 4.0468564224 cubic meters of water."
+    },
+    {
+      "i": "millimeter_irrigation",
+      "n": "Millimeter (irrigation)",
+      "s": "mm (irrig.)",
+      "d": "liquid_application_rate",
+      "a": [
+        "millimeters (irrigation)",
+        "mm irrigation"
+      ],
+      "f": 0.001,
+      "t": "A millimeter of irrigation water is a depth of 1 mm, equal to 1 liter per square meter."
+    },
+    {
+      "i": "kilogram",
+      "n": "Kilogram",
+      "s": "kg",
+      "d": "mass",
+      "b": [
+        "kilo",
+        "kilos"
+      ],
+      "f": 1,
+      "t": "The kilogram is the SI base unit of mass."
+    },
+    {
+      "i": "tonne",
+      "n": "Metric ton",
+      "s": "t",
+      "d": "mass",
+      "a": [
+        "metric tonne",
+        "tonnes"
+      ],
+      "f": 1000,
+      "t": "A metric ton is 1,000 kilograms."
+    },
+    {
+      "i": "quintal",
+      "n": "Quintal",
+      "s": "q",
+      "d": "mass",
+      "f": 100,
+      "t": "A metric quintal is 100 kilograms."
+    },
+    {
+      "i": "bushel_wheat_soy",
+      "n": "Bushel (crop standard)",
+      "s": "bu",
+      "d": "mass",
+      "a": [
+        "bushels",
+        "bushels (wheat/soy std)",
+        "bushel",
+        "bushel (wheat/soy)"
+      ],
+      "f": 27.2155422,
+      "c": 1,
+      "t": "A bushel is a volume unit that grain is traded by weight: shelled corn is 56 lb (25.40117272 kg) per bushel, wheat and soybeans 60 lb (27.2155422 kg). The page selector chooses the standard; the default is wheat and soybeans."
+    },
+    {
+      "i": "pound_per_1000_square_foot",
+      "n": "Pound per 1,000 square feet",
+      "s": "lb/1000 ft²",
+      "d": "mass_application_rate",
+      "a": [
+        "pounds per 1000 sq ft",
+        "lb/1000 sq ft"
+      ],
+      "f": 0.00488242763638305,
+      "t": "One pound per 1,000 square feet is 0.45359237 kg over 92.90304 m², about 48.83 kg/ha."
+    }
+  ],
+  "cropStandard": {
+    "defaultPoundsPerBushel": 60,
+    "options": [
+      {
+        "poundsPerBushel": 56,
+        "label": "Shelled corn"
+      },
+      {
+        "poundsPerBushel": 60,
+        "label": "Wheat and soybeans"
+      }
+    ],
+    "factorRule": "unit.factor / 60 * selectedPoundsPerBushel",
+    "appliesOnlyToFlaggedUnits": true
+  }
+}

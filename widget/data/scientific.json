@@ -1,0 +1,692 @@
+{
+  "schemaVersion": 1,
+  "units": [
+    {
+      "i": "meter",
+      "n": "Meter",
+      "s": "m",
+      "d": "length",
+      "b": [
+        "metre",
+        "metres"
+      ],
+      "f": 1,
+      "t": "The meter is the SI base unit of length."
+    },
+    {
+      "i": "micrometer",
+      "n": "Micrometer",
+      "s": "um",
+      "d": "length",
+      "f": 0.000001,
+      "t": "Micrometer is 0.000001 meter units."
+    },
+    {
+      "i": "nanometer",
+      "n": "Nanometer",
+      "s": "nm",
+      "d": "length",
+      "f": 1e-9,
+      "t": "Nanometer is 1e-9 meter units."
+    },
+    {
+      "i": "angstrom",
+      "n": "Angstrom",
+      "s": "A",
+      "d": "length",
+      "f": 1e-10,
+      "t": "An angstrom is 1e-10 meters."
+    },
+    {
+      "i": "astronomical_unit",
+      "n": "Astronomical unit",
+      "s": "AU",
+      "d": "length",
+      "f": 149597870700,
+      "t": "An astronomical unit is the mean Earth-Sun distance."
+    },
+    {
+      "i": "parsec",
+      "n": "Parsec",
+      "s": "pc",
+      "d": "length",
+      "f": 30856775814913670,
+      "t": "A parsec is about 3.26156 light-years."
+    },
+    {
+      "i": "kilogram",
+      "n": "Kilogram",
+      "s": "kg",
+      "d": "mass",
+      "b": [
+        "kilo",
+        "kilos"
+      ],
+      "f": 1,
+      "t": "Kilogram is 1000 gram units."
+    },
+    {
+      "i": "gram",
+      "n": "Gram",
+      "s": "g",
+      "d": "mass",
+      "f": 0.001,
+      "t": "A gram is one thousandth of a kilogram."
+    },
+    {
+      "i": "milligram",
+      "n": "Milligram",
+      "s": "mg",
+      "d": "mass",
+      "f": 0.000001,
+      "t": "Milligram is 0.001 gram units."
+    },
+    {
+      "i": "microgram",
+      "n": "Microgram",
+      "s": "ug",
+      "d": "mass",
+      "f": 1e-9,
+      "t": "Microgram is 0.000001 gram units."
+    },
+    {
+      "i": "atomic_mass_unit",
+      "n": "Atomic mass unit",
+      "s": "u",
+      "d": "mass",
+      "f": 1.6605390666e-27,
+      "t": "The unified atomic mass unit is used in atomic physics."
+    },
+    {
+      "i": "kilojoule",
+      "n": "Kilojoule",
+      "s": "kJ",
+      "d": "energy",
+      "f": 1000,
+      "t": "Kilojoule is 1000 joule units."
+    },
+    {
+      "i": "joule",
+      "n": "Joule",
+      "s": "J",
+      "d": "energy",
+      "f": 1,
+      "t": "The joule is the SI derived unit of energy."
+    },
+    {
+      "i": "electronvolt",
+      "n": "Electronvolt",
+      "s": "eV",
+      "d": "energy",
+      "f": 1.602176634e-19,
+      "t": "An electronvolt is the energy gained by an electron across one volt."
+    },
+    {
+      "i": "erg",
+      "n": "Erg",
+      "s": "erg",
+      "d": "energy",
+      "f": 1e-7,
+      "t": "An erg is a CGS energy unit."
+    },
+    {
+      "i": "pascal",
+      "n": "Pascal",
+      "s": "Pa",
+      "d": "pressure",
+      "f": 1,
+      "t": "The pascal is one newton per square meter."
+    },
+    {
+      "i": "bar",
+      "n": "Bar",
+      "s": "bar",
+      "d": "pressure",
+      "f": 100000,
+      "t": "A bar is exactly 100,000 pascals."
+    },
+    {
+      "i": "atmosphere",
+      "n": "Atmosphere",
+      "s": "atm",
+      "d": "pressure",
+      "f": 101325,
+      "t": "A standard atmosphere is exactly 101,325 pascals."
+    },
+    {
+      "i": "torr",
+      "n": "Torr",
+      "s": "Torr",
+      "d": "pressure",
+      "f": 133.3223684211,
+      "t": "A torr is 1/760 standard atmosphere."
+    },
+    {
+      "i": "quettahertz",
+      "n": "Quettahertz",
+      "s": "QHz",
+      "d": "frequency",
+      "f": 1e+30,
+      "t": "Quettahertz is 1e+30 hertz units."
+    },
+    {
+      "i": "ronnahertz",
+      "n": "Ronnahertz",
+      "s": "RHz",
+      "d": "frequency",
+      "f": 1e+27,
+      "t": "Ronnahertz is 1e+27 hertz units."
+    },
+    {
+      "i": "yottahertz",
+      "n": "Yottahertz",
+      "s": "YHz",
+      "d": "frequency",
+      "f": 1e+24,
+      "t": "Yottahertz is 1e+24 hertz units."
+    },
+    {
+      "i": "zettahertz",
+      "n": "Zettahertz",
+      "s": "ZHz",
+      "d": "frequency",
+      "f": 1e+21,
+      "t": "Zettahertz is 1e+21 hertz units."
+    },
+    {
+      "i": "exahertz",
+      "n": "Exahertz",
+      "s": "EHz",
+      "d": "frequency",
+      "f": 1000000000000000000,
+      "t": "Exahertz is 1000000000000000000 hertz units."
+    },
+    {
+      "i": "petahertz",
+      "n": "Petahertz",
+      "s": "PHz",
+      "d": "frequency",
+      "f": 1000000000000000,
+      "t": "Petahertz is 1000000000000000 hertz units."
+    },
+    {
+      "i": "terahertz",
+      "n": "Terahertz",
+      "s": "THz",
+      "d": "frequency",
+      "f": 1000000000000,
+      "t": "Terahertz is 1000000000000 hertz units."
+    },
+    {
+      "i": "gigahertz",
+      "n": "Gigahertz",
+      "s": "GHz",
+      "d": "frequency",
+      "f": 1000000000,
+      "t": "Gigahertz is 1000000000 hertz units."
+    },
+    {
+      "i": "megahertz",
+      "n": "Megahertz",
+      "s": "MHz",
+      "d": "frequency",
+      "f": 1000000,
+      "t": "Megahertz is 1000000 hertz units."
+    },
+    {
+      "i": "kilohertz",
+      "n": "Kilohertz",
+      "s": "kHz",
+      "d": "frequency",
+      "f": 1000,
+      "t": "Kilohertz is 1000 hertz units."
+    },
+    {
+      "i": "hectohertz",
+      "n": "Hectohertz",
+      "s": "hHz",
+      "d": "frequency",
+      "f": 100,
+      "t": "Hectohertz is 100 hertz units."
+    },
+    {
+      "i": "decahertz",
+      "n": "Decahertz",
+      "s": "daHz",
+      "d": "frequency",
+      "f": 10,
+      "t": "Decahertz is 10 hertz units."
+    },
+    {
+      "i": "hertz",
+      "n": "Hertz",
+      "s": "Hz",
+      "d": "frequency",
+      "f": 1,
+      "t": "The hertz is one cycle per second."
+    },
+    {
+      "i": "decihertz",
+      "n": "Decihertz",
+      "s": "dHz",
+      "d": "frequency",
+      "f": 0.1,
+      "t": "Decihertz is 0.1 hertz units."
+    },
+    {
+      "i": "centihertz",
+      "n": "Centihertz",
+      "s": "cHz",
+      "d": "frequency",
+      "f": 0.01,
+      "t": "Centihertz is 0.01 hertz units."
+    },
+    {
+      "i": "millihertz",
+      "n": "Millihertz",
+      "s": "mHz",
+      "d": "frequency",
+      "f": 0.001,
+      "t": "Millihertz is 0.001 hertz units."
+    },
+    {
+      "i": "microhertz",
+      "n": "Microhertz",
+      "s": "uHz",
+      "d": "frequency",
+      "f": 0.000001,
+      "t": "Microhertz is 0.000001 hertz units."
+    },
+    {
+      "i": "nanohertz",
+      "n": "Nanohertz",
+      "s": "nHz",
+      "d": "frequency",
+      "f": 1e-9,
+      "t": "Nanohertz is 1e-9 hertz units."
+    },
+    {
+      "i": "picohertz",
+      "n": "Picohertz",
+      "s": "pHz",
+      "d": "frequency",
+      "f": 1e-12,
+      "t": "Picohertz is 1e-12 hertz units."
+    },
+    {
+      "i": "femtohertz",
+      "n": "Femtohertz",
+      "s": "fHz",
+      "d": "frequency",
+      "f": 1e-15,
+      "t": "Femtohertz is 1e-15 hertz units."
+    },
+    {
+      "i": "attohertz",
+      "n": "Attohertz",
+      "s": "aHz",
+      "d": "frequency",
+      "f": 1e-18,
+      "t": "Attohertz is 1e-18 hertz units."
+    },
+    {
+      "i": "zeptohertz",
+      "n": "Zeptohertz",
+      "s": "zHz",
+      "d": "frequency",
+      "f": 1e-21,
+      "t": "Zeptohertz is 1e-21 hertz units."
+    },
+    {
+      "i": "yoctohertz",
+      "n": "Yoctohertz",
+      "s": "yHz",
+      "d": "frequency",
+      "f": 1e-24,
+      "t": "Yoctohertz is 1e-24 hertz units."
+    },
+    {
+      "i": "rontohertz",
+      "n": "Rontohertz",
+      "s": "rHz",
+      "d": "frequency",
+      "f": 1e-27,
+      "t": "Rontohertz is 1e-27 hertz units."
+    },
+    {
+      "i": "quectohertz",
+      "n": "Quectohertz",
+      "s": "qHz",
+      "d": "frequency",
+      "f": 1e-30,
+      "t": "Quectohertz is 1e-30 hertz units."
+    },
+    {
+      "i": "rpm",
+      "n": "Revolutions per minute",
+      "s": "rpm",
+      "d": "frequency",
+      "f": 0.016666666666666666,
+      "t": "Revolutions per minute converted to hertz."
+    },
+    {
+      "i": "rps",
+      "n": "Revolutions per second",
+      "s": "rps",
+      "d": "frequency",
+      "f": 1,
+      "t": "Revolutions per second."
+    },
+    {
+      "i": "bpm",
+      "n": "Beats per minute",
+      "s": "bpm",
+      "d": "frequency",
+      "f": 0.016666666666666666,
+      "t": "Beats per minute as a frequency."
+    },
+    {
+      "i": "rad_second",
+      "n": "Radians per second",
+      "s": "rad/s",
+      "d": "frequency",
+      "f": 0.15915494309189535,
+      "t": "Angular frequency converted by one revolution equals 2*pi radians."
+    },
+    {
+      "i": "newton",
+      "n": "Newton",
+      "s": "N",
+      "d": "force",
+      "f": 1,
+      "t": "The newton is the SI unit of force."
+    },
+    {
+      "i": "dyne",
+      "n": "Dyne",
+      "s": "dyn",
+      "d": "force",
+      "f": 0.00001,
+      "t": "The dyne is the CGS unit of force: 10⁻⁵ newton."
+    },
+    {
+      "i": "tesla",
+      "n": "Tesla",
+      "s": "T",
+      "d": "magnetic_flux_density",
+      "f": 1,
+      "t": "The tesla is the SI unit of magnetic flux density."
+    },
+    {
+      "i": "gauss",
+      "n": "Gauss",
+      "s": "G",
+      "d": "magnetic_flux_density",
+      "f": 0.0001,
+      "t": "The gauss is the CGS unit of magnetic flux density: 10⁻⁴ tesla."
+    },
+    {
+      "i": "lux",
+      "n": "Lux",
+      "s": "lx",
+      "d": "illuminance",
+      "f": 1,
+      "t": "The lux is the SI unit of illuminance: one lumen per square meter."
+    },
+    {
+      "i": "foot_candle",
+      "n": "Foot-candle",
+      "s": "fc",
+      "d": "illuminance",
+      "a": [
+        "footcandle"
+      ],
+      "f": 10.763910416709722,
+      "t": "One foot-candle is one lumen per square foot: 10.7639104 lux."
+    },
+    {
+      "i": "lumen_per_square_meter",
+      "n": "Lumen per square meter",
+      "s": "lm/m²",
+      "d": "illuminance",
+      "a": [
+        "lumens per square meter"
+      ],
+      "f": 1,
+      "t": "One lumen per square meter is exactly one lux."
+    },
+    {
+      "i": "candela_per_square_meter",
+      "n": "Candela per square meter",
+      "s": "cd/m²",
+      "d": "luminance",
+      "a": [
+        "candelas per square meter"
+      ],
+      "f": 1,
+      "t": "The candela per square meter is the SI unit of luminance, also called the nit."
+    },
+    {
+      "i": "nit",
+      "n": "Nit",
+      "s": "nit",
+      "d": "luminance",
+      "f": 1,
+      "t": "One nit is one candela per square meter."
+    },
+    {
+      "i": "foot_lambert",
+      "n": "Foot-lambert",
+      "s": "fL",
+      "d": "luminance",
+      "f": 3.4262590996353905,
+      "t": "One foot-lambert is (1/π) candela per square foot: 3.4262591 cd/m²."
+    },
+    {
+      "i": "reciprocal_centimeter",
+      "n": "Reciprocal centimeter",
+      "s": "cm⁻¹",
+      "d": "energy",
+      "a": [
+        "reciprocal centimeters (cm^-1)",
+        "wavenumber",
+        "cm-1",
+        "cm^-1"
+      ],
+      "f": 1.9864458571489288e-23,
+      "x": "wavenumber",
+      "t": "The reciprocal centimeter (wavenumber, cm⁻¹) counts waves per centimeter. As an energy equivalent, E = h·c·ν̃, so 1 cm⁻¹ ≙ 1.98644586 × 10⁻²³ J."
+    },
+    {
+      "i": "kelvin_energy",
+      "n": "Kelvin",
+      "s": "K",
+      "d": "energy",
+      "a": [
+        "kelvin (energy equivalent)"
+      ],
+      "f": 1.380649e-23,
+      "t": "As an energy equivalent, one kelvin corresponds to k_B × 1 K = 1.380649 × 10⁻²³ joules."
+    },
+    {
+      "i": "calorie_thermochemical",
+      "n": "Calorie (thermochemical)",
+      "s": "cal th",
+      "d": "energy",
+      "a": [
+        "thermochemical calorie"
+      ],
+      "f": 4.184,
+      "t": "The thermochemical calorie is exactly 4.184 joules."
+    },
+    {
+      "i": "hartree",
+      "n": "Hartree",
+      "s": "Eh",
+      "d": "energy",
+      "f": 4.359744722206e-18,
+      "t": "The hartree is the atomic unit of energy: 4.359 744 722 206 × 10⁻¹⁸ J, about 27.2114 eV."
+    },
+    {
+      "i": "kilojoule_per_mole",
+      "n": "Kilojoule per mole",
+      "s": "kJ/mol",
+      "d": "energy",
+      "a": [
+        "kilojoules per mole"
+      ],
+      "f": 1.6605390671738467e-21,
+      "t": "One kilojoule per mole corresponds to 1000 J ÷ N_A = 1.66054 × 10⁻²¹ J per particle."
+    },
+    {
+      "i": "kilocalorie_per_mole",
+      "n": "Kilocalorie per mole",
+      "s": "kcal/mol",
+      "d": "energy",
+      "a": [
+        "kilocalories per mole"
+      ],
+      "f": 6.947695457055374e-21,
+      "t": "One kilocalorie per mole corresponds to 4,184 J ÷ N_A per particle (thermochemical kilocalorie)."
+    },
+    {
+      "i": "poise",
+      "n": "Poise",
+      "s": "P",
+      "d": "dynamic_viscosity",
+      "f": 0.1,
+      "t": "The poise is the CGS unit of dynamic viscosity: 0.1 pascal-second."
+    },
+    {
+      "i": "pascal_second",
+      "n": "Pascal-second",
+      "s": "Pa·s",
+      "d": "dynamic_viscosity",
+      "f": 1,
+      "t": "The pascal-second is the SI unit of dynamic viscosity."
+    },
+    {
+      "i": "weber",
+      "n": "Weber",
+      "s": "Wb",
+      "d": "magnetic_flux",
+      "f": 1,
+      "t": "The weber is the SI unit of magnetic flux: one volt-second."
+    },
+    {
+      "i": "maxwell",
+      "n": "Maxwell",
+      "s": "Mx",
+      "d": "magnetic_flux",
+      "f": 1e-8,
+      "t": "The maxwell is the CGS unit of magnetic flux: 10⁻⁸ weber."
+    },
+    {
+      "i": "oersted",
+      "n": "Oersted",
+      "s": "Oe",
+      "d": "magnetic_field_strength",
+      "f": 79.57747154594767,
+      "t": "The oersted is the CGS unit of magnetic field strength: 1000/(4π) amperes per meter ≈ 79.5775 A/m."
+    },
+    {
+      "i": "ampere_per_meter",
+      "n": "Ampere per meter",
+      "s": "A/m",
+      "d": "magnetic_field_strength",
+      "a": [
+        "amperes per meter"
+      ],
+      "f": 1,
+      "t": "The ampere per meter is the SI unit of magnetic field strength."
+    },
+    {
+      "i": "barn",
+      "n": "Barn",
+      "s": "b",
+      "d": "area",
+      "f": 1e-28,
+      "t": "The barn is 10⁻²⁸ square meters, used for nuclear cross-sections."
+    },
+    {
+      "i": "square_centimeter",
+      "n": "Square centimeter",
+      "s": "cm²",
+      "d": "area",
+      "f": 0.0001,
+      "t": "One square centimeter is 10⁻⁴ square meters."
+    },
+    {
+      "i": "debye",
+      "n": "Debye",
+      "s": "D",
+      "d": "dipole_moment",
+      "f": 3.335640951981521e-30,
+      "t": "The debye is the CGS-based unit of electric dipole moment: 10⁻²¹/c coulomb-meters ≈ 3.33564 × 10⁻³⁰ C·m."
+    },
+    {
+      "i": "coulomb_meter",
+      "n": "Coulomb-meter",
+      "s": "C·m",
+      "d": "dipole_moment",
+      "f": 1,
+      "t": "The coulomb-meter is the SI unit of electric dipole moment."
+    },
+    {
+      "i": "bohr_radius",
+      "n": "Bohr radius",
+      "s": "a₀",
+      "d": "length",
+      "a": [
+        "bohr radii",
+        "bohr"
+      ],
+      "f": 5.29177210544e-11,
+      "t": "The Bohr radius is the atomic unit of length: 5.291 772 105 44 × 10⁻¹¹ meters (0.529177 Å)."
+    },
+    {
+      "i": "svedberg",
+      "n": "Svedberg",
+      "s": "S",
+      "d": "time",
+      "f": 1e-13,
+      "t": "The svedberg is 10⁻¹³ seconds, the unit of sedimentation coefficient."
+    },
+    {
+      "i": "second",
+      "n": "Second",
+      "s": "s",
+      "d": "time",
+      "f": 1,
+      "t": "The second is the SI base unit of time."
+    },
+    {
+      "i": "dalton",
+      "n": "Dalton",
+      "s": "Da",
+      "d": "molar_mass",
+      "a": [
+        "daltons (u)"
+      ],
+      "f": 0.0009999999996544214,
+      "t": "The dalton (unified atomic mass unit, u) is 1/12 the mass of a carbon-12 atom. Per mole of entities, 1 Da ≙ 0.99999999965 g/mol."
+    },
+    {
+      "i": "gram_per_mole",
+      "n": "Gram per mole",
+      "s": "g/mol",
+      "d": "molar_mass",
+      "a": [
+        "grams per mole"
+      ],
+      "f": 0.001,
+      "t": "One gram per mole is the SI-derived unit of molar mass (10⁻³ kg/mol)."
+    }
+  ],
+  "familyOverrides": {
+    "reciprocal_centimeter": [
+      "energy",
+      "length"
+    ]
+  }
+}

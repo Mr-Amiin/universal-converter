@@ -1,0 +1,77 @@
+{
+  "schemaVersion": 1,
+  "units": [
+    {
+      "i": "radian",
+      "n": "Radian",
+      "s": "rad",
+      "d": "value",
+      "f": 1,
+      "t": "The radian is the SI angle unit."
+    },
+    {
+      "i": "degree",
+      "n": "Degree",
+      "s": "deg",
+      "d": "value",
+      "f": 0.017453292519943295,
+      "t": "A degree is pi/180 radians."
+    },
+    {
+      "i": "gradian",
+      "n": "Gradian",
+      "s": "gon",
+      "d": "value",
+      "f": 0.015707963267948967,
+      "t": "A gradian is 1/400 of a turn."
+    },
+    {
+      "i": "turn",
+      "n": "Turn",
+      "s": "turn",
+      "d": "value",
+      "f": 6.283185307179586,
+      "t": "One full revolution."
+    },
+    {
+      "i": "arcminute",
+      "n": "Arcminute",
+      "s": "arcmin",
+      "d": "value",
+      "f": 0.0002908882086657216,
+      "t": "One arcminute is 1/60 degree."
+    },
+    {
+      "i": "arcsecond",
+      "n": "Arcsecond",
+      "s": "arcsec",
+      "d": "value",
+      "f": 0.00000484813681109536,
+      "t": "One arcsecond is 1/3600 degree."
+    },
+    {
+      "i": "milliradian",
+      "n": "Milliradian",
+      "s": "mrad",
+      "d": "value",
+      "f": 0.001,
+      "t": "One milliradian is 0.001 radians."
+    },
+    {
+      "i": "circle",
+      "n": "Circle",
+      "s": "circle",
+      "d": "value",
+      "f": 6.283185307179586,
+      "t": "One complete circle."
+    },
+    {
+      "i": "quadrant",
+      "n": "Quadrant",
+      "s": "quadrant",
+      "d": "value",
+      "f": 1.5707963267948966,
+      "t": "A quadrant is a quarter of a full circle: 90 degrees or π/2 radians."
+    }
+  ]
+}

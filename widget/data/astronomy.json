@@ -1,0 +1,232 @@
+{
+  "schemaVersion": 1,
+  "units": [
+    {
+      "i": "kilometer",
+      "n": "Kilometer",
+      "s": "km",
+      "d": "distance",
+      "b": [
+        "kilometre",
+        "kilometres"
+      ],
+      "f": 1000,
+      "t": "Kilometer is 1000 meter units."
+    },
+    {
+      "i": "meter",
+      "n": "Meter",
+      "s": "m",
+      "d": "distance",
+      "b": [
+        "metre",
+        "metres"
+      ],
+      "f": 1,
+      "t": "The meter is the SI base unit of length."
+    },
+    {
+      "i": "mile",
+      "n": "Mile",
+      "s": "mi",
+      "d": "distance",
+      "f": 1609.344,
+      "t": "A statute mile is exactly 1,609.344 meters."
+    },
+    {
+      "i": "astronomical_unit",
+      "n": "Astronomical unit",
+      "s": "AU",
+      "d": "distance",
+      "f": 149597870700,
+      "t": "An astronomical unit is the mean Earth-Sun distance."
+    },
+    {
+      "i": "light_year",
+      "n": "Light-year",
+      "s": "ly",
+      "d": "distance",
+      "f": 9460730472580800,
+      "t": "A light-year is the distance light travels in a Julian year."
+    },
+    {
+      "i": "parsec",
+      "n": "Parsec",
+      "s": "pc",
+      "d": "distance",
+      "f": 30856775814913670,
+      "t": "A parsec is about 3.26156 light-years."
+    },
+    {
+      "i": "kilogram",
+      "n": "Kilogram",
+      "s": "kg",
+      "d": "mass",
+      "b": [
+        "kilo",
+        "kilos"
+      ],
+      "f": 1,
+      "t": "Kilogram is 1000 gram units."
+    },
+    {
+      "i": "tonne",
+      "n": "Metric ton",
+      "s": "t",
+      "d": "mass",
+      "a": [
+        "metric tonne"
+      ],
+      "f": 1000,
+      "t": "A metric ton is 1,000 kilograms."
+    },
+    {
+      "i": "solar_mass",
+      "n": "Solar mass",
+      "s": "Msun",
+      "d": "mass",
+      "f": 1.98847e+30,
+      "t": "Solar mass is used in astronomy."
+    },
+    {
+      "i": "earth_mass",
+      "n": "Earth mass",
+      "s": "Mearth",
+      "d": "mass",
+      "f": 5.9722e+24,
+      "t": "Earth mass."
+    },
+    {
+      "i": "jupiter_mass",
+      "n": "Jupiter mass",
+      "s": "Mj",
+      "d": "mass",
+      "f": 1.89813e+27,
+      "t": "Jupiter mass."
+    },
+    {
+      "i": "second",
+      "n": "Seconds",
+      "s": "s",
+      "d": "time",
+      "f": 1,
+      "t": "The second is the SI base unit of time."
+    },
+    {
+      "i": "day",
+      "n": "Days",
+      "s": "d",
+      "d": "time",
+      "f": 86400,
+      "t": "A day is 86,400 seconds."
+    },
+    {
+      "i": "year",
+      "n": "Years",
+      "s": "yr",
+      "d": "time",
+      "f": 31556952,
+      "t": "A year uses the average Gregorian year of 365.2425 days."
+    },
+    {
+      "i": "century",
+      "n": "Centuries",
+      "s": "century",
+      "d": "time",
+      "f": 3155695200,
+      "t": "A century is 100 average Gregorian years."
+    },
+    {
+      "i": "kiloparsec",
+      "n": "Kiloparsec",
+      "s": "kpc",
+      "d": "distance",
+      "f": 30856775814913670000,
+      "t": "A kiloparsec is 1,000 parsecs, about 3,261.56 light-years."
+    },
+    {
+      "i": "megaparsec",
+      "n": "Megaparsec",
+      "s": "Mpc",
+      "d": "distance",
+      "f": 3.0856775814913676e+22,
+      "t": "A megaparsec is one million parsecs, about 3.26156 million light-years."
+    },
+    {
+      "i": "lunar_distance",
+      "n": "Lunar distance",
+      "s": "LD",
+      "d": "distance",
+      "f": 384400000,
+      "t": "The lunar distance is the mean Earth–Moon distance, conventionally 384,400 kilometers."
+    },
+    {
+      "i": "solar_radius",
+      "n": "Solar radius",
+      "s": "R☉",
+      "d": "distance",
+      "a": [
+        "solar radii"
+      ],
+      "f": 695700000,
+      "t": "The nominal solar radius is exactly 695,700 kilometers (IAU 2015)."
+    },
+    {
+      "i": "earth_radius",
+      "n": "Earth radius",
+      "s": "R⊕",
+      "d": "distance",
+      "a": [
+        "earth radii"
+      ],
+      "f": 6378100,
+      "t": "The nominal equatorial Earth radius is exactly 6,378.1 kilometers (IAU 2015)."
+    },
+    {
+      "i": "light_minute",
+      "n": "Light-minute",
+      "s": "lmin",
+      "d": "distance",
+      "a": [
+        "light minutes"
+      ],
+      "f": 17987547480,
+      "t": "A light-minute is the distance light travels in vacuum in one minute: 17,987,547,480 meters."
+    },
+    {
+      "i": "light_second",
+      "n": "Light-second",
+      "s": "ls",
+      "d": "distance",
+      "a": [
+        "light seconds"
+      ],
+      "f": 299792458,
+      "t": "A light-second is the distance light travels in vacuum in one second: exactly 299,792,458 meters."
+    },
+    {
+      "i": "julian_year",
+      "n": "Julian year",
+      "s": "a",
+      "d": "time",
+      "f": 31557600,
+      "t": "A Julian year is exactly 365.25 days of 86,400 seconds: 31,557,600 seconds."
+    },
+    {
+      "i": "sidereal_day",
+      "n": "Sidereal day",
+      "s": "sd",
+      "d": "time",
+      "f": 86164.0905,
+      "t": "A mean sidereal day is the time Earth takes to rotate once relative to the stars: about 86,164.0905 seconds (23 h 56 min 4.0905 s)."
+    },
+    {
+      "i": "solar_hour",
+      "n": "Solar hour",
+      "s": "h",
+      "d": "time",
+      "f": 3600,
+      "t": "A mean solar hour is 3,600 seconds, one twenty-fourth of a mean solar day."
+    }
+  ]
+}

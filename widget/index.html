@@ -1,0 +1,57 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="robots" content="noindex">
+<meta name="description" content="A lightweight unit converter from The Universal Converter.">
+<meta name="color-scheme" content="light dark">
+<title>Universal Converter — Unit Converter</title>
+<link rel="stylesheet" href="widget.css?v=5.0.0">
+<script src="widget.js?v=5.0.0" defer></script>
+</head>
+<body>
+<main class="widget-shell" id="ucWidget" aria-busy="true">
+<header class="widget-header"><div class="brand-mark" aria-hidden="true">↔</div><div class="brand-copy"><h1>Universal Converter</h1><p>Convert units instantly</p></div><span class="free-label">Free</span></header>
+<p class="widget-status" id="widgetStatus" role="status" aria-live="polite" hidden></p>
+<section class="converter-form" aria-label="Unit converter">
+<div class="field-group"><label class="field-label" for="categorySelect">Category</label><select id="categorySelect" class="form-control category-select" autocomplete="off" disabled><option value="length">Loading categories…</option></select></div>
+<div class="field-group family-panel" id="familyPanel" hidden><label class="field-label" for="familySelect">Unit family</label><select id="familySelect" class="form-control category-select" autocomplete="off"></select><p class="field-help" id="familyHelp"></p></div>
+<div class="family-grid" id="electricityFamilyPanel" hidden>
+  <div class="field-group"><label class="field-label" for="fromFamilySelect">From measurement family</label><select id="fromFamilySelect" class="form-control category-select" autocomplete="off"></select></div>
+  <div class="field-group"><label class="field-label" for="toFamilySelect">To measurement family</label><select id="toFamilySelect" class="form-control category-select" autocomplete="off"></select></div>
+</div>
+<div class="field-group"><label class="field-label" for="amountInput">Amount</label><input id="amountInput" class="form-control amount-input" type="text" inputmode="decimal" autocomplete="off" spellcheck="false" value="1" aria-describedby="amountHelp"><p class="field-help" id="amountHelp">Enter a number, including scientific notation if needed.</p></div>
+<div class="unit-row">
+<div class="field-group unit-group"><span class="field-label">From</span><button id="fromButton" class="unit-choice" type="button" aria-haspopup="dialog" aria-expanded="false" aria-controls="pickerMenu" disabled><span class="unit-choice-copy"><span class="unit-choice-name" id="fromName">Loading…</span><span class="unit-choice-symbol" id="fromSymbol"></span></span><span class="choice-chevron" aria-hidden="true">⌄</span></button></div>
+<button id="swapButton" class="swap-button" type="button" aria-label="Swap source and destination units" title="Swap units" disabled><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M7 7h12m0 0-3-3m3 3-3 3M17 17H5m0 0 3 3m-3-3 3-3"/></svg></button>
+<div class="field-group unit-group"><span class="field-label">To</span><button id="toButton" class="unit-choice" type="button" aria-haspopup="dialog" aria-expanded="false" aria-controls="pickerMenu" disabled><span class="unit-choice-copy"><span class="unit-choice-name" id="toName">Loading…</span><span class="unit-choice-symbol" id="toSymbol"></span></span><span class="choice-chevron" aria-hidden="true">⌄</span></button></div>
+</div>
+<section class="context-panel" id="electricityContextPanel" aria-label="Electrical calculation context" hidden>
+  <div class="context-heading"><h2>Electrical context</h2><span class="context-tag">Editable</span></div>
+  <p class="context-notice" id="contextNotice">Using default values; adjust to match your calculation.</p>
+  <p class="context-rule" id="contextRule"></p>
+  <div class="context-grid">
+    <div class="field-group"><label class="field-label" for="contextVoltage">Voltage (V)</label><input class="form-control context-input" id="contextVoltage" type="number" min="0" step="any" inputmode="decimal" value="120"></div>
+    <div class="field-group"><label class="field-label" for="contextCurrent">Current (A)</label><input class="form-control context-input" id="contextCurrent" type="number" min="0" step="any" inputmode="decimal" value="10"></div>
+    <div class="field-group"><label class="field-label" for="contextResistance">Resistance (Ω)</label><input class="form-control context-input" id="contextResistance" type="number" min="0" step="any" inputmode="decimal" value="12"></div>
+    <div class="field-group"><label class="field-label" for="contextHours">Time (hours)</label><input class="form-control context-input" id="contextHours" type="number" min="0" step="any" inputmode="decimal" value="1"></div>
+  </div>
+</section>
+<section class="crop-panel" id="cropPanel" aria-label="Agriculture crop bushel standard" hidden>
+  <div class="field-group"><label class="field-label" for="cropStandardSelect">Crop bushel standard</label><select id="cropStandardSelect" class="form-control category-select"></select><p class="field-help">Applied only when a bushel-based agriculture unit is selected.</p></div>
+</section>
+<section class="result-panel" aria-label="Conversion result"><div class="result-heading"><span class="result-label">Result</span><span class="instant-label"><span class="live-dot" aria-hidden="true"></span>Instant conversion</span></div><div class="result-line" aria-live="polite" aria-atomic="true"><output id="resultValue" class="result-value">—</output><span id="resultUnit" class="result-unit"></span></div><p id="resultMessage" class="result-message" role="status" aria-live="polite" hidden></p></section>
+<p class="category-note" id="categoryNote"></p>
+<section class="currency-panel" id="currencyPanel" aria-label="Currency reference-rate information" hidden>
+  <p class="currency-disclosure" id="currencyDisclosure">Reference rates, not live market quotes.</p>
+  <p class="currency-status" id="currencyStatus" role="status" aria-live="polite" data-kind="info"></p>
+  <div class="currency-metadata" id="currencyMetadata"></div>
+  <ul class="currency-notes" id="currencyNotes"></ul>
+  <button class="currency-retry" id="currencyRetry" type="button" hidden>Retry reference rates</button>
+</section>
+</section>
+<footer class="widget-footer"><span>Free unit conversion</span><a href="https://www.theuniversalconverter.com/" target="_blank" rel="noopener">Powered by The Universal Converter</a></footer>
+</main>
+<section class="picker-menu" id="pickerMenu" role="dialog" aria-label="Choose a unit" hidden><div class="picker-search-wrap"><label class="visually-hidden" for="pickerSearch" id="pickerTitle">Search units</label><input id="pickerSearch" class="picker-search" type="search" autocomplete="off" spellcheck="false" placeholder="Search name, symbol or alias…"></div><div id="pickerResults" class="picker-results" role="listbox" aria-label="Matching units"></div><p id="pickerHint" class="picker-hint"></p></section>
+</body></html>

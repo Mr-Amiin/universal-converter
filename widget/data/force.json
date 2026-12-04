@@ -1,0 +1,286 @@
+{
+  "schemaVersion": 1,
+  "units": [
+    {
+      "i": "quettanewton",
+      "n": "Quettanewton",
+      "s": "QN",
+      "d": "value",
+      "f": 1e+30,
+      "t": "Quettanewton is 1e+30 newton units."
+    },
+    {
+      "i": "ronnanewton",
+      "n": "Ronnanewton",
+      "s": "RN",
+      "d": "value",
+      "f": 1e+27,
+      "t": "Ronnanewton is 1e+27 newton units."
+    },
+    {
+      "i": "yottanewton",
+      "n": "Yottanewton",
+      "s": "YN",
+      "d": "value",
+      "f": 1e+24,
+      "t": "Yottanewton is 1e+24 newton units."
+    },
+    {
+      "i": "zettanewton",
+      "n": "Zettanewton",
+      "s": "ZN",
+      "d": "value",
+      "f": 1e+21,
+      "t": "Zettanewton is 1e+21 newton units."
+    },
+    {
+      "i": "exanewton",
+      "n": "Exanewton",
+      "s": "EN",
+      "d": "value",
+      "f": 1000000000000000000,
+      "t": "Exanewton is 1000000000000000000 newton units."
+    },
+    {
+      "i": "petanewton",
+      "n": "Petanewton",
+      "s": "PN",
+      "d": "value",
+      "f": 1000000000000000,
+      "t": "Petanewton is 1000000000000000 newton units."
+    },
+    {
+      "i": "teranewton",
+      "n": "Teranewton",
+      "s": "TN",
+      "d": "value",
+      "f": 1000000000000,
+      "t": "Teranewton is 1000000000000 newton units."
+    },
+    {
+      "i": "giganewton",
+      "n": "Giganewton",
+      "s": "GN",
+      "d": "value",
+      "f": 1000000000,
+      "t": "Giganewton is 1000000000 newton units."
+    },
+    {
+      "i": "meganewton",
+      "n": "Meganewton",
+      "s": "MN",
+      "d": "value",
+      "f": 1000000,
+      "t": "Meganewton is 1000000 newton units."
+    },
+    {
+      "i": "kilonewton",
+      "n": "Kilonewton",
+      "s": "kN",
+      "d": "value",
+      "f": 1000,
+      "t": "Kilonewton is 1000 newton units."
+    },
+    {
+      "i": "hectonewton",
+      "n": "Hectonewton",
+      "s": "hN",
+      "d": "value",
+      "f": 100,
+      "t": "Hectonewton is 100 newton units."
+    },
+    {
+      "i": "decanewton",
+      "n": "Decanewton",
+      "s": "daN",
+      "d": "value",
+      "f": 10,
+      "t": "Decanewton is 10 newton units."
+    },
+    {
+      "i": "newton",
+      "n": "Newton",
+      "s": "N",
+      "d": "value",
+      "f": 1,
+      "t": "The newton is the SI unit of force."
+    },
+    {
+      "i": "decinewton",
+      "n": "Decinewton",
+      "s": "dN",
+      "d": "value",
+      "f": 0.1,
+      "t": "Decinewton is 0.1 newton units."
+    },
+    {
+      "i": "centinewton",
+      "n": "Centinewton",
+      "s": "cN",
+      "d": "value",
+      "f": 0.01,
+      "t": "Centinewton is 0.01 newton units."
+    },
+    {
+      "i": "millinewton",
+      "n": "Millinewton",
+      "s": "mN",
+      "d": "value",
+      "f": 0.001,
+      "t": "Millinewton is 0.001 newton units."
+    },
+    {
+      "i": "micronewton",
+      "n": "Micronewton",
+      "s": "uN",
+      "d": "value",
+      "f": 0.000001,
+      "t": "Micronewton is 0.000001 newton units."
+    },
+    {
+      "i": "nanonewton",
+      "n": "Nanonewton",
+      "s": "nN",
+      "d": "value",
+      "f": 1e-9,
+      "t": "Nanonewton is 1e-9 newton units."
+    },
+    {
+      "i": "piconewton",
+      "n": "Piconewton",
+      "s": "pN",
+      "d": "value",
+      "f": 1e-12,
+      "t": "Piconewton is 1e-12 newton units."
+    },
+    {
+      "i": "femtonewton",
+      "n": "Femtonewton",
+      "s": "fN",
+      "d": "value",
+      "f": 1e-15,
+      "t": "Femtonewton is 1e-15 newton units."
+    },
+    {
+      "i": "attonewton",
+      "n": "Attonewton",
+      "s": "aN",
+      "d": "value",
+      "f": 1e-18,
+      "t": "Attonewton is 1e-18 newton units."
+    },
+    {
+      "i": "zeptonewton",
+      "n": "Zeptonewton",
+      "s": "zN",
+      "d": "value",
+      "f": 1e-21,
+      "t": "Zeptonewton is 1e-21 newton units."
+    },
+    {
+      "i": "yoctonewton",
+      "n": "Yoctonewton",
+      "s": "yN",
+      "d": "value",
+      "f": 1e-24,
+      "t": "Yoctonewton is 1e-24 newton units."
+    },
+    {
+      "i": "rontonewton",
+      "n": "Rontonewton",
+      "s": "rN",
+      "d": "value",
+      "f": 1e-27,
+      "t": "Rontonewton is 1e-27 newton units."
+    },
+    {
+      "i": "quectonewton",
+      "n": "Quectonewton",
+      "s": "qN",
+      "d": "value",
+      "f": 1e-30,
+      "t": "Quectonewton is 1e-30 newton units."
+    },
+    {
+      "i": "dyne",
+      "n": "Dyne",
+      "s": "dyn",
+      "d": "value",
+      "f": 0.00001,
+      "t": "A dyne is a CGS force unit."
+    },
+    {
+      "i": "pound_force",
+      "n": "Pound-force",
+      "s": "lbf",
+      "d": "value",
+      "f": 4.4482216152605,
+      "t": "Pound-force under standard gravity."
+    },
+    {
+      "i": "kip",
+      "n": "Kip",
+      "s": "kip",
+      "d": "value",
+      "f": 4448.2216152605,
+      "t": "A kip is 1,000 pound-force."
+    },
+    {
+      "i": "kilogram_force",
+      "n": "Kilogram-force",
+      "s": "kgf",
+      "d": "value",
+      "f": 9.80665,
+      "t": "Kilogram-force under standard gravity."
+    },
+    {
+      "i": "ounce_force",
+      "n": "Ounce-force",
+      "s": "ozf",
+      "d": "value",
+      "f": 0.2780138509537812,
+      "t": "Ounce-force."
+    },
+    {
+      "i": "ton_force_metric",
+      "n": "Ton-force (metric)",
+      "s": "tf",
+      "d": "value",
+      "a": [
+        "metric ton-force",
+        "tonne-force",
+        "tons-force-metric"
+      ],
+      "f": 9806.65,
+      "t": "A metric ton-force is the force exerted by 1,000 kilograms under standard gravity: 9,806.65 newtons."
+    },
+    {
+      "i": "ton_force_us",
+      "n": "Ton-force (US)",
+      "s": "tonf",
+      "d": "value",
+      "a": [
+        "short ton-force",
+        "tons-force-us"
+      ],
+      "f": 8896.443230521,
+      "t": "A US (short) ton-force is 2,000 pound-force, about 8,896.44 newtons."
+    },
+    {
+      "i": "gram_force",
+      "n": "Gram-force",
+      "s": "gf",
+      "d": "value",
+      "f": 0.00980665,
+      "t": "A gram-force is the force exerted by one gram of mass under standard gravity: 0.00980665 newtons."
+    },
+    {
+      "i": "poundal",
+      "n": "Poundal",
+      "s": "pdl",
+      "d": "value",
+      "f": 0.138254954376,
+      "t": "A poundal is the force that accelerates one pound by one foot per second squared: 0.138254954376 newtons."
+    }
+  ]
+}

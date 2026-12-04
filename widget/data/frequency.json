@@ -1,0 +1,285 @@
+{
+  "schemaVersion": 1,
+  "units": [
+    {
+      "i": "quettahertz",
+      "n": "Quettahertz",
+      "s": "QHz",
+      "d": "value",
+      "f": 1e+30,
+      "t": "Quettahertz is 1e+30 hertz units."
+    },
+    {
+      "i": "ronnahertz",
+      "n": "Ronnahertz",
+      "s": "RHz",
+      "d": "value",
+      "f": 1e+27,
+      "t": "Ronnahertz is 1e+27 hertz units."
+    },
+    {
+      "i": "yottahertz",
+      "n": "Yottahertz",
+      "s": "YHz",
+      "d": "value",
+      "f": 1e+24,
+      "t": "Yottahertz is 1e+24 hertz units."
+    },
+    {
+      "i": "zettahertz",
+      "n": "Zettahertz",
+      "s": "ZHz",
+      "d": "value",
+      "f": 1e+21,
+      "t": "Zettahertz is 1e+21 hertz units."
+    },
+    {
+      "i": "exahertz",
+      "n": "Exahertz",
+      "s": "EHz",
+      "d": "value",
+      "f": 1000000000000000000,
+      "t": "Exahertz is 1000000000000000000 hertz units."
+    },
+    {
+      "i": "petahertz",
+      "n": "Petahertz",
+      "s": "PHz",
+      "d": "value",
+      "f": 1000000000000000,
+      "t": "Petahertz is 1000000000000000 hertz units."
+    },
+    {
+      "i": "terahertz",
+      "n": "Terahertz",
+      "s": "THz",
+      "d": "value",
+      "f": 1000000000000,
+      "t": "Terahertz is 1000000000000 hertz units."
+    },
+    {
+      "i": "gigahertz",
+      "n": "Gigahertz",
+      "s": "GHz",
+      "d": "value",
+      "f": 1000000000,
+      "t": "Gigahertz is 1000000000 hertz units."
+    },
+    {
+      "i": "megahertz",
+      "n": "Megahertz",
+      "s": "MHz",
+      "d": "value",
+      "f": 1000000,
+      "t": "Megahertz is 1000000 hertz units."
+    },
+    {
+      "i": "kilohertz",
+      "n": "Kilohertz",
+      "s": "kHz",
+      "d": "value",
+      "f": 1000,
+      "t": "Kilohertz is 1000 hertz units."
+    },
+    {
+      "i": "hectohertz",
+      "n": "Hectohertz",
+      "s": "hHz",
+      "d": "value",
+      "f": 100,
+      "t": "Hectohertz is 100 hertz units."
+    },
+    {
+      "i": "decahertz",
+      "n": "Decahertz",
+      "s": "daHz",
+      "d": "value",
+      "f": 10,
+      "t": "Decahertz is 10 hertz units."
+    },
+    {
+      "i": "hertz",
+      "n": "Hertz",
+      "s": "Hz",
+      "d": "value",
+      "f": 1,
+      "t": "The hertz is one cycle per second."
+    },
+    {
+      "i": "decihertz",
+      "n": "Decihertz",
+      "s": "dHz",
+      "d": "value",
+      "f": 0.1,
+      "t": "Decihertz is 0.1 hertz units."
+    },
+    {
+      "i": "centihertz",
+      "n": "Centihertz",
+      "s": "cHz",
+      "d": "value",
+      "f": 0.01,
+      "t": "Centihertz is 0.01 hertz units."
+    },
+    {
+      "i": "millihertz",
+      "n": "Millihertz",
+      "s": "mHz",
+      "d": "value",
+      "f": 0.001,
+      "t": "Millihertz is 0.001 hertz units."
+    },
+    {
+      "i": "microhertz",
+      "n": "Microhertz",
+      "s": "uHz",
+      "d": "value",
+      "f": 0.000001,
+      "t": "Microhertz is 0.000001 hertz units."
+    },
+    {
+      "i": "nanohertz",
+      "n": "Nanohertz",
+      "s": "nHz",
+      "d": "value",
+      "f": 1e-9,
+      "t": "Nanohertz is 1e-9 hertz units."
+    },
+    {
+      "i": "picohertz",
+      "n": "Picohertz",
+      "s": "pHz",
+      "d": "value",
+      "f": 1e-12,
+      "t": "Picohertz is 1e-12 hertz units."
+    },
+    {
+      "i": "femtohertz",
+      "n": "Femtohertz",
+      "s": "fHz",
+      "d": "value",
+      "f": 1e-15,
+      "t": "Femtohertz is 1e-15 hertz units."
+    },
+    {
+      "i": "attohertz",
+      "n": "Attohertz",
+      "s": "aHz",
+      "d": "value",
+      "f": 1e-18,
+      "t": "Attohertz is 1e-18 hertz units."
+    },
+    {
+      "i": "zeptohertz",
+      "n": "Zeptohertz",
+      "s": "zHz",
+      "d": "value",
+      "f": 1e-21,
+      "t": "Zeptohertz is 1e-21 hertz units."
+    },
+    {
+      "i": "yoctohertz",
+      "n": "Yoctohertz",
+      "s": "yHz",
+      "d": "value",
+      "f": 1e-24,
+      "t": "Yoctohertz is 1e-24 hertz units."
+    },
+    {
+      "i": "rontohertz",
+      "n": "Rontohertz",
+      "s": "rHz",
+      "d": "value",
+      "f": 1e-27,
+      "t": "Rontohertz is 1e-27 hertz units."
+    },
+    {
+      "i": "quectohertz",
+      "n": "Quectohertz",
+      "s": "qHz",
+      "d": "value",
+      "f": 1e-30,
+      "t": "Quectohertz is 1e-30 hertz units."
+    },
+    {
+      "i": "rpm",
+      "n": "Revolutions per minute",
+      "s": "rpm",
+      "d": "value",
+      "f": 0.016666666666666666,
+      "t": "Revolutions per minute converted to hertz."
+    },
+    {
+      "i": "rps",
+      "n": "Revolutions per second",
+      "s": "rps",
+      "d": "value",
+      "f": 1,
+      "t": "Revolutions per second."
+    },
+    {
+      "i": "bpm",
+      "n": "Beats per minute",
+      "s": "bpm",
+      "d": "value",
+      "f": 0.016666666666666666,
+      "t": "Beats per minute as a frequency."
+    },
+    {
+      "i": "rad_second",
+      "n": "Radians per second",
+      "s": "rad/s",
+      "d": "value",
+      "f": 0.15915494309189535,
+      "t": "Angular frequency converted by one revolution equals 2*pi radians."
+    },
+    {
+      "i": "degree_per_second",
+      "n": "Degree per second",
+      "s": "°/s",
+      "d": "value",
+      "f": 0.002777777777777778,
+      "t": "One degree per second is 1/360 of a revolution per second, or 1/360 hertz."
+    },
+    {
+      "i": "cycle_per_second",
+      "n": "Cycle per second",
+      "s": "cps",
+      "d": "value",
+      "f": 1,
+      "t": "One cycle per second is one hertz."
+    },
+    {
+      "i": "frame_per_second",
+      "n": "Frame per second",
+      "s": "fps",
+      "d": "value",
+      "f": 1,
+      "t": "One frame per second is one frame (one cycle) each second, equivalent to one hertz."
+    },
+    {
+      "i": "revolution_per_hour",
+      "n": "Revolution per hour",
+      "s": "rev/h",
+      "d": "value",
+      "f": 0.0002777777777777778,
+      "t": "One revolution per hour is 1/3,600 hertz."
+    },
+    {
+      "i": "degree_per_minute",
+      "n": "Degree per minute",
+      "s": "°/min",
+      "d": "value",
+      "f": 0.000046296296296296294,
+      "t": "One degree per minute is 1/21,600 hertz."
+    },
+    {
+      "i": "radian_per_minute",
+      "n": "Radian per minute",
+      "s": "rad/min",
+      "d": "value",
+      "f": 0.0026525823848649226,
+      "t": "One radian per minute is 1/(2π × 60) hertz."
+    }
+  ]
+}

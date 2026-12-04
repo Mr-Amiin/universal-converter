@@ -1,0 +1,277 @@
+{
+  "schemaVersion": 1,
+  "units": [
+    {
+      "i": "second",
+      "n": "Seconds",
+      "s": "s",
+      "d": "value",
+      "f": 1,
+      "t": "The second is the SI base unit of time."
+    },
+    {
+      "i": "quettasecond",
+      "n": "Quettasecond",
+      "s": "Qs",
+      "d": "value",
+      "f": 1e+30,
+      "t": "Quettasecond is 1e+30 second units."
+    },
+    {
+      "i": "ronnasecond",
+      "n": "Ronnasecond",
+      "s": "Rs",
+      "d": "value",
+      "f": 1e+27,
+      "t": "Ronnasecond is 1e+27 second units."
+    },
+    {
+      "i": "yottasecond",
+      "n": "Yottasecond",
+      "s": "Ys",
+      "d": "value",
+      "f": 1e+24,
+      "t": "Yottasecond is 1e+24 second units."
+    },
+    {
+      "i": "zettasecond",
+      "n": "Zettasecond",
+      "s": "Zs",
+      "d": "value",
+      "f": 1e+21,
+      "t": "Zettasecond is 1e+21 second units."
+    },
+    {
+      "i": "exasecond",
+      "n": "Exasecond",
+      "s": "Es",
+      "d": "value",
+      "f": 1000000000000000000,
+      "t": "Exasecond is 1000000000000000000 second units."
+    },
+    {
+      "i": "petasecond",
+      "n": "Petasecond",
+      "s": "Ps",
+      "d": "value",
+      "f": 1000000000000000,
+      "t": "Petasecond is 1000000000000000 second units."
+    },
+    {
+      "i": "terasecond",
+      "n": "Terasecond",
+      "s": "Ts",
+      "d": "value",
+      "f": 1000000000000,
+      "t": "Terasecond is 1000000000000 second units."
+    },
+    {
+      "i": "gigasecond",
+      "n": "Gigasecond",
+      "s": "Gs",
+      "d": "value",
+      "f": 1000000000,
+      "t": "Gigasecond is 1000000000 second units."
+    },
+    {
+      "i": "megasecond",
+      "n": "Megasecond",
+      "s": "Ms",
+      "d": "value",
+      "f": 1000000,
+      "t": "Megasecond is 1000000 second units."
+    },
+    {
+      "i": "kilosecond",
+      "n": "Kilosecond",
+      "s": "ks",
+      "d": "value",
+      "f": 1000,
+      "t": "Kilosecond is 1000 second units."
+    },
+    {
+      "i": "hectosecond",
+      "n": "Hectosecond",
+      "s": "hs",
+      "d": "value",
+      "f": 100,
+      "t": "Hectosecond is 100 second units."
+    },
+    {
+      "i": "decasecond",
+      "n": "Decasecond",
+      "s": "das",
+      "d": "value",
+      "f": 10,
+      "t": "Decasecond is 10 second units."
+    },
+    {
+      "i": "decisecond",
+      "n": "Decisecond",
+      "s": "ds",
+      "d": "value",
+      "f": 0.1,
+      "t": "Decisecond is 0.1 second units."
+    },
+    {
+      "i": "centisecond",
+      "n": "Centisecond",
+      "s": "cs",
+      "d": "value",
+      "f": 0.01,
+      "t": "Centisecond is 0.01 second units."
+    },
+    {
+      "i": "millisecond",
+      "n": "Millisecond",
+      "s": "ms",
+      "d": "value",
+      "f": 0.001,
+      "t": "Millisecond is 0.001 second units."
+    },
+    {
+      "i": "microsecond",
+      "n": "Microsecond",
+      "s": "us",
+      "d": "value",
+      "f": 0.000001,
+      "t": "Microsecond is 0.000001 second units."
+    },
+    {
+      "i": "nanosecond",
+      "n": "Nanosecond",
+      "s": "ns",
+      "d": "value",
+      "f": 1e-9,
+      "t": "Nanosecond is 1e-9 second units."
+    },
+    {
+      "i": "picosecond",
+      "n": "Picosecond",
+      "s": "ps",
+      "d": "value",
+      "f": 1e-12,
+      "t": "Picosecond is 1e-12 second units."
+    },
+    {
+      "i": "femtosecond",
+      "n": "Femtosecond",
+      "s": "fs",
+      "d": "value",
+      "f": 1e-15,
+      "t": "Femtosecond is 1e-15 second units."
+    },
+    {
+      "i": "attosecond",
+      "n": "Attosecond",
+      "s": "as",
+      "d": "value",
+      "f": 1e-18,
+      "t": "Attosecond is 1e-18 second units."
+    },
+    {
+      "i": "zeptosecond",
+      "n": "Zeptosecond",
+      "s": "zs",
+      "d": "value",
+      "f": 1e-21,
+      "t": "Zeptosecond is 1e-21 second units."
+    },
+    {
+      "i": "yoctosecond",
+      "n": "Yoctosecond",
+      "s": "ys",
+      "d": "value",
+      "f": 1e-24,
+      "t": "Yoctosecond is 1e-24 second units."
+    },
+    {
+      "i": "rontosecond",
+      "n": "Rontosecond",
+      "s": "rs",
+      "d": "value",
+      "f": 1e-27,
+      "t": "Rontosecond is 1e-27 second units."
+    },
+    {
+      "i": "quectosecond",
+      "n": "Quectosecond",
+      "s": "qs",
+      "d": "value",
+      "f": 1e-30,
+      "t": "Quectosecond is 1e-30 second units."
+    },
+    {
+      "i": "minute",
+      "n": "Minutes",
+      "s": "min",
+      "d": "value",
+      "f": 60,
+      "t": "A minute is 60 seconds."
+    },
+    {
+      "i": "hour",
+      "n": "Hours",
+      "s": "h",
+      "d": "value",
+      "f": 3600,
+      "t": "An hour is 3,600 seconds."
+    },
+    {
+      "i": "day",
+      "n": "Days",
+      "s": "d",
+      "d": "value",
+      "f": 86400,
+      "t": "A day is 86,400 seconds."
+    },
+    {
+      "i": "week",
+      "n": "Weeks",
+      "s": "wk",
+      "d": "value",
+      "f": 604800,
+      "t": "A week is seven days."
+    },
+    {
+      "i": "fortnight",
+      "n": "Fortnight",
+      "s": "fn",
+      "d": "value",
+      "f": 1209600,
+      "t": "A fortnight is 14 days."
+    },
+    {
+      "i": "month",
+      "n": "Months",
+      "s": "mo",
+      "d": "value",
+      "f": 2629746,
+      "t": "A month uses the average Gregorian month."
+    },
+    {
+      "i": "year",
+      "n": "Years",
+      "s": "yr",
+      "d": "value",
+      "f": 31556952,
+      "t": "A year uses the average Gregorian year of 365.2425 days."
+    },
+    {
+      "i": "decade",
+      "n": "Decades",
+      "s": "decade",
+      "d": "value",
+      "f": 315569520,
+      "t": "A decade is 10 average Gregorian years."
+    },
+    {
+      "i": "century",
+      "n": "Centuries",
+      "s": "century",
+      "d": "value",
+      "f": 3155695200,
+      "t": "A century is 100 average Gregorian years."
+    }
+  ]
+}

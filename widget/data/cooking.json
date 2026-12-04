@@ -1,0 +1,206 @@
+{
+  "schemaVersion": 1,
+  "units": [
+    {
+      "i": "liter",
+      "n": "Liter",
+      "s": "L",
+      "d": "volume",
+      "b": [
+        "litre",
+        "litres"
+      ],
+      "f": 0.001,
+      "t": "A liter is one cubic decimeter."
+    },
+    {
+      "i": "milliliter",
+      "n": "Milliliter",
+      "s": "mL",
+      "d": "volume",
+      "f": 0.000001,
+      "t": "Milliliter is 0.001 liter units."
+    },
+    {
+      "i": "gallon_us",
+      "n": "Gallon",
+      "s": "gal",
+      "d": "volume",
+      "b": [
+        "us gallon",
+        "us gallons"
+      ],
+      "a": [
+        "US gallon"
+      ],
+      "f": 0.003785411784,
+      "t": "A US liquid gallon is exactly 3.785411784 liters."
+    },
+    {
+      "i": "quart_us",
+      "n": "Quart",
+      "s": "qt",
+      "d": "volume",
+      "f": 0.000946352946,
+      "t": "A US liquid quart is one quarter of a US gallon."
+    },
+    {
+      "i": "pint_us",
+      "n": "Pint",
+      "s": "pt",
+      "d": "volume",
+      "f": 0.000473176473,
+      "t": "A US liquid pint is one eighth of a US gallon."
+    },
+    {
+      "i": "fluid_ounce_us",
+      "n": "Fluid ounce",
+      "s": "fl oz",
+      "d": "volume",
+      "f": 0.0000295735295625,
+      "t": "A US fluid ounce is 1/128 of a US gallon."
+    },
+    {
+      "i": "cup_us",
+      "n": "Cup",
+      "s": "cup",
+      "d": "volume",
+      "b": [
+        "us cup",
+        "us cups"
+      ],
+      "f": 0.0002365882365,
+      "t": "A US customary cup is 236.5882365 milliliters."
+    },
+    {
+      "i": "cup_metric",
+      "n": "Metric cup",
+      "s": "metric cup",
+      "d": "volume",
+      "f": 0.00025,
+      "t": "A metric cup is 250 milliliters."
+    },
+    {
+      "i": "tablespoon_us",
+      "n": "Tablespoon",
+      "s": "tbsp",
+      "d": "volume",
+      "f": 0.00001478676478125,
+      "t": "A US tablespoon is half a US fluid ounce."
+    },
+    {
+      "i": "tablespoon_metric",
+      "n": "Metric tablespoon",
+      "s": "metric tbsp",
+      "d": "volume",
+      "f": 0.000015,
+      "t": "A metric tablespoon is 15 milliliters."
+    },
+    {
+      "i": "teaspoon_us",
+      "n": "Teaspoon",
+      "s": "tsp",
+      "d": "volume",
+      "f": 0.00000492892159375,
+      "t": "A US teaspoon is one third of a US tablespoon."
+    },
+    {
+      "i": "teaspoon_metric",
+      "n": "Metric teaspoon",
+      "s": "metric tsp",
+      "d": "volume",
+      "f": 0.000005,
+      "t": "A metric teaspoon is 5 milliliters."
+    },
+    {
+      "i": "kilogram",
+      "n": "Kilogram",
+      "s": "kg",
+      "d": "mass",
+      "b": [
+        "kilo",
+        "kilos"
+      ],
+      "f": 1,
+      "t": "Kilogram is 1000 gram units."
+    },
+    {
+      "i": "gram",
+      "n": "Gram",
+      "s": "g",
+      "d": "mass",
+      "f": 0.001,
+      "t": "A gram is one thousandth of a kilogram."
+    },
+    {
+      "i": "milligram",
+      "n": "Milligram",
+      "s": "mg",
+      "d": "mass",
+      "f": 0.000001,
+      "t": "Milligram is 0.001 gram units."
+    },
+    {
+      "i": "pound",
+      "n": "Pound",
+      "s": "lb",
+      "d": "mass",
+      "b": [
+        "lbs"
+      ],
+      "f": 0.45359237,
+      "t": "An avoirdupois pound is exactly 0.45359237 kilograms."
+    },
+    {
+      "i": "ounce",
+      "n": "Ounce",
+      "s": "oz",
+      "d": "mass",
+      "f": 0.028349523125,
+      "t": "An avoirdupois ounce is 1/16 pound."
+    },
+    {
+      "i": "pinch",
+      "n": "Pinch",
+      "s": "pinch",
+      "d": "volume",
+      "f": 3.080576e-7,
+      "t": "A cooking pinch approximated as 1/16 teaspoon."
+    },
+    {
+      "i": "dash",
+      "n": "Dash",
+      "s": "dash",
+      "d": "volume",
+      "f": 6.161152e-7,
+      "t": "A cooking dash approximated as 1/8 teaspoon."
+    },
+    {
+      "i": "deciliter",
+      "n": "Deciliter",
+      "s": "dL",
+      "d": "volume",
+      "f": 0.0001,
+      "t": "A deciliter is one tenth of a liter: 100 milliliters."
+    },
+    {
+      "i": "tablespoon_uk",
+      "n": "UK tablespoon",
+      "s": "UK tbsp",
+      "d": "volume",
+      "a": [
+        "uk tablespoons (15 ml)"
+      ],
+      "f": 0.000015,
+      "t": "The modern UK tablespoon is 15 milliliters."
+    },
+    {
+      "i": "dessertspoon",
+      "n": "Dessertspoon",
+      "s": "dstsp",
+      "d": "volume",
+      "f": 0.00001,
+      "t": "The metric dessertspoon is 10 milliliters."
+    }
+  ]
+}

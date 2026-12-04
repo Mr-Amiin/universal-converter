@@ -1,0 +1,319 @@
+{
+  "schemaVersion": 1,
+  "units": [
+    {
+      "i": "meter_per_second",
+      "n": "m/s",
+      "s": "m/s",
+      "d": "speed",
+      "f": 1,
+      "t": "Meters per second."
+    },
+    {
+      "i": "kilometer_per_hour",
+      "n": "km/h",
+      "s": "km/h",
+      "d": "speed",
+      "b": [
+        "kmh",
+        "kph",
+        "kilometers per hour"
+      ],
+      "f": 0.2777777777777778,
+      "t": "Kilometers per hour."
+    },
+    {
+      "i": "mile_per_hour",
+      "n": "mph",
+      "s": "mph",
+      "d": "speed",
+      "b": [
+        "miles per hour"
+      ],
+      "f": 0.44704,
+      "t": "Miles per hour."
+    },
+    {
+      "i": "foot_per_second",
+      "n": "ft/s",
+      "s": "ft/s",
+      "d": "speed",
+      "f": 0.3048,
+      "t": "Feet per second."
+    },
+    {
+      "i": "knot",
+      "n": "Knots",
+      "s": "kn",
+      "d": "speed",
+      "f": 0.5144444444444445,
+      "t": "A knot is one nautical mile per hour."
+    },
+    {
+      "i": "mach_standard",
+      "n": "Mach",
+      "s": "Ma",
+      "d": "speed",
+      "f": 340.29,
+      "t": "Mach at standard sea-level conditions."
+    },
+    {
+      "i": "speed_of_light",
+      "n": "Speed of light",
+      "s": "c",
+      "d": "speed",
+      "f": 299792458,
+      "t": "Speed of light in vacuum."
+    },
+    {
+      "i": "kilometer_per_second",
+      "n": "Kilometer per Seconds",
+      "s": "km/s",
+      "d": "speed",
+      "f": 1000,
+      "t": "Distance divided by time."
+    },
+    {
+      "i": "kilometer_per_minute",
+      "n": "Kilometer per Minutes",
+      "s": "km/min",
+      "d": "speed",
+      "f": 16.666666666666668,
+      "t": "Distance divided by time."
+    },
+    {
+      "i": "kilometer_per_day",
+      "n": "Kilometer per Days",
+      "s": "km/d",
+      "d": "speed",
+      "f": 0.011574074074074073,
+      "t": "Distance divided by time."
+    },
+    {
+      "i": "meter_per_minute",
+      "n": "Meter per Minutes",
+      "s": "m/min",
+      "d": "speed",
+      "f": 0.016666666666666666,
+      "t": "Distance divided by time."
+    },
+    {
+      "i": "meter_per_hour",
+      "n": "Meter per Hours",
+      "s": "m/h",
+      "d": "speed",
+      "f": 0.0002777777777777778,
+      "t": "Distance divided by time."
+    },
+    {
+      "i": "meter_per_day",
+      "n": "Meter per Days",
+      "s": "m/d",
+      "d": "speed",
+      "f": 0.000011574074074074073,
+      "t": "Distance divided by time."
+    },
+    {
+      "i": "centimeter_per_second",
+      "n": "Centimeter per Seconds",
+      "s": "cm/s",
+      "d": "speed",
+      "f": 0.01,
+      "t": "Distance divided by time."
+    },
+    {
+      "i": "centimeter_per_minute",
+      "n": "Centimeter per Minutes",
+      "s": "cm/min",
+      "d": "speed",
+      "f": 0.00016666666666666666,
+      "t": "Distance divided by time."
+    },
+    {
+      "i": "centimeter_per_hour",
+      "n": "Centimeter per Hours",
+      "s": "cm/h",
+      "d": "speed",
+      "f": 0.000002777777777777778,
+      "t": "Distance divided by time."
+    },
+    {
+      "i": "centimeter_per_day",
+      "n": "Centimeter per Days",
+      "s": "cm/d",
+      "d": "speed",
+      "f": 1.1574074074074074e-7,
+      "t": "Distance divided by time."
+    },
+    {
+      "i": "millimeter_per_second",
+      "n": "Millimeter per Seconds",
+      "s": "mm/s",
+      "d": "speed",
+      "f": 0.001,
+      "t": "Distance divided by time."
+    },
+    {
+      "i": "millimeter_per_minute",
+      "n": "Millimeter per Minutes",
+      "s": "mm/min",
+      "d": "speed",
+      "f": 0.000016666666666666667,
+      "t": "Distance divided by time."
+    },
+    {
+      "i": "millimeter_per_hour",
+      "n": "Millimeter per Hours",
+      "s": "mm/h",
+      "d": "speed",
+      "f": 2.7777777777777776e-7,
+      "t": "Distance divided by time."
+    },
+    {
+      "i": "millimeter_per_day",
+      "n": "Millimeter per Days",
+      "s": "mm/d",
+      "d": "speed",
+      "f": 1.1574074074074074e-8,
+      "t": "Distance divided by time."
+    },
+    {
+      "i": "foot_per_minute",
+      "n": "Foot per Minutes",
+      "s": "ft/min",
+      "d": "speed",
+      "f": 0.00508,
+      "t": "Distance divided by time."
+    },
+    {
+      "i": "foot_per_hour",
+      "n": "Foot per Hours",
+      "s": "ft/h",
+      "d": "speed",
+      "f": 0.00008466666666666667,
+      "t": "Distance divided by time."
+    },
+    {
+      "i": "foot_per_day",
+      "n": "Foot per Days",
+      "s": "ft/d",
+      "d": "speed",
+      "f": 0.000003527777777777778,
+      "t": "Distance divided by time."
+    },
+    {
+      "i": "yard_per_second",
+      "n": "Yard per Seconds",
+      "s": "yd/s",
+      "d": "speed",
+      "f": 0.9144,
+      "t": "Distance divided by time."
+    },
+    {
+      "i": "yard_per_minute",
+      "n": "Yard per Minutes",
+      "s": "yd/min",
+      "d": "speed",
+      "f": 0.01524,
+      "t": "Distance divided by time."
+    },
+    {
+      "i": "yard_per_hour",
+      "n": "Yard per Hours",
+      "s": "yd/h",
+      "d": "speed",
+      "f": 0.000254,
+      "t": "Distance divided by time."
+    },
+    {
+      "i": "yard_per_day",
+      "n": "Yard per Days",
+      "s": "yd/d",
+      "d": "speed",
+      "f": 0.000010583333333333333,
+      "t": "Distance divided by time."
+    },
+    {
+      "i": "mile_per_second",
+      "n": "Mile per Seconds",
+      "s": "mi/s",
+      "d": "speed",
+      "f": 1609.344,
+      "t": "Distance divided by time."
+    },
+    {
+      "i": "mile_per_minute",
+      "n": "Mile per Minutes",
+      "s": "mi/min",
+      "d": "speed",
+      "f": 26.822400000000002,
+      "t": "Distance divided by time."
+    },
+    {
+      "i": "mile_per_day",
+      "n": "Mile per Days",
+      "s": "mi/d",
+      "d": "speed",
+      "f": 0.018626666666666666,
+      "t": "Distance divided by time."
+    },
+    {
+      "i": "nautical_mile_per_second",
+      "n": "Nautical mile per Seconds",
+      "s": "nmi/s",
+      "d": "speed",
+      "f": 1852,
+      "t": "Distance divided by time."
+    },
+    {
+      "i": "nautical_mile_per_minute",
+      "n": "Nautical mile per Minutes",
+      "s": "nmi/min",
+      "d": "speed",
+      "f": 30.866666666666667,
+      "t": "Distance divided by time."
+    },
+    {
+      "i": "nautical_mile_per_hour",
+      "n": "Nautical mile per Hours",
+      "s": "nmi/h",
+      "d": "speed",
+      "f": 0.5144444444444445,
+      "t": "Distance divided by time."
+    },
+    {
+      "i": "nautical_mile_per_day",
+      "n": "Nautical mile per Days",
+      "s": "nmi/d",
+      "d": "speed",
+      "f": 0.021435185185185186,
+      "t": "Distance divided by time."
+    },
+    {
+      "i": "inch_per_second",
+      "n": "Inch per second",
+      "s": "in/s",
+      "d": "value",
+      "f": 0.0254,
+      "t": "One inch per second is 0.0254 meters per second."
+    },
+    {
+      "i": "minute_per_kilometer",
+      "n": "Minute per kilometer",
+      "s": "min/km",
+      "d": "value",
+      "f": 1000,
+      "x": "pace",
+      "t": "Minutes per kilometer is a pace: the time needed to cover one kilometer. It is the reciprocal of speed."
+    },
+    {
+      "i": "minute_per_mile",
+      "n": "Minute per mile",
+      "s": "min/mi",
+      "d": "value",
+      "f": 1609.344,
+      "x": "pace",
+      "t": "Minutes per mile is a pace: the time needed to cover one statute mile. It is the reciprocal of speed."
+    }
+  ]
+}

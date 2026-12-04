@@ -1,0 +1,72 @@
+{
+  "schemaVersion": 1,
+  "units": [
+    {
+      "i": "celsius",
+      "n": "Celsius",
+      "s": "C",
+      "d": "temperature",
+      "b": [
+        "centigrade"
+      ],
+      "f": 1,
+      "t": "Celsius is a temperature scale with water freezing at 0 C and boiling at 100 C."
+    },
+    {
+      "i": "fahrenheit",
+      "n": "Fahrenheit",
+      "s": "F",
+      "d": "temperature",
+      "f": 1,
+      "t": "Fahrenheit is a temperature scale with water freezing at 32 F and boiling at 212 F."
+    },
+    {
+      "i": "kelvin",
+      "n": "Kelvin",
+      "s": "K",
+      "d": "temperature",
+      "f": 1,
+      "t": "Kelvin is the SI absolute temperature scale."
+    },
+    {
+      "i": "rankine",
+      "n": "Rankine",
+      "s": "R",
+      "d": "temperature",
+      "f": 1,
+      "t": "Rankine is an absolute Fahrenheit-based temperature scale."
+    },
+    {
+      "i": "delisle",
+      "n": "Delisle",
+      "s": "De",
+      "d": "temperature",
+      "f": 1,
+      "t": "Delisle is a historical temperature scale."
+    },
+    {
+      "i": "newton_temperature",
+      "n": "Newton",
+      "s": "N",
+      "d": "temperature",
+      "f": 1,
+      "t": "Newton is a historical temperature scale."
+    },
+    {
+      "i": "reaumur",
+      "n": "Reaumur",
+      "s": "Re",
+      "d": "temperature",
+      "f": 1,
+      "t": "Reaumur is a historical temperature scale."
+    },
+    {
+      "i": "romer",
+      "n": "Romer",
+      "s": "Ro",
+      "d": "temperature",
+      "f": 1,
+      "t": "Romer is a historical temperature scale."
+    }
+  ]
+}

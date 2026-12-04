@@ -1,0 +1,584 @@
+{
+  "schemaVersion": 1,
+  "units": [
+    {
+      "i": "cubic_quettameter",
+      "n": "Cubic Quettameter",
+      "s": "Qm3",
+      "d": "volume",
+      "f": 1.0000000000000001e+90,
+      "t": "Cubic metric volume unit."
+    },
+    {
+      "i": "cubic_ronnameter",
+      "n": "Cubic Ronnameter",
+      "s": "Rm3",
+      "d": "volume",
+      "f": 1.0000000000000001e+81,
+      "t": "Cubic metric volume unit."
+    },
+    {
+      "i": "cubic_yottameter",
+      "n": "Cubic Yottameter",
+      "s": "Ym3",
+      "d": "volume",
+      "f": 1e+72,
+      "t": "Cubic metric volume unit."
+    },
+    {
+      "i": "cubic_zettameter",
+      "n": "Cubic Zettameter",
+      "s": "Zm3",
+      "d": "volume",
+      "f": 1e+63,
+      "t": "Cubic metric volume unit."
+    },
+    {
+      "i": "cubic_exameter",
+      "n": "Cubic Exameter",
+      "s": "Em3",
+      "d": "volume",
+      "f": 1e+54,
+      "t": "Cubic metric volume unit."
+    },
+    {
+      "i": "cubic_petameter",
+      "n": "Cubic Petameter",
+      "s": "Pm3",
+      "d": "volume",
+      "f": 1e+45,
+      "t": "Cubic metric volume unit."
+    },
+    {
+      "i": "cubic_terameter",
+      "n": "Cubic Terameter",
+      "s": "Tm3",
+      "d": "volume",
+      "f": 1e+36,
+      "t": "Cubic metric volume unit."
+    },
+    {
+      "i": "cubic_gigameter",
+      "n": "Cubic Gigameter",
+      "s": "Gm3",
+      "d": "volume",
+      "f": 1e+27,
+      "t": "Cubic metric volume unit."
+    },
+    {
+      "i": "cubic_megameter",
+      "n": "Cubic Megameter",
+      "s": "Mm3",
+      "d": "volume",
+      "f": 1000000000000000000,
+      "t": "Cubic metric volume unit."
+    },
+    {
+      "i": "cubic_kilometer",
+      "n": "Cubic Kilometer",
+      "s": "km3",
+      "d": "volume",
+      "f": 1000000000,
+      "t": "Cubic metric volume unit."
+    },
+    {
+      "i": "cubic_hectometer",
+      "n": "Cubic Hectometer",
+      "s": "hm3",
+      "d": "volume",
+      "f": 1000000,
+      "t": "Cubic metric volume unit."
+    },
+    {
+      "i": "cubic_decameter",
+      "n": "Cubic Decameter",
+      "s": "dam3",
+      "d": "volume",
+      "f": 1000,
+      "t": "Cubic metric volume unit."
+    },
+    {
+      "i": "cubic_meter",
+      "n": "Cubic Meter",
+      "s": "m3",
+      "d": "volume",
+      "f": 1,
+      "t": "Cubic metric volume unit."
+    },
+    {
+      "i": "cubic_decimeter",
+      "n": "Cubic Decimeter",
+      "s": "dm3",
+      "d": "volume",
+      "f": 0.0010000000000000002,
+      "t": "Cubic metric volume unit."
+    },
+    {
+      "i": "cubic_centimeter",
+      "n": "Cubic Centimeter",
+      "s": "cm3",
+      "d": "volume",
+      "f": 0.0000010000000000000002,
+      "t": "Cubic metric volume unit."
+    },
+    {
+      "i": "cubic_millimeter",
+      "n": "Cubic Millimeter",
+      "s": "mm3",
+      "d": "volume",
+      "f": 1e-9,
+      "t": "Cubic metric volume unit."
+    },
+    {
+      "i": "cubic_micrometer",
+      "n": "Cubic Micrometer",
+      "s": "um3",
+      "d": "volume",
+      "f": 9.999999999999999e-19,
+      "t": "Cubic metric volume unit."
+    },
+    {
+      "i": "cubic_nanometer",
+      "n": "Cubic Nanometer",
+      "s": "nm3",
+      "d": "volume",
+      "f": 1.0000000000000002e-27,
+      "t": "Cubic metric volume unit."
+    },
+    {
+      "i": "cubic_picometer",
+      "n": "Cubic Picometer",
+      "s": "pm3",
+      "d": "volume",
+      "f": 1e-36,
+      "t": "Cubic metric volume unit."
+    },
+    {
+      "i": "cubic_femtometer",
+      "n": "Cubic Femtometer",
+      "s": "fm3",
+      "d": "volume",
+      "f": 1.0000000000000003e-45,
+      "t": "Cubic metric volume unit."
+    },
+    {
+      "i": "cubic_attometer",
+      "n": "Cubic Attometer",
+      "s": "am3",
+      "d": "volume",
+      "f": 1.0000000000000002e-54,
+      "t": "Cubic metric volume unit."
+    },
+    {
+      "i": "cubic_zeptometer",
+      "n": "Cubic Zeptometer",
+      "s": "zm3",
+      "d": "volume",
+      "f": 9.999999999999997e-64,
+      "t": "Cubic metric volume unit."
+    },
+    {
+      "i": "cubic_yoctometer",
+      "n": "Cubic Yoctometer",
+      "s": "ym3",
+      "d": "volume",
+      "f": 9.999999999999997e-73,
+      "t": "Cubic metric volume unit."
+    },
+    {
+      "i": "cubic_rontometer",
+      "n": "Cubic Rontometer",
+      "s": "rm3",
+      "d": "volume",
+      "f": 1.0000000000000001e-81,
+      "t": "Cubic metric volume unit."
+    },
+    {
+      "i": "cubic_quectometer",
+      "n": "Cubic Quectometer",
+      "s": "qm3",
+      "d": "volume",
+      "f": 1.0000000000000002e-90,
+      "t": "Cubic metric volume unit."
+    },
+    {
+      "i": "quettaliter",
+      "n": "Quettaliter",
+      "s": "QL",
+      "d": "value",
+      "f": 1e+27,
+      "t": "Quettaliter is 1e+30 liter units."
+    },
+    {
+      "i": "ronnaliter",
+      "n": "Ronnaliter",
+      "s": "RL",
+      "d": "value",
+      "f": 1e+24,
+      "t": "Ronnaliter is 1e+27 liter units."
+    },
+    {
+      "i": "yottaliter",
+      "n": "Yottaliter",
+      "s": "YL",
+      "d": "value",
+      "f": 1e+21,
+      "t": "Yottaliter is 1e+24 liter units."
+    },
+    {
+      "i": "zettaliter",
+      "n": "Zettaliter",
+      "s": "ZL",
+      "d": "value",
+      "f": 1000000000000000000,
+      "t": "Zettaliter is 1e+21 liter units."
+    },
+    {
+      "i": "exaliter",
+      "n": "Exaliter",
+      "s": "EL",
+      "d": "value",
+      "f": 1000000000000000,
+      "t": "Exaliter is 1000000000000000000 liter units."
+    },
+    {
+      "i": "petaliter",
+      "n": "Petaliter",
+      "s": "PL",
+      "d": "value",
+      "f": 1000000000000,
+      "t": "Petaliter is 1000000000000000 liter units."
+    },
+    {
+      "i": "teraliter",
+      "n": "Teraliter",
+      "s": "TL",
+      "d": "value",
+      "f": 1000000000,
+      "t": "Teraliter is 1000000000000 liter units."
+    },
+    {
+      "i": "gigaliter",
+      "n": "Gigaliter",
+      "s": "GL",
+      "d": "value",
+      "f": 1000000,
+      "t": "Gigaliter is 1000000000 liter units."
+    },
+    {
+      "i": "megaliter",
+      "n": "Megaliter",
+      "s": "ML",
+      "d": "value",
+      "f": 1000,
+      "t": "Megaliter is 1000000 liter units."
+    },
+    {
+      "i": "kiloliter",
+      "n": "Kiloliter",
+      "s": "kL",
+      "d": "value",
+      "f": 1,
+      "t": "Kiloliter is 1000 liter units."
+    },
+    {
+      "i": "hectoliter",
+      "n": "Hectoliter",
+      "s": "hL",
+      "d": "value",
+      "f": 0.1,
+      "t": "Hectoliter is 100 liter units."
+    },
+    {
+      "i": "decaliter",
+      "n": "Decaliter",
+      "s": "daL",
+      "d": "value",
+      "f": 0.01,
+      "t": "Decaliter is 10 liter units."
+    },
+    {
+      "i": "liter",
+      "n": "Liter",
+      "s": "L",
+      "d": "value",
+      "b": [
+        "litre",
+        "litres"
+      ],
+      "f": 0.001,
+      "t": "A liter is one cubic decimeter."
+    },
+    {
+      "i": "deciliter",
+      "n": "Deciliter",
+      "s": "dL",
+      "d": "value",
+      "f": 0.0001,
+      "t": "Deciliter is 0.1 liter units."
+    },
+    {
+      "i": "centiliter",
+      "n": "Centiliter",
+      "s": "cL",
+      "d": "value",
+      "f": 0.00001,
+      "t": "Centiliter is 0.01 liter units."
+    },
+    {
+      "i": "milliliter",
+      "n": "Milliliter",
+      "s": "mL",
+      "d": "value",
+      "f": 0.000001,
+      "t": "Milliliter is 0.001 liter units."
+    },
+    {
+      "i": "microliter",
+      "n": "Microliter",
+      "s": "uL",
+      "d": "value",
+      "f": 1e-9,
+      "t": "Microliter is 0.000001 liter units."
+    },
+    {
+      "i": "nanoliter",
+      "n": "Nanoliter",
+      "s": "nL",
+      "d": "value",
+      "f": 1.0000000000000002e-12,
+      "t": "Nanoliter is 1e-9 liter units."
+    },
+    {
+      "i": "picoliter",
+      "n": "Picoliter",
+      "s": "pL",
+      "d": "value",
+      "f": 1e-15,
+      "t": "Picoliter is 1e-12 liter units."
+    },
+    {
+      "i": "femtoliter",
+      "n": "Femtoliter",
+      "s": "fL",
+      "d": "value",
+      "f": 1e-18,
+      "t": "Femtoliter is 1e-15 liter units."
+    },
+    {
+      "i": "attoliter",
+      "n": "Attoliter",
+      "s": "aL",
+      "d": "value",
+      "f": 1.0000000000000001e-21,
+      "t": "Attoliter is 1e-18 liter units."
+    },
+    {
+      "i": "zeptoliter",
+      "n": "Zeptoliter",
+      "s": "zL",
+      "d": "value",
+      "f": 1e-24,
+      "t": "Zeptoliter is 1e-21 liter units."
+    },
+    {
+      "i": "yoctoliter",
+      "n": "Yoctoliter",
+      "s": "yL",
+      "d": "value",
+      "f": 9.999999999999999e-28,
+      "t": "Yoctoliter is 1e-24 liter units."
+    },
+    {
+      "i": "rontoliter",
+      "n": "Rontoliter",
+      "s": "rL",
+      "d": "value",
+      "f": 1e-30,
+      "t": "Rontoliter is 1e-27 liter units."
+    },
+    {
+      "i": "quectoliter",
+      "n": "Quectoliter",
+      "s": "qL",
+      "d": "value",
+      "f": 1e-33,
+      "t": "Quectoliter is 1e-30 liter units."
+    },
+    {
+      "i": "gallon_us",
+      "n": "Gallon",
+      "s": "gal",
+      "d": "value",
+      "b": [
+        "us gallon",
+        "us gallons"
+      ],
+      "a": [
+        "US gallon"
+      ],
+      "f": 0.003785411784,
+      "t": "A US liquid gallon is exactly 3.785411784 liters."
+    },
+    {
+      "i": "gallon_imperial",
+      "n": "Imperial gallon",
+      "s": "imp gal",
+      "d": "value",
+      "b": [
+        "uk gallon",
+        "uk gallons"
+      ],
+      "f": 0.00454609,
+      "t": "An imperial gallon is exactly 4.54609 liters."
+    },
+    {
+      "i": "quart_us",
+      "n": "Quart",
+      "s": "qt",
+      "d": "value",
+      "f": 0.000946352946,
+      "t": "A US liquid quart is one quarter of a US gallon."
+    },
+    {
+      "i": "quart_imperial",
+      "n": "Imperial quart",
+      "s": "imp qt",
+      "d": "value",
+      "f": 0.0011365225,
+      "t": "An imperial quart is one quarter of an imperial gallon."
+    },
+    {
+      "i": "pint_us",
+      "n": "Pint",
+      "s": "pt",
+      "d": "value",
+      "f": 0.000473176473,
+      "t": "A US liquid pint is one eighth of a US gallon."
+    },
+    {
+      "i": "pint_imperial",
+      "n": "Imperial pint",
+      "s": "imp pt",
+      "d": "value",
+      "f": 0.00056826125,
+      "t": "An imperial pint is one eighth of an imperial gallon."
+    },
+    {
+      "i": "fluid_ounce_us",
+      "n": "Fluid ounce",
+      "s": "fl oz",
+      "d": "value",
+      "f": 0.0000295735295625,
+      "t": "A US fluid ounce is 1/128 of a US gallon."
+    },
+    {
+      "i": "fluid_ounce_imperial",
+      "n": "Imperial fluid ounce",
+      "s": "imp fl oz",
+      "d": "value",
+      "f": 0.0000284130625,
+      "t": "An imperial fluid ounce is 1/160 of an imperial gallon."
+    },
+    {
+      "i": "cup_us",
+      "n": "Cup",
+      "s": "cup",
+      "d": "value",
+      "b": [
+        "us cup",
+        "us cups"
+      ],
+      "f": 0.0002365882365,
+      "t": "A US customary cup is 236.5882365 milliliters."
+    },
+    {
+      "i": "cup_metric",
+      "n": "Metric cup",
+      "s": "metric cup",
+      "d": "value",
+      "f": 0.00025,
+      "t": "A metric cup is 250 milliliters."
+    },
+    {
+      "i": "tablespoon_us",
+      "n": "Tablespoon",
+      "s": "tbsp",
+      "d": "value",
+      "f": 0.00001478676478125,
+      "t": "A US tablespoon is half a US fluid ounce."
+    },
+    {
+      "i": "tablespoon_metric",
+      "n": "Metric tablespoon",
+      "s": "metric tbsp",
+      "d": "value",
+      "f": 0.000015,
+      "t": "A metric tablespoon is 15 milliliters."
+    },
+    {
+      "i": "teaspoon_us",
+      "n": "Teaspoon",
+      "s": "tsp",
+      "d": "value",
+      "f": 0.00000492892159375,
+      "t": "A US teaspoon is one third of a US tablespoon."
+    },
+    {
+      "i": "teaspoon_metric",
+      "n": "Metric teaspoon",
+      "s": "metric tsp",
+      "d": "value",
+      "f": 0.000005,
+      "t": "A metric teaspoon is 5 milliliters."
+    },
+    {
+      "i": "barrel_oil",
+      "n": "Oil barrel",
+      "s": "bbl",
+      "d": "value",
+      "f": 0.158987294928,
+      "t": "An oil barrel is 42 US gallons."
+    },
+    {
+      "i": "bushel_us",
+      "n": "Bushel",
+      "s": "bu",
+      "d": "value",
+      "f": 0.03523907016688,
+      "t": "A US bushel is about 35.239 liters."
+    },
+    {
+      "i": "cubic_inch",
+      "n": "Cubic inch",
+      "s": "in3",
+      "d": "value",
+      "f": 0.000016387064,
+      "t": "A cubic inch is the volume of a one-inch cube."
+    },
+    {
+      "i": "cubic_foot",
+      "n": "Cubic foot",
+      "s": "ft3",
+      "d": "value",
+      "f": 0.028316846592,
+      "t": "A cubic foot is exactly 0.028316846592 cubic meters."
+    },
+    {
+      "i": "cubic_yard",
+      "n": "Cubic yard",
+      "s": "yd3",
+      "d": "value",
+      "f": 0.764554857984,
+      "t": "A cubic yard is exactly 0.764554857984 cubic meters."
+    },
+    {
+      "i": "acre_foot",
+      "n": "Acre-foot",
+      "s": "ac ft",
+      "d": "value",
+      "f": 1233.48183754752,
+      "t": "An acre-foot is the volume of one acre covered to a depth of one international foot: 43,560 cubic feet, about 1,233.48 cubic meters."
+    }
+  ]
+}

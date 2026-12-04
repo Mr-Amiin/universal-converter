@@ -1,0 +1,1636 @@
+{
+  "schemaVersion": 1,
+  "units": [
+    {
+      "i": "quettapascal",
+      "n": "Quettapascal",
+      "s": "QPa",
+      "d": "stress_pressure",
+      "f": 1e+30,
+      "t": "Quettapascal is 1e+30 pascal units."
+    },
+    {
+      "i": "ronnapascal",
+      "n": "Ronnapascal",
+      "s": "RPa",
+      "d": "stress_pressure",
+      "f": 1e+27,
+      "t": "Ronnapascal is 1e+27 pascal units."
+    },
+    {
+      "i": "yottapascal",
+      "n": "Yottapascal",
+      "s": "YPa",
+      "d": "stress_pressure",
+      "f": 1e+24,
+      "t": "Yottapascal is 1e+24 pascal units."
+    },
+    {
+      "i": "zettapascal",
+      "n": "Zettapascal",
+      "s": "ZPa",
+      "d": "stress_pressure",
+      "f": 1e+21,
+      "t": "Zettapascal is 1e+21 pascal units."
+    },
+    {
+      "i": "exapascal",
+      "n": "Exapascal",
+      "s": "EPa",
+      "d": "stress_pressure",
+      "f": 1000000000000000000,
+      "t": "Exapascal is 1000000000000000000 pascal units."
+    },
+    {
+      "i": "petapascal",
+      "n": "Petapascal",
+      "s": "PPa",
+      "d": "stress_pressure",
+      "f": 1000000000000000,
+      "t": "Petapascal is 1000000000000000 pascal units."
+    },
+    {
+      "i": "terapascal",
+      "n": "Terapascal",
+      "s": "TPa",
+      "d": "stress_pressure",
+      "f": 1000000000000,
+      "t": "Terapascal is 1000000000000 pascal units."
+    },
+    {
+      "i": "gigapascal",
+      "n": "Gigapascal",
+      "s": "GPa",
+      "d": "stress_pressure",
+      "f": 1000000000,
+      "t": "Gigapascal is 1000000000 pascal units."
+    },
+    {
+      "i": "megapascal",
+      "n": "Megapascal",
+      "s": "MPa",
+      "d": "stress_pressure",
+      "f": 1000000,
+      "t": "Megapascal is 1000000 pascal units."
+    },
+    {
+      "i": "kilopascal",
+      "n": "Kilopascal",
+      "s": "kPa",
+      "d": "stress_pressure",
+      "f": 1000,
+      "t": "Kilopascal is 1000 pascal units."
+    },
+    {
+      "i": "hectopascal",
+      "n": "Hectopascal",
+      "s": "hPa",
+      "d": "stress_pressure",
+      "f": 100,
+      "t": "Hectopascal is 100 pascal units."
+    },
+    {
+      "i": "decapascal",
+      "n": "Decapascal",
+      "s": "daPa",
+      "d": "stress_pressure",
+      "f": 10,
+      "t": "Decapascal is 10 pascal units."
+    },
+    {
+      "i": "pascal",
+      "n": "Pascal",
+      "s": "Pa",
+      "d": "stress_pressure",
+      "f": 1,
+      "t": "The pascal is one newton per square meter."
+    },
+    {
+      "i": "decipascal",
+      "n": "Decipascal",
+      "s": "dPa",
+      "d": "stress_pressure",
+      "f": 0.1,
+      "t": "Decipascal is 0.1 pascal units."
+    },
+    {
+      "i": "centipascal",
+      "n": "Centipascal",
+      "s": "cPa",
+      "d": "stress_pressure",
+      "f": 0.01,
+      "t": "Centipascal is 0.01 pascal units."
+    },
+    {
+      "i": "millipascal",
+      "n": "Millipascal",
+      "s": "mPa",
+      "d": "stress_pressure",
+      "f": 0.001,
+      "t": "Millipascal is 0.001 pascal units."
+    },
+    {
+      "i": "micropascal",
+      "n": "Micropascal",
+      "s": "uPa",
+      "d": "stress_pressure",
+      "f": 0.000001,
+      "t": "Micropascal is 0.000001 pascal units."
+    },
+    {
+      "i": "nanopascal",
+      "n": "Nanopascal",
+      "s": "nPa",
+      "d": "stress_pressure",
+      "f": 1e-9,
+      "t": "Nanopascal is 1e-9 pascal units."
+    },
+    {
+      "i": "picopascal",
+      "n": "Picopascal",
+      "s": "pPa",
+      "d": "stress_pressure",
+      "f": 1e-12,
+      "t": "Picopascal is 1e-12 pascal units."
+    },
+    {
+      "i": "femtopascal",
+      "n": "Femtopascal",
+      "s": "fPa",
+      "d": "stress_pressure",
+      "f": 1e-15,
+      "t": "Femtopascal is 1e-15 pascal units."
+    },
+    {
+      "i": "attopascal",
+      "n": "Attopascal",
+      "s": "aPa",
+      "d": "stress_pressure",
+      "f": 1e-18,
+      "t": "Attopascal is 1e-18 pascal units."
+    },
+    {
+      "i": "zeptopascal",
+      "n": "Zeptopascal",
+      "s": "zPa",
+      "d": "stress_pressure",
+      "f": 1e-21,
+      "t": "Zeptopascal is 1e-21 pascal units."
+    },
+    {
+      "i": "yoctopascal",
+      "n": "Yoctopascal",
+      "s": "yPa",
+      "d": "stress_pressure",
+      "f": 1e-24,
+      "t": "Yoctopascal is 1e-24 pascal units."
+    },
+    {
+      "i": "rontopascal",
+      "n": "Rontopascal",
+      "s": "rPa",
+      "d": "stress_pressure",
+      "f": 1e-27,
+      "t": "Rontopascal is 1e-27 pascal units."
+    },
+    {
+      "i": "quectopascal",
+      "n": "Quectopascal",
+      "s": "qPa",
+      "d": "stress_pressure",
+      "f": 1e-30,
+      "t": "Quectopascal is 1e-30 pascal units."
+    },
+    {
+      "i": "bar",
+      "n": "Bar",
+      "s": "bar",
+      "d": "stress_pressure",
+      "f": 100000,
+      "t": "A bar is exactly 100,000 pascals."
+    },
+    {
+      "i": "millibar",
+      "n": "Millibar",
+      "s": "mbar",
+      "d": "stress_pressure",
+      "f": 100,
+      "t": "A millibar is 100 pascals."
+    },
+    {
+      "i": "psi",
+      "n": "PSI",
+      "s": "psi",
+      "d": "stress_pressure",
+      "b": [
+        "pounds per square inch"
+      ],
+      "f": 6894.757293168,
+      "t": "Pounds per square inch."
+    },
+    {
+      "i": "ksi",
+      "n": "KSI",
+      "s": "ksi",
+      "d": "stress_pressure",
+      "f": 6894757.293168,
+      "t": "Kips per square inch."
+    },
+    {
+      "i": "atmosphere",
+      "n": "Atmosphere",
+      "s": "atm",
+      "d": "stress_pressure",
+      "f": 101325,
+      "t": "A standard atmosphere is exactly 101,325 pascals."
+    },
+    {
+      "i": "torr",
+      "n": "Torr",
+      "s": "Torr",
+      "d": "stress_pressure",
+      "f": 133.3223684211,
+      "t": "A torr is 1/760 standard atmosphere."
+    },
+    {
+      "i": "mmhg",
+      "n": "mmHg",
+      "s": "mmHg",
+      "d": "stress_pressure",
+      "f": 133.322387415,
+      "t": "Millimeters of mercury at standard gravity."
+    },
+    {
+      "i": "inhg",
+      "n": "inHg",
+      "s": "inHg",
+      "d": "stress_pressure",
+      "f": 3386.389,
+      "t": "Inches of mercury."
+    },
+    {
+      "i": "water_meter",
+      "n": "Meter of water",
+      "s": "mH2O",
+      "d": "stress_pressure",
+      "f": 9806.65,
+      "t": "Meter of water column."
+    },
+    {
+      "i": "technical_atmosphere",
+      "n": "Technical atmosphere",
+      "s": "at",
+      "d": "stress_pressure",
+      "f": 98066.5,
+      "t": "Technical atmosphere is kilogram-force per square centimeter."
+    },
+    {
+      "i": "quettanewton",
+      "n": "Quettanewton",
+      "s": "QN",
+      "d": "force",
+      "f": 1e+30,
+      "t": "Quettanewton is 1e+30 newton units."
+    },
+    {
+      "i": "ronnanewton",
+      "n": "Ronnanewton",
+      "s": "RN",
+      "d": "force",
+      "f": 1e+27,
+      "t": "Ronnanewton is 1e+27 newton units."
+    },
+    {
+      "i": "yottanewton",
+      "n": "Yottanewton",
+      "s": "YN",
+      "d": "force",
+      "f": 1e+24,
+      "t": "Yottanewton is 1e+24 newton units."
+    },
+    {
+      "i": "zettanewton",
+      "n": "Zettanewton",
+      "s": "ZN",
+      "d": "force",
+      "f": 1e+21,
+      "t": "Zettanewton is 1e+21 newton units."
+    },
+    {
+      "i": "exanewton",
+      "n": "Exanewton",
+      "s": "EN",
+      "d": "force",
+      "f": 1000000000000000000,
+      "t": "Exanewton is 1000000000000000000 newton units."
+    },
+    {
+      "i": "petanewton",
+      "n": "Petanewton",
+      "s": "PN",
+      "d": "force",
+      "f": 1000000000000000,
+      "t": "Petanewton is 1000000000000000 newton units."
+    },
+    {
+      "i": "teranewton",
+      "n": "Teranewton",
+      "s": "TN",
+      "d": "force",
+      "f": 1000000000000,
+      "t": "Teranewton is 1000000000000 newton units."
+    },
+    {
+      "i": "giganewton",
+      "n": "Giganewton",
+      "s": "GN",
+      "d": "force",
+      "f": 1000000000,
+      "t": "Giganewton is 1000000000 newton units."
+    },
+    {
+      "i": "meganewton",
+      "n": "Meganewton",
+      "s": "MN",
+      "d": "force",
+      "f": 1000000,
+      "t": "Meganewton is 1000000 newton units."
+    },
+    {
+      "i": "kilonewton",
+      "n": "Kilonewton",
+      "s": "kN",
+      "d": "force",
+      "f": 1000,
+      "t": "Kilonewton is 1000 newton units."
+    },
+    {
+      "i": "hectonewton",
+      "n": "Hectonewton",
+      "s": "hN",
+      "d": "force",
+      "f": 100,
+      "t": "Hectonewton is 100 newton units."
+    },
+    {
+      "i": "decanewton",
+      "n": "Decanewton",
+      "s": "daN",
+      "d": "force",
+      "f": 10,
+      "t": "Decanewton is 10 newton units."
+    },
+    {
+      "i": "newton",
+      "n": "Newton",
+      "s": "N",
+      "d": "force",
+      "f": 1,
+      "t": "The newton is the SI unit of force."
+    },
+    {
+      "i": "decinewton",
+      "n": "Decinewton",
+      "s": "dN",
+      "d": "force",
+      "f": 0.1,
+      "t": "Decinewton is 0.1 newton units."
+    },
+    {
+      "i": "centinewton",
+      "n": "Centinewton",
+      "s": "cN",
+      "d": "force",
+      "f": 0.01,
+      "t": "Centinewton is 0.01 newton units."
+    },
+    {
+      "i": "millinewton",
+      "n": "Millinewton",
+      "s": "mN",
+      "d": "force",
+      "f": 0.001,
+      "t": "Millinewton is 0.001 newton units."
+    },
+    {
+      "i": "micronewton",
+      "n": "Micronewton",
+      "s": "uN",
+      "d": "force",
+      "f": 0.000001,
+      "t": "Micronewton is 0.000001 newton units."
+    },
+    {
+      "i": "nanonewton",
+      "n": "Nanonewton",
+      "s": "nN",
+      "d": "force",
+      "f": 1e-9,
+      "t": "Nanonewton is 1e-9 newton units."
+    },
+    {
+      "i": "piconewton",
+      "n": "Piconewton",
+      "s": "pN",
+      "d": "force",
+      "f": 1e-12,
+      "t": "Piconewton is 1e-12 newton units."
+    },
+    {
+      "i": "femtonewton",
+      "n": "Femtonewton",
+      "s": "fN",
+      "d": "force",
+      "f": 1e-15,
+      "t": "Femtonewton is 1e-15 newton units."
+    },
+    {
+      "i": "attonewton",
+      "n": "Attonewton",
+      "s": "aN",
+      "d": "force",
+      "f": 1e-18,
+      "t": "Attonewton is 1e-18 newton units."
+    },
+    {
+      "i": "zeptonewton",
+      "n": "Zeptonewton",
+      "s": "zN",
+      "d": "force",
+      "f": 1e-21,
+      "t": "Zeptonewton is 1e-21 newton units."
+    },
+    {
+      "i": "yoctonewton",
+      "n": "Yoctonewton",
+      "s": "yN",
+      "d": "force",
+      "f": 1e-24,
+      "t": "Yoctonewton is 1e-24 newton units."
+    },
+    {
+      "i": "rontonewton",
+      "n": "Rontonewton",
+      "s": "rN",
+      "d": "force",
+      "f": 1e-27,
+      "t": "Rontonewton is 1e-27 newton units."
+    },
+    {
+      "i": "quectonewton",
+      "n": "Quectonewton",
+      "s": "qN",
+      "d": "force",
+      "f": 1e-30,
+      "t": "Quectonewton is 1e-30 newton units."
+    },
+    {
+      "i": "dyne",
+      "n": "Dyne",
+      "s": "dyn",
+      "d": "force",
+      "f": 0.00001,
+      "t": "A dyne is a CGS force unit."
+    },
+    {
+      "i": "pound_force",
+      "n": "Pound-force",
+      "s": "lbf",
+      "d": "force",
+      "f": 4.4482216152605,
+      "t": "Pound-force under standard gravity."
+    },
+    {
+      "i": "kip",
+      "n": "Kip",
+      "s": "kip",
+      "d": "force",
+      "f": 4448.2216152605,
+      "t": "A kip is 1,000 pound-force."
+    },
+    {
+      "i": "kilogram_force",
+      "n": "Kilogram-force",
+      "s": "kgf",
+      "d": "force",
+      "f": 9.80665,
+      "t": "Kilogram-force under standard gravity."
+    },
+    {
+      "i": "ounce_force",
+      "n": "Ounce-force",
+      "s": "ozf",
+      "d": "force",
+      "f": 0.2780138509537812,
+      "t": "Ounce-force."
+    },
+    {
+      "i": "quettanewton_meter",
+      "n": "Quettanewton meter",
+      "s": "QN m",
+      "d": "torque",
+      "f": 1e+30,
+      "t": "Quettanewton meter is 1e+30 newton meter units."
+    },
+    {
+      "i": "ronnanewton_meter",
+      "n": "Ronnanewton meter",
+      "s": "RN m",
+      "d": "torque",
+      "f": 1e+27,
+      "t": "Ronnanewton meter is 1e+27 newton meter units."
+    },
+    {
+      "i": "yottanewton_meter",
+      "n": "Yottanewton meter",
+      "s": "YN m",
+      "d": "torque",
+      "f": 1e+24,
+      "t": "Yottanewton meter is 1e+24 newton meter units."
+    },
+    {
+      "i": "zettanewton_meter",
+      "n": "Zettanewton meter",
+      "s": "ZN m",
+      "d": "torque",
+      "f": 1e+21,
+      "t": "Zettanewton meter is 1e+21 newton meter units."
+    },
+    {
+      "i": "exanewton_meter",
+      "n": "Exanewton meter",
+      "s": "EN m",
+      "d": "torque",
+      "f": 1000000000000000000,
+      "t": "Exanewton meter is 1000000000000000000 newton meter units."
+    },
+    {
+      "i": "petanewton_meter",
+      "n": "Petanewton meter",
+      "s": "PN m",
+      "d": "torque",
+      "f": 1000000000000000,
+      "t": "Petanewton meter is 1000000000000000 newton meter units."
+    },
+    {
+      "i": "teranewton_meter",
+      "n": "Teranewton meter",
+      "s": "TN m",
+      "d": "torque",
+      "f": 1000000000000,
+      "t": "Teranewton meter is 1000000000000 newton meter units."
+    },
+    {
+      "i": "giganewton_meter",
+      "n": "Giganewton meter",
+      "s": "GN m",
+      "d": "torque",
+      "f": 1000000000,
+      "t": "Giganewton meter is 1000000000 newton meter units."
+    },
+    {
+      "i": "meganewton_meter",
+      "n": "Meganewton meter",
+      "s": "MN m",
+      "d": "torque",
+      "f": 1000000,
+      "t": "Meganewton meter is 1000000 newton meter units."
+    },
+    {
+      "i": "kilonewton_meter",
+      "n": "Kilonewton meter",
+      "s": "kN m",
+      "d": "torque",
+      "f": 1000,
+      "t": "Kilonewton meter is 1000 newton meter units."
+    },
+    {
+      "i": "hectonewton_meter",
+      "n": "Hectonewton meter",
+      "s": "hN m",
+      "d": "torque",
+      "f": 100,
+      "t": "Hectonewton meter is 100 newton meter units."
+    },
+    {
+      "i": "decanewton_meter",
+      "n": "Decanewton meter",
+      "s": "daN m",
+      "d": "torque",
+      "f": 10,
+      "t": "Decanewton meter is 10 newton meter units."
+    },
+    {
+      "i": "newton_meter",
+      "n": "Newton meter",
+      "s": "N m",
+      "d": "torque",
+      "f": 1,
+      "t": "Newton meter is the SI torque unit."
+    },
+    {
+      "i": "decinewton_meter",
+      "n": "Decinewton meter",
+      "s": "dN m",
+      "d": "torque",
+      "f": 0.1,
+      "t": "Decinewton meter is 0.1 newton meter units."
+    },
+    {
+      "i": "centinewton_meter",
+      "n": "Centinewton meter",
+      "s": "cN m",
+      "d": "torque",
+      "f": 0.01,
+      "t": "Centinewton meter is 0.01 newton meter units."
+    },
+    {
+      "i": "millinewton_meter",
+      "n": "Millinewton meter",
+      "s": "mN m",
+      "d": "torque",
+      "f": 0.001,
+      "t": "Millinewton meter is 0.001 newton meter units."
+    },
+    {
+      "i": "micronewton_meter",
+      "n": "Micronewton meter",
+      "s": "uN m",
+      "d": "torque",
+      "f": 0.000001,
+      "t": "Micronewton meter is 0.000001 newton meter units."
+    },
+    {
+      "i": "nanonewton_meter",
+      "n": "Nanonewton meter",
+      "s": "nN m",
+      "d": "torque",
+      "f": 1e-9,
+      "t": "Nanonewton meter is 1e-9 newton meter units."
+    },
+    {
+      "i": "piconewton_meter",
+      "n": "Piconewton meter",
+      "s": "pN m",
+      "d": "torque",
+      "f": 1e-12,
+      "t": "Piconewton meter is 1e-12 newton meter units."
+    },
+    {
+      "i": "femtonewton_meter",
+      "n": "Femtonewton meter",
+      "s": "fN m",
+      "d": "torque",
+      "f": 1e-15,
+      "t": "Femtonewton meter is 1e-15 newton meter units."
+    },
+    {
+      "i": "attonewton_meter",
+      "n": "Attonewton meter",
+      "s": "aN m",
+      "d": "torque",
+      "f": 1e-18,
+      "t": "Attonewton meter is 1e-18 newton meter units."
+    },
+    {
+      "i": "zeptonewton_meter",
+      "n": "Zeptonewton meter",
+      "s": "zN m",
+      "d": "torque",
+      "f": 1e-21,
+      "t": "Zeptonewton meter is 1e-21 newton meter units."
+    },
+    {
+      "i": "yoctonewton_meter",
+      "n": "Yoctonewton meter",
+      "s": "yN m",
+      "d": "torque",
+      "f": 1e-24,
+      "t": "Yoctonewton meter is 1e-24 newton meter units."
+    },
+    {
+      "i": "rontonewton_meter",
+      "n": "Rontonewton meter",
+      "s": "rN m",
+      "d": "torque",
+      "f": 1e-27,
+      "t": "Rontonewton meter is 1e-27 newton meter units."
+    },
+    {
+      "i": "quectonewton_meter",
+      "n": "Quectonewton meter",
+      "s": "qN m",
+      "d": "torque",
+      "f": 1e-30,
+      "t": "Quectonewton meter is 1e-30 newton meter units."
+    },
+    {
+      "i": "pound_foot",
+      "n": "Pound-foot",
+      "s": "lb ft",
+      "d": "torque",
+      "f": 1.3558179483314003,
+      "t": "Torque from one pound-force at one foot."
+    },
+    {
+      "i": "pound_inch",
+      "n": "Pound-inch",
+      "s": "lb in",
+      "d": "torque",
+      "f": 0.1129848290276167,
+      "t": "Torque from one pound-force at one inch."
+    },
+    {
+      "i": "ounce_inch",
+      "n": "Ounce-inch",
+      "s": "oz in",
+      "d": "torque",
+      "f": 0.007061551814226042,
+      "t": "Torque from one ounce-force at one inch."
+    },
+    {
+      "i": "kilogram_force_meter",
+      "n": "Kilogram-force meter",
+      "s": "kgf m",
+      "d": "torque",
+      "f": 9.80665,
+      "t": "Torque from one kilogram-force at one meter."
+    },
+    {
+      "i": "quettawatt",
+      "n": "Quettawatt",
+      "s": "QW",
+      "d": "power",
+      "f": 1e+30,
+      "t": "Quettawatt is 1e+30 watt units."
+    },
+    {
+      "i": "ronnawatt",
+      "n": "Ronnawatt",
+      "s": "RW",
+      "d": "power",
+      "f": 1e+27,
+      "t": "Ronnawatt is 1e+27 watt units."
+    },
+    {
+      "i": "yottawatt",
+      "n": "Yottawatt",
+      "s": "YW",
+      "d": "power",
+      "f": 1e+24,
+      "t": "Yottawatt is 1e+24 watt units."
+    },
+    {
+      "i": "zettawatt",
+      "n": "Zettawatt",
+      "s": "ZW",
+      "d": "power",
+      "f": 1e+21,
+      "t": "Zettawatt is 1e+21 watt units."
+    },
+    {
+      "i": "exawatt",
+      "n": "Exawatt",
+      "s": "EW",
+      "d": "power",
+      "f": 1000000000000000000,
+      "t": "Exawatt is 1000000000000000000 watt units."
+    },
+    {
+      "i": "petawatt",
+      "n": "Petawatt",
+      "s": "PW",
+      "d": "power",
+      "f": 1000000000000000,
+      "t": "Petawatt is 1000000000000000 watt units."
+    },
+    {
+      "i": "terawatt",
+      "n": "Terawatt",
+      "s": "TW",
+      "d": "power",
+      "f": 1000000000000,
+      "t": "Terawatt is 1000000000000 watt units."
+    },
+    {
+      "i": "gigawatt",
+      "n": "Gigawatt",
+      "s": "GW",
+      "d": "power",
+      "f": 1000000000,
+      "t": "Gigawatt is 1000000000 watt units."
+    },
+    {
+      "i": "megawatt",
+      "n": "Megawatt",
+      "s": "MW",
+      "d": "power",
+      "f": 1000000,
+      "t": "Megawatt is 1000000 watt units."
+    },
+    {
+      "i": "kilowatt",
+      "n": "Kilowatt",
+      "s": "kW",
+      "d": "power",
+      "f": 1000,
+      "t": "Kilowatt is 1000 watt units."
+    },
+    {
+      "i": "hectowatt",
+      "n": "Hectowatt",
+      "s": "hW",
+      "d": "power",
+      "f": 100,
+      "t": "Hectowatt is 100 watt units."
+    },
+    {
+      "i": "decawatt",
+      "n": "Decawatt",
+      "s": "daW",
+      "d": "power",
+      "f": 10,
+      "t": "Decawatt is 10 watt units."
+    },
+    {
+      "i": "watt",
+      "n": "Watt",
+      "s": "W",
+      "d": "power",
+      "f": 1,
+      "t": "The watt is one joule per second."
+    },
+    {
+      "i": "deciwatt",
+      "n": "Deciwatt",
+      "s": "dW",
+      "d": "power",
+      "f": 0.1,
+      "t": "Deciwatt is 0.1 watt units."
+    },
+    {
+      "i": "centiwatt",
+      "n": "Centiwatt",
+      "s": "cW",
+      "d": "power",
+      "f": 0.01,
+      "t": "Centiwatt is 0.01 watt units."
+    },
+    {
+      "i": "milliwatt",
+      "n": "Milliwatt",
+      "s": "mW",
+      "d": "power",
+      "f": 0.001,
+      "t": "Milliwatt is 0.001 watt units."
+    },
+    {
+      "i": "microwatt",
+      "n": "Microwatt",
+      "s": "uW",
+      "d": "power",
+      "f": 0.000001,
+      "t": "Microwatt is 0.000001 watt units."
+    },
+    {
+      "i": "nanowatt",
+      "n": "Nanowatt",
+      "s": "nW",
+      "d": "power",
+      "f": 1e-9,
+      "t": "Nanowatt is 1e-9 watt units."
+    },
+    {
+      "i": "picowatt",
+      "n": "Picowatt",
+      "s": "pW",
+      "d": "power",
+      "f": 1e-12,
+      "t": "Picowatt is 1e-12 watt units."
+    },
+    {
+      "i": "femtowatt",
+      "n": "Femtowatt",
+      "s": "fW",
+      "d": "power",
+      "f": 1e-15,
+      "t": "Femtowatt is 1e-15 watt units."
+    },
+    {
+      "i": "attowatt",
+      "n": "Attowatt",
+      "s": "aW",
+      "d": "power",
+      "f": 1e-18,
+      "t": "Attowatt is 1e-18 watt units."
+    },
+    {
+      "i": "zeptowatt",
+      "n": "Zeptowatt",
+      "s": "zW",
+      "d": "power",
+      "f": 1e-21,
+      "t": "Zeptowatt is 1e-21 watt units."
+    },
+    {
+      "i": "yoctowatt",
+      "n": "Yoctowatt",
+      "s": "yW",
+      "d": "power",
+      "f": 1e-24,
+      "t": "Yoctowatt is 1e-24 watt units."
+    },
+    {
+      "i": "rontowatt",
+      "n": "Rontowatt",
+      "s": "rW",
+      "d": "power",
+      "f": 1e-27,
+      "t": "Rontowatt is 1e-27 watt units."
+    },
+    {
+      "i": "quectowatt",
+      "n": "Quectowatt",
+      "s": "qW",
+      "d": "power",
+      "f": 1e-30,
+      "t": "Quectowatt is 1e-30 watt units."
+    },
+    {
+      "i": "horsepower_mechanical",
+      "n": "Horsepower",
+      "s": "hp",
+      "d": "power",
+      "f": 745.6998715822702,
+      "t": "Mechanical horsepower."
+    },
+    {
+      "i": "horsepower_metric",
+      "n": "Metric horsepower",
+      "s": "PS",
+      "d": "power",
+      "f": 735.49875,
+      "t": "Metric horsepower."
+    },
+    {
+      "i": "btu_hour",
+      "n": "BTU per hour",
+      "s": "BTU/h",
+      "d": "power",
+      "f": 0.2930710701722222,
+      "t": "Power rate using BTU per hour."
+    },
+    {
+      "i": "ton_refrigeration",
+      "n": "Ton of refrigeration",
+      "s": "TR",
+      "d": "power",
+      "f": 3516.8528420667,
+      "t": "Cooling power equal to 12,000 BTU/h."
+    },
+    {
+      "i": "foot_pound_second",
+      "n": "Foot-pound per second",
+      "s": "ft-lb/s",
+      "d": "power",
+      "f": 1.3558179483314003,
+      "t": "Mechanical power rate."
+    },
+    {
+      "i": "quettajoule",
+      "n": "Quettajoule",
+      "s": "QJ",
+      "d": "energy",
+      "f": 1e+30,
+      "t": "Quettajoule is 1e+30 joule units."
+    },
+    {
+      "i": "ronnajoule",
+      "n": "Ronnajoule",
+      "s": "RJ",
+      "d": "energy",
+      "f": 1e+27,
+      "t": "Ronnajoule is 1e+27 joule units."
+    },
+    {
+      "i": "yottajoule",
+      "n": "Yottajoule",
+      "s": "YJ",
+      "d": "energy",
+      "f": 1e+24,
+      "t": "Yottajoule is 1e+24 joule units."
+    },
+    {
+      "i": "zettajoule",
+      "n": "Zettajoule",
+      "s": "ZJ",
+      "d": "energy",
+      "f": 1e+21,
+      "t": "Zettajoule is 1e+21 joule units."
+    },
+    {
+      "i": "exajoule",
+      "n": "Exajoule",
+      "s": "EJ",
+      "d": "energy",
+      "f": 1000000000000000000,
+      "t": "Exajoule is 1000000000000000000 joule units."
+    },
+    {
+      "i": "petajoule",
+      "n": "Petajoule",
+      "s": "PJ",
+      "d": "energy",
+      "f": 1000000000000000,
+      "t": "Petajoule is 1000000000000000 joule units."
+    },
+    {
+      "i": "terajoule",
+      "n": "Terajoule",
+      "s": "TJ",
+      "d": "energy",
+      "f": 1000000000000,
+      "t": "Terajoule is 1000000000000 joule units."
+    },
+    {
+      "i": "gigajoule",
+      "n": "Gigajoule",
+      "s": "GJ",
+      "d": "energy",
+      "f": 1000000000,
+      "t": "Gigajoule is 1000000000 joule units."
+    },
+    {
+      "i": "megajoule",
+      "n": "Megajoule",
+      "s": "MJ",
+      "d": "energy",
+      "f": 1000000,
+      "t": "Megajoule is 1000000 joule units."
+    },
+    {
+      "i": "kilojoule",
+      "n": "Kilojoule",
+      "s": "kJ",
+      "d": "energy",
+      "f": 1000,
+      "t": "Kilojoule is 1000 joule units."
+    },
+    {
+      "i": "hectojoule",
+      "n": "Hectojoule",
+      "s": "hJ",
+      "d": "energy",
+      "f": 100,
+      "t": "Hectojoule is 100 joule units."
+    },
+    {
+      "i": "decajoule",
+      "n": "Decajoule",
+      "s": "daJ",
+      "d": "energy",
+      "f": 10,
+      "t": "Decajoule is 10 joule units."
+    },
+    {
+      "i": "joule",
+      "n": "Joule",
+      "s": "J",
+      "d": "energy",
+      "f": 1,
+      "t": "The joule is the SI derived unit of energy."
+    },
+    {
+      "i": "decijoule",
+      "n": "Decijoule",
+      "s": "dJ",
+      "d": "energy",
+      "f": 0.1,
+      "t": "Decijoule is 0.1 joule units."
+    },
+    {
+      "i": "centijoule",
+      "n": "Centijoule",
+      "s": "cJ",
+      "d": "energy",
+      "f": 0.01,
+      "t": "Centijoule is 0.01 joule units."
+    },
+    {
+      "i": "millijoule",
+      "n": "Millijoule",
+      "s": "mJ",
+      "d": "energy",
+      "f": 0.001,
+      "t": "Millijoule is 0.001 joule units."
+    },
+    {
+      "i": "microjoule",
+      "n": "Microjoule",
+      "s": "uJ",
+      "d": "energy",
+      "f": 0.000001,
+      "t": "Microjoule is 0.000001 joule units."
+    },
+    {
+      "i": "nanojoule",
+      "n": "Nanojoule",
+      "s": "nJ",
+      "d": "energy",
+      "f": 1e-9,
+      "t": "Nanojoule is 1e-9 joule units."
+    },
+    {
+      "i": "picojoule",
+      "n": "Picojoule",
+      "s": "pJ",
+      "d": "energy",
+      "f": 1e-12,
+      "t": "Picojoule is 1e-12 joule units."
+    },
+    {
+      "i": "femtojoule",
+      "n": "Femtojoule",
+      "s": "fJ",
+      "d": "energy",
+      "f": 1e-15,
+      "t": "Femtojoule is 1e-15 joule units."
+    },
+    {
+      "i": "attojoule",
+      "n": "Attojoule",
+      "s": "aJ",
+      "d": "energy",
+      "f": 1e-18,
+      "t": "Attojoule is 1e-18 joule units."
+    },
+    {
+      "i": "zeptojoule",
+      "n": "Zeptojoule",
+      "s": "zJ",
+      "d": "energy",
+      "f": 1e-21,
+      "t": "Zeptojoule is 1e-21 joule units."
+    },
+    {
+      "i": "yoctojoule",
+      "n": "Yoctojoule",
+      "s": "yJ",
+      "d": "energy",
+      "f": 1e-24,
+      "t": "Yoctojoule is 1e-24 joule units."
+    },
+    {
+      "i": "rontojoule",
+      "n": "Rontojoule",
+      "s": "rJ",
+      "d": "energy",
+      "f": 1e-27,
+      "t": "Rontojoule is 1e-27 joule units."
+    },
+    {
+      "i": "quectojoule",
+      "n": "Quectojoule",
+      "s": "qJ",
+      "d": "energy",
+      "f": 1e-30,
+      "t": "Quectojoule is 1e-30 joule units."
+    },
+    {
+      "i": "calorie",
+      "n": "Calorie",
+      "s": "cal",
+      "d": "energy",
+      "f": 4.184,
+      "t": "A thermochemical calorie is 4.184 joules."
+    },
+    {
+      "i": "kilocalorie",
+      "n": "Kilocalorie",
+      "s": "kcal",
+      "d": "energy",
+      "f": 4184,
+      "t": "A kilocalorie is 1,000 calories."
+    },
+    {
+      "i": "watt_hour",
+      "n": "Watt-hour",
+      "s": "Wh",
+      "d": "energy",
+      "f": 3600,
+      "t": "A watt-hour is 3,600 joules."
+    },
+    {
+      "i": "kilowatt_hour",
+      "n": "kWh",
+      "s": "kWh",
+      "d": "energy",
+      "f": 3600000,
+      "t": "A kilowatt-hour is 3.6 million joules."
+    },
+    {
+      "i": "btu",
+      "n": "BTU",
+      "s": "BTU",
+      "d": "energy",
+      "f": 1055.05585262,
+      "t": "British thermal unit."
+    },
+    {
+      "i": "therm_us",
+      "n": "US therm",
+      "s": "therm",
+      "d": "energy",
+      "f": 105480400,
+      "t": "US therm used for natural gas energy."
+    },
+    {
+      "i": "electronvolt",
+      "n": "Electronvolt",
+      "s": "eV",
+      "d": "energy",
+      "f": 1.602176634e-19,
+      "t": "An electronvolt is the energy gained by an electron across one volt."
+    },
+    {
+      "i": "erg",
+      "n": "Erg",
+      "s": "erg",
+      "d": "energy",
+      "f": 1e-7,
+      "t": "An erg is a CGS energy unit."
+    },
+    {
+      "i": "foot_pound",
+      "n": "Foot-pound",
+      "s": "ft-lb",
+      "d": "energy",
+      "f": 1.3558179483314003,
+      "t": "Work from one pound-force over one foot."
+    },
+    {
+      "i": "centipoise",
+      "n": "Centipoise",
+      "s": "cP",
+      "d": "dynamic_viscosity",
+      "f": 0.001,
+      "t": "A centipoise is one hundredth of a poise: 0.001 pascal-second (1 mPa·s)."
+    },
+    {
+      "i": "pascal_second",
+      "n": "Pascal-second",
+      "s": "Pa·s",
+      "d": "dynamic_viscosity",
+      "a": [
+        "pa s"
+      ],
+      "f": 1,
+      "t": "The pascal-second is the SI unit of dynamic viscosity: one newton-second per square meter."
+    },
+    {
+      "i": "millipascal_second",
+      "n": "Millipascal-second",
+      "s": "mPa·s",
+      "d": "dynamic_viscosity",
+      "f": 0.001,
+      "t": "A millipascal-second is 0.001 pascal-second and equals one centipoise."
+    },
+    {
+      "i": "centistokes",
+      "n": "Centistokes",
+      "s": "cSt",
+      "d": "kinematic_viscosity",
+      "a": [
+        "centistoke"
+      ],
+      "f": 0.000001,
+      "t": "A centistokes is one hundredth of a stokes: 10⁻⁶ square meters per second (1 mm²/s)."
+    },
+    {
+      "i": "square_millimeter_per_second",
+      "n": "Square millimeter per second",
+      "s": "mm²/s",
+      "d": "kinematic_viscosity",
+      "a": [
+        "square millimeters per second"
+      ],
+      "f": 0.000001,
+      "t": "One square millimeter per second is 10⁻⁶ square meters per second and equals one centistokes."
+    },
+    {
+      "i": "square_meter_per_second",
+      "n": "Square meter per second",
+      "s": "m²/s",
+      "d": "kinematic_viscosity",
+      "a": [
+        "square meters per second"
+      ],
+      "f": 1,
+      "t": "The square meter per second is the SI unit of kinematic viscosity and diffusivity."
+    },
+    {
+      "i": "stokes",
+      "n": "Stokes",
+      "s": "St",
+      "d": "kinematic_viscosity",
+      "f": 0.0001,
+      "t": "The stokes is the CGS unit of kinematic viscosity: 10⁻⁴ square meters per second."
+    },
+    {
+      "i": "watt_per_meter_kelvin",
+      "n": "Watt per meter-kelvin",
+      "s": "W/(m·K)",
+      "d": "thermal_conductivity",
+      "a": [
+        "watts per meter-kelvin",
+        "watts per meter kelvin"
+      ],
+      "f": 1,
+      "t": "The watt per meter-kelvin is the SI unit of thermal conductivity."
+    },
+    {
+      "i": "btu_per_hour_foot_f",
+      "n": "BTU per hour-foot-°F",
+      "s": "BTU/(h·ft·°F)",
+      "d": "thermal_conductivity",
+      "a": [
+        "btu per hour-foot-f"
+      ],
+      "f": 1.7307346663713912,
+      "t": "One BTU per hour-foot-°F is 1.730734666 W/(m·K), using the International Table BTU."
+    },
+    {
+      "i": "kilocalorie_per_hour_meter_c",
+      "n": "Kilocalorie per hour-meter-°C",
+      "s": "kcal/(h·m·°C)",
+      "d": "thermal_conductivity",
+      "a": [
+        "kilocalories per hour-meter-c",
+        "kcal per hour meter c"
+      ],
+      "f": 1.163,
+      "t": "One kilocalorie per hour-meter-°C is 1.163 W/(m·K), using the International Table kilocalorie."
+    },
+    {
+      "i": "watt_per_square_meter_kelvin",
+      "n": "Watt per square meter-kelvin",
+      "s": "W/(m²·K)",
+      "d": "heat_transfer_coefficient",
+      "a": [
+        "watts per square meter-kelvin"
+      ],
+      "f": 1,
+      "t": "The watt per square meter-kelvin is the SI unit of heat-transfer coefficient (U-value)."
+    },
+    {
+      "i": "btu_per_hour_sqft_f",
+      "n": "BTU per hour-sq ft-°F",
+      "s": "BTU/(h·ft²·°F)",
+      "d": "heat_transfer_coefficient",
+      "a": [
+        "btu per hour-sq ft-f",
+        "btu per hour sq ft f"
+      ],
+      "f": 5.678263341113488,
+      "t": "One BTU per hour-square-foot-°F is 5.678263 W/(m²·K), using the International Table BTU."
+    },
+    {
+      "i": "watt_per_square_meter",
+      "n": "Watt per square meter",
+      "s": "W/m²",
+      "d": "heat_flux",
+      "a": [
+        "watts per square meter"
+      ],
+      "f": 1,
+      "t": "The watt per square meter is the SI unit of heat flux and irradiance."
+    },
+    {
+      "i": "btu_per_hour_sqft",
+      "n": "BTU per hour-sq ft",
+      "s": "BTU/(h·ft²)",
+      "d": "heat_flux",
+      "a": [
+        "btu per hour sq ft"
+      ],
+      "f": 3.154590745063049,
+      "t": "One BTU per hour-square-foot is 3.154591 W/m², using the International Table BTU."
+    },
+    {
+      "i": "joule_per_kilogram_kelvin",
+      "n": "Joule per kilogram-kelvin",
+      "s": "J/(kg·K)",
+      "d": "specific_heat",
+      "a": [
+        "joules per kilogram-kelvin"
+      ],
+      "f": 1,
+      "t": "The joule per kilogram-kelvin is the SI unit of specific heat capacity."
+    },
+    {
+      "i": "kilojoule_per_kilogram_kelvin",
+      "n": "Kilojoule per kilogram-kelvin",
+      "s": "kJ/(kg·K)",
+      "d": "specific_heat",
+      "a": [
+        "kilojoules per kilogram-kelvin"
+      ],
+      "f": 1000,
+      "t": "One kilojoule per kilogram-kelvin is 1,000 J/(kg·K)."
+    },
+    {
+      "i": "btu_per_pound_f",
+      "n": "BTU per pound-°F",
+      "s": "BTU/(lb·°F)",
+      "d": "specific_heat",
+      "a": [
+        "btu per pound-f"
+      ],
+      "f": 4186.8,
+      "t": "One BTU per pound-°F is exactly 4,186.8 J/(kg·K), the International Table definition of specific heat of water."
+    },
+    {
+      "i": "centimeter_4",
+      "n": "Centimeter to the 4th",
+      "s": "cm⁴",
+      "d": "area_moment_of_inertia",
+      "a": [
+        "centimeters to the 4th",
+        "cm4",
+        "cm^4"
+      ],
+      "f": 1e-8,
+      "t": "One centimeter to the fourth power is 10⁻⁸ m⁴, a unit of area moment of inertia (second moment of area)."
+    },
+    {
+      "i": "inch_4",
+      "n": "Inch to the 4th",
+      "s": "in⁴",
+      "d": "area_moment_of_inertia",
+      "a": [
+        "inches to the 4th",
+        "in4",
+        "in^4"
+      ],
+      "f": 4.162314256e-7,
+      "t": "One inch to the fourth power is exactly 4.1623144 × 10⁻⁷ m⁴ (41.623144 cm⁴)."
+    },
+    {
+      "i": "meter_4",
+      "n": "Meter to the 4th",
+      "s": "m⁴",
+      "d": "area_moment_of_inertia",
+      "a": [
+        "meters to the 4th",
+        "m4",
+        "m^4"
+      ],
+      "f": 1,
+      "t": "One meter to the fourth power is the SI unit of area moment of inertia."
+    },
+    {
+      "i": "millimeter_4",
+      "n": "Millimeter to the 4th",
+      "s": "mm⁴",
+      "d": "area_moment_of_inertia",
+      "a": [
+        "millimeters to the 4th",
+        "mm4",
+        "mm^4"
+      ],
+      "f": 1e-12,
+      "t": "One millimeter to the fourth power is 10⁻¹² m⁴."
+    },
+    {
+      "i": "kilogram_meter_squared",
+      "n": "Kilogram-meter squared",
+      "s": "kg·m²",
+      "d": "mass_moment_of_inertia",
+      "a": [
+        "kilograms-meter squared"
+      ],
+      "f": 1,
+      "t": "The kilogram-meter squared is the SI unit of mass moment of inertia."
+    },
+    {
+      "i": "pound_foot_squared",
+      "n": "Pound-foot squared",
+      "s": "lb·ft²",
+      "d": "mass_moment_of_inertia",
+      "f": 0.0421401100938048,
+      "t": "One pound-foot squared is 0.0421401100938 kg·m²."
+    },
+    {
+      "i": "newton_per_millimeter",
+      "n": "Newton per millimeter",
+      "s": "N/mm",
+      "d": "stiffness",
+      "a": [
+        "newtons per millimeter"
+      ],
+      "f": 1000,
+      "t": "One newton per millimeter is 1,000 newtons per meter, a stiffness (spring rate)."
+    },
+    {
+      "i": "pound_per_inch",
+      "n": "Pound-force per inch",
+      "s": "lbf/in",
+      "d": "stiffness",
+      "a": [
+        "pounds per inch"
+      ],
+      "f": 175.1268352464764,
+      "t": "One pound-force per inch is 175.126835 N/m (0.175126835 N/mm)."
+    },
+    {
+      "i": "kilonewton_per_cubic_meter",
+      "n": "Kilonewton per cubic meter",
+      "s": "kN/m³",
+      "d": "unit_weight",
+      "a": [
+        "kilonewtons per cubic meter"
+      ],
+      "f": 1000,
+      "t": "One kilonewton per cubic meter is a unit weight (weight per volume) of 1,000 N/m³."
+    },
+    {
+      "i": "pound_per_cubic_foot",
+      "n": "Pound-force per cubic foot",
+      "s": "lbf/ft³",
+      "d": "unit_weight",
+      "a": [
+        "pounds per cubic foot"
+      ],
+      "f": 157.0874638462462,
+      "t": "One pound-force per cubic foot is 157.0874606 N/m³ (0.1570874606 kN/m³)."
+    },
+    {
+      "i": "megapascal_sqrt_meter",
+      "n": "Megapascal square root meter",
+      "s": "MPa√m",
+      "d": "fracture_toughness",
+      "a": [
+        "megapascals-sqrt(m)",
+        "mpa sqrt m"
+      ],
+      "f": 1000000,
+      "t": "One megapascal square-root-meter is 10⁶ Pa·√m, a unit of stress-intensity factor and fracture toughness."
+    },
+    {
+      "i": "ksi_sqrt_inch",
+      "n": "KSI square root inch",
+      "s": "ksi√in",
+      "d": "fracture_toughness",
+      "a": [
+        "ksi-sqrt(in)",
+        "ksi sqrt in"
+      ],
+      "f": 1098843.4941087547,
+      "t": "One ksi√in is 1.0988434 MPa√m, a unit of stress-intensity factor and fracture toughness."
+    },
+    {
+      "i": "newton_meter_per_radian",
+      "n": "Newton-meter per radian",
+      "s": "N·m/rad",
+      "d": "torsional_stiffness",
+      "a": [
+        "newton-meters per radian"
+      ],
+      "f": 1,
+      "t": "One newton-meter per radian is the SI unit of torsional stiffness."
+    },
+    {
+      "i": "pound_foot_per_degree",
+      "n": "Pound-foot per degree",
+      "s": "lbf·ft/°",
+      "d": "torsional_stiffness",
+      "a": [
+        "pound-feet per degree"
+      ],
+      "f": 77.68264622747556,
+      "t": "One pound-foot per degree is 77.68 newton-meters per radian."
+    },
+    {
+      "i": "kilogram_per_second",
+      "n": "Kilogram per second",
+      "s": "kg/s",
+      "d": "mass_flow",
+      "a": [
+        "kilograms per second"
+      ],
+      "f": 1,
+      "t": "The kilogram per second is the SI unit of mass flow rate."
+    },
+    {
+      "i": "pound_per_hour",
+      "n": "Pound per hour",
+      "s": "lb/h",
+      "d": "mass_flow",
+      "a": [
+        "pounds per hour"
+      ],
+      "f": 0.00012599788055555556,
+      "t": "One pound per hour is 0.45359237 kg per 3,600 s: 0.000125997881 kg/s."
+    }
+  ]
+}
