@@ -123,10 +123,8 @@
         "name": "Universal Converter",
         "url": "https://theuniversalconverter.com/",
         "description": "A global unit converter, calculator, measurement guide, and conversion platform.",
-        "potentialAction": {
-          "@type": "SearchAction",
-          "target": "https://theuniversalconverter.com/?q={search_term_string}",
-          "query-input": "required name=search_term_string"
+        "publisher": {
+          "@id": "https://theuniversalconverter.com/#organization"
         }
       },
       {
@@ -135,6 +133,35 @@
         "name": "Universal Converter",
         "url": "https://theuniversalconverter.com/",
         "logo": "https://theuniversalconverter.com/android-chrome-512x512.png?v=2"
+      },
+      {
+        "@type": "WebApplication",
+        "@id": "https://theuniversalconverter.com/#webapplication",
+        "url": "https://theuniversalconverter.com/",
+        "name": "Universal Converter",
+        "applicationCategory": "UtilitiesApplication",
+        "operatingSystem": "Any",
+        "description": "A fast online calculator and unit converter for everyday, scientific, engineering, and business calculations.",
+        "publisher": {
+          "@id": "https://theuniversalconverter.com/#organization"
+        },
+        "offers": {
+          "@type": "Offer",
+          "price": "0",
+          "priceCurrency": "USD"
+        },
+        "featureList": [
+          "Length converter",
+          "Weight converter",
+          "Temperature converter",
+          "Digital storage converter",
+          "Pressure converter",
+          "Agriculture converter",
+          "Currency converter",
+          "Percentage calculator",
+          "BMI calculator",
+          "Mortgage calculator"
+        ]
       },
       {
         "@type": "HowTo",
@@ -147,33 +174,6 @@
           { "@type": "HowToStep", "name": "Use the result", "text": "Copy, share, favorite, or adjust decimal precision for the conversion result." }
         ]
       }
-    ]
-  }
-  </script>
-  <script type="application/ld+json">
-  {
-    "@context": "https://schema.org",
-    "@type": "WebApplication",
-    "name": "Universal Converter",
-    "applicationCategory": "UtilitiesApplication",
-    "operatingSystem": "Any",
-    "description": "A fast online calculator and unit converter for everyday, scientific, engineering, and business calculations.",
-    "offers": {
-      "@type": "Offer",
-      "price": "0",
-      "priceCurrency": "USD"
-    },
-    "featureList": [
-      "Length converter",
-      "Weight converter",
-      "Temperature converter",
-      "Digital storage converter",
-      "Pressure converter",
-      "Agriculture converter",
-      "Currency converter",
-      "Percentage calculator",
-      "BMI calculator",
-      "Mortgage calculator"
     ]
   }
   </script>
@@ -225,20 +225,7 @@
     ]
   }
   </script>
-  <script type="application/ld+json">
-  {
-  "@context": "https://schema.org",
-  "@type": "BreadcrumbList",
-  "itemListElement": [
-    {
-      "@type": "ListItem",
-      "position": 1,
-      "name": "Home",
-      "item": "https://theuniversalconverter.com/"
-    }
-  ]
-}
-  </script>
+
   <script src="adsense-config.js" defer></script>
   <script src="adsense.js" defer></script>  <meta name="google-adsense-account" content="ca-pub-2057098005458261">
   <script type="text/plain" data-cookie-category="advertising" data-src="https://pagead2.googlesyndication.com/pagead/js/adsbygoogle.js?client=ca-pub-2057098005458261" async crossorigin="anonymous"></script>
