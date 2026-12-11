@@ -1,5 +1,5 @@
 ---
-{"slug":"pressure-units-guide","modified":"2026-11-28","legacy":true,"category":"pressure-flow","featured":true,
+{"slug":"pressure-units-guide","modified":"2026-12-10","legacy":true,"category":"pressure-flow","featured":true,
 "title":"Pressure Units Explained: Pa, kPa, Bar, PSI and mmHg",
 "seo_title":"Pressure Units Explained: Pa, kPa, Bar, PSI, atm and mmHg",
 "description":"Understand pascal, kilopascal, bar, PSI, atmosphere, torr and mmHg, with exact and rounded factors, tables, force-over-area and liquid head examples.",
@@ -81,6 +81,10 @@ Water at 20 °C has a density of about 998.2 kg/m³. For a free surface 12 m abo
 
 ## Weather, vacuum and medicine
 Weather reports often give hectopascals; 1,013.25 hPa equals one standard atmosphere. A reading may be adjusted to sea level, so it is not always the pressure at the station height. Vacuum equipment may report absolute pressure, where a smaller number means a deeper vacuum, or a negative gauge value. Confirm which before comparing. Blood pressure is conventionally stated in mmHg as pressures above atmosphere. Converting them to kPa is simple arithmetic, but interpreting them is a clinical matter.
+
+## Instruments and what they measure
+Different instruments report different pressure types. A Bourdon-tube dial gauge usually shows gauge pressure, relative to the surrounding air. A barometer measures absolute atmospheric pressure. A liquid manometer shows a difference between two pressures. Electronic pressure transmitters can be built as gauge, absolute, sealed-gauge or differential types, so the label and datasheet matter as much as the number. Accuracy is often given as a percentage of full span rather than of the reading. A 0 to 10 bar transmitter with an accuracy of 0.5 percent of span can be wrong by 0.005 × 10 = 0.05 bar, which is 5 kPa, even at a low reading.
+= 0.005*10 => 0.05
 
 ## Accuracy and instrument range
 A gauge's accuracy statement often refers to a percentage of full scale. An illustrative ±1 percent of full scale on a 0–10 bar gauge is ±0.1 bar at any reading, which is 5 percent of a 2 bar reading. Choose a suitable range, check calibration where decisions depend on it and avoid reporting more digits than the instrument supports.

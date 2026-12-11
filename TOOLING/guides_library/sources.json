@@ -11,6 +11,8 @@
 "nist-kitchen-eq":["https://www.nist.gov/pml/owm/metric-si/metric-kitchen/metric-kitchen-cooking-measurement-equivalencies","NIST, Metric Kitchen: Cooking Measurement Equivalencies"],
 "kab":["https://www.kingarthurbaking.com/learn/ingredient-weight-chart","King Arthur Baking, Ingredient Weight Chart"],
 "fsis":["https://www.fsis.usda.gov/es/node/3293","USDA Food Safety and Inspection Service, safe minimum internal temperature guidance"],
+"nist-survey-foot":["https://www.nist.gov/pml/us-surveyfoot","NIST — U.S. Survey Foot"],
+"fda-seafood":["https://fda.gov/media/107000/download","U.S. Food and Drug Administration, Safe Minimum Internal Temperature chart (August 2017), cooking indicators for fin fish and shellfish"],
 "fao-water":["https://www.fao.org/4/s2022e/s2022e00.htm","FAO Irrigation Water Management Training Manual No. 3, Irrigation Water Needs"],
 "fao-eff":["https://www.fao.org/3/T7202E/t7202e08.htm","FAO, indicative irrigation conveyance and field application efficiencies"],
 "fao56":["https://www.fao.org/4/X0490E/x0490e0a.htm","FAO Irrigation and Drainage Paper 56, crop evapotranspiration (ETc = Kc × ETo)"],

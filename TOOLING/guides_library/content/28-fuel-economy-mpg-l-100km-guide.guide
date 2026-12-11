@@ -6,7 +6,7 @@
 "summary":"Two gallons, an inverse relationship, correct averages, full-tank tests and trip estimates.",
 "keywords":"mpg us imperial uk l/100km km/l fuel consumption economy trip cost fleet average",
 "tools":[["/fuel-economy/","Fuel economy converter"],["/volume/","Volume converter"],["/length/","Length converter"],["/km-to-miles/","Kilometres to miles"]],
-"related":["what-is-a-kilometer","energy-vs-power-guide","currency-measurement-converter","metric-vs-imperial"],
+"related":["what-is-a-kilometer","energy-vs-power-guide","currency-measurement-info","metric-vs-imperial"],
 "sources":[["nist811","US gallon, mile and litre relationships"],["uk-act","Imperial gallon and mile definitions"]]}
 ---
 A car advertised at 40 mpg in one country and 40 mpg in another may not use the same fuel. The US and imperial gallons differ. Metric countries usually report **litres per 100 kilometres**, where smaller is better, the opposite of mpg. This guide covers the conversions, the inverse relationship that distorts intuition, and how to average results correctly.

@@ -5,11 +5,11 @@
   "title": "How Unit Converters Work: Base Units, Formulas and Rounding",
   "file": "unit-converter.html",
   "category": "general",
-  "words": 1269,
-  "total": 1382,
+  "words": 1378,
+  "total": 1491,
   "examples": 3,
-  "checks": 10,
-  "minutes": 6,
+  "checks": 11,
+  "minutes": 7,
   "author": "editorial-team",
   "sources": [
    [
@@ -35,8 +35,8 @@
   "title": "Metric vs Imperial vs US Customary: A Practical Guide",
   "file": "metric-vs-imperial.html",
   "category": "general",
-  "words": 1101,
-  "total": 1196,
+  "words": 1104,
+  "total": 1199,
   "examples": 3,
   "checks": 10,
   "minutes": 5,
@@ -46,6 +46,11 @@
     "https://nvlpubs.nist.gov/nistpubs/Legacy/SP/nistspecialpublication811e2008.pdf",
     "NIST Special Publication 811 (2008), Guide for the Use of the International System of Units",
     "SI usage, inch and foot definitions, US gallon and survey foot factors"
+   ],
+   [
+    "https://www.nist.gov/pml/us-surveyfoot",
+    "NIST — U.S. Survey Foot",
+    "US survey foot obsolete from 1 January 2023, to be avoided except for historical and legacy applications; the international foot is exactly 0.3048 m"
    ],
    [
     "https://www.legislation.gov.uk/ukpga/1985/72/schedule/1",
@@ -65,11 +70,11 @@
   "title": "How to Perform and Record Accurate Conversion Calculations",
   "file": "online-calculator.html",
   "category": "general",
-  "words": 1080,
-  "total": 1183,
+  "words": 1122,
+  "total": 1233,
   "examples": 3,
   "checks": 10,
-  "minutes": 5,
+  "minutes": 6,
   "author": "editorial-team",
   "sources": [
    [
@@ -91,15 +96,15 @@
  },
  {
   "number": 4,
-  "slug": "currency-measurement-converter",
+  "slug": "currency-measurement-info",
   "title": "Currency Conversion vs Physical Unit Conversion",
-  "file": "currency-measurement-converter.html",
+  "file": "currency-measurement-info.html",
   "category": "general",
-  "words": 1108,
-  "total": 1204,
+  "words": 1242,
+  "total": 1338,
   "examples": 3,
-  "checks": 8,
-  "minutes": 5,
+  "checks": 10,
+  "minutes": 6,
   "author": "editorial-team",
   "sources": [
    [
@@ -121,21 +126,26 @@
  },
  {
   "number": 5,
-  "slug": "length-converter",
+  "slug": "length-info",
   "title": "Length Conversion for Construction, Fabrication and Travel",
-  "file": "length-converter.html",
+  "file": "length-info.html",
   "category": "length-area",
-  "words": 1091,
-  "total": 1181,
+  "words": 1140,
+  "total": 1230,
   "examples": 3,
   "checks": 12,
-  "minutes": 5,
+  "minutes": 6,
   "author": "editorial-team",
   "sources": [
    [
     "https://nvlpubs.nist.gov/nistpubs/Legacy/SP/nistspecialpublication811e2008.pdf",
     "NIST Special Publication 811 (2008), Guide for the Use of the International System of Units",
     "Inch, foot, US survey foot factors and the 5,280-foot mile"
+   ],
+   [
+    "https://www.nist.gov/pml/us-surveyfoot",
+    "NIST — U.S. Survey Foot",
+    "US survey foot obsolete from 1 January 2023, to be avoided except for historical and legacy applications; the international foot is exactly 0.3048 m"
    ],
    [
     "https://www.legislation.gov.uk/ukpga/1985/72/schedule/1",
@@ -155,10 +165,10 @@
   "title": "Kilometers vs Miles: Distance and Practical Calculations",
   "file": "what-is-a-kilometer.html",
   "category": "length-area",
-  "words": 1017,
-  "total": 1124,
+  "words": 1074,
+  "total": 1181,
   "examples": 3,
-  "checks": 13,
+  "checks": 15,
   "minutes": 5,
   "author": "editorial-team",
   "sources": [
@@ -185,8 +195,8 @@
   "title": "Acres vs Hectares: Land Area Conversion and Field Calculations",
   "file": "acre-vs-hectare.html",
   "category": "length-area",
-  "words": 1055,
-  "total": 1136,
+  "words": 1095,
+  "total": 1176,
   "examples": 3,
   "checks": 18,
   "minutes": 5,
@@ -201,6 +211,11 @@
     "https://nvlpubs.nist.gov/nistpubs/Legacy/SP/nistspecialpublication811e2008.pdf",
     "NIST Special Publication 811 (2008), Guide for the Use of the International System of Units",
     "The hectare as 10,000 square metres and acre conversion factors"
+   ],
+   [
+    "https://www.nist.gov/pml/us-surveyfoot",
+    "NIST — U.S. Survey Foot",
+    "US survey foot obsolete from 1 January 2023, to be avoided except for historical and legacy applications; the international foot is exactly 0.3048 m"
    ]
   ]
  },
@@ -210,11 +225,11 @@
   "title": "Pressure Units Explained: Pa, kPa, Bar, PSI and mmHg",
   "file": "pressure-units-guide.html",
   "category": "pressure-flow",
-  "words": 1032,
-  "total": 1156,
+  "words": 1136,
+  "total": 1260,
   "examples": 3,
-  "checks": 12,
-  "minutes": 5,
+  "checks": 13,
+  "minutes": 6,
   "author": "editorial-team",
   "sources": [
    [
@@ -236,12 +251,12 @@
  },
  {
   "number": 9,
-  "slug": "weight-converter",
+  "slug": "weight-info",
   "title": "Mass and Weight Conversion for Shipping, Trade and Laboratories",
-  "file": "weight-converter.html",
+  "file": "weight-info.html",
   "category": "general",
-  "words": 1045,
-  "total": 1139,
+  "words": 1092,
+  "total": 1186,
   "examples": 3,
   "checks": 14,
   "minutes": 5,
@@ -276,9 +291,9 @@
  },
  {
   "number": 10,
-  "slug": "temperature-converter",
+  "slug": "temperature-info",
   "title": "Temperature Conversion: Celsius, Fahrenheit and Kelvin",
-  "file": "temperature-converter.html",
+  "file": "temperature-info.html",
   "category": "science",
   "words": 1043,
   "total": 1099,
@@ -310,11 +325,11 @@
   "title": "Celsius vs Fahrenheit: Formulas and Real-World Applications",
   "file": "celsius-vs-fahrenheit.html",
   "category": "science",
-  "words": 1049,
-  "total": 1147,
+  "words": 1093,
+  "total": 1242,
   "examples": 3,
   "checks": 14,
-  "minutes": 5,
+  "minutes": 6,
   "author": "editorial-team",
   "sources": [
    [
@@ -326,6 +341,11 @@
     "https://www.fsis.usda.gov/es/node/3293",
     "USDA Food Safety and Inspection Service, safe minimum internal temperature guidance",
     "US safe minimum internal temperatures for foods"
+   ],
+   [
+    "https://fda.gov/media/107000/download",
+    "U.S. Food and Drug Administration, Safe Minimum Internal Temperature chart (August 2017), cooking indicators for fin fish and shellfish",
+    "FDA cooking indicators for fin fish, shrimp, lobster, crabs, scallops, clams, oysters and mussels"
    ],
    [
     "https://nvlpubs.nist.gov/nistpubs/SpecialPublications/NIST.SP.330-2019.pdf",

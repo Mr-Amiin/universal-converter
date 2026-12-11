@@ -11,7 +11,7 @@ laid out in the browser tests; laying out all of their links is slow and is exac
 import re
 import unittest
 
-from tests.test_category_landing_converter import BrowserCase, CONVERTER_CATEGORIES, ROOT, git_head
+from tests.test_category_landing_converter import BrowserCase, CONVERTER_CATEGORIES, GUIDE_LINK_RENAMES, ROOT, git_head
 
 PAGES = list(CONVERTER_CATEGORIES)
 BIG = 20000
@@ -69,6 +69,13 @@ class TestStaticHtml(unittest.TestCase):
             with self.subTest(page=cat):
                 now = (ROOT / cat / "index.html").read_bytes().decode("utf8").replace("\r\n", "\n")
                 head = git_head(f"{cat}/index.html")
+                if cat in GUIDE_LINK_RENAMES:
+                    # the ONLY approved difference: the hub's "Converter Guide" link now targets the -info.html article.
+                    old_page, new_page = GUIDE_LINK_RENAMES[cat]
+                    old_href, new_href = f'href="../{old_page}"', f'href="../{new_page}"'
+                    self.assertEqual(now.count(new_href), 1)
+                    self.assertEqual(now.count(old_href), 0)
+                    now = now.replace(new_href, old_href, 1)
                 self.assertEqual(ANCHOR.findall(now), ANCHOR.findall(head))
                 total += len(ANCHOR.findall(now))
                 self.assertEqual(now[: now.index("</head>")], head[: head.index("</head>")])

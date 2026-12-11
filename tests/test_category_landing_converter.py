@@ -87,6 +87,64 @@ HOMEPAGE_LINK_FIX_FILES = frozenset({
 })
 
 
+# --- Guide library: four converter landing pages vs four information articles ----------------------
+# length-converter.html, weight-converter.html, temperature-converter.html and
+# currency-measurement-converter.html are the ORIGINAL converter landing pages (byte-identical to HEAD).
+# The expanded articles that used to be planned for those URLs live at the matching -info.html pages.
+# The only change allowed in the four category hubs is the destination of their "Converter Guide" link.
+GUIDE_LINK_RENAMES = {
+    "length": ("length-converter.html", "length-info.html"),
+    "weight": ("weight-converter.html", "weight-info.html"),
+    "temperature": ("temperature-converter.html", "temperature-info.html"),
+    "currency": ("currency-measurement-converter.html", "currency-measurement-info.html"),
+}
+
+# Exact file names (no globs, no directories) changed by the guide-library work: the 12 expanded articles'
+# .guide sources and builder output, the four -info.html articles (and the .guide files they replace),
+# the guide sitemap, and the narrow search-index update. Generated converter pages are never listed.
+APPROVED_GUIDE_LIBRARY_FILES = frozenset({
+    "TOOLING/guides_library/build_guides.py",
+    "TOOLING/guides_library/content/01-unit-converter.guide",
+    "TOOLING/guides_library/content/02-metric-vs-imperial.guide",
+    "TOOLING/guides_library/content/03-online-calculator.guide",
+    "TOOLING/guides_library/content/04-currency-measurement-converter.guide",
+    "TOOLING/guides_library/content/04-currency-measurement-info.guide",
+    "TOOLING/guides_library/content/05-length-converter.guide",
+    "TOOLING/guides_library/content/05-length-info.guide",
+    "TOOLING/guides_library/content/06-what-is-a-kilometer.guide",
+    "TOOLING/guides_library/content/07-acre-vs-hectare.guide",
+    "TOOLING/guides_library/content/08-pressure-units-guide.guide",
+    "TOOLING/guides_library/content/09-weight-converter.guide",
+    "TOOLING/guides_library/content/09-weight-info.guide",
+    "TOOLING/guides_library/content/10-temperature-converter.guide",
+    "TOOLING/guides_library/content/10-temperature-info.guide",
+    "TOOLING/guides_library/content/11-celsius-vs-fahrenheit.guide",
+    "TOOLING/guides_library/content/12-digital-storage-units-guide.guide",
+    "TOOLING/guides_library/content/19-recipe-scaling-guide.guide",
+    "TOOLING/guides_library/content/20-construction-material-quantities-guide.guide",
+    "TOOLING/guides_library/content/24-density-specific-gravity-guide.guide",
+    "TOOLING/guides_library/content/25-force-torque-power-guide.guide",
+    "TOOLING/guides_library/content/28-fuel-economy-mpg-l-100km-guide.guide",
+    "TOOLING/guides_library/manifest.json",
+    "TOOLING/guides_library/sources.json",
+    "authors/editorial-team.html",
+    "construction-material-quantities-guide.html",
+    "currency-measurement-info.html",
+    "density-specific-gravity-guide.html",
+    "force-torque-power-guide.html",
+    "fuel-economy-mpg-l-100km-guide.html",
+    "generate_search_index.py",
+    "length-info.html",
+    "recipe-scaling-guide.html",
+    "search-index/manifest.json",
+    "search-index/pages.json",
+    "sitemap-rebuild-staging/sitemap-guides.xml",
+    "sitemap-rebuild-staging/45-Tier3.xml",
+    "temperature-info.html",
+    "weight-info.html",
+})
+
+
 # --- Approved currency wording change (offline/fallback messaging cleanup) ---------------------------------------
 # The ONLY text differences from HEAD that the currency pages / hub may carry. Exact strings, nothing broader: a page
 # that differs from HEAD in any other way is still reported as modified.
@@ -524,6 +582,18 @@ class TestLandingStructure(unittest.TestCase):
                 self.assertEqual(cur.count(cur_block), 1)
                 if head_block is not None:
                     self.assertEqual(cur_block, head_block, "converter block must equal the committed one")
+                if cat in GUIDE_LINK_RENAMES:
+                    old_page, new_page = GUIDE_LINK_RENAMES[cat]
+                    old_href, new_href = f'href="../{old_page}"', f'href="../{new_page}"'
+                    # HEAD linked the guide at the old URL; now it must link its own -info.html article, once.
+                    self.assertEqual(head_rest.count(old_href), 1)
+                    self.assertEqual(cur_rest.count(new_href), 1, "Converter Guide link must point to the -info.html article")
+                    self.assertEqual(cur_rest.count(old_href), 0, "the old URL must not be linked as the guide")
+                    self.assertTrue((ROOT / new_page).is_file(), f"{new_page} must exist")
+                    self.assertTrue((ROOT / old_page).is_file(), f"{old_page} (converter landing page) must exist")
+                    # Everything else is still byte-for-byte HEAD: undoing exactly this one substitution must
+                    # reproduce HEAD, so no other content, metadata, SEO or converter behaviour has changed.
+                    cur_rest = cur_rest.replace(new_href, old_href, 1)
                 self.assertEqual(cur_rest, head_rest)
 
     def test_audit_all_landing_pages(self):
@@ -968,6 +1038,13 @@ class TestExistingPagesUnaffected(BrowserCase):
         # service worker: intentional one-line cache-version bump (v17 -> v18) shipped with the
         # homepage-link fix so returning PWA users replace their cached app.js. Exact name only.
         allowed |= {"service-worker.js"}
+        # guide-library work: explicit file names only, never a generated converter page or a directory
+        self.assertEqual(
+            {f for f in APPROVED_GUIDE_LIBRARY_FILES if f.endswith("/") or "*" in f or f.count("/") >= 2 and f.endswith("/index.html")},
+            set(),
+            "the guide-library allow-list must contain exact files only",
+        )
+        allowed |= APPROVED_GUIDE_LIBRARY_FILES
         preexisting = set()
         baseline = os.environ.get("UC_BASELINE_STATUS")
         if baseline:
