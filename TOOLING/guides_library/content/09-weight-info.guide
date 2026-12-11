@@ -1,11 +1,11 @@
 ---
-{"slug":"weight-converter","modified":"2026-11-28","legacy":true,"category":"general",
+{"slug":"weight-info","modified":"2026-12-10","legacy":true,"category":"general",
 "title":"Mass and Weight Conversion for Shipping, Trade and Laboratories",
 "seo_title":"Mass and Weight Conversion: Shipping, Trade and Laboratory Use",
 "description":"Kilograms, pounds, ounces, tons and troy units, gross, net and tare, volumetric freight weight, container verification and laboratory weighing.",
 "summary":"Mass versus weight, three different tons, gross and net, volumetric freight weight and weighing records.",
 "keywords":"gross net tare volumetric weight tonne short ton long ton troy ounce balance",
-"tools":[["/weight/","Weight converter"],["/kg-to-lbs/","Kilograms to pounds"],["/lbs-to-kg/","Pounds to kilograms"],["/grams-to-ounces/","Grams to ounces"]],
+"tools":[["/weight-converter.html","Weight Converter (kilograms, pounds, ounces, tons)"],["/weight/","Weight converter"],["/kg-to-lbs/","Kilograms to pounds"],["/lbs-to-kg/","Pounds to kilograms"],["/grams-to-ounces/","Grams to ounces"]],
 "related":["density-specific-gravity-guide","force-torque-power-guide","metric-vs-imperial","online-calculator"],
 "sources":[["nist-mass","The distinction between mass and weight"],["uk-act","The pound defined as 0.45359237 kg"],["nist811","Pound-force and kilogram-force relationships, and section 8.3 on the meanings and use of the word weight"],["imo","Verified gross mass requirement and the two permitted methods"],["maersk","Volumetric weight formula with a 6,000 cm³/kg divisor and carrier variation"]]}
 ---
@@ -76,7 +76,7 @@ A carton measures 80 × 60 × 50 cm and weighs 28 kg. Its volume is 240,000 cm³
 :::
 
 ## Container shipping
-Under SOLAS requirements in force since 1 July 2016, a shipper must provide the **verified gross mass** of a packed container before it is loaded. The IMO describes two methods: weigh the packed container, or weigh all cargo and packing items and add the container's tare using an approved certified method. Adding estimated cargo weights is not the same as following that procedure. Check the national authority's rules and the carrier's cut-off requirements.
+Under SOLAS requirements that entered into force on 1 July 2016, the shipper of a packed container to be loaded onto a ship to which SOLAS applies must obtain and document its **verified gross mass** before loading. The verified gross mass must be available sufficiently in advance for use in the vessel's stowage plan. There are two methods. The first is to weigh the packed container. The second is to weigh all cargo, packages, pallets, dunnage and securing materials, then add the container tare using a certified method approved by the competent authority of the state where packing was completed. An estimated cargo total alone does not satisfy either method. Check the national authority's rules and the carrier's cut-off requirements.
 
 ## Trade weighing
 Scales used to determine a price are commonly subject to legal metrology requirements. Use an approved and verified instrument where the law requires it, zero it, load it within its capacity and follow the stated net-quantity rules. Moisture can change the mass of agricultural and bulk goods between sale and delivery, so contracts may specify a moisture basis.
@@ -92,7 +92,7 @@ Convert with the exact factor and round to suit the scale resolution and rule. F
 ## Receiving goods across unit systems
 A receiving record should show the supplier's stated quantity and unit, the converted value, the actual scale reading and the difference. These are separate facts. A delivery of 40 bags labelled 50 lb each has a nominal net mass of 2,000 lb, or 907.18 kg. If the measured net mass is 902.0 kg, the difference is 5.18 kg, or about 0.57 percent below nominal. Whether that is acceptable depends on the applicable packaging tolerance, scale uncertainty, moisture terms and the contract, not on the conversion.
 
-Count and mass can check each other. If bag count is right but total mass is low, inspect for damage or underfill. If total mass appears right but the count is short, the average may be hiding a heavy tare or wet bags. Weighing several empty packages gives a better tare estimate than assuming one, though trade measurements must follow the prescribed procedure. When a price is stated per pound and you pay per kilogram, convert the price by dividing by 0.45359237; the [currency and price guide](/currency-measurement-converter.html) explains why.
+Count and mass can check each other. If bag count is right but total mass is low, inspect for damage or underfill. If total mass appears right but the count is short, the average may be hiding a heavy tare or wet bags. Weighing several empty packages gives a better tare estimate than assuming one, though trade measurements must follow the prescribed procedure. When a price is stated per pound and you pay per kilogram, convert the price by dividing by 0.45359237; the [currency and price guide](/currency-measurement-info.html) explains why.
 = 40*50*0.45359237 => 907.18
 = 40*50*0.45359237-902 => 5.18
 = (40*50*0.45359237-902)/(40*50*0.45359237)*100 => 0.57

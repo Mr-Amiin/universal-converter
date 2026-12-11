@@ -5,7 +5,7 @@
     python3 TOOLING/guides_library/build_guides.py --check    # fail if pages are stale
 
 Sources: content/*.guide, authors.json, figures/*.svg.
-Outputs: root guide pages, guides.html, authors/, sitemap-guides.xml.
+Outputs: root guide pages, guides.html, authors/, sitemap-rebuild-staging/sitemap-guides.xml.
 The build fails on a wrong worked-example check, a short article, fewer than three
 worked examples, or an internal link that does not resolve to a file.
 
@@ -20,6 +20,7 @@ HERE = Path(__file__).resolve().parent
 ROOT = HERE.parent.parent
 BASE = "https://theuniversalconverter.com"   # matches the site's existing canonical host
 MIN_WORDS, MIN_EXAMPLES, TOTAL = 1000, 3, 30
+GUIDE_SITEMAP = "sitemap-rebuild-staging/sitemap-guides.xml"   # child sitemap listed in the root sitemap.xml
 # Dates are recorded facts, never defaults. Nothing here uses the current date or the build date.
 # "published": add to a guide's front matter only with verifiable evidence of public availability.
 #              A repository commit date alone is not such evidence. Absent means no date is shown or emitted.
@@ -270,15 +271,18 @@ def article(g, by):
           "inLanguage": "en",
           "articleSection": CAT[g["category"]], "wordCount": g["total"],
           "image": BASE + "/og-image.png?v=2", "author": author_ref(g["author"]),
-          "publisher": {"@type": "Organization", "name": "Universal Converter", "url": BASE + "/"},
+          "publisher": {"@type": "Organization", "name": "Universal Converter", "url": BASE + "/", "@id": BASE + "/#organization", "logo": BASE + "/android-chrome-512x512.png?v=2"},
           "citation": [u for u, _, _ in g["sources"]]}
     review = "Independent technical review: Pending"
     rv = g.get("reviewer")
     if rv:
         r = AUTHORS[rv["id"]]
         review = f'Independent technical review: <a href="/authors/{rv["id"]}.html">{esc(r["name"])}</a>, {nice(rv["date"])}'
+    legacy = bool(g.get("legacy"))      # pages that were converter landing pages keep a visible converter entry point
+    open_tools = "".join(f'<li><a href="{u}">{esc(t)}</a></li>' for u, t in g["tools"][:2])
+    open_block = (f'<h2 id="open-converter">Open the converter</h2>\n<p>To convert a value now, use one of these tools; the rest of this guide explains how the result is produced and how far to trust it.</p>\n<ul class="gl-tools">{open_tools}</ul>' if legacy else "")
     toc = "".join(f'<li><a href="#{a_}">{inline(t)}</a></li>' for a_, t in
-                  g["toc"] + [("converter-tools", "Universal Converter tools"), ("related-guides", "Related guides"), ("references", "References")])
+                  ([("open-converter", "Open the converter")] if legacy else []) + g["toc"] + [("converter-tools", "Universal Converter tools"), ("related-guides", "Related guides"), ("references", "References")])
     tools = "".join(f'<li><a href="{u}">{esc(t)}</a></li>' for u, t in g["tools"])
     rel = "".join(f'<li><a href="/{by[s]["file"]}">{esc(by[s]["title"])}</a><span>{esc(by[s]["summary"])}</span></li>' for s in g["related"])
     refs = "".join(f'<li><a href="{esc(u)}" rel="noopener">{esc(t)}</a><span>Used for: {esc(n)}</span></li>' for u, t, n in g["sources"])
@@ -296,7 +300,7 @@ f'''  <main class="page-shell gl-shell">
     <div class="gl-content">
 {g["intro"]}
 <nav class="gl-toc" aria-labelledby="tocTitle"><p id="tocTitle"><strong>In this guide</strong></p><ol>{toc}</ol></nav>
-{AD}
+{open_block if legacy else AD}
 {g["body"]}
 <h2 id="converter-tools">Universal Converter tools</h2>
 <ul class="gl-tools">{tools}</ul>
@@ -334,7 +338,7 @@ def landing(guides):
         f'<section class="gl-group" id="{k}" data-group="{k}" aria-labelledby="{k}-title"><h2 id="{k}-title">{esc(v)}</h2><div class="guide-grid">'
         + "".join(card(g) for g in guides if g["category"] == k) + "</div></section>" for k, v in CATEGORIES)
     paths = [("Farming", ["acre-vs-hectare", "crop-spacing-plant-population-guide", "agricultural-application-rates-guide", "irrigation-calculations-guide"]),
-             ("Building and fabrication", ["length-converter", "construction-material-quantities-guide", "engineering-tolerances-measurement-precision-guide"]),
+             ("Building and fabrication", ["length-info", "construction-material-quantities-guide", "engineering-tolerances-measurement-precision-guide"]),
              ("Kitchen", ["cups-to-grams-ingredient-guide", "recipe-scaling-guide"]),
              ("Home and travel", ["energy-vs-power-guide", "fuel-economy-mpg-l-100km-guide", "what-is-a-kilometer"])]
     by = {g["slug"]: g for g in guides}
@@ -409,20 +413,9 @@ def check_links(pages):
             if rel not in pages and not (ROOT / rel).is_file():
                 errors.append(f"{name}: broken internal link {ref}")
 
-PRESERVED_ARTICLE_FILES = frozenset({
-    "acre-vs-hectare.html",
-    "celsius-vs-fahrenheit.html",
-    "currency-measurement-converter.html",
-    "digital-storage-units-guide.html",
-    "length-converter.html",
-    "metric-vs-imperial.html",
-    "online-calculator.html",
-    "pressure-units-guide.html",
-    "temperature-converter.html",
-    "unit-converter.html",
-    "weight-converter.html",
-    "what-is-a-kilometer.html",
-})
+# Articles listed here keep their existing HTML and are only checked for presence. Every guide in
+# content/ is now generated from its .guide source, so the set is empty.
+PRESERVED_ARTICLE_FILES = frozenset()
 
 
 def main():
@@ -458,7 +451,7 @@ def main():
         pages["guides.html"] = landing(guides)
         pages.update(author_pages(guides))
         check_links(pages)
-        pages["sitemap-guides.xml"] = sitemap(guides)
+        pages[GUIDE_SITEMAP] = sitemap(guides)
     if not errors:
         sw = (ROOT / "service-worker.js").read_text(encoding="utf-8")
         block = re.search(r"const GUIDE_PAGES = new Set\(\[(.*?)\]\);", sw, re.S)
@@ -466,8 +459,8 @@ def main():
         wanted = {"/guides.html"} | {"/" + g["file"] for g in guides}
         if listed != wanted:
             errors.append(f"service-worker.js GUIDE_PAGES is out of date: missing {sorted(wanted - listed)}, extra {sorted(listed - wanted)}")
-        if BASE + "/sitemap-guides.xml" not in (ROOT / "sitemap.xml").read_text(encoding="utf-8"):
-            errors.append("sitemap.xml does not reference sitemap-guides.xml")
+        if (ROOT / "sitemap.xml").read_text(encoding="utf-8").count(f"<loc>{BASE}/{GUIDE_SITEMAP}</loc>") != 1:
+            errors.append(f"sitemap.xml must reference {GUIDE_SITEMAP} exactly once")
     if errors:
         print("\n".join(errors)); return 1
     generated_pages = {
@@ -482,7 +475,7 @@ def main():
     if check:
         print("stale: " + ", ".join(stale) if stale else "OK: guide pages are current"); return 1 if stale else 0
     for n, d in generated_pages.items():
-        (ROOT / n).parent.mkdir(exist_ok=True)
+        (ROOT / n).parent.mkdir(parents=True, exist_ok=True)
         (ROOT / n).write_text(d, encoding="utf-8", newline="\n")
     manifest = [{k: g[k] for k in ("number", "slug", "title", "file", "category", "words", "total", "examples", "checks", "minutes", "published", "author", "sources") if k in g} for g in guides]
     (HERE / "manifest.json").write_text(json.dumps(manifest, indent=1, ensure_ascii=False) + "\n", encoding="utf-8")

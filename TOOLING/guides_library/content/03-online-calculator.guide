@@ -1,5 +1,5 @@
 ---
-{"slug":"online-calculator","modified":"2026-11-28","legacy":true,"category":"general",
+{"slug":"online-calculator","modified":"2026-12-10","legacy":true,"category":"general",
 "title":"How to Perform and Record Accurate Conversion Calculations",
 "seo_title":"How to Perform and Record Accurate Conversion Calculations",
 "description":"A repeatable method for conversion calculations: unit cancellation, order-of-magnitude checks, rounding, spreadsheets and records others can audit.",
@@ -58,7 +58,7 @@ Table: Factors used in this guide
 An estimate catches inverted factors and misplaced decimal points. Replace awkward numbers with simple ones. For psi to kPa, think "about 7". For kilograms to pounds, think "a bit more than double". For acres to hectares, think "about 0.4". If an estimate is 500 and the calculator says 5,000, stop and find the reason.
 
 ::: example Auditing a supplier weight
-A delivery note states 1,850 lb and the purchase order is in kilograms. Estimate: a little less than half of 1,850, so roughly 840 kg. Calculate: 1,850 × 0.45359237 = 839.1459 kg. The note gives whole pounds, so record **839 kg** and keep "1,850 lb" beside it. Dividing by 0.45359237 instead would give about 4,079, which the estimate immediately rejects.
+A delivery note states 1,850 lb and the purchase order is in kilograms. Estimate: a little less than half of 1,850, so roughly 840 kg. Calculate: 1,850 × 0.45359237 = 839.1459 kg. Assume, for this worked example, that the delivery note reports 1,850 lb to the nearest 10 lb. The converted value is 839.1459 kg, which can be reported as approximately **839 kg** for this example. If the source instead records the value to the nearest pound, the reported precision may be different. Keep "1,850 lb" beside the result. Dividing by 0.45359237 instead would give about 4,079, which the estimate immediately rejects.
 = 1850*0.45359237 => 839.1459
 = 1850/0.45359237 => 4,079
 :::
@@ -95,7 +95,7 @@ Four containers each hold 2.5 US gallons, and the total is wanted in litres. Unr
 | Factor | 0.45359237 kg/lb, exact |
 | Unrounded result | 839.1459 kg |
 | Reported result | 839 kg |
-| Rounding basis | Note states whole pounds; confirm its resolution |
+| Rounding basis | Assumed for this example: note reports to the nearest 10 lb; confirm the real resolution |
 | Checked by and date | Initials and date of actual check |
 
 Do not fill the "checked by" field until a check has occurred.

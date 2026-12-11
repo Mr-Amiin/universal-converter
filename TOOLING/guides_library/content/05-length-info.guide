@@ -1,13 +1,13 @@
 ---
-{"slug":"length-converter","modified":"2026-11-28","legacy":true,"category":"length-area","featured":true,
+{"slug":"length-info","modified":"2026-12-10","legacy":true,"category":"length-area","featured":true,
 "title":"Length Conversion for Construction, Fabrication and Travel",
 "seo_title":"Length Conversion for Construction, Fabrication and Travel",
 "description":"Convert millimetres, metres, inches, feet and miles for building, fabrication and trip planning, with feet-and-inch fractions and worked layouts.",
 "summary":"Millimetres to miles, feet-and-inch fractions, cut lists, nominal sizes and cumulative layout error.",
 "keywords":"feet inches fractions millimetres cut list kerf nautical mile",
-"tools":[["/length/","Length converter"],["/inches-to-cm/","Inches to centimetres"],["/feet-to-meters/","Feet to metres"],["/meters-to-feet/","Metres to feet"]],
+"tools":[["/length-converter.html","Length Converter (meters, feet, inches, miles)"],["/length/","Length converter"],["/inches-to-cm/","Inches to centimetres"],["/feet-to-meters/","Feet to metres"],["/meters-to-feet/","Metres to feet"]],
 "related":["what-is-a-kilometer","construction-material-quantities-guide","engineering-tolerances-measurement-precision-guide","metric-vs-imperial"],
-"sources":[["nist811","Inch, foot, US survey foot factors and the 5,280-foot mile"],["uk-act","The yard defined as 0.9144 metre"],["iso1","The 20 °C reference temperature for dimensional specifications"]]}
+"sources":[["nist811","Inch, foot, US survey foot factors and the 5,280-foot mile"],["nist-survey-foot","US survey foot obsolete from 1 January 2023, to be avoided except for historical and legacy applications; the international foot is exactly 0.3048 m"],["uk-act","The yard defined as 0.9144 metre"],["iso1","The 20 °C reference temperature for dimensional specifications"]]}
 ---
 A kitchen fitter reads 96 inches on an appliance sheet while the room drawing is in millimetres. A welder receives a cut list in feet and fractions. A driver compares a road distance in miles with a vehicle display in kilometres. All three are length conversions, yet each needs a different level of care, because the cost of a small error is very different.
 
@@ -83,7 +83,7 @@ A rectangle's diagonal is the square root of the sum of the squared sides. A 3 m
 For road travel, 1 mile = 1.609344 km. A mental estimate of 1.6 is usually adequate for planning. Marine and aviation charts use nautical miles, so applying the land-mile factor to them understates the distance by about 13 percent. Odometer readings, map routes and straight-line distances can all differ for reasons unrelated to conversion. See [kilometers vs miles](/what-is-a-kilometer.html) for trip calculations.
 
 ## US survey measurements
-NIST lists a US survey foot slightly different from the international foot: approximately 0.3048006 m against exactly 0.3048 m. The difference is about two parts per million. It is invisible on a door frame but can amount to measurable offsets in large map coordinates. Survey and GIS work should use the foot named in the datum or project metadata.
+The US survey foot is a legacy unit. It became obsolete on 1 January 2023, and current applications use the international foot, exactly 0.3048 m. The historical US survey foot was approximately 0.3048006 m, compared with exactly 0.3048 m for the international foot, a difference of about two parts per million. This difference matters principally when interpreting older large-coordinate datasets, where it can amount to measurable offsets in map coordinates. It does not matter when taking ordinary current measurements, and the survey foot is not an appropriate choice for new surveying work. For older survey and GIS data, use the foot named in the datum or project metadata.
 
 ## Accuracy in practice
 The conversion factor is exact, while your tape has limited resolution, can sag or stretch, and may be read at an angle. Materials also change length with temperature and, for timber, with moisture. ISO 1 sets 20 °C as the reference temperature for dimensional specifications; precision work should account for conditions that differ. For site work, record where the measurement was taken, because walls and openings are rarely perfectly parallel. Measure several widths when fit matters.

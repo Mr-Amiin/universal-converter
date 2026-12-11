@@ -6,7 +6,7 @@
 "summary":"Scale factors, baker's percentages, pan size, eggs, oven temperatures and batch limits.",
 "keywords":"recipe multiplier baker percentage pan size eggs oven temperature batch yield",
 "tools":[["/cooking/","Cooking converter"],["/weight/","Weight converter"],["/volume/","Volume converter"],["/fahrenheit-to-celsius/","Fahrenheit to Celsius"]],
-"related":["cups-to-grams-ingredient-guide","celsius-vs-fahrenheit","temperature-converter","online-calculator"],
+"related":["cups-to-grams-ingredient-guide","celsius-vs-fahrenheit","temperature-info","online-calculator"],
 "sources":[["nist-kitchen","Mass measurement and measuring technique, and country differences in cup and spoon names"],["fsis","Safe minimum internal temperatures"],["nist-temp","Fahrenheit and Celsius relationship"],["nist811","US volume measures"]]}
 ---
 You have a cake recipe for eight people and a table for twenty-two. Multiplying ingredients is a good start, but a larger batch also changes pan depth, mixing, heating time and equipment limits. This guide separates what scales by arithmetic from what needs observation.

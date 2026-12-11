@@ -98,22 +98,54 @@ NAV_CATEGORIES = [
 ]
 CATEGORY_LABELS = dict(NAV_CATEGORIES)
 
+# These 12 pages began as converter landing pages and are now full articles in the Guides library
+# (TOOLING/guides_library/content/*.guide). Their file names do not match the Guides naming rules
+# below, so they are listed here; otherwise a regeneration would file them under "Tools" again.
+GUIDE_ARTICLE_PAGES = frozenset({
+    "unit-converter.html", "metric-vs-imperial.html", "online-calculator.html",
+    "currency-measurement-info.html", "length-info.html", "what-is-a-kilometer.html",
+    "acre-vs-hectare.html", "pressure-units-guide.html", "weight-info.html",
+    "temperature-info.html", "celsius-vs-fahrenheit.html", "digital-storage-units-guide.html",
+})
+
+
+def guide_front_matter_keywords(root: Path = ROOT) -> dict:
+    """<slug>.html -> keywords taken from each .guide file's JSON front matter (the single source of
+    truth for guide metadata). Nothing is invented: a guide with no keywords field gets none."""
+    out = {}
+    for f in sorted((root / "TOOLING" / "guides_library" / "content").glob("*.guide")):
+        try:
+            meta = json.loads(f.read_text(encoding="utf-8").split("---", 2)[1])
+        except (OSError, IndexError, ValueError):
+            continue
+        words = []
+        for w in str(meta.get("keywords", "")).lower().split():
+            if w not in words:
+                words.append(w)
+        if meta.get("slug") and words:
+            out[meta["slug"] + ".html"] = words
+    return out
+
 # Keywords for the hand-authored root pages (kept from the previous generator).
 STATIC_PAGE_KEYWORDS = {
     "": ["home", "unit converter", "universal converter"],
-    "unit-converter.html": ["unit converter", "convert units"],
-    "online-calculator.html": ["calculator", "online calculator"],
+    "unit-converter.html": ["unit converter", "convert units", "conversion factor", "base unit", "significant figures"],
+    "online-calculator.html": ["calculator", "online calculator", "dimensional analysis", "audit record", "spreadsheet"],
     "length-converter.html": ["length", "distance", "converter"],
     "weight-converter.html": ["weight", "mass", "converter"],
     "temperature-converter.html": ["temperature", "celsius", "fahrenheit", "kelvin", "converter"],
     "currency-measurement-converter.html": ["currency", "exchange rate", "measurement"],
+    "length-info.html": ["length", "distance", "converter", "feet", "inches", "cut list", "kerf", "nautical mile"],
+    "weight-info.html": ["weight", "mass", "converter", "gross", "net", "tare", "tonne", "short ton", "long ton", "troy ounce"],
+    "temperature-info.html": ["temperature", "celsius", "fahrenheit", "kelvin", "converter", "absolute zero", "rankine"],
+    "currency-measurement-info.html": ["currency", "exchange rate", "measurement", "spread", "fee", "iso 4217"],
     "guides.html": ["guides", "articles", "how to"],
-    "celsius-vs-fahrenheit.html": ["temperature", "celsius", "fahrenheit", "guide"],
-    "metric-vs-imperial.html": ["metric", "imperial", "units", "guide"],
-    "digital-storage-units-guide.html": ["digital storage", "bytes", "bits", "guide"],
-    "pressure-units-guide.html": ["pressure", "psi", "bar", "pascal", "guide"],
-    "acre-vs-hectare.html": ["acre", "hectare", "area", "land", "guide"],
-    "what-is-a-kilometer.html": ["kilometer", "km", "length", "guide"],
+    "celsius-vs-fahrenheit.html": ["temperature", "celsius", "fahrenheit", "guide", "weather", "oven", "body temperature"],
+    "metric-vs-imperial.html": ["metric", "imperial", "units", "guide", "us gallon", "imperial gallon", "ton"],
+    "digital-storage-units-guide.html": ["digital storage", "bytes", "bits", "guide", "mib", "gib", "mbps", "download time"],
+    "pressure-units-guide.html": ["pressure", "psi", "bar", "pascal", "guide", "atm", "mmhg", "torr", "gauge", "absolute"],
+    "acre-vs-hectare.html": ["acre", "hectare", "area", "land", "guide", "square metres", "gps"],
+    "what-is-a-kilometer.html": ["kilometer", "km", "length", "guide", "pace", "map scale", "marathon"],
     "references.html": ["references", "sources"],
     "about.html": ["about"],
     "contact.html": ["contact", "support"],
@@ -337,11 +369,16 @@ def classify(inv, site_dir: Path) -> Build:
             b.explicit.append({"kind": "page", "rel": "", "title": "Home", "category": "Home"})
             continue
 
+        # author pages are not guide articles and are not searchable pages
+        if path.startswith("/authors/"):
+            b.skipped.append((url, "author-page"))
+            continue
+
         # root-level .html pages (guides, tools, about, ...)
         if not path.endswith("/") and len(seg) == 1 and seg[0].endswith(".html"):
             raw = read_title(title_path)
             title = clean_page_title(raw) or title_words(seg[0][:-5])
-            cat = "Guides" if (seg[0].endswith("-guide.html") or " vs " in title.lower() or seg[0].startswith(("what-is", "guides", "metric-vs", "acre-vs", "celsius-vs"))) else "Tools"
+            cat = "Guides" if (seg[0] in GUIDE_ARTICLE_PAGES or seg[0].endswith("-guide.html") or " vs " in title.lower() or seg[0].startswith(("what-is", "guides", "metric-vs", "acre-vs", "celsius-vs"))) else "Tools"
             if seg[0] in ("about.html", "contact.html", "references.html", "sitemap.html", "privacy.html", "terms.html"):
                 cat = "About"
             b.explicit.append({"kind": "page", "rel": seg[0], "title": title, "category": cat})
@@ -402,6 +439,9 @@ def classify(inv, site_dir: Path) -> Build:
 
 def most_common(counter):
     return sorted(counter.items(), key=lambda kv: (-kv[1], kv[0]))[0][0]
+
+
+GUIDE_KEYWORDS = guide_front_matter_keywords()
 
 
 def build_documents(b: Build):
@@ -487,7 +527,7 @@ def build_documents(b: Build):
             pages_out.append({"t": e["title"], "u": e["rel"], "c": e["category"], "x": "hub",
                               "a": [e["title"].lower() + " converter"], "k": ["category", "conversions", "unit converter"]})
         else:
-            kw = STATIC_PAGE_KEYWORDS.get(e["rel"], [])
+            kw = STATIC_PAGE_KEYWORDS.get(e["rel"]) or GUIDE_KEYWORDS.get(e["rel"], [])
             pages_out.append({"t": e["title"], "u": e["rel"], "c": e["category"], "x": "page", **({"k": kw} if kw else {})})
 
     units_doc = {"v": FORMAT_VERSION, "categories": unit_rows}
