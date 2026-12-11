@@ -1,12 +1,12 @@
 ---
-{"slug":"currency-measurement-converter","modified":"2026-11-28","legacy":true,"category":"general",
+{"slug":"currency-measurement-info","modified":"2026-12-10","legacy":true,"category":"general",
 "title":"Currency Conversion vs Physical Unit Conversion",
 "seo_title":"Currency Conversion vs Unit Conversion: What Is Different?",
 "description":"Why exchange rates change while physical conversion factors do not: reference rates, spreads, fees, rounding and price-per-unit calculations.",
 "summary":"Why exchange rates move, what spreads and fees do, and how to convert a price per unit correctly.",
 "keywords":"exchange rate mid market spread fee reference rate ISO 4217 price per kilogram",
-"tools":[["/currency/","Currency converter"],["/weight/","Weight converter"],["/volume/","Volume converter"],["/area/","Area converter"]],
-"related":["unit-converter","online-calculator","weight-converter","fuel-economy-mpg-l-100km-guide"],
+"tools":[["/currency-measurement-converter.html","Currency and Measurement Converter"],["/currency/","Currency converter"],["/weight/","Weight converter"],["/volume/","Volume converter"],["/area/","Area converter"]],
+"related":["unit-converter","online-calculator","weight-info","fuel-economy-mpg-l-100km-guide"],
 "sources":[["ecb","How the ECB publishes reference rates and states they are for information only"],["iso4217","Three-letter currency codes and minor units"],["nist811","Fixed physical conversion factors used in the price examples"]]}
 ---
 A metre-to-foot conversion done today will give the same answer next year. A dollar-to-shilling conversion may not give the same answer this afternoon. Both look like "enter a number, choose two units, read the result", but they rest on different foundations. Treating an exchange rate like a physical constant can distort a quotation, an import budget or an expense report.
@@ -20,7 +20,7 @@ A physical conversion relates two units of the same quantity, often by definitio
 ## What an exchange rate is
 An exchange rate is a price: how much of one currency is exchanged for another in a particular context. It changes with market activity and differs among providers, transaction types, amounts and times. A rate shown without a source and time is incomplete.
 
-The European Central Bank publishes euro reference rates on working days, normally around 16:00 CET, reflecting conditions at about 14:15 CET. It states that they are published for information purposes only and strongly discourages their use for transactions. A reference rate is therefore a useful benchmark, but not a promise that anyone will trade at that figure.
+The European Central Bank publishes euro reference rates around 16:00 CET on working days, except on TARGET closing days. They are based on a daily concertation procedure that normally takes place around 14:10 CET. The ECB publishes these rates for information purposes only and strongly discourages their use for transactions. A reference rate is therefore a useful benchmark, but not a promise that anyone will trade at that figure.
 
 ISO 4217 provides three-letter codes such as USD, EUR, GBP and KES. Use codes, because a symbol like "$" is shared by many currencies. The standard also describes minor units; not every currency uses two decimal places.
 
@@ -77,6 +77,11 @@ At an illustrative 3.80 USD per US gallon, the litre price is 3.80 ÷ 3.78541178
 = 3.80/3.785411784 => 1.0039
 = 120/0.40468564224 => 296.53
 :::
+
+## Floating, pegged and managed rates
+A physical factor never changes. An exchange rate can behave in different ways depending on the arrangement behind it. Some rates float and move as markets trade. Others are held near a target value against another currency by the authorities, and such an arrangement can be adjusted or abandoned. A converter cannot tell you which situation applies, so a stored rate is only a snapshot. Record the source, the time and whether it is a reference, buying or selling rate. As a purely hypothetical illustration, not a market rate, take 1 unit of currency X = 2.50 units of currency Y. Then 40 X is 40 × 2.50 = 100 Y, and 100 Y converts back at the same quote to 100 ÷ 2.50 = 40 X.
+= 40*2.5 => 100
+= 100/2.5 => 40
 
 ## Round trips do not return the starting amount
 Suppose a provider buys 1 USD from you for 97 Q and sells it for 103 Q. Changing 1,000 USD into Q yields 97,000 Q. Buying USD back immediately yields about 941.75 USD. The missing amount is the spread. A mathematical inverse of one quote cannot reveal the other side of the market.
