@@ -6,7 +6,7 @@
 "summary":"Density units, specific gravity references, temperature effects and mass–volume examples.",
 "keywords":"density specific gravity relative density kg/m3 g/cm3 g/ml lb/ft3 bulk density fluid",
 "tools":[["/density/","Density converter"],["/volume/","Volume converter"],["/weight/","Weight converter"],["/temperature/","Temperature converter"],["/chemistry/","Chemistry converter"]],
-"related":["cups-to-grams-ingredient-guide","industrial-flow-pump-guide","construction-material-quantities-guide","weight-converter"],
+"related":["cups-to-grams-ingredient-guide","industrial-flow-pump-guide","construction-material-quantities-guide","weight-info"],
 "sources":[["water","Density of air-free and air-saturated water at 20 °C and 101.325 kPa (its tables and fit do not cover 0 to 4 °C)"],["nist-glp10","GLP 10: formula for air-free water from 0 to 40 °C, from which the maximum of about 999.97 kg/m³ near 4 °C follows, and the correction for air-saturated water"],["nist811","Pound and foot factors, litre and US gallon, and use of relative density"],["nist-mass","Mass and its units"]]}
 ---
 Density links mass and volume, so it lets you estimate the mass in a tank from litres, or the volume occupied by a delivered mass. The link is only as good as the density value: composition, temperature and, for gases, pressure all matter. This guide explains units, specific gravity and the checks that keep results meaningful.

@@ -6,7 +6,7 @@
 "summary":"Drawing scales, concrete volumes, tiles, blocks, paint and why allowances must be shown separately.",
 "keywords":"concrete slab footing column cubic metre cubic yard tiles blocks paint takeoff waste",
 "tools":[["/volume/","Volume converter"],["/area/","Area converter"],["/length/","Length converter"],["/engineering/","Engineering converter"],["/density/","Density converter"],["/square-feet-to-square-meters/","Square feet to square metres"]],
-"related":["length-converter","density-specific-gravity-guide","engineering-tolerances-measurement-precision-guide","online-calculator"],
+"related":["length-info","density-specific-gravity-guide","engineering-tolerances-measurement-precision-guide","online-calculator"],
 "sources":[["nrmca","Concrete ordering allowance of at least 4 to 10 percent, the effect of a small thickness error, and the volume change on hardening"],["nist811","Cubic foot, cubic yard, inch and foot factors"],["uk-act","Yard definition"]]}
 ---
 A drawing shows millimetres, the supplier sells concrete by the cubic metre or cubic yard, and tiles arrive in boxes. A quantity take-off connects these through geometry, unit conversion and purchasing rules. A small unit error can produce a short pour or a large surplus. This guide covers estimating arithmetic. It does not design a structure.

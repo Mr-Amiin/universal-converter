@@ -1,13 +1,13 @@
 ---
-{"slug":"metric-vs-imperial","modified":"2026-11-28","legacy":true,"category":"general","featured":true,
+{"slug":"metric-vs-imperial","modified":"2026-12-10","legacy":true,"category":"general","featured":true,
 "title":"Metric vs Imperial vs US Customary: A Practical Guide",
 "seo_title":"Metric vs Imperial vs US Customary Units: A Practical Guide",
 "description":"Compare metric, British imperial and US customary units, including different gallons, pints and tons, with exact factors and worked examples.",
 "summary":"Three systems, shared names and different sizes: gallons, pints, tons and fluid ounces explained.",
 "keywords":"imperial gallon us gallon pint ton fluid ounce SI",
 "tools":[["/length/","Length converter"],["/volume/","Volume converter"],["/weight/","Weight converter"],["/liter-to-gallon/","Liter to gallon"],["/kg-to-lbs/","Kilograms to pounds"],["/meter-to-feet/","Meter to feet"],["/miles-to-km/","Miles to kilometers"]],
-"related":["unit-converter","weight-converter","fuel-economy-mpg-l-100km-guide","recipe-scaling-guide"],
-"sources":[["nist811","SI usage, inch and foot definitions, US gallon and survey foot factors"],["uk-act","Imperial yard, gallon, pound and acre definitions"],["sp330","SI units and decimal structure"]]}
+"related":["unit-converter","weight-info","fuel-economy-mpg-l-100km-guide","recipe-scaling-guide"],
+"sources":[["nist811","SI usage, inch and foot definitions, US gallon and survey foot factors"],["nist-survey-foot","US survey foot obsolete from 1 January 2023, to be avoided except for historical and legacy applications; the international foot is exactly 0.3048 m"],["uk-act","Imperial yard, gallon, pound and acre definitions"],["sp330","SI units and decimal structure"]]}
 ---
 A British recipe, an American paint tin and a European product label can all mention volume while meaning different sizes. "Metric versus imperial" is often presented as a two-way choice, but three systems are in everyday circulation: the metric system in its modern SI form, the British imperial system and United States customary measure. The last two share many names and several sizes, which is exactly why the exceptions cause trouble.
 
@@ -45,7 +45,7 @@ Notice the reversal: the US fluid ounce is slightly larger, yet the US pint and 
 
 Weight has a similar split. A US "short ton" is 2,000 lb (907.18474 kg). A British "long ton" is 2,240 lb (1,016.0469088 kg). A metric tonne is 1,000 kg. The stone, 14 lb, is used for body weight in Britain and Ireland and is rarely used in the United States.
 
-Land has one more historical wrinkle. The older US survey foot is very slightly longer than the international foot. NIST lists them separately, and US surveying has moved to deprecate the survey foot. Existing coordinate data may still use it, so surveyors should read the metadata and not assume. Over a one-metre part the difference is irrelevant; over large coordinate values it is not.
+Land has one more historical wrinkle. The US survey foot is a historical unit that became obsolete on 1 January 2023. The international foot, defined as exactly 0.3048 m, superseded it for current applications. Older surveying and GIS datasets may still use the historical definition, so check their metadata before converting coordinates. Over a one-metre part the difference is irrelevant; over large coordinate values it is not.
 
 ::: example Fuel volume across systems
 A tank is filled with 12 gallons. If these are US gallons, the volume is 12 × 3.785411784 = 45.42 L. If they are imperial gallons, it is 12 × 4.54609 = 54.55 L. The same written figure differs by 9.13 L. Before comparing prices or consumption, identify which gallon the pump, manual or invoice uses.

@@ -1,15 +1,15 @@
 ---
-{"slug":"celsius-vs-fahrenheit","modified":"2026-11-28","legacy":true,"category":"science",
+{"slug":"celsius-vs-fahrenheit","modified":"2026-12-10","legacy":true,"category":"science",
 "title":"Celsius vs Fahrenheit: Formulas and Real-World Applications",
 "seo_title":"Celsius vs Fahrenheit: Formulas, Charts and Everyday Uses",
 "description":"Compare Celsius and Fahrenheit for weather, ovens, food safety and travel, with exact formulas, mental estimates and their errors.",
 "summary":"Everyday uses: weather, ovens, food thermometers, equipment settings and mental estimates.",
 "keywords":"weather oven body temperature food thermometer mental math",
 "tools":[["/celsius-to-fahrenheit/","Celsius to Fahrenheit"],["/fahrenheit-to-celsius/","Fahrenheit to Celsius"],["/temperature/","Temperature converter"],["/cooking/","Cooking converter"]],
-"related":["temperature-converter","recipe-scaling-guide","metric-vs-imperial","energy-vs-power-guide"],
-"sources":[["nist-temp","Exact Celsius–Fahrenheit relationship and interval size"],["fsis","US safe minimum internal temperatures for foods"],["sp330","SI temperature units"]]}
+"related":["temperature-info","recipe-scaling-guide","metric-vs-imperial","energy-vs-power-guide"],
+"sources":[["nist-temp","Exact Celsius–Fahrenheit relationship and interval size"],["fsis","US safe minimum internal temperatures for foods"],["fda-seafood","FDA cooking indicators for fin fish, shrimp, lobster, crabs, scallops, clams, oysters and mussels"],["sp330","SI temperature units"]]}
 ---
-A forecast of 30 degrees means a hot day in Nairobi or Lisbon and a freezing one in a Fahrenheit forecast. An oven dial marked 350 means something very different in each scale. Most real mistakes come not from hard mathematics but from not knowing which scale a bare number uses. This guide concentrates on everyday settings; the [temperature conversion guide](/temperature-converter.html) covers kelvin and scientific work.
+A forecast of 30 degrees means a hot day in Nairobi or Lisbon and a freezing one in a Fahrenheit forecast. An oven dial marked 350 means something very different in each scale. Most real mistakes come not from hard mathematics but from not knowing which scale a bare number uses. This guide concentrates on everyday settings; the [temperature conversion guide](/temperature-info.html) covers kelvin and scientific work.
 
 ## Who needs this information
 Travellers, home cooks, parents, food-service workers, facilities staff and anyone using imported appliances or manuals.
@@ -50,15 +50,20 @@ A recipe calls for 350 °F and your oven uses Celsius. The conversion is (350 �
 An appliance thermostat cycles around its setting, and temperature can vary by position. A separate oven thermometer can reveal a consistent offset. A conversion tells you what a setting represents; it cannot tell you the actual temperature in your food. Preheating also takes longer than many indicator lights suggest.
 
 ## Food thermometers
-For food safety, what counts is the internal temperature in the appropriate part of the food, measured with a food thermometer. The US Department of Agriculture's guidance includes these minimums.
+For food safety, what counts is the internal temperature in the appropriate part of the food, measured with a food thermometer. US federal food-safety guidance from the USDA Food Safety and Inspection Service and the FDA includes these minimums and cooking indicators.
 
-Table: US safe minimum internal temperatures (check current guidance and your local food authority)
-| Food | °F | °C |
-| Beef, pork, veal and lamb steaks, chops and roasts (then rest at least 3 minutes) | 145 | 62.8 |
-| Ground meats | 160 | 71.1 |
-| All poultry | 165 | 73.9 |
-| Fish and shellfish | 145 | 62.8 |
-| Leftovers and casseroles | 165 | 73.9 |
+Table: US safe minimum internal temperatures and cooking indicators (check current guidance and your local food authority)
+| Food | US guidance |
+| Beef, pork, veal and lamb steaks, chops and roasts | 145°F (62.8°C), followed by a 3-minute rest |
+| Ground beef, pork, lamb and veal | 160°F (71.1°C) |
+| All poultry, including ground poultry | 165°F (73.9°C) |
+| Fin fish | 145°F (62.8°C), or cook until flesh is opaque and separates easily with a fork |
+| Shrimp, lobster and crabs | Cook until flesh is pearly or white and opaque |
+| Scallops | Cook until flesh is milky white or opaque and firm |
+| Clams, oysters and mussels | Cook until shells open during cooking |
+| Leftovers and casseroles | 165°F (73.9°C) |
+
+The 160°F figure applies to ground beef, pork, lamb and veal. Poultry, including ground poultry, uses 165°F. Shellfish are not given a blanket 145°F figure: use the cooking indicators in the table.
 
 These are US official minimums. Other authorities may express their advice as different temperature-and-time combinations. For commercial food operations, follow the law and food safety plan that applies to you. Colour is not a reliable replacement for a thermometer.
 

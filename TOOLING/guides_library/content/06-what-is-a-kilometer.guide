@@ -1,12 +1,12 @@
 ---
-{"slug":"what-is-a-kilometer","modified":"2026-11-28","legacy":true,"category":"length-area",
+{"slug":"what-is-a-kilometer","modified":"2026-12-10","legacy":true,"category":"length-area",
 "title":"Kilometers vs Miles: Distance and Practical Calculations",
 "seo_title":"Kilometers vs Miles: Formulas, Tables and Travel Examples",
 "description":"What a kilometre is, how it compares with a mile and a nautical mile, with speed, running pace, trip time and map scale calculations.",
 "summary":"Road distances, speed limits, running pace, map scales and trip times in both units.",
 "keywords":"km to miles pace map scale speed limit marathon",
 "tools":[["/km-to-miles/","Kilometres to miles"],["/miles-to-km/","Miles to kilometres"],["/mph-to-kmh/","MPH to km/h"],["/speed/","Speed converter"],["/time/","Time converter"]],
-"related":["length-converter","fuel-economy-mpg-l-100km-guide","metric-vs-imperial","astronomical-distance-units-guide"],
+"related":["length-info","fuel-economy-mpg-l-100km-guide","metric-vs-imperial","astronomical-distance-units-guide"],
 "sources":[["nist811","International mile of 5,280 feet, inch and foot factors, rounding guidance"],["sp330","Definition of the metre and decimal prefixes"],["uk-act","The yard defined as 0.9144 metre"]]}
 ---
 A hire car shows kilometres per hour, your travel notes give miles, and the next town is "80" on a sign. To plan fuel, time and speed correctly you need to know which unit each number uses. This guide explains the kilometre and the mile and then applies them to the calculations travellers, runners, drivers and students actually make.
@@ -72,6 +72,11 @@ Table: Common running distances
 ## Map scales
 A scale of 1:50,000 means one unit on the map represents 50,000 of the same unit on the ground. Therefore 1 cm represents 50,000 cm, which is 500 m or 0.5 km. A 7.4 cm map line represents 7.4 × 0.5 = 3.7 km. This is horizontal map distance along the line measured. A winding trail or steep climb involves a longer walk and more time. Reprinting or zooming a map changes the stated ratio unless it also carries a scale bar that resizes with it.
 = 7.4*50000/100000 => 3.7
+
+## Knots and nautical speed
+Sea and air navigation use the nautical mile, exactly 1,852 m. A knot is one nautical mile per hour, so 1 knot is exactly 1.852 km/h. A vessel making 20 knots covers 20 × 1.852 = 37.04 km/h, or 37.04 ÷ 1.609344 = 23.02 mph. Do not substitute statute miles for nautical miles: the nautical mile is about 15 percent longer.
+= 20*1.852 => 37.04
+= 37.04/1.609344 => 23.02
 
 ## Quick estimates
 Multiplying miles by 1.6 is within about 0.6 percent of the exact factor. Multiplying kilometres by 0.6 is a rougher estimate, about 3.4 percent low; 0.62 is much closer. A useful anchor is that 5 miles is a little over 8 km. Use the full factor for records, billing and calculations that will be reused.

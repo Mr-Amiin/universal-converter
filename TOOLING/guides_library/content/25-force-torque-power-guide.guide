@@ -6,7 +6,7 @@
 "summary":"Newtons, pound-force, torque units, horsepower variants and the torque–speed–power link.",
 "keywords":"force torque power newton lbf nm lb-ft kw horsepower ps rpm gearbox lifting",
 "tools":[["/force/","Force converter"],["/torque/","Torque converter"],["/power/","Power converter"],["/energy/","Energy converter"],["/speed/","Speed converter"]],
-"related":["energy-vs-power-guide","hydraulic-pneumatic-pressure-guide","engineering-tolerances-measurement-precision-guide","weight-converter"],
+"related":["energy-vs-power-guide","hydraulic-pneumatic-pressure-guide","engineering-tolerances-measurement-precision-guide","weight-info"],
 "sources":[["nist811","Pound-force, pound-force foot, horsepower and standard gravity conversion factors"],["sp330","Newton, joule and watt definitions; section 2.3.4 on torque, including that the joule is never used for expressing it"]]}
 ---
 Force, torque and power show up on torque wrench labels, engine specifications, motor plates and lifting calculations. They connect, but they are not interchangeable. A torque figure without speed says little about power, and a mass in kilograms is not a force in newtons. This guide builds the relationships step by step.

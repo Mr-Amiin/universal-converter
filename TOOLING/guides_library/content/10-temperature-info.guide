@@ -1,11 +1,11 @@
 ---
-{"slug":"temperature-converter","modified":"2026-11-28","legacy":true,"category":"science",
+{"slug":"temperature-info","modified":"2026-12-10","legacy":true,"category":"science",
 "title":"Temperature Conversion: Celsius, Fahrenheit and Kelvin",
 "seo_title":"Temperature Conversion: Celsius, Fahrenheit and Kelvin",
 "description":"Convert Celsius, Fahrenheit and kelvin, distinguish temperature readings from temperature differences, and avoid ratio mistakes in science and engineering.",
 "summary":"Absolute and offset scales, readings versus differences, tolerances, and thermometer accuracy.",
 "keywords":"kelvin absolute zero rankine temperature difference thermometer",
-"tools":[["/temperature/","Temperature converter"],["/celsius-to-fahrenheit/","Celsius to Fahrenheit"],["/fahrenheit-to-celsius/","Fahrenheit to Celsius"]],
+"tools":[["/temperature-converter.html","Temperature Converter (Celsius, Fahrenheit, Kelvin)"],["/temperature/","Temperature converter"],["/celsius-to-fahrenheit/","Celsius to Fahrenheit"],["/fahrenheit-to-celsius/","Fahrenheit to Celsius"]],
 "related":["celsius-vs-fahrenheit","recipe-scaling-guide","energy-vs-power-guide","engineering-tolerances-measurement-precision-guide"],
 "sources":[["nist-temp","Kelvin, Celsius and Fahrenheit relationships"],["sp330","The kelvin as the SI base unit and its definition through the Boltzmann constant"],["iso1","20 °C reference temperature for dimensional specifications"]]}
 ---

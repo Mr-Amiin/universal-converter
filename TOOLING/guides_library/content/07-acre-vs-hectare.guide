@@ -1,5 +1,5 @@
 ---
-{"slug":"acre-vs-hectare","modified":"2026-11-28","legacy":true,"category":"length-area","featured":true,
+{"slug":"acre-vs-hectare","modified":"2026-12-10","legacy":true,"category":"length-area","featured":true,
 "title":"Acres vs Hectares: Land Area Conversion and Field Calculations",
 "seo_title":"Acres vs Hectares: Conversion Tables and Field Calculations",
 "description":"Convert acres and hectares, calculate areas of rectangular, triangular and irregular fields, and restate per-acre rates per hectare correctly.",
@@ -7,7 +7,7 @@
 "keywords":"acre hectare square metres field shoelace GPS",
 "tools":[["/acres-to-hectares/","Acres to hectares"],["/hectares-to-acres/","Hectares to acres"],["/area/","Area converter"],["/square-feet-to-square-meters/","Square feet to square metres"],["/agriculture/","Agriculture converter"],["/acre-to-hectare/","Acre to hectare"]],
 "related":["east-africa-land-measurement-guide","south-asia-land-units-guide","agricultural-application-rates-guide","crop-spacing-plant-population-guide"],
-"sources":[["uk-act","The acre defined as 4,840 square yards and the yard as 0.9144 metre"],["nist811","The hectare as 10,000 square metres and acre conversion factors"]]}
+"sources":[["uk-act","The acre defined as 4,840 square yards and the yard as 0.9144 metre"],["nist811","The hectare as 10,000 square metres and acre conversion factors"],["nist-survey-foot","US survey foot obsolete from 1 January 2023, to be avoided except for historical and legacy applications; the international foot is exactly 0.3048 m"]]}
 ---
 A seed supplier quotes a rate per acre, a soil report works per hectare and a sale agreement states square metres. A farmer or buyer who mixes these up can order the wrong quantity or misunderstand the size of a parcel. This guide defines the two units and shows how to calculate real field areas before converting them.
 
@@ -17,7 +17,7 @@ Farmers, extension officers, property buyers, surveying students, contractors an
 ## The two units
 A **hectare** (ha) is 10,000 m², the area of a square 100 m on each side. It is accepted for use with the SI. An **acre** is 4,840 square yards. With the international yard of 0.9144 m, one acre is exactly 4,046.8564224 m². It does not need to be square; any shape enclosing that area is an acre. As a square it would be about 63.61 m on each side.
 
-US data may be based on the survey foot, which gives an acre about four parts per million different. NIST's conversion tables identify this version. For everyday farm quantities the difference is negligible, but survey records should state their basis.
+Legacy US land records may be based on the US survey foot, which gives an acre about four parts per million different from one based on the international foot. NIST's conversion tables identify this version. The US survey foot became obsolete on 1 January 2023, and new applications use the international foot. Historical land records should not be silently recalculated without checking their original basis. For everyday farm quantities the difference is negligible, but survey records should state their basis.
 
 ## Conversion formulas
 $ hectares = acres × 0.40468564224

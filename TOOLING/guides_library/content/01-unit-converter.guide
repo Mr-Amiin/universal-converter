@@ -1,12 +1,12 @@
 ---
-{"slug":"unit-converter","modified":"2026-11-28","legacy":true,"category":"general","featured":true,
+{"slug":"unit-converter","modified":"2026-12-10","legacy":true,"category":"general","featured":true,
 "title":"How Unit Converters Work: Base Units, Formulas and Rounding",
 "seo_title":"How Unit Converters Work: Base Units, Formulas and Rounding",
 "description":"See how a unit converter normalizes values through a base unit, handles offsets and reciprocals, and why rounding and data type affect the result.",
 "summary":"Base units, scale factors, offsets, reciprocals and rounding: what happens between your input and the result.",
 "keywords":"conversion factor base unit floating point significant figures",
 "tools":[["/#converter","Open the unit converter"],["/length/","Length converter"],["/temperature/","Temperature converter"],["/fuel-economy/","Fuel economy converter"]],
-"related":["online-calculator","metric-vs-imperial","si-prefixes-scientific-notation-guide","currency-measurement-converter"],
+"related":["online-calculator","metric-vs-imperial","si-prefixes-scientific-notation-guide","currency-measurement-info"],
 "sources":[["sp330","SI base and derived units"],["nist811","Conversion factors, exact definitions, the 235.215 fuel economy relation and rounding rules"],["nist-temp","Temperature relationships"]]}
 ---
 Type 25 into a converter, choose inches and millimetres, and 635 appears before you have finished looking up. The speed hides a short chain of decisions: which quantity you are converting, which reference unit links the two choices, which kind of formula applies, and how many digits to show. Knowing that chain lets you check any result, notice when a tool has been given the wrong unit, and explain your numbers to someone else.
@@ -102,6 +102,10 @@ Ask what the original number means. A road sign showing "5 miles" does not justi
 - **Spreadsheets:** put the factor in a labelled cell with its source, rather than typing it inside many formulas.
 - **Software:** store values in one base unit and convert only for display, so repeated switching cannot accumulate rounding.
 - **Reporting:** show the original measurement beside the converted one so a reader can reverse the calculation.
+
+## Dimensional analysis in one step
+Dimensional analysis treats units as algebraic symbols. You multiply by a conversion factor written as a fraction equal to one, such as 1,000 m / 1 km, arranged so the unwanted unit cancels. If the units left over are not the ones you wanted, the formula is wrong, whatever the digits say. To turn 90 km/h into metres per second, write 90 km/h × 1,000 m/km × 1 h/3,600 s. The km and h cancel and 25 m/s remains. This habit catches inverted factors before they reach a drawing, a recipe or an invoice. It applies to multiplicative factors only; temperature scales with an offset need the formula, not a single factor.
+= 90*1000/3600 => 25
 
 ## Common mistakes
 - Multiplying when the factor required division. Check whether the target unit is smaller; if it is, the number should grow.
