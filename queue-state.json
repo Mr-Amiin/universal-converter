@@ -1,9 +1,9 @@
 {
   "accepted_url_count": 42217,
   "last_scanned_deployment": {
-    "created_at": "2026-12-12T02:37:12Z",
-    "id": 8488476956,
-    "sha": "0644b7d76e0333417e77b479ca861f8e2d53c2f6"
+    "created_at": "2026-12-12T12:11:54Z",
+    "id": 8495035020,
+    "sha": "0c9d05c80f38c276035be30ebd8524530cfaaee7"
   },
   "last_submission": {
     "accepted_at": "2026-12-12T09:57:38.194021+00:00",
@@ -19,5 +19,5 @@
   "next_batch_number": 377,
   "pending_url_count": 59374,
   "schema_version": 1,
-  "updated_at": "2026-12-12T09:57:38.203295+00:00"
+  "updated_at": "2026-12-12T12:12:52.649406+00:00"
 }
