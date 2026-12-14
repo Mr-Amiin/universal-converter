@@ -120,7 +120,8 @@
   var SCORE = { EXACT: 100, VARIANT: 96, PREFIX: 80, WORD: 60, CATEGORY: 35, KEYWORD: 30, KEYWORD_PREFIX: 25 };
 
   /** Best score of term t against [key,kind] pairs; 0 = no match. */
-  function scoreKeys(keys, t, minPrefix) {
+  function scoreKeys(keys, t, minPrefix, minWordPrefix) {
+minWordPrefix = minWordPrefix == null ? minPrefix : minWordPrefix;
     var best = 0;
     for (var i = 0; i < keys.length; i++) {
       var key = keys[i][0];
@@ -133,7 +134,7 @@
         s = SCORE.EXACT;
       } else if (t.length >= minPrefix) {
         if (key.indexOf(t) === 0) s = SCORE.PREFIX + Math.round((10 * t.length) / key.length);
-        else if (key.indexOf(" " + t) !== -1) s = SCORE.WORD + Math.round((10 * t.length) / key.length);
+        else if (t.length >= minWordPrefix && key.indexOf(" " + t) !== -1) s = SCORE.WORD + Math.round((10 * t.length) / key.length);
       }
       if (s > best) best = s;
     }
@@ -147,8 +148,8 @@
   }
 
   /** score a term (with singular/plural variants) against keys */
-  function scoreTerm(keys, t, minPrefix) {
-    var best = scoreKeys(keys, t, minPrefix);
+  function scoreTerm(keys, t, minPrefix, minWordPrefix) {
+    var best = scoreKeys(keys, t, minPrefix, minWordPrefix);
     if (best >= SCORE.EXACT) return best;
     var variants = termVariants(t);
     for (var i = 0; i < variants.length; i++) {
@@ -338,8 +339,12 @@
 
     function hrefFor(path) { return rootPrefix + path; }
 
-    function convItem(from, to, score) {
-      var path = from.cat + "/" + from.slug + "-to-" + to.slug + "/";
+    function categoryFolderSlug(categoryId) {
+const slugs = { flow: "flow-rate", fuel_economy: "fuel-economy" };
+return `${slugs[categoryId] || categoryId}-converter`;
+}
+function convItem(from, to, score) {
+      var path = categoryFolderSlug(from.cat) + "/" + from.slug + "-to-" + to.slug + "/";
       return { kind: "conv", title: from.name + " to " + to.name, path: path, href: hrefFor(path), category: from.catLabel,
                categoryId: from.cat, fromSymbol: from.symbol, toSymbol: to.symbol, score: score };
     }
@@ -387,7 +392,7 @@
             s = Math.max(scoreTerm(p.from.keys, t, 2), scoreTerm(p.to.keys, t, 2));
             if (s >= SCORE.PREFIX) s += 5;
           } else {
-            s = scoreTerm(p.keys, t, 2);
+            s = scoreTerm(p.keys, t, 2, 4);
             if (s === SCORE.EXACT) s += 10;
           }
           if (s > 0) explicit.push({ page: p, score: s });

@@ -193,7 +193,7 @@ with sync_playwright() as playwright:
                 context.close()
 
         # Mobile hamburger drawer: compare its translated labels with desktop nav.
-        context, page, errors = open_page(browser, "/length/", language, width=390)
+        context, page, errors = open_page(browser, "/length-converter/", language, width=390)
         try:
             page.click("#mobileMenuToggle")
             page.wait_for_timeout(400)

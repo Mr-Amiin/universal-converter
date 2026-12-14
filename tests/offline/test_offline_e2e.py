@@ -922,7 +922,7 @@ def s2_outage_refresh_uncached_restore(pw):
         check("offline refresh: no failed same-origin requests", len(env.failed_same_origin) == before_fail, env.failed_same_origin[before_fail:][:5])
 
         # ---- uncached URLs --------------------------------------------------------------------
-        for path in ["/this/page/was-never-cached/", "/length/meters-to-us-survey-feet/", "/some-random-page.html", "/volume/liter-to-gallon/"]:
+        for path in ["/this/page/was-never-cached/", "/length-converter/meters-to-us-survey-feet/", "/some-random-page.html", "/volume/liter-to-gallon/"]:
             r = page.goto(ORIGIN + path)
             page.wait_for_selector("#categoryList button")
             check(f"uncached {path}: lands on cached homepage '/' with working converter",

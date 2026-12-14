@@ -30,7 +30,7 @@ const TITLE_PREFIX_EXCEPTIONS = new Set([
   "meters-to-feet/",
   "miles-to-km/",
   "mph-to-kmh/",
-  "electricity/watts-to-amperes/",
+  "electricity-converter/watts-to-amperes/",
 ]);
 
 /** fetchJson that reads the static files from disk, like GitHub Pages would serve them. */
@@ -93,7 +93,7 @@ test("generated index contains every knots conversion", async () => {
     if (has(knot.idx, u.idx)) { pairs++; partners.add(u.slug); }
     if (has(u.idx, knot.idx)) { pairs++; partners.add(u.slug); }
   });
-  assert.equal(pairs, fs.readdirSync(path.join(ROOT, "speed")).filter((d) => /(^knot-to-)|(-to-knot$)/.test(d)).length);
+  assert.equal(pairs, fs.readdirSync(path.join(ROOT, "speed-converter")).filter((d) => /(^knot-to-)|(-to-knot$)/.test(d)).length);
   for (const s of ["kilometer-per-hour", "mile-per-hour", "meter-per-second"]) assert.ok(partners.has(s), "knots <-> " + s);
 });
 
@@ -125,21 +125,21 @@ test("knots results are paged and all reachable", async () => {
 test("knots to mph / knots to km/h return exactly the intended page first", async () => {
   const engine = newEngine();
   let r = await run(engine, "knots to mph");
-  assert.equal(r.items[0].path, "speed/knot-to-mile-per-hour/");
+  assert.equal(r.items[0].path, "speed-converter/knot-to-mile-per-hour/");
   assert.equal(r.items.length, 1);
   r = await run(engine, "knots to km/h");
-  assert.equal(r.items[0].path, "speed/knot-to-kilometer-per-hour/");
+  assert.equal(r.items[0].path, "speed-converter/knot-to-kilometer-per-hour/");
   r = await run(engine, "knots to kmh");
-  assert.equal(r.items[0].path, "speed/knot-to-kilometer-per-hour/");
+  assert.equal(r.items[0].path, "speed-converter/knot-to-kilometer-per-hour/");
   r = await run(engine, "knots to m/s");
-  assert.equal(r.items[0].path, "speed/knot-to-meter-per-second/");
+  assert.equal(r.items[0].path, "speed-converter/knot-to-meter-per-second/");
 });
 
 test("mph: popular page first, then mph conversions, nothing unrelated", async () => {
   const r = await run(newEngine(), "mph", 40);
   assert.equal(r.items[0].path, "mph-to-kmh/");
   assert.ok(r.items.every((i) => /mph|Mile per Hour|mile-per-hour/i.test(i.title + i.path)));
-  assert.ok(r.items.some((i) => i.path === "speed/mile-per-hour-to-knot/"));
+  assert.ok(r.items.some((i) => i.path === "speed-converter/mile-per-hour-to-knot/"));
 });
 
 test("meters to feet / kg to lbs / liter to gallon", async () => {
@@ -253,7 +253,7 @@ test("duplicate and invalid URLs in index data are dropped", async () => {
   assert.equal(engine.diagnostics.duplicateUrls, 1);
   assert.ok(engine.diagnostics.invalidEntries >= 5);
   assert.equal(core.catById.speed.units.filter(Boolean).length, 2, "units with unsafe slugs are discarded");
-  assert.ok(UCSearch.isSafePath("speed/knot-to-mile-per-hour/") && UCSearch.isSafePath("about.html") && UCSearch.isSafePath(""));
+  assert.ok(UCSearch.isSafePath("speed-converter/knot-to-mile-per-hour/") && UCSearch.isSafePath("about.html") && UCSearch.isSafePath(""));
   for (const bad of ["javascript:alert(1)", "//x/", "/x/", "../x/", "a b/", "A/", "a//b/", "a/?q", "a/#h", "x.html/", "<script>"]) assert.equal(UCSearch.isSafePath(bad), false, bad);
 });
 
@@ -275,11 +275,11 @@ test("user input is never interpreted as markup or a pattern", async () => {
 test("GitHub Pages base paths: hrefs resolve to the same published page", async () => {
   const cases = [
     // [page the user is on, rootPrefix handed to the engine, expected absolute URL of knots->mph]
-    ["https://theuniversalconverter.com/", "", "https://theuniversalconverter.com/speed/knot-to-mile-per-hour/"],
-    ["https://theuniversalconverter.com/index.html", "", "https://theuniversalconverter.com/speed/knot-to-mile-per-hour/"],
-    ["https://mr-amiin.github.io/universal-converter/", "", "https://mr-amiin.github.io/universal-converter/speed/knot-to-mile-per-hour/"],
-    ["https://mr-amiin.github.io/universal-converter/speed/", "../", "https://mr-amiin.github.io/universal-converter/speed/knot-to-mile-per-hour/"],
-    ["https://mr-amiin.github.io/universal-converter/speed/knot-to-mile-per-hour/", "../../", "https://mr-amiin.github.io/universal-converter/speed/knot-to-mile-per-hour/"]
+    ["https://theuniversalconverter.com/", "", "https://theuniversalconverter.com/speed-converter/knot-to-mile-per-hour/"],
+    ["https://theuniversalconverter.com/index.html", "", "https://theuniversalconverter.com/speed-converter/knot-to-mile-per-hour/"],
+    ["https://mr-amiin.github.io/universal-converter/", "", "https://mr-amiin.github.io/universal-converter/speed-converter/knot-to-mile-per-hour/"],
+    ["https://mr-amiin.github.io/universal-converter/speed-converter/", "../", "https://mr-amiin.github.io/universal-converter/speed-converter/knot-to-mile-per-hour/"],
+    ["https://mr-amiin.github.io/universal-converter/speed-converter/knot-to-mile-per-hour/", "../../", "https://mr-amiin.github.io/universal-converter/speed-converter/knot-to-mile-per-hour/"]
   ];
   for (const [page, prefix, expected] of cases) {
     const log = [];
@@ -319,16 +319,16 @@ test("singular/plural variants", () => {
 });
 
 /* ------------------------------------------------------------------------------------------
- * Watts to Amps: /electricity/watts-to-amperes/ must be discoverable from the homepage search.
+ * Watts to Amps: /electricity-converter/watts-to-amperes/ must be discoverable from the homepage search.
  *
  * The page's <title> ("Watts to Amps Converter | ...") is deliberately NOT compared with the
  * result's display name ("Watts to Amperes"): the returned URL and the intended result are
  * verified independently, against the real page on disk.
  * ---------------------------------------------------------------------------------------- */
 
-const WATTS_TO_AMPS = "electricity/watts-to-amperes/";
+const WATTS_TO_AMPS = "electricity-converter/watts-to-amperes/";
 
-test("watts to amps queries return /electricity/watts-to-amperes/ as the first result", async () => {
+test("watts to amps queries return /electricity-converter/watts-to-amperes/ as the first result", async () => {
   const engine = newEngine();
   for (const q of ["watts to amps", "watt to amp", "W to A", "watts to amperes"]) {
     const r = await run(engine, q, 10);
@@ -384,14 +384,14 @@ test("every electricity page folder is represented in the electricity shard (no 
   const has = (i, j) => (bytes[(i * shard.n + j) >> 3] >> ((i * shard.n + j) & 7)) & 1;
   const bySlug = new Map(cat.units.map((u, i) => [u && u.slug, i]));
   const missing = [];
-  for (const dir of fs.readdirSync(path.join(ROOT, "electricity"), { withFileTypes: true })) {
+  for (const dir of fs.readdirSync(path.join(ROOT, "electricity-converter"), { withFileTypes: true })) {
     if (!dir.isDirectory()) continue;
     const m = /^(.+?)-to-(.+)$/.exec(dir.name);
-    if (!m || !fs.existsSync(path.join(ROOT, "electricity", dir.name, "index.html"))) continue;
-    const head = fs.readFileSync(path.join(ROOT, "electricity", dir.name, "index.html"), "utf8").slice(0, 16384);
+    if (!m || !fs.existsSync(path.join(ROOT, "electricity-converter", dir.name, "index.html"))) continue;
+    const head = fs.readFileSync(path.join(ROOT, "electricity-converter", dir.name, "index.html"), "utf8").slice(0, 16384);
     if (/<meta[^>]+name="robots"[^>]+noindex/i.test(head)) continue;
     const c = /<link[^>]+rel="canonical"[^>]+href="([^"]+)"/i.exec(head);
-    if (c && c[1] !== `${SITE}/electricity/${dir.name}/`) continue; // duplicate of another page
+    if (c && c[1] !== `${SITE}/electricity-converter/${dir.name}/`) continue; // duplicate of another page
     const i = bySlug.get(m[1]);
     const j = bySlug.get(m[2]);
     if (i === undefined || j === undefined || !has(i, j)) missing.push(dir.name);
