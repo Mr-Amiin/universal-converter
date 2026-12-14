@@ -91,12 +91,20 @@ NAV_CATEGORIES = [
     ("temperature", "Temperature"), ("time", "Time"), ("speed", "Speed"), ("pressure", "Pressure"),
     ("power", "Power"), ("energy", "Energy"), ("electricity", "Electricity"), ("frequency", "Frequency"),
     ("angle", "Angle"), ("digital", "Digital storage"), ("currency", "Currency"), ("density", "Density"),
-    ("flow-rate", "Flow Rate"), ("agriculture", "Agriculture"), ("astronomy", "Astronomy"),
+    ("flow", "Flow Rate"), ("agriculture", "Agriculture"), ("astronomy", "Astronomy"),
     ("chemistry", "Chemistry"), ("cooking", "Cooking"), ("engineering", "Engineering"),
-    ("force", "Force"), ("fuel-economy", "Fuel Economy"), ("radiation", "Radiation"),
+    ("force", "Force"), ("fuel_economy", "Fuel Economy"), ("radiation", "Radiation"),
     ("scientific", "Scientific"), ("torque", "Torque"),
 ]
 CATEGORY_LABELS = dict(NAV_CATEGORIES)
+
+# Public folder slugs intentionally differ from stable internal category IDs.
+CATEGORY_FOLDER_SPECIAL_SLUGS = {"flow": "flow-rate", "fuel_economy": "fuel-economy"}
+
+def category_folder_slug(category_id):
+    return f"{CATEGORY_FOLDER_SPECIAL_SLUGS.get(category_id, category_id)}-converter"
+
+CATEGORY_FOLDER_TO_ID = {category_folder_slug(category_id): category_id for category_id in CATEGORY_LABELS}
 
 # These 12 pages began as converter landing pages and are now full articles in the Guides library
 # (TOOLING/guides_library/content/*.guide). Their file names do not match the Guides naming rules
@@ -261,6 +269,17 @@ POPULAR_ROOT_DISPLAY: dict[str, tuple[str, str, str, str]] = {
     "meters-to-feet": ("Meters", "m", "Feet", "ft"),
     "miles-to-km": ("Miles", "", "Kilometers", ""),
     "mph-to-kmh": ("mph", "mph", "km/h", "km/h"),
+    "acre-to-hectare": ('Acres', '', 'Hectares', ''),
+    "acres-to-hectares": ('Acres', 'ac', 'Hectares', 'ha'),
+    "feet-to-meters": ('Feet', 'ft', 'Meters', 'm'),
+    "gb-to-mb": ('GB', 'GB', 'MB', 'MB'),
+    "grams-to-ounces": ('Grams', 'g', 'Ounces', 'oz'),
+    "hectares-to-acres": ('Hectares', 'ha', 'Acres', 'ac'),
+    "liter-to-gallon": ('Liters', '', 'Gallons', ''),
+    "meter-to-feet": ('Meters', '', 'Feet', ''),
+    "psi-to-bar": ('PSI', 'psi', 'Bars', 'bar'),
+    "square-feet-to-square-meters": ('Square feet', 'ft2', 'Square Meters', 'm2'),
+    "watts-to-horsepower": ('Watts', 'W', 'Horsepowers', 'hp'),
 }
 IRREGULAR_PLURALS = {"foot": "feet", "inch": "inches", "mouse": "mice"}
 IRREGULAR_SINGULARS = {v: k for k, v in IRREGULAR_PLURALS.items()}
@@ -389,8 +408,8 @@ def classify(inv, site_dir: Path) -> Build:
             continue
 
         # category hub  /speed/
-        if len(seg) == 1 and seg[0] in cat_ids:
-            b.explicit.append({"kind": "hub", "rel": seg[0] + "/", "title": CATEGORY_LABELS[seg[0]], "category": CATEGORY_LABELS[seg[0]], "cat": seg[0]})
+        if len(seg) == 1 and seg[0] in CATEGORY_FOLDER_TO_ID:
+            b.explicit.append({"kind": "hub", "rel": seg[0] + "/", "title": CATEGORY_LABELS[CATEGORY_FOLDER_TO_ID[seg[0]]], "category": CATEGORY_LABELS[CATEGORY_FOLDER_TO_ID[seg[0]]], "cat": CATEGORY_FOLDER_TO_ID[seg[0]]})
             continue
 
         # popular root conversion  /kg-to-lbs/
@@ -405,8 +424,8 @@ def classify(inv, site_dir: Path) -> Build:
             continue
 
         # category conversion page  /speed/knot-to-mile-per-hour/
-        if len(seg) == 2 and seg[0] in cat_ids:
-            cat, slug = seg
+        if len(seg) == 2 and seg[0] in CATEGORY_FOLDER_TO_ID:
+            cat, slug = CATEGORY_FOLDER_TO_ID[seg[0]], seg[1]
             parts = slug.split("-to-")
             if len(parts) != 2 or not all(SLUG_RE.match(p) for p in parts) or parts[0] == parts[1]:
                 b.skipped.append((url, "invalid-conversion-slug"))
@@ -551,7 +570,7 @@ def expand_urls(units_doc, pages_doc, shards):
             for j in range(n):
                 k = i * n + j
                 if (data[k >> 3] >> (k & 7)) & 1:
-                    urls.add(f"/{cat['id']}/{toks[i]}-to-{toks[j]}/")
+                    urls.add(f"/{category_folder_slug(cat['id'])}/{toks[i]}-to-{toks[j]}/")
     for p in pages_doc["pages"]:
         urls.add("/" + p["u"])
     return urls

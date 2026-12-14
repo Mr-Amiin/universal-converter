@@ -1,0 +1,353 @@
+<!doctype html>
+<html lang="en" data-theme="light">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Days to Minutes Converter — d to min</title>
+  <meta name="description" content="Convert Days (d) to Minutes (min) using the exact conversion factor (1 days = 1,440 minutes). See the formula, worked examples, conversion table, unit comparison, history, and common uses.">
+  <meta name="keywords" content="day to minute, days to minutes, time converter">
+  <meta name="robots" content="index, follow">
+  <link rel="canonical" href="https://theuniversalconverter.com/time-converter/day-to-minute/">
+  <link rel="preconnect" href="https://pagead2.googlesyndication.com" crossorigin>
+  <link rel="dns-prefetch" href="https://pagead2.googlesyndication.com">
+  <link rel="stylesheet" href="../../styles.css">
+  <script src="../../app.js" defer></script>
+  <script type="application/ld+json">{"@context":"https://schema.org","@type":"WebPage","name":"Days to Minutes Converter — d to min","description":"Convert Days (d) to Minutes (min) using the exact conversion factor (1 days = 1,440 minutes). See the formula, worked examples, conversion table, unit comparison, history, and common uses.","url":"https://theuniversalconverter.com/time-converter/day-to-minute/","breadcrumb":{"@type":"BreadcrumbList","itemListElement":[{"@type":"ListItem","position":1,"name":"Home","item":"https://theuniversalconverter.com/index.html"},{"@type":"ListItem","position":2,"name":"Time","item":"https://theuniversalconverter.com/time-converter/"},{"@type":"ListItem","position":3,"name":"Days to Minutes","item":"https://theuniversalconverter.com/time-converter/day-to-minute/"}]}}</script>
+  <script type="application/ld+json">{"@context":"https://schema.org","@type":"FAQPage","mainEntity":[{"@type":"Question","name":"How many minutes are in 1 days?","acceptedAnswer":{"@type":"Answer","text":"1 days equals 1,440 minutes, using the exact defined conversion factor rather than an estimate."}},{"@type":"Question","name":"How do I convert days to minutes?","acceptedAnswer":{"@type":"Answer","text":"Multiply the days value by 1440. The converter above does this instantly to whatever precision you set."}},{"@type":"Question","name":"How do I convert minutes back to days?","acceptedAnswer":{"@type":"Answer","text":"Use the reverse factor: 1 minutes equals 0.0006944444 days. You can also use the swap control in the converter above to flip the direction instantly."}},{"@type":"Question","name":"What is a days?","acceptedAnswer":{"@type":"Answer","text":"Days (d) measures time. A day is defined as exactly 86,400 seconds (24 hours), approximating one rotation of the Earth. It is classified as a Non-SI unit accepted for use with SI."}},{"@type":"Question","name":"What is a minutes?","acceptedAnswer":{"@type":"Answer","text":"Minutes (min) measures time. A minute is 60 seconds, part of the base-60 (sexagesimal) time-division system inherited from Babylonian astronomy. It is classified as a Non-SI unit accepted for use with SI."}},{"@type":"Question","name":"Is the days to minutes conversion exact?","acceptedAnswer":{"@type":"Answer","text":"Yes. A day is defined as exactly 86,400 seconds (24 hours), approximating one rotation of the Earth. That fixed definition is what the converter above uses, so any rounding you see is a display choice, not a limitation of the math."}},{"@type":"Question","name":"Where is the days still used today?","acceptedAnswer":{"@type":"Answer","text":"Universal"}}]}</script>
+  <script src="../../adsense-config.js"></script>
+  <script src="../../adsense.js" defer></script>
+  <meta name="google-adsense-account" content="ca-pub-2057098005458261">
+  <script async src="https://pagead2.googlesyndication.com/pagead/js/adsbygoogle.js?client=ca-pub-2057098005458261"
+     crossorigin="anonymous"></script>
+</head>
+<body class="seo-page">
+  <header class="site-header" id="siteHeader"></header>
+<div class="mobile-drawer-overlay" id="mobileDrawerOverlay" hidden></div><nav class="mobile-drawer" id="mobileDrawer" aria-hidden="true" aria-label="Mobile navigation"></nav>
+
+  <main class="page-shell shared-page-container">
+      <nav class="breadcrumb" aria-label="Breadcrumb">
+        <a href="../../index.html">Home</a>
+        <span>/</span>
+        <a href="/time-converter/">Time</a>
+        <span>/</span>
+        <span>Days to Minutes</span>
+      </nav>
+
+      <section class="hero seo-top" style="order: 0;">
+        <div class="hero-content">
+          <h1>Days to Minutes Converter — d to min</h1>
+          <p>Convert Days (d) to Minutes (min) using the exact conversion factor (1 days = 1,440 minutes). See the formula, worked examples, conversion table, unit comparison, history, and common uses.</p>
+        </div>
+      </section>
+
+      <section class="converter-section">
+        <section class="tool-section" id="converter" aria-labelledby="converterTitle">
+          <h2 id="converterTitle" class="visually-hidden">Days to Minutes converter</h2>
+
+          <div class="tool-layout">
+            <aside class="category-panel" aria-label="Converter categories">
+              <label class="field-label" for="unitSearch">Search all units</label>
+              <input class="compact-search" id="unitSearch" type="search" placeholder="Search all units">
+              <div class="category-list" id="categoryList"></div>
+            </aside>
+
+            <section class="converter-panel" aria-label="Active converter">
+              <div class="converter-header">
+                <div>
+                  <p class="panel-kicker" id="activeCategoryKind">Converter</p>
+                  <h2 id="activeCategoryName">Time Converter</h2>
+                  <p id="activeCategoryDescription">Convert SI time, civil time, historical durations, months, and years.</p>
+                </div>
+                <button class="favorite-button" id="favoriteButton" type="button" aria-pressed="false">
+                  <span aria-hidden="true">+</span>
+                  Favorite
+                </button>
+              </div>
+
+              <div class="converter-grid">
+                <label class="unit-box" for="fromValue">
+                  <span>From Unit</span>
+                  <input id="fromValue" type="text" inputmode="decimal" value="1" autocomplete="off">
+                  <select id="fromUnit" aria-label="From unit"></select>
+                </label>
+
+                <button class="swap-button" id="swapButton" type="button" aria-label="Swap units">&#8644;</button>
+
+                <label class="unit-box" for="toValue">
+                  <span>To Unit</span>
+                  <input id="toValue" type="text" readonly>
+                  <select id="toUnit" aria-label="To unit"></select>
+                </label>
+              </div>
+
+              <div class="converter-controls" aria-label="Result formatting controls">
+                <label>Decimal control
+                  <input id="precisionControl" type="number" min="2" max="15" value="12">
+                </label>
+                <label>Notation
+                  <select id="notationMode">
+                    <option value="auto">Auto</option>
+                    <option value="decimal">Decimal</option>
+                    <option value="scientific">Scientific</option>
+                    <option value="engineering">Engineering</option>
+                  </select>
+                </label>
+              </div>
+
+              <div class="context-panel" id="contextPanel" hidden>
+                <div class="context-copy">
+                  <strong>Context values</strong>
+                  <span id="contextHelp">Some unit families need one extra value for a physically accurate result.</span>
+                </div>
+                <div class="context-grid electricity-context">
+                  <label>Voltage
+                    <input id="contextVoltage" type="number" min="0" step="any" value="120">
+                  </label>
+                  <label>Current
+                    <input id="contextCurrent" type="number" min="0" step="any" value="10">
+                  </label>
+                  <label>Resistance
+                    <input id="contextResistance" type="number" min="0" step="any" value="12">
+                  </label>
+                  <label>Hours
+                    <input id="contextHours" type="number" min="0" step="any" value="1">
+                  </label>
+                </div>
+                <div class="context-grid agriculture-context">
+                  <label>Liquid density, kg/L
+                    <input id="contextDensity" type="number" min="0" step="any" value="1">
+                  </label>
+                </div>
+              </div>
+
+              <div class="result-bar">
+                <div>
+                  <span class="result-label">Result</span>
+                  <strong id="resultText">1 days = 1,440 minutes</strong>
+                </div>
+                <div class="result-actions">
+                  <button class="copy-button" id="copyButton" type="button">Copy result</button>
+                  <button class="copy-button secondary" id="shareButton" type="button">Share</button>
+                </div>
+              </div>
+              <section class="converter-ad-slot" data-ad-placement="converter" aria-label="Converter advertisement placeholder">
+                <span>Advertisement</span>
+                <strong>Converter ad slot</strong>
+                <p>Reserved below the result so the calculator remains usable.</p>
+              </section>
+              <div class="definition-panel" id="definitionPanel">
+                <article>
+                  <span>From definition</span>
+                  <p id="fromDefinition">A day is 86,400 seconds.</p>
+                </article>
+                <article>
+                  <span>To definition</span>
+                  <p id="toDefinition">A minute is 60 seconds.</p>
+                </article>
+                <article>
+                  <span>Formula</span>
+                  <p id="formulaText">Result = input x 86400 / 60.</p>
+                </article>
+              </div>
+              <p class="conversion-note" id="conversionNote">Months and years use the average Gregorian year.</p>
+            </section>
+
+            <aside class="activity-panel" aria-label="Saved and recent conversions">
+              <aside class="sidebar-ad" data-ad-placement="sidebar" aria-label="Sidebar advertisement placeholder">
+                Advertisement
+              </aside>
+              <section>
+                <div class="activity-heading">
+                  <h3>Favorite converters</h3>
+                  <button type="button" id="clearFavorites">Clear</button>
+                </div>
+                <div class="mini-list" id="favoritesList"></div>
+              </section>
+              <section>
+                <div class="activity-heading">
+                  <h3>Recently used</h3>
+                  <button type="button" id="clearRecent">Clear</button>
+                </div>
+                <div class="mini-list" id="recentList"></div>
+              </section>
+              <section>
+                <div class="activity-heading">
+                  <h3>Conversion history</h3>
+                  <button type="button" id="clearHistory">Clear</button>
+                </div>
+                <div class="history-list" id="historyList"></div>
+              </section>
+            </aside>
+          </div>
+        </section>
+      </section>
+
+      <section class="seo-content">
+          <section class="in-content-ad adsense-placeholder" data-ad-placement="content-top" aria-label="Top advertisement placeholder">
+            <span>Advertisement</span>
+            <strong>Ad slot: content top (728x90)</strong>
+            <p>Reserved above the conversion cards and below the converter.</p>
+          </section>
+
+          <article class="seo-article">
+<h2>About Converting Days to Minutes</h2>
+<p>Days and Minutes are both everyday units of duration, and converting between them is one of the most routine calculations there is — scheduling, project planning, and billing all depend on it. Days is most often used for calendars and scheduling worldwide.</p>
+
+
+<div class="about-info-cards">
+  <div class="info-card">
+    <h3>Formula</h3>
+    <p class="info-card-formula">minutes = days × 1440</p>
+    <p>This factor comes from each unit&#039;s defined relationship to the category&#039;s base unit: 1 days equals 86400 base units, and 1 minutes equals 60 base units, so dividing one by the other gives the direct days-to-minutes factor of 1440.</p>
+  </div>
+  <div class="info-card">
+    <h3>Simple example</h3>
+    <p class="info-card-formula">1 d × 1440 = 1,440 min</p>
+    <p><strong>1 days = 1,440 minutes.</strong></p>
+  </div>
+<div class="info-card">
+    <h3>Real-world example</h3>
+    <p class="info-card-formula">24 d × 1440 = 34,560 min</p>
+    <p><strong>24 days = 34,560 minutes.</strong></p>
+  </div>
+  <div class="info-card">
+    <h3>Conversion table</h3>
+    <table class="info-card-table">
+      <thead>
+        <tr><th scope="col">Days (d)</th><th scope="col">Minutes (min)</th></tr>
+      </thead>
+      <tbody>
+        <tr><td>1 d</td><td>1,440 min</td></tr>
+<tr><td>7 d</td><td>10,080 min</td></tr>
+<tr><td>24 d</td><td>34,560 min</td></tr>
+<tr><td>30 d</td><td>43,200 min</td></tr>
+<tr><td>100 d</td><td>144,000 min</td></tr>
+<tr><td>365 d</td><td>525,600 min</td></tr>
+      </tbody>
+    </table>
+  </div>
+</div>
+
+
+<h3>Reverse conversion: Minutes to Days</h3>
+<div class="info-card">
+  <p class="info-card-formula">1 min × 0.0006944444444 = 0.0006944444 d</p>
+  <p><strong>1 minutes = 0.0006944444 days.</strong></p>
+  <p class="info-card-formula">days = minutes × 0.000694444444444</p>
+</div>
+<p>For a page dedicated to this direction, see <a href="../minute-to-day/">Minutes to Days</a>.</p>
+
+
+<h3>Days vs. Minutes</h3>
+<table class="info-card-table">
+  <thead><tr><th scope="col">Aspect</th><th scope="col">Days</th><th scope="col">Minutes</th></tr></thead>
+  <tbody>
+    <tr><td>Family</td><td>Non-SI unit accepted for use with SI</td><td>Non-SI unit accepted for use with SI</td></tr>
+    <tr><td>Typical use</td><td>Calendars and scheduling worldwide</td><td>Everyday scheduling and timekeeping</td></tr>
+    <tr><td>Where it&#039;s used</td><td>Universal</td><td>Universal</td></tr>
+  </tbody>
+</table>
+
+
+<h3>Understanding the Days</h3>
+<p>Days (d) measures <strong>time</strong>. A day is defined as exactly 86,400 seconds (24 hours), approximating one rotation of the Earth. It is classified as a Non-SI unit accepted for use with SI.</p>
+<p><strong>Where it's used:</strong> Universal</p>
+
+<h4>Uses of the Days today</h4>
+<ul><li>Calendars and scheduling worldwide</li><li>Age, tenure, and duration calculations</li><li>Project planning and deadlines</li></ul>
+<h4>History of the Days</h4>
+<p>The day as a natural unit (one Earth rotation) is prehistoric in origin; its fixed 86,400-second definition follows from the standardized hour, minute, and second, decoupling the calendar day slightly from the actual (very gradually lengthening) astronomical day.</p>
+<p class="unit-origin-note"><strong>Historical origin.</strong> Days was not the invention of a single named person; it developed through the process described above.</p>
+
+
+<h3>Understanding the Minutes</h3>
+<p>Minutes (min) measures <strong>time</strong>. A minute is 60 seconds, part of the base-60 (sexagesimal) time-division system inherited from Babylonian astronomy. It is classified as a Non-SI unit accepted for use with SI.</p>
+<p><strong>Where it's used:</strong> Universal</p>
+
+<h4>Uses of the Minutes today</h4>
+<ul><li>Everyday scheduling and timekeeping</li><li>Cooking and recipe timing</li><li>Sports and event timing</li></ul>
+<h4>History of the Minutes</h4>
+<p>Like the second, the minute derives from the ancient Babylonian sexagesimal division of the hour, standardized into modern timekeeping without a single inventor.</p>
+<p class="unit-origin-note"><strong>Historical origin.</strong> Minutes was not the invention of a single named person; it developed through the process described above.</p>
+
+<div class="about-sources">
+<h4>Days — sources</h4><ul class="source-list"><li>BIPM SI Brochure — Non-SI units accepted for use with SI — Lists the day among accepted non-SI time units.</li></ul>
+<h4>Minutes — sources</h4><ul class="source-list"><li>BIPM SI Brochure — Non-SI units accepted for use with SI — Lists the minute among accepted non-SI time units.</li></ul>
+</div>
+          </article>
+
+          <section class="in-content-ad adsense-placeholder" data-ad-placement="content-middle" aria-label="Middle advertisement placeholder">
+            <span>Advertisement</span>
+            <strong>Ad slot: content middle (728x90)</strong>
+            <p>Reserved between the cards and the FAQ so the page stays balanced.</p>
+          </section>
+
+          <section class="seo-faq" aria-label="FAQ">
+            <h2>Frequently asked questions</h2>
+            <div class="faq-item">
+              <h3>How many minutes are in 1 days?</h3>
+              <p>1 days equals 1,440 minutes, using the exact defined conversion factor rather than an estimate.</p>
+            </div>
+<div class="faq-item">
+              <h3>How do I convert days to minutes?</h3>
+              <p>Multiply the days value by 1440. The converter above does this instantly to whatever precision you set.</p>
+            </div>
+<div class="faq-item">
+              <h3>How do I convert minutes back to days?</h3>
+              <p>Use the reverse factor: 1 minutes equals 0.0006944444 days. You can also use the swap control in the converter above to flip the direction instantly.</p>
+            </div>
+<div class="faq-item">
+              <h3>What is a days?</h3>
+              <p>Days (d) measures time. A day is defined as exactly 86,400 seconds (24 hours), approximating one rotation of the Earth. It is classified as a Non-SI unit accepted for use with SI.</p>
+            </div>
+<div class="faq-item">
+              <h3>What is a minutes?</h3>
+              <p>Minutes (min) measures time. A minute is 60 seconds, part of the base-60 (sexagesimal) time-division system inherited from Babylonian astronomy. It is classified as a Non-SI unit accepted for use with SI.</p>
+            </div>
+<div class="faq-item">
+              <h3>Is the days to minutes conversion exact?</h3>
+              <p>Yes. A day is defined as exactly 86,400 seconds (24 hours), approximating one rotation of the Earth. That fixed definition is what the converter above uses, so any rounding you see is a display choice, not a limitation of the math.</p>
+            </div>
+<div class="faq-item">
+              <h3>Where is the days still used today?</h3>
+              <p>Universal</p>
+            </div>
+          </section>
+
+          <section class="page-grid" data-internal-links="v1">
+            <article class="page-card">
+              <h2>POPULAR Converters</h2>
+              <ul class="seo-link-list"><li><a href="/time-converter/">Time Converter</a></li><li><a href="/length-converter/">Length Converter</a></li><li><a href="/weight-converter/">Weight Converter</a></li><li><a href="/temperature-converter/">Temperature Converter</a></li><li><a href="/volume-converter/">Volume Converter</a></li><li><a href="/area-converter/">Area Converter</a></li><li><a href="/speed-converter/">Speed Converter</a></li><li><a href="/pressure-converter/">Pressure Converter</a></li><li><a href="/energy-converter/">Energy Converter</a></li><li><a href="/power-converter/">Power Converter</a></li><li><a href="/digital-converter/">Digital Storage Converter</a></li><li><a href="/currency-converter/">Currency Converter</a></li></ul>
+            </article>
+            <article class="page-card">
+              <h2>More Days Conversions</h2>
+              <ul class="seo-link-list"><li><a href="/time-converter/day-to-second/">Days to Seconds</a></li><li><a href="/time-converter/day-to-hour/">Days to Hours</a></li><li><a href="/time-converter/day-to-millisecond/">Days to Milliseconds</a></li><li><a href="/time-converter/day-to-week/">Days to Weeks</a></li><li><a href="/time-converter/day-to-month/">Days to Months</a></li></ul>
+            </article>
+            <article class="page-card">
+              <h2>More Minutes Conversions</h2>
+              <ul class="seo-link-list"><li><a href="/time-converter/minute-to-day/">Minutes to Days</a></li><li><a href="/time-converter/minute-to-second/">Minutes to Seconds</a></li><li><a href="/time-converter/minute-to-hour/">Minutes to Hours</a></li><li><a href="/time-converter/minute-to-millisecond/">Minutes to Milliseconds</a></li><li><a href="/time-converter/minute-to-week/">Minutes to Weeks</a></li></ul>
+            </article>
+          </section>
+      </section>
+
+    </main>
+
+  <script src="../../analytics-config.js" defer></script>
+<footer class="site-footer">
+          <div>
+            <a class="brand footer-brand" href="../../index.html" aria-label="Universal Converter home">
+              <img src="../../logo.svg" alt="" width="32" height="32">
+              <span>Universal Converter</span>
+            </a>
+            <p>Fast conversions for everyday, scientific, engineering, and business units.</p>
+          </div>
+          <nav aria-label="Footer navigation">
+            <a href="../../privacy.html">Privacy</a>
+            <a href="../../terms.html">Terms</a>
+            <a href="../../contact.html">Contact</a>
+            <a href="../../guides.html">Guides</a>
+            <a href="../../sitemap.html">Sitemap</a>
+          </nav>
+      </footer>
+</body>
+</html>
