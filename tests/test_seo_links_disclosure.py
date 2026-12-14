@@ -223,7 +223,7 @@ class TestBrowser(BrowserCase):
         ctx = self.browser.new_context(viewport={"width": 1280, "height": 900}, java_script_enabled=False, service_workers="block")
         self.addCleanup(ctx.close)
         page = ctx.new_page()
-        page.goto(self.base + "/torque/", wait_until="load")
+        page.goto(self.base + "/torque-converter/", wait_until="load")
         self.assertTrue(page.is_visible("#allConversionsGrid"))
         self.assertFalse(page.is_visible("#allConversionsToggle"))
 

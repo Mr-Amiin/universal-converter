@@ -1,0 +1,430 @@
+<!doctype html>
+<html lang="en" data-theme="light">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Cooking Converter - Cups, Tablespoons, Teaspoons, Milliliters</title>
+  <meta name="description" content="Convert cooking volumes (cups, spoons, fluid ounces, mL, L) or weights (grams, ounces, pounds) across 19 units, plus a pinch and a dash. It does not convert volume to weight.">
+  <meta name="keywords" content="Cooking Converter, Recipe Converter, Kitchen Measurement Converter, Cups, Tablespoons, Teaspoons, Grams">
+  <meta name="robots" content="index, follow">
+  <link rel="canonical" href="https://theuniversalconverter.com/cooking-converter/">
+  <meta property="og:title" content="Cooking">
+  <meta property="og:description" content="Convert cooking volume and mass units used in recipes and nutrition workflows.">
+  <meta property="og:type" content="website">
+  <meta property="og:url" content="https://theuniversalconverter.com/cooking-converter/">
+  <meta property="og:image" content="https://theuniversalconverter.com/og-image.png?v=2">
+  <meta name="twitter:card" content="summary_large_image">
+  <meta name="twitter:title" content="Cooking">
+  <meta name="twitter:description" content="Convert cooking volume and mass units used in recipes and nutrition workflows.">
+  <meta name="twitter:image" content="https://theuniversalconverter.com/og-image.png?v=2">
+  <link rel="icon" href="../favicon.svg?v=2" type="image/svg+xml">
+  <link rel="icon" href="../favicon.ico?v=2" sizes="any">
+  <link rel="icon" type="image/png" sizes="32x32" href="../favicon-32x32.png?v=2">
+  <link rel="icon" type="image/png" sizes="16x16" href="../favicon-16x16.png?v=2">
+  <link rel="apple-touch-icon" sizes="180x180" href="../apple-touch-icon.png?v=2">
+  <link rel="manifest" href="../site.webmanifest?v=2">
+  <meta name="theme-color" content="#0f9f9a">
+  <link rel="preconnect" href="https://pagead2.googlesyndication.com" crossorigin>
+  <link rel="dns-prefetch" href="https://pagead2.googlesyndication.com">
+  <link rel="stylesheet" href="../styles.css">
+  <script src="../app.js" defer></script>
+  <script type="application/ld+json">{"@context": "https://schema.org", "@type": "WebPage", "name": "Cooking", "description": "Convert cooking volume and mass units used in recipes and nutrition workflows.", "url": "https://theuniversalconverter.com/cooking-converter/"}</script>
+  <script type="application/ld+json">{"@context": "https://schema.org", "@type": "BreadcrumbList", "itemListElement": [{"@type": "ListItem", "position": 1, "name": "Home", "item": "https://theuniversalconverter.com/"}, {"@type": "ListItem", "position": 2, "name": "Cooking", "item": "https://theuniversalconverter.com/cooking-converter/"}]}</script>
+  
+
+  <script src="../adsense-config.js" defer></script>
+  <script src="../adsense.js" defer></script>  <meta name="google-adsense-account" content="ca-pub-2057098005458261">
+  <script type="text/plain" data-cookie-category="advertising" data-src="https://pagead2.googlesyndication.com/pagead/js/adsbygoogle.js?client=ca-pub-2057098005458261" async crossorigin="anonymous"></script>
+</head>
+<body class="seo-page">
+  <header class="site-header" id="siteHeader"></header>
+<div class="mobile-drawer-overlay" id="mobileDrawerOverlay" hidden></div><nav class="mobile-drawer" id="mobileDrawer" aria-hidden="true" aria-label="Mobile navigation"></nav>
+
+  <main class="page-shell shared-page-container">
+      <nav class="breadcrumb" aria-label="Breadcrumb">
+        <a href="../index.html">Home</a><span>/</span><span>Cooking</span>
+      </nav>
+
+      <section class="hero seo-top" style="order:0">
+        <div class="hero-content">
+          <h1>Cooking Converter</h1>
+          <p>Convert recipe measurements with our Cooking Converter. Switch between cups, tablespoons, teaspoons, fluid ounces, milliliters, and liters, or between grams, ounces, and pounds, plus a pinch and a dash. It does not convert volume to weight, which depends on the ingredient.</p>
+        </div>
+      </section>
+
+      <section class="converter-section category-landing-converter" data-category-converter="cooking">
+        <section class="tool-section" id="converter" aria-labelledby="converterTitle">
+          <h2 id="converterTitle" class="visually-hidden">Cooking converter</h2>
+
+          <div class="tool-layout">
+            <aside class="category-panel" aria-label="Converter categories">
+              <label class="field-label" for="unitSearch">Search all units</label>
+              <input class="compact-search" id="unitSearch" type="search" placeholder="Search all units">
+              <div class="category-list" id="categoryList"></div>
+            </aside>
+
+            <section class="converter-panel" aria-label="Active converter">
+              <div class="converter-header">
+                <div>
+                  <p class="panel-kicker" id="activeCategoryKind">Converter</p>
+                  <h2 id="activeCategoryName">Cooking Converter</h2>
+                  <p id="activeCategoryDescription" hidden>Convert cooking volume and mass units used in recipes and nutrition workflows.</p>
+                </div>
+                <button class="favorite-button" id="favoriteButton" type="button" aria-pressed="false">
+                  <span aria-hidden="true">+</span>
+                  Favorite
+                </button>
+              </div>
+
+              <div class="converter-grid">
+                <label class="unit-box" for="fromValue">
+                  <span>From Unit</span>
+                  <input id="fromValue" type="text" inputmode="decimal" value="1" autocomplete="off">
+                  <select id="fromUnit" aria-label="From unit"></select>
+                </label>
+
+                <button class="swap-button" id="swapButton" type="button" aria-label="Swap units">&#8644;</button>
+
+                <label class="unit-box" for="toValue">
+                  <span>To Unit</span>
+                  <input id="toValue" type="text" readonly>
+                  <select id="toUnit" aria-label="To unit"></select>
+                </label>
+              </div>
+
+              <div class="converter-controls" aria-label="Result formatting controls">
+                <label>Decimal control
+                  <input id="precisionControl" type="number" min="2" max="15" value="12">
+                </label>
+                <label>Notation
+                  <select id="notationMode">
+                    <option value="auto">Auto</option>
+                    <option value="decimal">Decimal</option>
+                    <option value="scientific">Scientific</option>
+                    <option value="engineering">Engineering</option>
+                  </select>
+                </label>
+              </div>
+
+              <div class="context-panel" id="contextPanel" hidden>
+                <div class="context-copy">
+                  <strong>Context values</strong>
+                  <span id="contextHelp">Some unit families need one extra value for a physically accurate result.</span>
+                </div>
+                <div class="context-grid electricity-context">
+                  <label>Voltage
+                    <input id="contextVoltage" type="number" min="0" step="any" value="120">
+                  </label>
+                  <label>Current
+                    <input id="contextCurrent" type="number" min="0" step="any" value="10">
+                  </label>
+                  <label>Resistance
+                    <input id="contextResistance" type="number" min="0" step="any" value="12">
+                  </label>
+                  <label>Hours
+                    <input id="contextHours" type="number" min="0" step="any" value="1">
+                  </label>
+                </div>
+                <div class="context-grid agriculture-context">
+                  <label>Liquid density, kg/L
+                    <input id="contextDensity" type="number" min="0" step="any" value="1">
+                  </label>
+                </div>
+              </div>
+
+              <div class="result-bar">
+                <div>
+                  <span class="result-label">Result</span>
+                  <strong id="resultText">1 cup = 236.5882365 milliliter</strong>
+                </div>
+                <div class="result-actions">
+                  <button class="copy-button" id="copyButton" type="button">Copy result</button>
+                  <button class="copy-button secondary" id="shareButton" type="button">Share</button>
+                </div>
+              </div>
+              <section class="converter-ad-slot" data-ad-placement="converter" aria-label="Converter advertisement placeholder">
+                <span>Advertisement</span>
+                <strong>Converter ad slot</strong>
+                <p>Reserved below the result so the calculator remains usable.</p>
+              </section>
+              <div class="definition-panel" id="definitionPanel">
+                <article>
+                  <span>From definition</span>
+                  <p id="fromDefinition">A US customary cup is 236.5882365 milliliters.</p>
+                </article>
+                <article>
+                  <span>To definition</span>
+                  <p id="toDefinition">Milliliter is 0.001 liter units.</p>
+                </article>
+                <article>
+                  <span>Formula</span>
+                  <p id="formulaText">Result = input x 0.0002365882365 / 1e-6.</p>
+                </article>
+              </div>
+              <p class="conversion-note" id="conversionNote">Volume units are compatible.</p>
+            </section>
+
+            <aside class="activity-panel" aria-label="Saved and recent conversions">
+              <aside class="sidebar-ad" data-ad-placement="sidebar" aria-label="Sidebar advertisement placeholder">
+                Advertisement
+              </aside>
+              <section>
+                <div class="activity-heading">
+                  <h3>Favorite converters</h3>
+                  <button type="button" id="clearFavorites">Clear</button>
+                </div>
+                <div class="mini-list" id="favoritesList"></div>
+              </section>
+              <section>
+                <div class="activity-heading">
+                  <h3>Recently used</h3>
+                  <button type="button" id="clearRecent">Clear</button>
+                </div>
+                <div class="mini-list" id="recentList"></div>
+              </section>
+              <section>
+                <div class="activity-heading">
+                  <h3>Conversion history</h3>
+                  <button type="button" id="clearHistory">Clear</button>
+                </div>
+                <div class="history-list" id="historyList"></div>
+              </section>
+            </aside>
+          </div>
+        </section>
+      </section>
+
+            <section class="seo-article seo-intro" aria-labelledby="cookingMeasuresTitle">
+        <h2 id="cookingMeasuresTitle">What Cooking conversions measure</h2>
+        <p>Cooking conversions cover units such as cups, tablespoons, milliliters, and grams. Converting between them lets you move between the different measurement systems and conventions used across regions and industries.</p>
+        <h3>Common real-world use</h3>
+        <p>Common real-world uses include recipes and baking, kitchen measurement, and international recipe conversion.</p>
+        <h3>Choosing a unit</h3>
+        <p>Pick the unit your source data, audience, or regional convention already uses, and convert once at the start of a calculation rather than mixing systems partway through.</p>
+      </section>
+
+      <section class="popular-conversions-hub" id="popular" aria-labelledby="popularHubTitle">
+        <div class="section-heading">
+          <div>
+            <h2 id="popularHubTitle">Popular Conversions</h2>
+          </div>
+        </div>
+        <div class="popular-grid" id="popularHubGrid">
+            <a class="popular-grid-card" href="../index.html?category=cooking&amp;from=cup_us&amp;to=milliliter#converter">
+              <span>Cup to Milliliter</span>
+            </a>
+            <a class="popular-grid-card" href="../index.html?category=cooking&amp;from=teaspoon_us&amp;to=tablespoon_us#converter">
+              <span>Teaspoon to Tablespoon</span>
+            </a>
+            <a class="popular-grid-card" href="../index.html?category=cooking&amp;from=gram&amp;to=ounce#converter">
+              <span>Gram to Ounce</span>
+            </a>
+        </div>
+      </section>
+
+      <section class="all-conversions-hub" id="allConversions" aria-labelledby="allConversionsTitle">
+        <div class="section-heading">
+          <div>
+            <h2 id="allConversionsTitle">All Cooking Conversions</h2>
+          </div>
+        </div>
+        <div class="conversions-grid" id="allConversionsList" role="list"><a class="conversion-card" role="listitem" href="cup-us-to-milliliter/">US Cups to Milliliters</a><a class="conversion-card" role="listitem" href="milliliter-to-cup-us/">Milliliters to US Cups</a><a class="conversion-card" role="listitem" href="tablespoon-us-to-milliliter/">Tablespoons to Milliliters</a><a class="conversion-card" role="listitem" href="milliliter-to-tablespoon-us/">Milliliters to Tablespoons</a><a class="conversion-card" role="listitem" href="teaspoon-us-to-milliliter/">Teaspoons to Milliliters</a><a class="conversion-card" role="listitem" href="milliliter-to-teaspoon-us/">Milliliters to Teaspoons</a><a class="conversion-card" role="listitem" href="tablespoon-us-to-teaspoon-us/">Tablespoons to Teaspoons</a><a class="conversion-card" role="listitem" href="teaspoon-us-to-tablespoon-us/">Teaspoons to Tablespoons</a><a class="conversion-card" role="listitem" href="cup-us-to-tablespoon-us/">US Cups to Tablespoons</a><a class="conversion-card" role="listitem" href="tablespoon-us-to-cup-us/">Tablespoons to US Cups</a><a class="conversion-card" role="listitem" href="cup-us-to-fluid-ounce-us/">US Cups to Fluid Ounces</a><a class="conversion-card" role="listitem" href="fluid-ounce-us-to-cup-us/">Fluid Ounces to US Cups</a><a class="conversion-card" role="listitem" href="gram-to-ounce/">Grams to Ounces</a><a class="conversion-card" role="listitem" href="ounce-to-gram/">Ounces to Grams</a><a class="conversion-card" role="listitem" href="gram-to-kilogram/">Grams to Kilograms</a><a class="conversion-card" role="listitem" href="kilogram-to-pound/">Kilograms to Pounds</a><a class="conversion-card" role="listitem" href="pound-to-kilogram/">Pounds to Kilograms</a><a class="conversion-card" role="listitem" href="pound-to-ounce/">Pounds to Ounces</a><a class="conversion-card" role="listitem" href="ounce-to-pound/">Ounces to Pounds</a><a class="conversion-card" role="listitem" href="milliliter-to-liter/">Milliliters to Liters</a><a class="conversion-card" role="listitem" href="liter-to-milliliter/">Liters to Milliliters</a><a class="conversion-card" role="listitem" href="cup-us-to-liter/">US Cups to Liters</a><a class="conversion-card" role="listitem" href="liter-to-cup-us/">Liters to US Cups</a><a class="conversion-card" role="listitem" href="us-pints-to-us-cups/">US Pints to US Cups</a><a class="conversion-card" role="listitem" href="us-quarts-to-us-cups/">US Quarts to US Cups</a><a class="conversion-card" role="listitem" href="us-gallons-to-us-quarts/">US Gallons to US Quarts</a><a class="conversion-card" role="listitem" href="us-quarts-to-liters/">US Quarts to Liters</a><a class="conversion-card" role="listitem" href="liters-to-us-quarts/">Liters to US Quarts</a><a class="conversion-card" role="listitem" href="fluid-ounce-us-to-tablespoon-us/">Fluid Ounces to Tablespoons</a><a class="conversion-card" role="listitem" href="tablespoon-us-to-fluid-ounce-us/">Tablespoons to Fluid Ounces</a><a class="conversion-card" role="listitem" href="teaspoon-us-to-pinch/">Teaspoons to Pinches</a><a class="conversion-card" role="listitem" href="pinch-to-teaspoon-us/">Pinches to Teaspoons</a><a class="conversion-card" role="listitem" href="pinch-to-dash/">Pinches to Dashes</a><a class="conversion-card" role="listitem" href="cup-metric-to-cup-us/">Metric Cups (250 mL) to US Cups</a><a class="conversion-card" role="listitem" href="cup-us-to-cup-metric/">US Cups to Metric Cups (250 mL)</a><a class="conversion-card" role="listitem" href="tablespoon-uk-to-metric-teaspoons/">UK Tablespoons (15 mL) to Teaspoons</a><a class="conversion-card" role="listitem" href="deciliters-to-milliliters/">Deciliters to Milliliters</a><a class="conversion-card" role="listitem" href="deciliters-to-us-cups/">Deciliters to US Cups</a><a class="conversion-card" role="listitem" href="us-cups-to-deciliters/">US Cups to Deciliters</a><a class="conversion-card" role="listitem" href="dessertspoons-to-metric-teaspoons/">Dessertspoons to Teaspoons</a></div>
+      </section>
+
+      <script>
+        window.__categoryConversions = [{"slug":"cup-us-to-dash","title":"Cups to Dashs","href":"cup-us-to-dash/"},{"slug":"cup-us-to-fluid-ounce-us","title":"Cups to Fluid ounces","href":"cup-us-to-fluid-ounce-us/"},{"slug":"cup-us-to-gallon-us","title":"Cups to Gallons","href":"cup-us-to-gallon-us/"},{"slug":"cup-us-to-liter","title":"Cups to Liters","href":"cup-us-to-liter/"},{"slug":"cup-us-to-cup-metric","title":"Cups to Metric cups","href":"cup-us-to-cup-metric/"},{"slug":"cup-us-to-tablespoon-metric","title":"Cups to Metric tablespoons","href":"cup-us-to-tablespoon-metric/"},{"slug":"cup-us-to-teaspoon-metric","title":"Cups to Metric teaspoons","href":"cup-us-to-teaspoon-metric/"},{"slug":"cup-us-to-milliliter","title":"Cups to Milliliters","href":"cup-us-to-milliliter/"},{"slug":"cup-us-to-pinch","title":"Cups to Pinches","href":"cup-us-to-pinch/"},{"slug":"cup-us-to-pint-us","title":"Cups to Pints","href":"cup-us-to-pint-us/"},{"slug":"cup-us-to-quart-us","title":"Cups to Quarts","href":"cup-us-to-quart-us/"},{"slug":"cup-us-to-tablespoon-us","title":"Cups to Tablespoons","href":"cup-us-to-tablespoon-us/"},{"slug":"cup-us-to-teaspoon-us","title":"Cups to Teaspoons","href":"cup-us-to-teaspoon-us/"},{"slug":"dash-to-cup-us","title":"Dashs to Cups","href":"dash-to-cup-us/"},{"slug":"dash-to-fluid-ounce-us","title":"Dashs to Fluid ounces","href":"dash-to-fluid-ounce-us/"},{"slug":"dash-to-gallon-us","title":"Dashs to Gallons","href":"dash-to-gallon-us/"},{"slug":"dash-to-liter","title":"Dashs to Liters","href":"dash-to-liter/"},{"slug":"dash-to-cup-metric","title":"Dashs to Metric cups","href":"dash-to-cup-metric/"},{"slug":"dash-to-tablespoon-metric","title":"Dashs to Metric tablespoons","href":"dash-to-tablespoon-metric/"},{"slug":"dash-to-teaspoon-metric","title":"Dashs to Metric teaspoons","href":"dash-to-teaspoon-metric/"},{"slug":"dash-to-milliliter","title":"Dashs to Milliliters","href":"dash-to-milliliter/"},{"slug":"dash-to-pinch","title":"Dashs to Pinches","href":"dash-to-pinch/"},{"slug":"dash-to-pint-us","title":"Dashs to Pints","href":"dash-to-pint-us/"},{"slug":"dash-to-quart-us","title":"Dashs to Quarts","href":"dash-to-quart-us/"},{"slug":"dash-to-tablespoon-us","title":"Dashs to Tablespoons","href":"dash-to-tablespoon-us/"},{"slug":"dash-to-teaspoon-us","title":"Dashs to Teaspoons","href":"dash-to-teaspoon-us/"},{"slug":"fluid-ounce-us-to-cup-us","title":"Fluid ounces to Cups","href":"fluid-ounce-us-to-cup-us/"},{"slug":"fluid-ounce-us-to-dash","title":"Fluid ounces to Dashs","href":"fluid-ounce-us-to-dash/"},{"slug":"fluid-ounce-us-to-gallon-us","title":"Fluid ounces to Gallons","href":"fluid-ounce-us-to-gallon-us/"},{"slug":"fluid-ounce-us-to-liter","title":"Fluid ounces to Liters","href":"fluid-ounce-us-to-liter/"},{"slug":"fluid-ounce-us-to-cup-metric","title":"Fluid ounces to Metric cups","href":"fluid-ounce-us-to-cup-metric/"},{"slug":"fluid-ounce-us-to-tablespoon-metric","title":"Fluid ounces to Metric tablespoons","href":"fluid-ounce-us-to-tablespoon-metric/"},{"slug":"fluid-ounce-us-to-teaspoon-metric","title":"Fluid ounces to Metric teaspoons","href":"fluid-ounce-us-to-teaspoon-metric/"},{"slug":"fluid-ounce-us-to-milliliter","title":"Fluid ounces to Milliliters","href":"fluid-ounce-us-to-milliliter/"},{"slug":"fluid-ounce-us-to-pinch","title":"Fluid ounces to Pinches","href":"fluid-ounce-us-to-pinch/"},{"slug":"fluid-ounce-us-to-pint-us","title":"Fluid ounces to Pints","href":"fluid-ounce-us-to-pint-us/"},{"slug":"fluid-ounce-us-to-quart-us","title":"Fluid ounces to Quarts","href":"fluid-ounce-us-to-quart-us/"},{"slug":"fluid-ounce-us-to-tablespoon-us","title":"Fluid ounces to Tablespoons","href":"fluid-ounce-us-to-tablespoon-us/"},{"slug":"fluid-ounce-us-to-teaspoon-us","title":"Fluid ounces to Teaspoons","href":"fluid-ounce-us-to-teaspoon-us/"},{"slug":"gallon-us-to-cup-us","title":"Gallons to Cups","href":"gallon-us-to-cup-us/"},{"slug":"gallon-us-to-dash","title":"Gallons to Dashs","href":"gallon-us-to-dash/"},{"slug":"gallon-us-to-fluid-ounce-us","title":"Gallons to Fluid ounces","href":"gallon-us-to-fluid-ounce-us/"},{"slug":"gallon-us-to-liter","title":"Gallons to Liters","href":"gallon-us-to-liter/"},{"slug":"gallon-us-to-cup-metric","title":"Gallons to Metric cups","href":"gallon-us-to-cup-metric/"},{"slug":"gallon-us-to-tablespoon-metric","title":"Gallons to Metric tablespoons","href":"gallon-us-to-tablespoon-metric/"},{"slug":"gallon-us-to-teaspoon-metric","title":"Gallons to Metric teaspoons","href":"gallon-us-to-teaspoon-metric/"},{"slug":"gallon-us-to-milliliter","title":"Gallons to Milliliters","href":"gallon-us-to-milliliter/"},{"slug":"gallon-us-to-pinch","title":"Gallons to Pinches","href":"gallon-us-to-pinch/"},{"slug":"gallon-us-to-pint-us","title":"Gallons to Pints","href":"gallon-us-to-pint-us/"},{"slug":"gallon-us-to-quart-us","title":"Gallons to Quarts","href":"gallon-us-to-quart-us/"},{"slug":"gallon-us-to-tablespoon-us","title":"Gallons to Tablespoons","href":"gallon-us-to-tablespoon-us/"},{"slug":"gallon-us-to-teaspoon-us","title":"Gallons to Teaspoons","href":"gallon-us-to-teaspoon-us/"},{"slug":"gram-to-kilogram","title":"Grams to Kilograms","href":"gram-to-kilogram/"},{"slug":"gram-to-milligram","title":"Grams to Milligrams","href":"gram-to-milligram/"},{"slug":"gram-to-ounce","title":"Grams to Ounces","href":"gram-to-ounce/"},{"slug":"gram-to-pound","title":"Grams to Pounds","href":"gram-to-pound/"},{"slug":"kilogram-to-gram","title":"Kilograms to Grams","href":"kilogram-to-gram/"},{"slug":"kilogram-to-milligram","title":"Kilograms to Milligrams","href":"kilogram-to-milligram/"},{"slug":"kilogram-to-ounce","title":"Kilograms to Ounces","href":"kilogram-to-ounce/"},{"slug":"kilogram-to-pound","title":"Kilograms to Pounds","href":"kilogram-to-pound/"},{"slug":"liter-to-cup-us","title":"Liters to Cups","href":"liter-to-cup-us/"},{"slug":"liter-to-dash","title":"Liters to Dashs","href":"liter-to-dash/"},{"slug":"liter-to-fluid-ounce-us","title":"Liters to Fluid ounces","href":"liter-to-fluid-ounce-us/"},{"slug":"liter-to-gallon-us","title":"Liters to Gallons","href":"liter-to-gallon-us/"},{"slug":"liter-to-cup-metric","title":"Liters to Metric cups","href":"liter-to-cup-metric/"},{"slug":"liter-to-tablespoon-metric","title":"Liters to Metric tablespoons","href":"liter-to-tablespoon-metric/"},{"slug":"liter-to-teaspoon-metric","title":"Liters to Metric teaspoons","href":"liter-to-teaspoon-metric/"},{"slug":"liter-to-milliliter","title":"Liters to Milliliters","href":"liter-to-milliliter/"},{"slug":"liter-to-pinch","title":"Liters to Pinches","href":"liter-to-pinch/"},{"slug":"liter-to-pint-us","title":"Liters to Pints","href":"liter-to-pint-us/"},{"slug":"liter-to-quart-us","title":"Liters to Quarts","href":"liter-to-quart-us/"},{"slug":"liter-to-tablespoon-us","title":"Liters to Tablespoons","href":"liter-to-tablespoon-us/"},{"slug":"liter-to-teaspoon-us","title":"Liters to Teaspoons","href":"liter-to-teaspoon-us/"},{"slug":"cup-metric-to-cup-us","title":"Metric cups to Cups","href":"cup-metric-to-cup-us/"},{"slug":"cup-metric-to-dash","title":"Metric cups to Dashs","href":"cup-metric-to-dash/"},{"slug":"cup-metric-to-fluid-ounce-us","title":"Metric cups to Fluid ounces","href":"cup-metric-to-fluid-ounce-us/"},{"slug":"cup-metric-to-gallon-us","title":"Metric cups to Gallons","href":"cup-metric-to-gallon-us/"},{"slug":"cup-metric-to-liter","title":"Metric cups to Liters","href":"cup-metric-to-liter/"},{"slug":"cup-metric-to-tablespoon-metric","title":"Metric cups to Metric tablespoons","href":"cup-metric-to-tablespoon-metric/"},{"slug":"cup-metric-to-teaspoon-metric","title":"Metric cups to Metric teaspoons","href":"cup-metric-to-teaspoon-metric/"},{"slug":"cup-metric-to-milliliter","title":"Metric cups to Milliliters","href":"cup-metric-to-milliliter/"},{"slug":"cup-metric-to-pinch","title":"Metric cups to Pinches","href":"cup-metric-to-pinch/"},{"slug":"cup-metric-to-pint-us","title":"Metric cups to Pints","href":"cup-metric-to-pint-us/"},{"slug":"cup-metric-to-quart-us","title":"Metric cups to Quarts","href":"cup-metric-to-quart-us/"},{"slug":"cup-metric-to-tablespoon-us","title":"Metric cups to Tablespoons","href":"cup-metric-to-tablespoon-us/"},{"slug":"cup-metric-to-teaspoon-us","title":"Metric cups to Teaspoons","href":"cup-metric-to-teaspoon-us/"},{"slug":"tablespoon-metric-to-cup-us","title":"Metric tablespoons to Cups","href":"tablespoon-metric-to-cup-us/"},{"slug":"tablespoon-metric-to-dash","title":"Metric tablespoons to Dashs","href":"tablespoon-metric-to-dash/"},{"slug":"tablespoon-metric-to-fluid-ounce-us","title":"Metric tablespoons to Fluid ounces","href":"tablespoon-metric-to-fluid-ounce-us/"},{"slug":"tablespoon-metric-to-gallon-us","title":"Metric tablespoons to Gallons","href":"tablespoon-metric-to-gallon-us/"},{"slug":"tablespoon-metric-to-liter","title":"Metric tablespoons to Liters","href":"tablespoon-metric-to-liter/"},{"slug":"tablespoon-metric-to-cup-metric","title":"Metric tablespoons to Metric cups","href":"tablespoon-metric-to-cup-metric/"},{"slug":"tablespoon-metric-to-teaspoon-metric","title":"Metric tablespoons to Metric teaspoons","href":"tablespoon-metric-to-teaspoon-metric/"},{"slug":"tablespoon-metric-to-milliliter","title":"Metric tablespoons to Milliliters","href":"tablespoon-metric-to-milliliter/"},{"slug":"tablespoon-metric-to-pinch","title":"Metric tablespoons to Pinches","href":"tablespoon-metric-to-pinch/"},{"slug":"tablespoon-metric-to-pint-us","title":"Metric tablespoons to Pints","href":"tablespoon-metric-to-pint-us/"},{"slug":"tablespoon-metric-to-quart-us","title":"Metric tablespoons to Quarts","href":"tablespoon-metric-to-quart-us/"},{"slug":"tablespoon-metric-to-tablespoon-us","title":"Metric tablespoons to Tablespoons","href":"tablespoon-metric-to-tablespoon-us/"},{"slug":"tablespoon-metric-to-teaspoon-us","title":"Metric tablespoons to Teaspoons","href":"tablespoon-metric-to-teaspoon-us/"},{"slug":"teaspoon-metric-to-cup-us","title":"Metric teaspoons to Cups","href":"teaspoon-metric-to-cup-us/"},{"slug":"teaspoon-metric-to-dash","title":"Metric teaspoons to Dashs","href":"teaspoon-metric-to-dash/"},{"slug":"teaspoon-metric-to-fluid-ounce-us","title":"Metric teaspoons to Fluid ounces","href":"teaspoon-metric-to-fluid-ounce-us/"},{"slug":"teaspoon-metric-to-gallon-us","title":"Metric teaspoons to Gallons","href":"teaspoon-metric-to-gallon-us/"},{"slug":"teaspoon-metric-to-liter","title":"Metric teaspoons to Liters","href":"teaspoon-metric-to-liter/"},{"slug":"teaspoon-metric-to-cup-metric","title":"Metric teaspoons to Metric cups","href":"teaspoon-metric-to-cup-metric/"},{"slug":"teaspoon-metric-to-tablespoon-metric","title":"Metric teaspoons to Metric tablespoons","href":"teaspoon-metric-to-tablespoon-metric/"},{"slug":"teaspoon-metric-to-milliliter","title":"Metric teaspoons to Milliliters","href":"teaspoon-metric-to-milliliter/"},{"slug":"teaspoon-metric-to-pinch","title":"Metric teaspoons to Pinches","href":"teaspoon-metric-to-pinch/"},{"slug":"teaspoon-metric-to-pint-us","title":"Metric teaspoons to Pints","href":"teaspoon-metric-to-pint-us/"},{"slug":"teaspoon-metric-to-quart-us","title":"Metric teaspoons to Quarts","href":"teaspoon-metric-to-quart-us/"},{"slug":"teaspoon-metric-to-tablespoon-us","title":"Metric teaspoons to Tablespoons","href":"teaspoon-metric-to-tablespoon-us/"},{"slug":"teaspoon-metric-to-teaspoon-us","title":"Metric teaspoons to Teaspoons","href":"teaspoon-metric-to-teaspoon-us/"},{"slug":"milligram-to-gram","title":"Milligrams to Grams","href":"milligram-to-gram/"},{"slug":"milligram-to-kilogram","title":"Milligrams to Kilograms","href":"milligram-to-kilogram/"},{"slug":"milligram-to-ounce","title":"Milligrams to Ounces","href":"milligram-to-ounce/"},{"slug":"milligram-to-pound","title":"Milligrams to Pounds","href":"milligram-to-pound/"},{"slug":"milliliter-to-cup-us","title":"Milliliters to Cups","href":"milliliter-to-cup-us/"},{"slug":"milliliter-to-dash","title":"Milliliters to Dashs","href":"milliliter-to-dash/"},{"slug":"milliliter-to-fluid-ounce-us","title":"Milliliters to Fluid ounces","href":"milliliter-to-fluid-ounce-us/"},{"slug":"milliliter-to-gallon-us","title":"Milliliters to Gallons","href":"milliliter-to-gallon-us/"},{"slug":"milliliter-to-liter","title":"Milliliters to Liters","href":"milliliter-to-liter/"},{"slug":"milliliter-to-cup-metric","title":"Milliliters to Metric cups","href":"milliliter-to-cup-metric/"},{"slug":"milliliter-to-tablespoon-metric","title":"Milliliters to Metric tablespoons","href":"milliliter-to-tablespoon-metric/"},{"slug":"milliliter-to-teaspoon-metric","title":"Milliliters to Metric teaspoons","href":"milliliter-to-teaspoon-metric/"},{"slug":"milliliter-to-pinch","title":"Milliliters to Pinches","href":"milliliter-to-pinch/"},{"slug":"milliliter-to-pint-us","title":"Milliliters to Pints","href":"milliliter-to-pint-us/"},{"slug":"milliliter-to-quart-us","title":"Milliliters to Quarts","href":"milliliter-to-quart-us/"},{"slug":"milliliter-to-tablespoon-us","title":"Milliliters to Tablespoons","href":"milliliter-to-tablespoon-us/"},{"slug":"milliliter-to-teaspoon-us","title":"Milliliters to Teaspoons","href":"milliliter-to-teaspoon-us/"},{"slug":"ounce-to-gram","title":"Ounces to Grams","href":"ounce-to-gram/"},{"slug":"ounce-to-kilogram","title":"Ounces to Kilograms","href":"ounce-to-kilogram/"},{"slug":"ounce-to-milligram","title":"Ounces to Milligrams","href":"ounce-to-milligram/"},{"slug":"ounce-to-pound","title":"Ounces to Pounds","href":"ounce-to-pound/"},{"slug":"pinch-to-cup-us","title":"Pinches to Cups","href":"pinch-to-cup-us/"},{"slug":"pinch-to-dash","title":"Pinches to Dashs","href":"pinch-to-dash/"},{"slug":"pinch-to-fluid-ounce-us","title":"Pinches to Fluid ounces","href":"pinch-to-fluid-ounce-us/"},{"slug":"pinch-to-gallon-us","title":"Pinches to Gallons","href":"pinch-to-gallon-us/"},{"slug":"pinch-to-liter","title":"Pinches to Liters","href":"pinch-to-liter/"},{"slug":"pinch-to-cup-metric","title":"Pinches to Metric cups","href":"pinch-to-cup-metric/"},{"slug":"pinch-to-tablespoon-metric","title":"Pinches to Metric tablespoons","href":"pinch-to-tablespoon-metric/"},{"slug":"pinch-to-teaspoon-metric","title":"Pinches to Metric teaspoons","href":"pinch-to-teaspoon-metric/"},{"slug":"pinch-to-milliliter","title":"Pinches to Milliliters","href":"pinch-to-milliliter/"},{"slug":"pinch-to-pint-us","title":"Pinches to Pints","href":"pinch-to-pint-us/"},{"slug":"pinch-to-quart-us","title":"Pinches to Quarts","href":"pinch-to-quart-us/"},{"slug":"pinch-to-tablespoon-us","title":"Pinches to Tablespoons","href":"pinch-to-tablespoon-us/"},{"slug":"pinch-to-teaspoon-us","title":"Pinches to Teaspoons","href":"pinch-to-teaspoon-us/"},{"slug":"pint-us-to-cup-us","title":"Pints to Cups","href":"pint-us-to-cup-us/"},{"slug":"pint-us-to-dash","title":"Pints to Dashs","href":"pint-us-to-dash/"},{"slug":"pint-us-to-fluid-ounce-us","title":"Pints to Fluid ounces","href":"pint-us-to-fluid-ounce-us/"},{"slug":"pint-us-to-gallon-us","title":"Pints to Gallons","href":"pint-us-to-gallon-us/"},{"slug":"pint-us-to-liter","title":"Pints to Liters","href":"pint-us-to-liter/"},{"slug":"pint-us-to-cup-metric","title":"Pints to Metric cups","href":"pint-us-to-cup-metric/"},{"slug":"pint-us-to-tablespoon-metric","title":"Pints to Metric tablespoons","href":"pint-us-to-tablespoon-metric/"},{"slug":"pint-us-to-teaspoon-metric","title":"Pints to Metric teaspoons","href":"pint-us-to-teaspoon-metric/"},{"slug":"pint-us-to-milliliter","title":"Pints to Milliliters","href":"pint-us-to-milliliter/"},{"slug":"pint-us-to-pinch","title":"Pints to Pinches","href":"pint-us-to-pinch/"},{"slug":"pint-us-to-quart-us","title":"Pints to Quarts","href":"pint-us-to-quart-us/"},{"slug":"pint-us-to-tablespoon-us","title":"Pints to Tablespoons","href":"pint-us-to-tablespoon-us/"},{"slug":"pint-us-to-teaspoon-us","title":"Pints to Teaspoons","href":"pint-us-to-teaspoon-us/"},{"slug":"pound-to-gram","title":"Pounds to Grams","href":"pound-to-gram/"},{"slug":"pound-to-kilogram","title":"Pounds to Kilograms","href":"pound-to-kilogram/"},{"slug":"pound-to-milligram","title":"Pounds to Milligrams","href":"pound-to-milligram/"},{"slug":"pound-to-ounce","title":"Pounds to Ounces","href":"pound-to-ounce/"},{"slug":"quart-us-to-cup-us","title":"Quarts to Cups","href":"quart-us-to-cup-us/"},{"slug":"quart-us-to-dash","title":"Quarts to Dashs","href":"quart-us-to-dash/"},{"slug":"quart-us-to-fluid-ounce-us","title":"Quarts to Fluid ounces","href":"quart-us-to-fluid-ounce-us/"},{"slug":"quart-us-to-gallon-us","title":"Quarts to Gallons","href":"quart-us-to-gallon-us/"},{"slug":"quart-us-to-liter","title":"Quarts to Liters","href":"quart-us-to-liter/"},{"slug":"quart-us-to-cup-metric","title":"Quarts to Metric cups","href":"quart-us-to-cup-metric/"},{"slug":"quart-us-to-tablespoon-metric","title":"Quarts to Metric tablespoons","href":"quart-us-to-tablespoon-metric/"},{"slug":"quart-us-to-teaspoon-metric","title":"Quarts to Metric teaspoons","href":"quart-us-to-teaspoon-metric/"},{"slug":"quart-us-to-milliliter","title":"Quarts to Milliliters","href":"quart-us-to-milliliter/"},{"slug":"quart-us-to-pinch","title":"Quarts to Pinches","href":"quart-us-to-pinch/"},{"slug":"quart-us-to-pint-us","title":"Quarts to Pints","href":"quart-us-to-pint-us/"},{"slug":"quart-us-to-tablespoon-us","title":"Quarts to Tablespoons","href":"quart-us-to-tablespoon-us/"},{"slug":"quart-us-to-teaspoon-us","title":"Quarts to Teaspoons","href":"quart-us-to-teaspoon-us/"},{"slug":"tablespoon-us-to-cup-us","title":"Tablespoons to Cups","href":"tablespoon-us-to-cup-us/"},{"slug":"tablespoon-us-to-dash","title":"Tablespoons to Dashs","href":"tablespoon-us-to-dash/"},{"slug":"tablespoon-us-to-fluid-ounce-us","title":"Tablespoons to Fluid ounces","href":"tablespoon-us-to-fluid-ounce-us/"},{"slug":"tablespoon-us-to-gallon-us","title":"Tablespoons to Gallons","href":"tablespoon-us-to-gallon-us/"},{"slug":"tablespoon-us-to-liter","title":"Tablespoons to Liters","href":"tablespoon-us-to-liter/"},{"slug":"tablespoon-us-to-cup-metric","title":"Tablespoons to Metric cups","href":"tablespoon-us-to-cup-metric/"},{"slug":"tablespoon-us-to-tablespoon-metric","title":"Tablespoons to Metric tablespoons","href":"tablespoon-us-to-tablespoon-metric/"},{"slug":"tablespoon-us-to-teaspoon-metric","title":"Tablespoons to Metric teaspoons","href":"tablespoon-us-to-teaspoon-metric/"},{"slug":"tablespoon-us-to-milliliter","title":"Tablespoons to Milliliters","href":"tablespoon-us-to-milliliter/"},{"slug":"tablespoon-us-to-pinch","title":"Tablespoons to Pinches","href":"tablespoon-us-to-pinch/"},{"slug":"tablespoon-us-to-pint-us","title":"Tablespoons to Pints","href":"tablespoon-us-to-pint-us/"},{"slug":"tablespoon-us-to-quart-us","title":"Tablespoons to Quarts","href":"tablespoon-us-to-quart-us/"},{"slug":"tablespoon-us-to-teaspoon-us","title":"Tablespoons to Teaspoons","href":"tablespoon-us-to-teaspoon-us/"},{"slug":"teaspoon-us-to-cup-us","title":"Teaspoons to Cups","href":"teaspoon-us-to-cup-us/"},{"slug":"teaspoon-us-to-dash","title":"Teaspoons to Dashs","href":"teaspoon-us-to-dash/"},{"slug":"teaspoon-us-to-fluid-ounce-us","title":"Teaspoons to Fluid ounces","href":"teaspoon-us-to-fluid-ounce-us/"},{"slug":"teaspoon-us-to-gallon-us","title":"Teaspoons to Gallons","href":"teaspoon-us-to-gallon-us/"},{"slug":"teaspoon-us-to-liter","title":"Teaspoons to Liters","href":"teaspoon-us-to-liter/"},{"slug":"teaspoon-us-to-cup-metric","title":"Teaspoons to Metric cups","href":"teaspoon-us-to-cup-metric/"},{"slug":"teaspoon-us-to-tablespoon-metric","title":"Teaspoons to Metric tablespoons","href":"teaspoon-us-to-tablespoon-metric/"},{"slug":"teaspoon-us-to-teaspoon-metric","title":"Teaspoons to Metric teaspoons","href":"teaspoon-us-to-teaspoon-metric/"},{"slug":"teaspoon-us-to-milliliter","title":"Teaspoons to Milliliters","href":"teaspoon-us-to-milliliter/"},{"slug":"teaspoon-us-to-pinch","title":"Teaspoons to Pinches","href":"teaspoon-us-to-pinch/"},{"slug":"teaspoon-us-to-pint-us","title":"Teaspoons to Pints","href":"teaspoon-us-to-pint-us/"},{"slug":"teaspoon-us-to-quart-us","title":"Teaspoons to Quarts","href":"teaspoon-us-to-quart-us/"},{"slug":"teaspoon-us-to-tablespoon-us","title":"Teaspoons to Tablespoons","href":"teaspoon-us-to-tablespoon-us/"}];
+        (function () {
+          const data = window.__categoryConversions || [];
+          const grid = document.getElementById('allConversionsGrid');
+          const search = document.getElementById('allConversionsSearch');
+          const count = document.getElementById('allConversionsCount');
+          if (!grid) return;
+          var hasFiltered = false;
+          function render(filter) {
+            const term = (filter || '').trim().toLowerCase();
+            if (!term) {
+              if (hasFiltered) {
+                grid.innerHTML = data.map((item) =>
+                  '<a class="conversion-card" role="listitem" href="' + item.href + '">' + item.title + '</a>'
+                ).join('');
+                hasFiltered = false; if (window.ucHubCardsChanged) window.ucHubCardsChanged();
+              }
+              if (count) {
+                count.textContent = window.ucHubCount ? window.ucHubCount(data.length, data.length) : data.length + ' of ' + data.length + ' conversions shown';
+              }
+              return;
+            }
+            const hubMatch = window.ucHubSearchMatcher ? window.ucHubSearchMatcher(term) : null;
+            const filtered = data.filter((item) => hubMatch ? hubMatch(item) : item.title.toLowerCase().includes(term));
+            grid.innerHTML = filtered.map((item) =>
+              '<a class="conversion-card" role="listitem" href="' + item.href + '">' + item.title + '</a>'
+            ).join('');
+            hasFiltered = true; if (window.ucHubCardsChanged) window.ucHubCardsChanged();
+            if (count) {
+              count.textContent = window.ucHubCount ? window.ucHubCount(filtered.length, data.length) : filtered.length + ' of ' + data.length + ' conversions shown';
+            }
+          }
+          if (search) {
+            search.addEventListener('input', function () { render(search.value); });
+          }
+        })();
+      </script>
+
+
+      <section class="seo-content">
+          
+
+          
+
+                    <article class="seo-article seo-intro">
+            <h2>About Cooking Conversion</h2>
+            <p>Cooking conversions bridge the volume-based measuring tradition common in US recipes, cups, tablespoons, and teaspoons, with the weight-based tradition common in most of the rest of the world, grams and kilograms. This difference isn&#x27;t just a matter of units; it reflects two genuinely different approaches to measuring ingredients. Volume measurements are quick and require no scale, but they can be inconsistent for ingredients like flour that compress or settle differently depending on how they&#x27;re scooped. Weight measurements are more precise and repeatable, which is why professional and international recipes tend to specify grams.</p>
+            <p>Because a cup of flour and a cup of sugar don&#x27;t weigh the same (flour is lighter and fluffier per volume than granulated sugar), converting cooking measurements between volume and weight isn&#x27;t a single universal factor the way converting cups to milliliters is; it depends on the specific ingredient&#x27;s density. This converter handles the straightforward volume-to-volume and weight-to-weight conversions precisely (cups to milliliters, ounces to grams), which cover the majority of recipe conversion needs, while ingredient-specific volume-to-weight conversions require an ingredient&#x27;s particular density to convert accurately.</p>
+            <p>Because recipe sources increasingly cross international lines, a food blog written in the UK, a cookbook translated from French, a recipe shared from an Australian home cook, reliably converting cooking measurements has become a practical everyday skill for anyone who cooks from a variety of sources. Beyond the basic volume and weight conversions this tool provides, experienced cooks also learn to recognize which conversions are exact (like cups to milliliters) and which require an ingredient-specific density figure (like converting a cup of flour to grams), a distinction that helps avoid recipe results that don&#x27;t turn out as expected.</p>
+            <p>When adapting a recipe from another country, it&#x27;s worth checking whether ingredient quantities are given by volume or by weight, since a reliable conversion for liquid or volume-based measurements (like cups to milliliters) won&#x27;t correctly handle a dry ingredient&#x27;s weight-to-volume relationship without also knowing that ingredient&#x27;s specific density.</p>
+          </article>
+
+          <article class="seo-article seo-quick-facts">
+            <h2>Quick Facts</h2>
+            <ul class="seo-feature-list"><li>US standard: cup, tablespoon, teaspoon</li><li>Metric standard: milliliter and gram</li><li>Oven temperature: Fahrenheit and Celsius</li><li>Common industries<ul class="seo-feature-list"><li>Home cooking</li><li>Professional kitchens</li><li>Recipe publishing</li><li>Nutrition</li></ul></li></ul>
+          </article>
+
+          <section class="page-grid seo-reference-grid">
+            <article class="page-card">
+              <h2>Common Cooking Measurements</h2>
+              <p>Cooking measurements combine standard volume units (cups, milliliters) and weight units (grams, ounces), since recipes are measured both ways depending on region and ingredient.</p>
+              <div class="admin-table-wrap">
+                <table class="admin-table">
+                  <thead><tr><th>Unit</th><th>Symbol</th><th>Equal to</th></tr></thead>
+                  <tbody>
+                  <tr><td>Teaspoon</td><td>tsp</td><td>4.92892 mL</td></tr>
+                  <tr><td>Tablespoon</td><td>tbsp</td><td>14.7868 mL (3 tsp)</td></tr>
+                  <tr><td>US Cup</td><td>cup</td><td>236.588 mL</td></tr>
+                  <tr><td>Fluid ounce</td><td>fl oz</td><td>29.5735 mL</td></tr>
+                  <tr><td>Ounce (weight)</td><td>oz</td><td>28.3495 g</td></tr>
+                  <tr><td>Pound (weight)</td><td>lb</td><td>453.592 g</td></tr>
+                  </tbody>
+                </table>
+              </div>
+            </article>
+            <article class="page-card">
+              <h2>Conversion Formulas</h2>
+              <ul>
+              <li>Teaspoons to milliliters: multiply by 4.92892</li>
+              <li>Tablespoons to milliliters: multiply by 14.7868</li>
+              <li>US cups to milliliters: multiply by 236.588</li>
+              <li>Ounces (weight) to grams: multiply by 28.3495</li>
+              <li>Cups to tablespoons: multiply by 16</li>
+              </ul>
+            </article>
+            <article class="page-card">
+              <h2>Practical Examples</h2>
+              <ul>
+              <li>1 cup of liquid equals about 236.6 mL, or 16 tablespoons.</li>
+              <li>1 tablespoon equals 3 teaspoons, or about 14.79 mL.</li>
+              <li>8 oz of butter (by weight) equals about 226.8 g, since 8 × 28.3495 ≈ 226.8.</li>
+              <li>1/4 cup equals 4 tablespoons, or about 59.15 mL.</li>
+              </ul>
+            </article>
+          </section>
+
+          <section class="in-content-ad adsense-placeholder" data-ad-placement="content-middle" aria-label="Middle advertisement placeholder">
+            <span>Advertisement</span>
+            <strong>Ad slot: content middle (728x90)</strong>
+            <p>Reserved between the cards and the FAQ so the page stays balanced.</p>
+          </section>
+
+          <section class="seo-faq" aria-label="FAQ">
+            <h2>Frequently asked questions</h2>
+            <div class="faq-item">
+              <h3>Why do US recipes use cups while European recipes use grams?</h3>
+              <p>US cooking developed around volume measuring tools (cups, spoons) that don&#x27;t require a scale, while European and professional baking traditions favor weight measurement with a scale for greater precision and consistency, especially in baking, where ingredient ratios matter a great deal.</p>
+            </div>
+            <div class="faq-item">
+              <h3>Can I convert a cup of flour to grams the same way as a cup of water?</h3>
+              <p>No. A cup measures volume, and different ingredients have different densities, so a cup of flour (about 120-125 g) weighs much less than a cup of granulated sugar (about 200 g) or a cup of water (about 236.6 g, since water&#x27;s density is very close to 1 g/mL). Volume-to-weight conversion requires knowing the specific ingredient&#x27;s density, not just a general volume conversion factor.</p>
+            </div>
+            <div class="faq-item">
+              <h3>How many tablespoons are in a cup?</h3>
+              <p>There are exactly 16 tablespoons in a US cup, and 3 teaspoons in each tablespoon, making 48 teaspoons per cup.</p>
+            </div>
+            <div class="faq-item">
+              <h3>What is the difference between a fluid ounce and a weight ounce?</h3>
+              <p>A fluid ounce measures volume (about 29.57 mL), while a weight ounce measures mass (about 28.35 g). They happen to have similar names and roughly similar magnitude for water-like liquids, but they measure fundamentally different properties and aren&#x27;t interchangeable for denser or lighter ingredients.</p>
+            </div>
+            <div class="faq-item">
+              <h3>Why is precise measurement more important in baking than in general cooking?</h3>
+              <p>Baking relies on precise chemical ratios between flour, liquid, fat, and leavening agents to produce the right texture and rise, so small measurement errors can noticeably affect results. General cooking, like soups or sautés, is far more forgiving of approximate measurements, which is part of why bakers favor weight over volume.</p>
+            </div>
+          </section>
+
+          <article class="seo-article seo-unit-usage">
+            <h2>When Should I Use Each Cooking Unit?</h2>
+            <ul class="seo-feature-list"><li><strong>Cup</strong> &mdash; Used in US recipes for volume-based ingredients like flour, sugar, and liquids.</li><li><strong>Gram</strong> &mdash; Used in most of the world, and by professional bakers everywhere, for precise ingredient weight.</li><li><strong>Tablespoon / teaspoon</strong> &mdash; Used for small quantities of spices, leavening agents, and flavorings.</li><li><strong>Milliliter</strong> &mdash; Used internationally for liquid ingredients like oil, milk, and stock.</li></ul>
+          </article>
+
+          <article class="seo-article seo-mistakes">
+            <h2>Common Mistakes</h2>
+            <ul class="seo-feature-list"><li>&#10060; Treating a cup of flour and a cup of sugar as the same weight, when densities differ significantly.</li><li>&#10060; Confusing a US tablespoon with a UK or Australian tablespoon, which use different volumes.</li><li>&#10060; Mixing up teaspoons and tablespoons, a 3x error that can ruin a recipe's leavening or seasoning.</li><li>&#10060; Converting oven temperature between Fahrenheit and Celsius incorrectly, especially near baking-critical ranges.</li></ul>
+          </article>
+
+          <article class="seo-article seo-history">
+            <h2>History</h2>
+            <p>Volume-based cooking measures like the cup and tablespoon grew out of 19th-century American home economics, when standardized recipe writing became popular and cooks needed consistent, easy-to-use kitchen tools rather than precise scales. Fannie Farmer's 1896 cookbook is often credited with popularizing exact cup and spoon measurements in the US, a tradition that stuck even as most of the world moved toward weighing ingredients in grams for better accuracy. Weight-based cooking, standard in Europe and professional baking everywhere, traces back to the same metric reforms that shaped scientific and grocery measurement, since a gram of flour is always a gram of flour regardless of how it's packed into a cup.</p>
+          </article>
+
+          <article class="seo-article seo-industries">
+            <h2>Industry Applications</h2>
+            <ul class="seo-feature-list"><li>Home cooking</li><li>Professional kitchens</li><li>Recipe publishing</li><li>Nutrition</li></ul>
+          </article>
+
+          <article class="seo-article seo-why-convert">
+            <h2>Why Convert Cooking Units?</h2>
+            <p>Recipes sourced internationally often mix volume-based US measurements with metric weights, so cooks need quick, reliable conversion to keep proportions accurate. For ingredient mass in baking, see our <a href="../weight-converter/">Weight converters</a>. For oven settings, see our <a href="../temperature-converter/">Temperature converters</a>.</p>
+          </article>
+
+          <section class="page-grid seo-related-grid">
+            <article class="page-card">
+              <h2>Related Guides</h2>
+              <ul>
+              <li><a href="../metric-vs-imperial.html">Metric vs. Imperial: What&#x27;s the Difference?</a></li>
+              <li><a href="../unit-converter.html">How to Use an Online Unit Converter</a></li>
+              <li><a href="../guides.html">Browse All Guides</a></li>
+              </ul>
+            </article>
+            <article class="page-card">
+              <h2>Related Categories</h2>
+              <ul>
+              <li><a href="../volume-converter/">Volume</a></li>
+              <li><a href="../weight-converter/">Weight</a></li>
+              <li><a href="../temperature-converter/">Temperature</a></li>
+              </ul>
+            </article>
+          </section>
+      </section>
+
+    </main>
+
+  
+  <script>
+    window.__seoPageData = {"slug": "cooking", "category": "cooking", "fromUnitId": "", "toUnitId": "", "value": "1", "title": "Cooking Converter", "description": "Convert cooking volume and mass units used in recipes and nutrition workflows.", "path": "/cooking/", "fromUnit": "", "toUnit": "", "fromSymbol": "", "toSymbol": "", "conversionFactor": "", "reverseFactor": "", "unitDefinitions": [], "relatedConversions": []};
+  </script>
+<script src="../analytics-config.js" defer></script>
+<footer class="site-footer">
+          <div>
+            <a class="brand footer-brand" href="../index.html" aria-label="Universal Converter home">
+              <img src="../logo.svg" alt="" width="32" height="32">
+              <span>Universal Converter</span>
+            </a>
+            <p>Fast conversions for everyday, scientific, engineering, and business units.</p>
+          </div>
+          <nav aria-label="Footer navigation"><a href="../about.html">About</a>
+            <a href="../privacy.html">Privacy</a>
+            <a href="../terms.html">Terms</a>
+            <a href="../contact.html">Contact</a>
+            <a href="../guides.html">Guides</a>
+            <a href="../sitemap.html">Sitemap</a>
+          </nav>
+      </footer>
+</body>
+</html>

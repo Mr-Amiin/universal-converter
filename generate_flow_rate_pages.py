@@ -76,7 +76,7 @@ def get_sitemap_flow_urls():
         rest = u[idx + 3:] if idx != -1 else u
         slash = rest.find("/")
         path = rest[slash:] if slash != -1 else "/"
-        if path == "/flow-rate/" or path.startswith("/flow-rate/"):
+        if path == "/flow-rate-converter/" or path.startswith("/flow-rate-converter/"):
             flow_urls.append(u)
     return flow_urls
 
@@ -263,7 +263,7 @@ def main():
     if has_category_root:
         flow_registry["flow-rate"] = {
             "slug": "flow-rate",
-            "path": "/flow-rate/",
+            "path": "/flow-rate-converter/",
             "category": "flow-rate",
             "fromUnitId": "",
             "toUnitId": "",
