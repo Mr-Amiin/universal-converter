@@ -13,33 +13,33 @@
 // except flow-rate ("flow") and fuel-economy ("fuel_economy"), where the
 // nav URL slug and the internal category id differ.
 const NAV_CATEGORIES = [
-{ href: "/length/", label: "Length", catId: "length" },
-{ href: "/area/", label: "Area", catId: "area" },
-{ href: "/volume/", label: "Volume", catId: "volume" },
-{ href: "/weight/", label: "Weight", catId: "weight" },
-{ href: "/temperature/", label: "Temperature", catId: "temperature" },
-{ href: "/time/", label: "Time", catId: "time" },
-{ href: "/speed/", label: "Speed", catId: "speed" },
-{ href: "/pressure/", label: "Pressure", catId: "pressure" },
-{ href: "/power/", label: "Power", catId: "power" },
-{ href: "/energy/", label: "Energy", catId: "energy" },
-{ href: "/electricity/", label: "Electricity", catId: "electricity" },
-{ href: "/frequency/", label: "Frequency", catId: "frequency" },
-{ href: "/angle/", label: "Angle", catId: "angle" },
-{ href: "/digital/", label: "Digital storage", catId: "digital" },
-{ href: "/currency/", label: "Currency", catId: "currency" },
-{ href: "/density/", label: "Density", catId: "density" },
-{ href: "/flow-rate/", label: "Flow Rate", catId: "flow" },
-{ href: "/agriculture/", label: "Agriculture", catId: "agriculture" },
-{ href: "/astronomy/", label: "Astronomy", catId: "astronomy" },
-{ href: "/chemistry/", label: "Chemistry", catId: "chemistry" },
-{ href: "/cooking/", label: "Cooking", catId: "cooking" },
-{ href: "/engineering/", label: "Engineering", catId: "engineering" },
-{ href: "/force/", label: "Force", catId: "force" },
-{ href: "/fuel-economy/", label: "Fuel Economy", catId: "fuel_economy" },
-{ href: "/radiation/", label: "Radiation", catId: "radiation" },
-{ href: "/scientific/", label: "Scientific", catId: "scientific" },
-{ href: "/torque/", label: "Torque", catId: "torque" }
+{ href: "/length-converter/", label: "Length", catId: "length" },
+{ href: "/area-converter/", label: "Area", catId: "area" },
+{ href: "/volume-converter/", label: "Volume", catId: "volume" },
+{ href: "/weight-converter/", label: "Weight", catId: "weight" },
+{ href: "/temperature-converter/", label: "Temperature", catId: "temperature" },
+{ href: "/time-converter/", label: "Time", catId: "time" },
+{ href: "/speed-converter/", label: "Speed", catId: "speed" },
+{ href: "/pressure-converter/", label: "Pressure", catId: "pressure" },
+{ href: "/power-converter/", label: "Power", catId: "power" },
+{ href: "/energy-converter/", label: "Energy", catId: "energy" },
+{ href: "/electricity-converter/", label: "Electricity", catId: "electricity" },
+{ href: "/frequency-converter/", label: "Frequency", catId: "frequency" },
+{ href: "/angle-converter/", label: "Angle", catId: "angle" },
+{ href: "/digital-converter/", label: "Digital storage", catId: "digital" },
+{ href: "/currency-converter/", label: "Currency", catId: "currency" },
+{ href: "/density-converter/", label: "Density", catId: "density" },
+{ href: "/flow-rate-converter/", label: "Flow Rate", catId: "flow" },
+{ href: "/agriculture-converter/", label: "Agriculture", catId: "agriculture" },
+{ href: "/astronomy-converter/", label: "Astronomy", catId: "astronomy" },
+{ href: "/chemistry-converter/", label: "Chemistry", catId: "chemistry" },
+{ href: "/cooking-converter/", label: "Cooking", catId: "cooking" },
+{ href: "/engineering-converter/", label: "Engineering", catId: "engineering" },
+{ href: "/force-converter/", label: "Force", catId: "force" },
+{ href: "/fuel-economy-converter/", label: "Fuel Economy", catId: "fuel_economy" },
+{ href: "/radiation-converter/", label: "Radiation", catId: "radiation" },
+{ href: "/scientific-converter/", label: "Scientific", catId: "scientific" },
+{ href: "/torque-converter/", label: "Torque", catId: "torque" }
 ];
 function renderCategoryDropdownMenus() {
 const menus = document.querySelectorAll("#categoriesNavMenu, #categoriesNavMenuMobile");
@@ -3388,9 +3388,16 @@ globalSearch.setAttribute("aria-expanded", "false");
 }
 });
 }
+function categoryIdForFolderSlug(slug) {
+const navEntry = NAV_CATEGORIES.find((entry) => entry.href === `/${slug}/`);
+if (navEntry) return navEntry.catId;
+const legacySlugs = { "flow-rate": "flow", "fuel-economy": "fuel_economy" };
+const candidate = legacySlugs[slug] || slug;
+return categoryMap.has(candidate) ? candidate : null;
+}
 function categoryPageUrl(id) {
-const slugs = { flow: "flow-rate", fuel_economy: "fuel-economy" };
-return `/${slugs[id] || id}/`;
+const navEntry = NAV_CATEGORIES.find((entry) => entry.catId === id);
+return navEntry ? navEntry.href : `/${id}-converter/`;
 }
 // Category icons: trusted, predefined inline SVG line icons (24x24 viewBox, Lucide-style:
 // 1.8 stroke, currentColor, round caps/joins). The markup below is a static constant. It is
@@ -3453,14 +3460,13 @@ function seoPageRestrictedCategoryId() {
 if (!document.body || !document.body.classList.contains("seo-page")) return null;
 const landingId = categoryLandingPageId();
 if (landingId) return landingId;
-const idForSlug = { "flow-rate": "flow", "fuel-economy": "fuel_economy" };
 const crumbLinks = document.querySelectorAll(".breadcrumb a[href]");
 for (const a of crumbLinks) {
 const href = a.getAttribute("href") || "";
 const match = href.match(/^\/([a-z0-9-]+)\/?$/i);
 if (!match) continue;
-const candidate = idForSlug[match[1]] || match[1];
-if (categoryMap.has(candidate)) return candidate;
+const candidate = categoryIdForFolderSlug(match[1]);
+if (candidate && categoryMap.has(candidate)) return candidate;
 }
 return null;
 }
@@ -4311,8 +4317,8 @@ const config = seoMap.get(slug) || (lastSlugSegment ? seoMap.get(lastSlugSegment
 // correctly via the same folder hint.
 const pathForFolderHint = preferredPagePath() || window.location.pathname || "";
 const folderHintSegments = pathForFolderHint.split("/").filter(Boolean);
-const folderHintId = folderHintSegments.length > 1 ? folderHintSegments[0] : null;
-const configMatchesFolderHint = !folderHintId || !categoryMap.has(folderHintId) || !config || config.categoryId === folderHintId;
+const folderHintId = folderHintSegments.map(categoryIdForFolderSlug).find(Boolean) || null;
+const configMatchesFolderHint = !folderHintId || !config || config.categoryId === folderHintId;
 if (config && configMatchesFolderHint) {
 return {
 categoryId: config.categoryId,
@@ -4392,7 +4398,7 @@ const splitIndex = conversionSegment.indexOf("-to-");
 const fromToken = conversionSegment.slice(0, splitIndex);
 const toToken = conversionSegment.slice(splitIndex + 4);
 if (!fromToken || !toToken) return null;
-const hintedCategoryId = cleanedSegments.find((segment) => categoryMap.has(segment));
+const hintedCategoryId = cleanedSegments.map(categoryIdForFolderSlug).find(Boolean);
 const hintedCategory = hintedCategoryId ? categoryMap.get(hintedCategoryId) : null;
 const searchOrder = hintedCategory
 ? [hintedCategory, ...categories.filter((category) => category !== hintedCategory)]
@@ -5563,8 +5569,7 @@ sitemapLabelCache.set(key, out);
 return out;
 };
 function sitemapCategoryForSlug(slug) {
-const idForSlug = { "flow-rate": "flow", "fuel-economy": "fuel_economy" };
-return categoryMap.get(idForSlug[slug] || slug) || null;
+return categoryMap.get(categoryIdForFolderSlug(slug) || slug) || null;
 }
 // Static-group labels: direct dictionary hit, else the shared nav words, else
 // "{NAME} Converter" built from a translated category or conversion-pair name.
@@ -6578,8 +6583,7 @@ const linkCard = a.closest(".page-card");
 const linkCardHeading = linkCard && linkCard.querySelector("h2");
 if (linkCardHeading && originalText(linkCardHeading) === "POPULAR Converters") {
 const hubSegments = href.split("/").filter(Boolean);
-const hubIdForSlug = { "flow-rate": "flow", "fuel-economy": "fuel_economy" };
-const hubCategory = hubSegments.length === 1 ? categoryMap.get(hubIdForSlug[hubSegments[0]] || hubSegments[0]) : null;
+const hubCategory = hubSegments.length === 1 ? categoryMap.get(categoryIdForFolderSlug(hubSegments[0]) || hubSegments[0]) : null;
 const hubChrome = seoData.chrome || {};
 if (hubCategory && hubChrome.category_converter_template) {
 setTranslatedText(a, fillTemplateSafe(hubChrome.category_converter_template, { CATEGORY: getCategoryDisplayName(hubCategory) }));
@@ -6600,8 +6604,7 @@ return;
 // "/area/") - translate using the category name only.
 const segments = href.split("/").filter(Boolean);
 if (segments.length === 1) {
-const idForSlug = { "flow-rate": "flow", "fuel-economy": "fuel_economy" };
-const categoryId = idForSlug[segments[0]] || segments[0];
+const categoryId = categoryIdForFolderSlug(segments[0]) || segments[0];
 const category = categoryMap.get(categoryId);
 const chrome = seoData.chrome || {};
 if (category && chrome.all_conversions_prefix) {

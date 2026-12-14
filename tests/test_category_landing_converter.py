@@ -619,7 +619,7 @@ class TestTorqueConverterBrowser(BrowserCase):
 
     def test_only_own_units_in_both_dropdowns(self):
         """2, 3, 4"""
-        page = self.open("/torque/")
+        page = self.open("/torque-converter/")
         registry = self.registry_unit_ids(page, "torque")
         for sel in ("#fromUnit", "#toUnit"):
             ids = page.eval_on_selector_all(f"{sel} option", "o => o.map(x => x.value)")
@@ -666,7 +666,7 @@ class TestTorqueConverterBrowser(BrowserCase):
                 route.fulfill(status=200, content_type="text/html", body=body)
 
             page.route("**/torque/", serve)
-            page.goto(self.base + "/torque/", wait_until="load")
+            page.goto(self.base + "/torque-converter/", wait_until="load")
             page.wait_for_timeout(500)
             state = (
                 page.input_value("#fromValue"), page.input_value("#fromUnit"),
@@ -679,7 +679,7 @@ class TestTorqueConverterBrowser(BrowserCase):
         self.assertEqual(len(set(seen)), 1)
 
     def test_state_is_torque_and_not_length_default(self):
-        page = self.open("/torque/")
+        page = self.open("/torque-converter/")
         self.assertEqual(page.evaluate("window.__getState().categoryId"), "torque")
         self.assertEqual(page.input_value("#fromUnit"), "newton_meter")
         self.assertEqual(page.input_value("#toUnit"), "pound_foot")
@@ -689,14 +689,14 @@ class TestTorqueConverterBrowser(BrowserCase):
         self.assertTrue(math.isclose(float(page.input_value("#toValue")), 0.737562, rel_tol=1e-5))
 
     def test_url_params_cannot_switch_category(self):
-        page = self.open("/torque/?category=length&from=meter&to=foot")
+        page = self.open("/torque-converter/?category=length&from=meter&to=foot")
         ids = page.eval_on_selector_all("#fromUnit option", "o => o.map(x => x.value)")
         self.assertEqual(ids, self.registry_unit_ids(page, "torque"))
         self.assertEqual(page.evaluate("window.__getState().categoryId"), "torque")
 
     def test_representative_conversions(self):
         """5"""
-        page = self.open("/torque/")
+        page = self.open("/torque-converter/")
         cases = [
             ("newton_meter", "pound_foot", "1", 0.737562149277),
             ("pound_foot", "newton_meter", "1", 1.3558179483314),
@@ -714,7 +714,7 @@ class TestTorqueConverterBrowser(BrowserCase):
 
     def test_prefixed_units_round_trip_and_all_pairs_finite(self):
         """4: every unit pairs with every other unit and gives a finite result."""
-        page = self.open("/torque/")
+        page = self.open("/torque-converter/")
         ids = self.registry_unit_ids(page, "torque")
         page.fill("#fromValue", "1")
         for f in ids:
@@ -745,7 +745,7 @@ class TestTorqueConverterBrowser(BrowserCase):
         page.on("pageerror", lambda e: page.errors.append(str(e)))
         page.route("**/*", lambda r: r.abort() if any(k in r.request.url for k in BLOCKED) else r.continue_())
         page.route(re.compile(r"/app\.js(\?.*)?$"), lambda r: r.fulfill(status=200, content_type="application/javascript", body=INSTRUMENTED_APP))
-        page.goto(self.base + "/torque/?category=length&from=meter&to=foot", wait_until="load")
+        page.goto(self.base + "/torque-converter/?category=length&from=meter&to=foot", wait_until="load")
         page.wait_for_timeout(500)
         reg = self.registry_unit_ids(page, "torque")
         # other categories never appear in sidebar, favorites, recent or history
@@ -780,19 +780,19 @@ class TestTorqueConverterBrowser(BrowserCase):
             )
             page.close()
             return sk
-        landing = skeleton("/torque/")
-        seo = skeleton("/torque/newton-meters-to-kilogram-force-meters/")
+        landing = skeleton("/torque-converter/")
+        seo = skeleton("/torque-converter/newton-meters-to-kilogram-force-meters/")
         self.assertEqual(landing, seo)
 
     def test_description_hidden_on_landing_but_not_on_seo_page(self):
-        landing = self.open("/torque/")
+        landing = self.open("/torque-converter/")
         self.assertFalse(landing.is_visible("#activeCategoryDescription"))
         self.assertTrue(landing.is_visible("#favoriteButton"))
         # no extra 728x90 content-top ad slot on the landing page
         self.assertNotIn("content top (728x90)", landing.content())
         self.assertEqual(landing.locator('[data-ad-placement="content-top"]').count(), 0)
         landing.close()
-        seo = self.open("/torque/newton-meters-to-kilogram-force-meters/")
+        seo = self.open("/torque-converter/newton-meters-to-kilogram-force-meters/")
         self.assertTrue(seo.is_visible("#activeCategoryDescription"))
         self.assertEqual(
             seo.inner_text("#activeCategoryDescription"),
@@ -800,14 +800,14 @@ class TestTorqueConverterBrowser(BrowserCase):
         )
 
     def test_swap_button(self):
-        page = self.open("/torque/")
+        page = self.open("/torque-converter/")
         page.click("#swapButton")
         self.assertEqual(page.input_value("#fromUnit"), "pound_foot")
         self.assertEqual(page.input_value("#toUnit"), "newton_meter")
 
     def test_invalid_and_empty_input(self):
         """validation: never shows NaN or throws"""
-        page = self.open("/torque/")
+        page = self.open("/torque-converter/")
         for bad in ("", "abc", "-", "1e999"):
             with self.subTest(bad=bad):
                 page.fill("#fromValue", bad)
@@ -820,7 +820,7 @@ class TestTorqueConverterBrowser(BrowserCase):
         """9"""
         for name, (w, h) in {"desktop": (1280, 900), "tablet": (768, 1024), "mobile": (375, 800)}.items():
             with self.subTest(viewport=name):
-                page = self.open("/torque/", w, h)
+                page = self.open("/torque-converter/", w, h)
                 self.assertTrue(page.is_visible("#fromValue"))
                 self.assertTrue(page.is_visible("#toValue"))
                 self.assertTrue(page.is_visible("#fromUnit"))
@@ -1001,16 +1001,16 @@ class TestExistingPagesUnaffected(BrowserCase):
         return cur_snap
 
     def test_torque_seo_pages_identical_to_head_and_correct(self):
-        snap = self.assert_same_as_head("/torque/newton-meters-to-kilogram-force-meters/")
-        reg = self.registry_unit_ids(self.open("/torque/"), "torque")
+        snap = self.assert_same_as_head("/torque-converter/newton-meters-to-kilogram-force-meters/")
+        reg = self.registry_unit_ids(self.open("/torque-converter/"), "torque")
         self.assertEqual(snap["from_options"], reg)
         self.assertEqual(snap["to_options"], reg)
         self.assertEqual((snap["from"], snap["to"]), ("newton_meter", "kilogram_force_meter"))
         self.assertIn("Torque", snap["sidebar"])
         # the two popular pages affected by the pre-existing bug are still byte-for-byte
         # the same as before (neither fixed nor made worse)
-        self.assert_same_as_head("/torque/newton-meters-to-pound-feet/")
-        self.assert_same_as_head("/torque/pound-feet-to-newton-meters/")
+        self.assert_same_as_head("/torque-converter/newton-meters-to-pound-feet/")
+        self.assert_same_as_head("/torque-converter/pound-feet-to-newton-meters/")
 
     def test_no_seo_page_or_other_landing_file_modified(self):
         """Only app.js, the 27 landing pages and this test file (plus the explicitly listed

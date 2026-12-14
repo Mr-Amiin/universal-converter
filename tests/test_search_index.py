@@ -67,7 +67,7 @@ class SearchIndexGeneratorTest(unittest.TestCase):
         self.assertEqual(self.run_gen(), 0)
         self.assertEqual(
             self.urls(),
-            {"/", "/speed/", "/speed/knot-to-mile-per-hour/", "/speed/mile-per-hour-to-knot/", "/speed/knot-to-kilometer-per-hour/"},
+            {"/", "/speed-converter/", "/speed-converter/knot-to-mile-per-hour/", "/speed-converter/mile-per-hour-to-knot/", "/speed-converter/knot-to-kilometer-per-hour/"},
         )
         manifest, units, _, _ = self.load()
         self.assertEqual(manifest["totals"]["categoryPages"], 3)
@@ -92,9 +92,9 @@ class SearchIndexGeneratorTest(unittest.TestCase):
         (d / "index.html").write_text(page("Knots to mph Converter — kn to mph", f"{BASE}/speed/knot-to-mile-per-hour/"), encoding="utf-8")
         self.assertEqual(self.run_gen(), 0)
         urls = self.urls()
-        for gone in ("/speed/knot-to-foot-per-second/", "/speed/knot-to-mach/", "/speed/knots-to-mph/"):
+        for gone in ("/speed-converter/knot-to-foot-per-second/", "/speed/knot-to-mach/", "/speed/knots-to-mph/"):
             self.assertNotIn(gone, urls)
-        self.assertIn("/speed/knot-to-meter-per-second/", urls)
+        self.assertIn("/speed-converter/knot-to-meter-per-second/", urls)
         manifest, *_ = self.load()
         reasons = manifest["stats"]["excludedByReason"]
         self.assertEqual(reasons.get("noindex"), 1)
@@ -106,9 +106,9 @@ class SearchIndexGeneratorTest(unittest.TestCase):
         d.mkdir()
         (d / "index.html").write_text(page("Knots to yd/s Converter — kn to yd/s", f"{BASE}/knot-to-yard-per-second/"), encoding="utf-8")
         self.assertEqual(self.run_gen("--orphan-canonicals", "exclude"), 0)
-        self.assertNotIn("/speed/knot-to-yard-per-second/", self.urls())
+        self.assertNotIn("/speed-converter/knot-to-yard-per-second/", self.urls())
         self.assertEqual(self.run_gen(), 0)  # default: index under the URL it is really served at
-        self.assertIn("/speed/knot-to-yard-per-second/", self.urls())
+        self.assertIn("/speed-converter/knot-to-yard-per-second/", self.urls())
         self.assertNotIn("/knot-to-yard-per-second/", self.urls(), "the nonexistent canonical must never be indexed")
         manifest, *_ = self.load()
         self.assertEqual(manifest["stats"]["orphanCanonicalPages"], 1)
@@ -212,7 +212,7 @@ class SearchIndexGeneratorTest(unittest.TestCase):
         conv("electricity", "watts-to-kilowatts", "Watts to Kilowatts Converter — W to kW", self.site)
         (self.site / "electricity" / "index.html").write_text(page("Electricity", f"{BASE}/electricity/"), encoding="utf-8")
         self.assertEqual(self.run_gen(), 0)
-        self.assertIn("/electricity/watts-to-amperes/", self.urls())
+        self.assertIn("/electricity-converter/watts-to-amperes/", self.urls())
         _, units, _, shards = self.load()
         rows = next(c for c in units["categories"] if c["id"] == "electricity")["u"]
         idx = {r[0]: i for i, r in enumerate(rows)}
@@ -246,7 +246,7 @@ class SearchIndexGeneratorTest(unittest.TestCase):
         # ... while the nested page's units come ONLY from its own title.
         self.assertEqual(self.unit_row("weight", "kg")[1:3], ["Kilos", "KX"])
         self.assertEqual(self.unit_row("weight", "lbs")[1:3], ["Quid", "QX"])
-        self.assertIn("/weight/kg-to-lbs/", self.urls())
+        self.assertIn("/weight-converter/kg-to-lbs/", self.urls())
         self.assertIn("/kg-to-lbs/", self.urls())
 
     def test_category_page_with_root_style_title_falls_back_not_to_curated_names(self):

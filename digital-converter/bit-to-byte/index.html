@@ -1,0 +1,328 @@
+<!doctype html>
+<html lang="en" data-theme="light">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Bits to Bytes Converter — bit to B</title>
+  <meta name="description" content="Convert Bit (bit) to Byte (B) using the exact conversion factor (1 bit = 0.125 byte). See the formula, worked examples, conversion table, history, and common uses.">
+  <meta name="keywords" content="bit to byte, bits to bytes, digital storage converter">
+  <meta name="robots" content="index, follow">
+  <link rel="canonical" href="https://theuniversalconverter.com/digital-converter/bit-to-byte/">
+  <link rel="preconnect" href="https://pagead2.googlesyndication.com" crossorigin>
+  <link rel="dns-prefetch" href="https://pagead2.googlesyndication.com">
+  <link rel="stylesheet" href="../../styles.css">
+  <script src="../../app.js" defer></script>
+  <script type="application/ld+json">{"@context":"https://schema.org","@type":"WebPage","name":"Bits to Bytes Converter — bit to B","description":"Convert Bit (bit) to Byte (B) using the exact conversion factor (1 bit = 0.125 byte). See the formula, worked examples, conversion table, history, and common uses.","url":"https://theuniversalconverter.com/digital-converter/bit-to-byte/","breadcrumb":{"@type":"BreadcrumbList","itemListElement":[{"@type":"ListItem","position":1,"name":"Home","item":"https://theuniversalconverter.com/index.html"},{"@type":"ListItem","position":2,"name":"Digital Storage","item":"https://theuniversalconverter.com/digital-converter/"},{"@type":"ListItem","position":3,"name":"Bits to Bytes","item":"https://theuniversalconverter.com/digital-converter/bit-to-byte/"}]}}</script>
+  <script type="application/ld+json">{"@context":"https://schema.org","@type":"FAQPage","mainEntity":[{"@type":"Question","name":"How many bytes are in 1 bit?","acceptedAnswer":{"@type":"Answer","text":"1 bit equals 0.125 bytes, using the exact defined conversion factor rather than an estimate."}},{"@type":"Question","name":"How do I convert bit to byte?","acceptedAnswer":{"@type":"Answer","text":"Multiply the bit value by 0.125. The converter above does this instantly to whatever precision you set."}},{"@type":"Question","name":"How do I convert byte back to bit?","acceptedAnswer":{"@type":"Answer","text":"Use the reverse factor: 1 byte equals 8 bits. You can also use the swap control in the converter above to flip the direction instantly."}},{"@type":"Question","name":"What is a bit?","acceptedAnswer":{"@type":"Answer","text":"Bit (bit) is a unit of digital storage."}},{"@type":"Question","name":"What is a byte?","acceptedAnswer":{"@type":"Answer","text":"Byte (B) measures digital storage. A byte is 8 bits, the standard unit for addressing a single character of text in most computer architectures. It is classified as a Base digital storage unit."}},{"@type":"Question","name":"Is the bit to byte conversion exact?","acceptedAnswer":{"@type":"Answer","text":"Yes. Both bit and byte are defined by fixed standards rather than physical artifacts, so the factor of 0.125 used above is exact to as many digits as you choose to display."}}]}</script>
+  <script src="../../adsense-config.js"></script>
+  <script src="../../adsense.js" defer></script>
+  <meta name="google-adsense-account" content="ca-pub-2057098005458261">
+  <script async src="https://pagead2.googlesyndication.com/pagead/js/adsbygoogle.js?client=ca-pub-2057098005458261"
+     crossorigin="anonymous"></script>
+</head>
+<body class="seo-page">
+  <header class="site-header" id="siteHeader"></header>
+<div class="mobile-drawer-overlay" id="mobileDrawerOverlay" hidden></div><nav class="mobile-drawer" id="mobileDrawer" aria-hidden="true" aria-label="Mobile navigation"></nav>
+
+  <main class="page-shell shared-page-container">
+      <nav class="breadcrumb" aria-label="Breadcrumb">
+        <a href="../../index.html">Home</a>
+        <span>/</span>
+        <a href="/digital-converter/">Digital Storage</a>
+        <span>/</span>
+        <span>Bits to Bytes</span>
+      </nav>
+
+      <section class="hero seo-top" style="order: 0;">
+        <div class="hero-content">
+          <h1>Bits to Bytes Converter — bit to B</h1>
+          <p>Convert Bit (bit) to Byte (B) using the exact conversion factor (1 bit = 0.125 byte). See the formula, worked examples, conversion table, history, and common uses.</p>
+        </div>
+      </section>
+
+      <section class="converter-section">
+        <section class="tool-section" id="converter" aria-labelledby="converterTitle">
+          <h2 id="converterTitle" class="visually-hidden">Bits to Bytes converter</h2>
+
+          <div class="tool-layout">
+            <aside class="category-panel" aria-label="Converter categories">
+              <label class="field-label" for="unitSearch">Search all units</label>
+              <input class="compact-search" id="unitSearch" type="search" placeholder="Search all units">
+              <div class="category-list" id="categoryList"></div>
+            </aside>
+
+            <section class="converter-panel" aria-label="Active converter">
+              <div class="converter-header">
+                <div>
+                  <p class="panel-kicker" id="activeCategoryKind">Converter</p>
+                  <h2 id="activeCategoryName">Digital Storage Converter</h2>
+                  <p id="activeCategoryDescription">Convert bits, bytes, decimal storage, binary storage, nibbles, and word sizes.</p>
+                </div>
+                <button class="favorite-button" id="favoriteButton" type="button" aria-pressed="false">
+                  <span aria-hidden="true">+</span>
+                  Favorite
+                </button>
+              </div>
+
+              <div class="converter-grid">
+                <label class="unit-box" for="fromValue">
+                  <span>From Unit</span>
+                  <input id="fromValue" type="text" inputmode="decimal" value="1" autocomplete="off">
+                  <select id="fromUnit" aria-label="From unit"></select>
+                </label>
+
+                <button class="swap-button" id="swapButton" type="button" aria-label="Swap units">&#8644;</button>
+
+                <label class="unit-box" for="toValue">
+                  <span>To Unit</span>
+                  <input id="toValue" type="text" readonly>
+                  <select id="toUnit" aria-label="To unit"></select>
+                </label>
+              </div>
+
+              <div class="converter-controls" aria-label="Result formatting controls">
+                <label>Decimal control
+                  <input id="precisionControl" type="number" min="2" max="15" value="12">
+                </label>
+                <label>Notation
+                  <select id="notationMode">
+                    <option value="auto">Auto</option>
+                    <option value="decimal">Decimal</option>
+                    <option value="scientific">Scientific</option>
+                    <option value="engineering">Engineering</option>
+                  </select>
+                </label>
+              </div>
+
+              <div class="context-panel" id="contextPanel" hidden>
+                <div class="context-copy">
+                  <strong>Context values</strong>
+                  <span id="contextHelp">Some unit families need one extra value for a physically accurate result.</span>
+                </div>
+                <div class="context-grid electricity-context">
+                  <label>Voltage
+                    <input id="contextVoltage" type="number" min="0" step="any" value="120">
+                  </label>
+                  <label>Current
+                    <input id="contextCurrent" type="number" min="0" step="any" value="10">
+                  </label>
+                  <label>Resistance
+                    <input id="contextResistance" type="number" min="0" step="any" value="12">
+                  </label>
+                  <label>Hours
+                    <input id="contextHours" type="number" min="0" step="any" value="1">
+                  </label>
+                </div>
+                <div class="context-grid agriculture-context">
+                  <label>Liquid density, kg/L
+                    <input id="contextDensity" type="number" min="0" step="any" value="1">
+                  </label>
+                </div>
+              </div>
+
+              <div class="result-bar">
+                <div>
+                  <span class="result-label">Result</span>
+                  <strong id="resultText">1 bit = 0.125 byte</strong>
+                </div>
+                <div class="result-actions">
+                  <button class="copy-button" id="copyButton" type="button">Copy result</button>
+                  <button class="copy-button secondary" id="shareButton" type="button">Share</button>
+                </div>
+              </div>
+              <section class="converter-ad-slot" data-ad-placement="converter" aria-label="Converter advertisement placeholder">
+                <span>Advertisement</span>
+                <strong>Converter ad slot</strong>
+                <p>Reserved below the result so the calculator remains usable.</p>
+              </section>
+              <div class="definition-panel" id="definitionPanel">
+                <article>
+                  <span>From definition</span>
+                  <p id="fromDefinition">Bit digital storage unit.</p>
+                </article>
+                <article>
+                  <span>To definition</span>
+                  <p id="toDefinition">Byte digital storage unit.</p>
+                </article>
+                <article>
+                  <span>Formula</span>
+                  <p id="formulaText">Result = input x 1 / 8.</p>
+                </article>
+              </div>
+              <p class="conversion-note" id="conversionNote">Digital storage uses bits as the base unit.</p>
+            </section>
+
+            <aside class="activity-panel" aria-label="Saved and recent conversions">
+              <aside class="sidebar-ad" data-ad-placement="sidebar" aria-label="Sidebar advertisement placeholder">
+                Advertisement
+              </aside>
+              <section>
+                <div class="activity-heading">
+                  <h3>Favorite converters</h3>
+                  <button type="button" id="clearFavorites">Clear</button>
+                </div>
+                <div class="mini-list" id="favoritesList"></div>
+              </section>
+              <section>
+                <div class="activity-heading">
+                  <h3>Recently used</h3>
+                  <button type="button" id="clearRecent">Clear</button>
+                </div>
+                <div class="mini-list" id="recentList"></div>
+              </section>
+              <section>
+                <div class="activity-heading">
+                  <h3>Conversion history</h3>
+                  <button type="button" id="clearHistory">Clear</button>
+                </div>
+                <div class="history-list" id="historyList"></div>
+              </section>
+            </aside>
+          </div>
+        </section>
+      </section>
+
+      <section class="seo-content">
+          <section class="in-content-ad adsense-placeholder" data-ad-placement="content-top" aria-label="Top advertisement placeholder">
+            <span>Advertisement</span>
+            <strong>Ad slot: content top (728x90)</strong>
+            <p>Reserved above the conversion cards and below the converter.</p>
+          </section>
+
+          <article class="seo-article">
+<h2>About Converting Bits to Bytes</h2>
+<p>Bit and Byte are everyday digital-storage units, used for everything from file sizes and app downloads to storage device capacity and mobile data allowances. Specifically: Bit digital storage unit, and byte digital storage unit.</p>
+
+
+<div class="about-info-cards">
+  <div class="info-card">
+    <h3>Formula</h3>
+    <p class="info-card-formula">bytes = bits × 0.125</p>
+    <p>This factor comes from each unit&#039;s defined relationship to the category&#039;s base unit: 1 bit equals 1 base unit, and 1 byte equals 8 base units, so dividing one by the other gives the direct bit-to-byte factor of 0.125.</p>
+  </div>
+  <div class="info-card">
+    <h3>Simple example</h3>
+    <p class="info-card-formula">1 bit × 0.125 = 0.125 B</p>
+    <p><strong>1 bit = 0.125 bytes.</strong></p>
+  </div>
+<div class="info-card">
+    <h3>Real-world example</h3>
+    <p class="info-card-formula">500 bit × 0.125 = 62.5 B</p>
+    <p><strong>500 bits = 62.5 bytes.</strong></p>
+  </div>
+  <div class="info-card">
+    <h3>Conversion table</h3>
+    <table class="info-card-table">
+      <thead>
+        <tr><th scope="col">Bit (bit)</th><th scope="col">Byte (B)</th></tr>
+      </thead>
+      <tbody>
+        <tr><td>1 bit</td><td>0.125 B</td></tr>
+<tr><td>8 bit</td><td>1 B</td></tr>
+<tr><td>16 bit</td><td>2 B</td></tr>
+<tr><td>64 bit</td><td>8 B</td></tr>
+<tr><td>256 bit</td><td>32 B</td></tr>
+<tr><td>1,000 bit</td><td>125 B</td></tr>
+      </tbody>
+    </table>
+  </div>
+</div>
+
+
+<h3>Reverse conversion: Byte to Bit</h3>
+<div class="info-card">
+  <p class="info-card-formula">0.125 B × 8 = 1 bit</p>
+  <p><strong>0.125 bytes = 1 bit.</strong></p>
+  <p class="info-card-formula">bits = bytes × 8</p>
+</div>
+<p>For a page dedicated to this direction, see <a href="../byte-to-bit/">Byte to Bit</a>.</p>
+
+
+
+<h3>Understanding the Bit (bit)</h3><p>Bit digital storage unit.</p>
+
+
+
+<h3>Understanding the Byte</h3>
+<p>Byte (B) measures <strong>digital storage</strong>. A byte is 8 bits, the standard unit for addressing a single character of text in most computer architectures. It is classified as a Base digital storage unit.</p>
+<p><strong>Where it's used:</strong> Universal in computing</p>
+
+<h4>Uses of the Byte today</h4>
+<ul><li>Fundamental unit for file sizes and memory addressing</li><li>Base unit from which all larger storage units (KB, MB, GB) are derived</li></ul>
+<h4>History of the Byte</h4>
+<p>The byte emerged in the 1950s-60s as computer architectures converged on 8 bits as a practical size for representing a single character; IBM&#039;s System/360 (1964) was influential in cementing the 8-bit byte as an industry standard.</p>
+<p class="unit-origin-note"><strong>Historical origin.</strong> Byte was not the invention of a single named person; it developed through the process described above.</p>
+
+<div class="about-sources">
+
+<h4>Byte — sources</h4><ul class="source-list"><li>IEC 80000-13 — Defines the byte and its relationship to the bit.</li></ul>
+</div>
+          </article>
+
+          <section class="in-content-ad adsense-placeholder" data-ad-placement="content-middle" aria-label="Middle advertisement placeholder">
+            <span>Advertisement</span>
+            <strong>Ad slot: content middle (728x90)</strong>
+            <p>Reserved between the cards and the FAQ so the page stays balanced.</p>
+          </section>
+
+          <section class="seo-faq" aria-label="FAQ">
+            <h2>Frequently asked questions</h2>
+            <div class="faq-item">
+              <h3>How many bytes are in 1 bit?</h3>
+              <p>1 bit equals 0.125 bytes, using the exact defined conversion factor rather than an estimate.</p>
+            </div>
+<div class="faq-item">
+              <h3>How do I convert bit to byte?</h3>
+              <p>Multiply the bit value by 0.125. The converter above does this instantly to whatever precision you set.</p>
+            </div>
+<div class="faq-item">
+              <h3>How do I convert byte back to bit?</h3>
+              <p>Use the reverse factor: 1 byte equals 8 bits. You can also use the swap control in the converter above to flip the direction instantly.</p>
+            </div>
+<div class="faq-item">
+              <h3>What is a bit?</h3>
+              <p>Bit (bit) is a unit of digital storage.</p>
+            </div>
+<div class="faq-item">
+              <h3>What is a byte?</h3>
+              <p>Byte (B) measures digital storage. A byte is 8 bits, the standard unit for addressing a single character of text in most computer architectures. It is classified as a Base digital storage unit.</p>
+            </div>
+<div class="faq-item">
+              <h3>Is the bit to byte conversion exact?</h3>
+              <p>Yes. Both bit and byte are defined by fixed standards rather than physical artifacts, so the factor of 0.125 used above is exact to as many digits as you choose to display.</p>
+            </div>
+          </section>
+
+          <section class="page-grid" data-internal-links="v1">
+            <article class="page-card">
+              <h2>POPULAR Converters</h2>
+              <ul class="seo-link-list"><li><a href="/digital-converter/">Digital Storage Converter</a></li><li><a href="/length-converter/">Length Converter</a></li><li><a href="/weight-converter/">Weight Converter</a></li><li><a href="/temperature-converter/">Temperature Converter</a></li><li><a href="/volume-converter/">Volume Converter</a></li><li><a href="/area-converter/">Area Converter</a></li><li><a href="/time-converter/">Time Converter</a></li><li><a href="/speed-converter/">Speed Converter</a></li><li><a href="/pressure-converter/">Pressure Converter</a></li><li><a href="/energy-converter/">Energy Converter</a></li><li><a href="/power-converter/">Power Converter</a></li><li><a href="/currency-converter/">Currency Converter</a></li></ul>
+            </article>
+            <article class="page-card">
+              <h2>More Bytes Conversions</h2>
+              <ul class="seo-link-list"><li><a href="/digital-converter/byte-to-bit/">Bytes to Bits</a></li></ul>
+            </article>
+          </section>
+      </section>
+
+    </main>
+
+  <script src="../../analytics-config.js" defer></script>
+<footer class="site-footer">
+          <div>
+            <a class="brand footer-brand" href="../../index.html" aria-label="Universal Converter home">
+              <img src="../../logo.svg" alt="" width="32" height="32">
+              <span>Universal Converter</span>
+            </a>
+            <p>Fast conversions for everyday, scientific, engineering, and business units.</p>
+          </div>
+          <nav aria-label="Footer navigation">
+            <a href="../../privacy.html">Privacy</a>
+            <a href="../../terms.html">Terms</a>
+            <a href="../../contact.html">Contact</a>
+            <a href="../../guides.html">Guides</a>
+            <a href="../../sitemap.html">Sitemap</a>
+          </nav>
+      </footer>
+</body>
+</html>
