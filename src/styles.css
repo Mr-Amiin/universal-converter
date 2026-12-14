@@ -2679,6 +2679,24 @@ font-size: 0.92rem;
 border-color: var(--accent-strong);
 color: var(--accent-strong);
 }
+/* Category hubs: the card grid is a native <ul> with one <li> per card.
+   Scoped to .all-conversions-hub (hub pages only). Reset the list defaults and
+   keep the original 0.15rem right-hand scrollbar gutter; the <li> is the grid
+   item, so the card fills it to keep equal row heights. The 4/2/1-column
+   breakpoints below still apply to .conversions-grid unchanged. */
+.all-conversions-hub ul.conversions-grid {
+list-style: none;
+margin: 0;
+padding: 0 0.15rem 0 0;
+}
+.all-conversions-hub .conversions-grid > li {
+min-width: 0;
+margin: 0;
+padding: 0;
+}
+.all-conversions-hub .conversions-grid > li > .conversion-card {
+height: 100%;
+}
 @media (max-width: 900px) {
 .popular-conversions-hub .popular-grid,
 .conversions-grid {
