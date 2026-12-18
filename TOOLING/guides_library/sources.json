@@ -37,5 +37,9 @@
  "esa-dist": ["https://www.esa.int/Science_Exploration/Space_Science/Gaia/Cosmic_distances", "European Space Agency, Gaia: Cosmic distances"],
 "nist-glp10":["https://nvlpubs.nist.gov/nistpubs/ir/2019/NIST.IR.7383-2019.pdf","NIST IR 7383 (2019), Selected Procedures for Volumetric Calibrations (water density in GLP 10)"],
 "gort":["https://mahayashada.org/readmore/SG5lc2dPT0NabXduUHZBQzJRNWhFdz09/TWNDNFoxQit0M3FicG9ad3ROQzZEZz09","YASHADA, Glossary of Revenue Terms Published by CoELAM, YASHADA and DoLR: institutional publication page linking to the glossary (posted 6 February 2026)"],
-"pib-gort":["https://www.pib.gov.in/PressReleasePage.aspx?PRID=2210204&reg=3&lang=2","Press Information Bureau, Government of India: announcement dated 31 December 2025 on the Glossary of Revenue Terms release and DoLR collaboration with CoE-LAM at YASHADA"]
+"pib-gort":["https://www.pib.gov.in/PressReleasePage.aspx?PRID=2210204&reg=3&lang=2","Press Information Bureau, Government of India: announcement dated 31 December 2025 on the Glossary of Revenue Terms release and DoLR collaboration with CoE-LAM at YASHADA"],
+ "nist-hb133-2027": ["https://www.nist.gov/system/files/documents/2026/12/04/2027_NIST_HB133_AppendixE-20261201.pdf","NIST Handbook 133 (2027), Appendix E: General Tables of Units of Measurement"],
+ "bipm-litre-1901": ["https://www.bipm.org/en/committees/cg/cgpm/3-1901/resolution-1","BIPM, Declaration 1 of the 3rd CGPM (1901): Definition of the litre"],
+ "bipm-litre-1964": ["https://www.bipm.org/en/-/resolution-cgpm-12-6","BIPM, Resolution 6 of the 12th CGPM (1964): Litre"],
+ "uk-act-1824": ["https://www.legislation.gov.uk/ukpga/1824/74/pdfs/ukpga_18240074_en.pdf","Imperial Weights and Measures Act 1824, section VI: Imperial standard gallon"]
 }

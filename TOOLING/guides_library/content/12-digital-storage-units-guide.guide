@@ -7,7 +7,8 @@
 "keywords":"bit byte MiB GiB TiB Mbps download time drive capacity backup",
 "tools":[["/digital/","Digital storage converter"],["/gb-to-mb/","GB to MB"],["/time/","Time converter"]],
 "related":["si-prefixes-scientific-notation-guide","unit-converter","online-calculator","energy-vs-power-guide"],
-"sources":[["nist-binary","IEC binary prefixes and their values compared with decimal prefixes"],["bipm-prefix","SI decimal prefixes"],["nist811","Unit symbol and rounding practice"]]}
+"sources":[["nist-binary","IEC binary prefixes and their values compared with decimal prefixes"],["bipm-prefix","SI decimal prefixes"],["nist811","Unit symbol and rounding practice"]],
+  "author": "amiin-abdi"}
 ---
 A drive sold as 1 TB appears as about 931 "GB" on one computer. A 100 Mbps connection downloads at about 12 megabytes per second at best. Neither case necessarily involves missing storage or a broken connection. The units differ: bits are not bytes, and decimal multiples are not binary multiples.
 

@@ -119,6 +119,8 @@ STATIC_PAGES = [
      "keywords": ["acre", "hectare", "area", "land", "guide"]},
     {"title": "What Is a Kilometer", "slug": "what-is-a-kilometer", "url": "/what-is-a-kilometer.html", "category": "Guides",
      "keywords": ["kilometer", "km", "length", "guide"]},
+    {"title": "Volume Units Explained: Liters, Gallons, Cups and Cubic Measures", "slug": "volume-units-info", "url": "/volume-units-info.html", "category": "Guides",
+     "keywords": ["volume", "volume units", "volume units explained", "liter", "liters", "litre", "litres", "US gallon", "imperial gallon", "cubic meter", "cubic foot", "dry volume", "liquid volume", "capacity", "guide"]},
     {"title": "References", "slug": "references", "url": "/references.html", "category": "About",
      "keywords": ["references", "sources"]},
     {"title": "About", "slug": "about", "url": "/about.html", "category": "About",

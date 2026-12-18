@@ -144,6 +144,29 @@ APPROVED_GUIDE_LIBRARY_FILES = frozenset({
     "weight-info.html",
 })
 
+# Review-status removal: exact files changed by the patch that removes internal review statuses from the
+# published guides (generator rule, guide 15 note, publisher bio, regenerated pages, new rules doc and test).
+# Exact names only: the guard below rejects directories and wildcards, and the exact-files assertion is unchanged.
+REVIEW_STATUS_REMOVAL_FILES = frozenset({
+    "TOOLING/guides_library/CONTENT-RULES.md",
+    "TOOLING/guides_library/authors.json",
+    "TOOLING/guides_library/content/15-agricultural-application-rates-guide.guide",
+    "agricultural-application-rates-guide.html",
+    "astronomical-distance-units-guide.html",
+    "crop-spacing-plant-population-guide.html",
+    "cups-to-grams-ingredient-guide.html",
+    "east-africa-land-measurement-guide.html",
+    "electrical-units-explained-guide.html",
+    "energy-vs-power-guide.html",
+    "engineering-tolerances-measurement-precision-guide.html",
+    "hydraulic-pneumatic-pressure-guide.html",
+    "industrial-flow-pump-guide.html",
+    "irrigation-calculations-guide.html",
+    "si-prefixes-scientific-notation-guide.html",
+    "south-asia-land-units-guide.html",
+    "tests/test_guides_no_internal_status.py",
+})
+
 
 # --- Approved currency wording change (offline/fallback messaging cleanup) ---------------------------------------
 # The ONLY text differences from HEAD that the currency pages / hub may carry. Exact strings, nothing broader: a page
@@ -1045,6 +1068,115 @@ class TestExistingPagesUnaffected(BrowserCase):
             "the guide-library allow-list must contain exact files only",
         )
         allowed |= APPROVED_GUIDE_LIBRARY_FILES
+        self.assertEqual(
+            {f for f in REVIEW_STATUS_REMOVAL_FILES if f.endswith("/") or "*" in f or f.count("/") >= 2 and f.endswith("/index.html")},
+            set(),
+            "the review-status allow-list must contain exact files only",
+        )
+        allowed |= REVIEW_STATUS_REMOVAL_FILES
+        AUTHOR_ATTRIBUTION_MIGRATION_FILES = frozenset({
+            "TOOLING/guides_library/authors.json",
+            "TOOLING/guides_library/build_guides.py",
+            "TOOLING/guides_library/content/01-unit-converter.guide",
+            "TOOLING/guides_library/content/02-metric-vs-imperial.guide",
+            "TOOLING/guides_library/content/03-online-calculator.guide",
+            "TOOLING/guides_library/content/04-currency-measurement-info.guide",
+            "TOOLING/guides_library/content/05-length-info.guide",
+            "TOOLING/guides_library/content/06-what-is-a-kilometer.guide",
+            "TOOLING/guides_library/content/07-acre-vs-hectare.guide",
+            "TOOLING/guides_library/content/08-pressure-units-guide.guide",
+            "TOOLING/guides_library/content/09-weight-info.guide",
+            "TOOLING/guides_library/content/10-temperature-info.guide",
+            "TOOLING/guides_library/content/11-celsius-vs-fahrenheit.guide",
+            "TOOLING/guides_library/content/12-digital-storage-units-guide.guide",
+            "TOOLING/guides_library/content/13-east-africa-land-measurement-guide.guide",
+            "TOOLING/guides_library/content/14-south-asia-land-units-guide.guide",
+            "TOOLING/guides_library/content/15-agricultural-application-rates-guide.guide",
+            "TOOLING/guides_library/content/16-irrigation-calculations-guide.guide",
+            "TOOLING/guides_library/content/17-crop-spacing-plant-population-guide.guide",
+            "TOOLING/guides_library/content/18-cups-to-grams-ingredient-guide.guide",
+            "TOOLING/guides_library/content/19-recipe-scaling-guide.guide",
+            "TOOLING/guides_library/content/20-construction-material-quantities-guide.guide",
+            "TOOLING/guides_library/content/21-engineering-tolerances-measurement-precision-guide.guide",
+            "TOOLING/guides_library/content/22-hydraulic-pneumatic-pressure-guide.guide",
+            "TOOLING/guides_library/content/23-industrial-flow-pump-guide.guide",
+            "TOOLING/guides_library/content/24-density-specific-gravity-guide.guide",
+            "TOOLING/guides_library/content/25-force-torque-power-guide.guide",
+            "TOOLING/guides_library/content/26-electrical-units-explained-guide.guide",
+            "TOOLING/guides_library/content/27-energy-vs-power-guide.guide",
+            "TOOLING/guides_library/content/28-fuel-economy-mpg-l-100km-guide.guide",
+            "TOOLING/guides_library/content/29-si-prefixes-scientific-notation-guide.guide",
+            "TOOLING/guides_library/content/30-astronomical-distance-units-guide.guide",
+            "TOOLING/guides_library/content/31-volume-units-explained-guide.guide",
+            "TOOLING/guides_library/manifest.json",
+            "acre-vs-hectare.html",
+            "agricultural-application-rates-guide.html",
+            "astronomical-distance-units-guide.html",
+            "authors/amiin-abdi.html",
+            "authors/editorial-team.html",
+            "authors/index.html",
+            "celsius-vs-fahrenheit.html",
+            "construction-material-quantities-guide.html",
+            "crop-spacing-plant-population-guide.html",
+            "cups-to-grams-ingredient-guide.html",
+            "currency-measurement-info.html",
+            "density-specific-gravity-guide.html",
+            "digital-storage-units-guide.html",
+            "east-africa-land-measurement-guide.html",
+            "electrical-units-explained-guide.html",
+            "energy-vs-power-guide.html",
+            "engineering-tolerances-measurement-precision-guide.html",
+            "force-torque-power-guide.html",
+            "fuel-economy-mpg-l-100km-guide.html",
+            "guides.html",
+            "hydraulic-pneumatic-pressure-guide.html",
+            "industrial-flow-pump-guide.html",
+            "irrigation-calculations-guide.html",
+            "length-info.html",
+            "metric-vs-imperial.html",
+            "online-calculator.html",
+            "pressure-units-guide.html",
+            "recipe-scaling-guide.html",
+            "si-prefixes-scientific-notation-guide.html",
+            "sitemap-rebuild-staging/sitemap-guides.xml",
+            "south-asia-land-units-guide.html",
+            "temperature-info.html",
+            "tests/test_category_landing_converter.py",
+            "tests/test_guides_author_attribution.py",
+            "unit-converter.html",
+            "volume-units-info.html",
+            "weight-info.html",
+            "what-is-a-kilometer.html",
+        })
+        self.assertEqual(
+            {f for f in AUTHOR_ATTRIBUTION_MIGRATION_FILES if f.endswith("/") or "*" in f or f.count("/") >= 2 and f.endswith("/index.html")},
+            set(),
+            "the author-attribution allow-list must contain exact files only",
+        )
+        allowed |= AUTHOR_ATTRIBUTION_MIGRATION_FILES
+        # volume guide install: exact file names only; no folders, wildcards or generated converter pages
+        VOLUME_GUIDE_INSTALL_FILES = {
+            "TOOLING/guides_library/content/31-volume-units-explained-guide.guide",
+            "TOOLING/guides_library/sources.json",
+            "TOOLING/guides_library/build_guides.py",
+            "TOOLING/guides_library/manifest.json",
+            "volume-units-info.html",
+            "guides.html",
+            "sitemap-rebuild-staging/sitemap-guides.xml",
+            "search-index.json",
+            "TOOLING/generate_search_index.py",
+            "generate_search_index.py",
+            "search-index/pages.json",
+            "search-index/manifest.json",
+            "service-worker.js",
+            "tests/test_category_landing_converter.py",
+        }
+        self.assertEqual(
+            {f for f in VOLUME_GUIDE_INSTALL_FILES if f.endswith("/") or "*" in f or f.count("/") >= 2 and f.endswith("/index.html")},
+            set(),
+            "the volume-guide allow-list must contain exact files only",
+        )
+        allowed |= VOLUME_GUIDE_INSTALL_FILES
         preexisting = set()
         baseline = os.environ.get("UC_BASELINE_STATUS")
         if baseline:

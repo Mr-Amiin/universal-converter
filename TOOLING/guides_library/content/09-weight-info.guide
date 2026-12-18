@@ -5,9 +5,10 @@
 "description":"Kilograms, pounds, ounces, tons and troy units, gross, net and tare, volumetric freight weight, container verification and laboratory weighing.",
 "summary":"Mass versus weight, three different tons, gross and net, volumetric freight weight and weighing records.",
 "keywords":"gross net tare volumetric weight tonne short ton long ton troy ounce balance",
-"tools":[["/weight-converter.html","Weight Converter (kilograms, pounds, ounces, tons)"],["/weight/","Weight converter"],["/kg-to-lbs/","Kilograms to pounds"],["/lbs-to-kg/","Pounds to kilograms"],["/grams-to-ounces/","Grams to ounces"]],
+"tools":[["/weight-converter/","Weight Converter (kilograms, pounds, ounces, tons)"],["/weight/","Weight converter"],["/kg-to-lbs/","Kilograms to pounds"],["/lbs-to-kg/","Pounds to kilograms"],["/grams-to-ounces/","Grams to ounces"]],
 "related":["density-specific-gravity-guide","force-torque-power-guide","metric-vs-imperial","online-calculator"],
-"sources":[["nist-mass","The distinction between mass and weight"],["uk-act","The pound defined as 0.45359237 kg"],["nist811","Pound-force and kilogram-force relationships, and section 8.3 on the meanings and use of the word weight"],["imo","Verified gross mass requirement and the two permitted methods"],["maersk","Volumetric weight formula with a 6,000 cm³/kg divisor and carrier variation"]]}
+"sources":[["nist-mass","The distinction between mass and weight"],["uk-act","The pound defined as 0.45359237 kg"],["nist811","Pound-force and kilogram-force relationships, and section 8.3 on the meanings and use of the word weight"],["imo","Verified gross mass requirement and the two permitted methods"],["maersk","Volumetric weight formula with a 6,000 cm³/kg divisor and carrier variation"]],
+  "author": "amiin-abdi"}
 ---
 A freight invoice charges for more kilograms than the parcel weighs. A supplier's "ton" is not the buyer's tonne. A laboratory balance shows four decimals, yet repeated readings disagree. Mass conversion is simple multiplication, but trade and science add rules about what is being weighed and how the number will be used.
 
