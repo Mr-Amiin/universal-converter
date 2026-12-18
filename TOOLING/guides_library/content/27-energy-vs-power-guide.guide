@@ -7,7 +7,8 @@
 "keywords":"kw kwh mj btu therm energy power appliance consumption electricity bill demand load factor",
 "tools":[["/energy/","Energy converter"],["/power/","Power converter"],["/electricity/","Electricity converter"],["/time/","Time converter"]],
 "related":["electrical-units-explained-guide","industrial-flow-pump-guide","force-torque-power-guide","fuel-economy-mpg-l-100km-guide"],
-"sources":[["sp330","Joule and watt as SI units of energy and power"],["nist811","Kilowatt hour and British thermal unit factors, including that several Btu definitions exist"],["eia","Meaning of the Btu, the therm and electricity-to-Btu values"]]}
+"sources":[["sp330","Joule and watt as SI units of energy and power"],["nist811","Kilowatt hour and British thermal unit factors, including that several Btu definitions exist"],["eia","Meaning of the Btu, the therm and electricity-to-Btu values"]],
+  "author": "amiin-abdi"}
 ---
 A kilowatt and a kilowatt-hour look almost identical and mean different things. **Power** is how fast energy is transferred. **Energy** is the total amount. A heater's rating in kW says how quickly it can use energy; your meter's kWh says how much was used. Getting this straight makes appliance estimates, equipment comparisons and bills much easier.
 

@@ -7,7 +7,8 @@
 "keywords":"volt amp ohm watt kva va ah wh power factor three phase ohms law voltage drop",
 "tools":[["/electricity/","Electricity converter"],["/power/","Power converter"],["/energy/","Energy converter"],["/length/","Length converter"]],
 "related":["energy-vs-power-guide","si-prefixes-scientific-notation-guide","force-torque-power-guide","online-calculator"],
-"sources":[["sp330","Definitions of the ampere, volt, ohm, watt, coulomb and joule as SI units"],["nist811","SI usage and conversion of derived units"]]}
+"sources":[["sp330","Definitions of the ampere, volt, ohm, watt, coulomb and joule as SI units"],["nist811","SI usage and conversion of derived units"]],
+  "author": "amiin-abdi"}
 ---
 Electrical labels mix volts, amps, watts, volt-amperes and amp-hours. Some conversions among them are simple prefix changes. Others are not conversions at all: they are **equations** that need extra information about the circuit. This guide shows which is which, with examples and the assumptions behind them.
 

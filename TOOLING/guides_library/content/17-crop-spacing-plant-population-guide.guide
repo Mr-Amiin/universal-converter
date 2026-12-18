@@ -7,7 +7,8 @@
 "keywords":"plant population row spacing intra-row plants per acre stand count triangular double row",
 "tools":[["/agriculture/","Agriculture converter"],["/area/","Area converter"],["/length/","Length converter"],["/acres-to-hectares/","Acres to hectares"]],
 "related":["agricultural-application-rates-guide","acre-vs-hectare","irrigation-calculations-guide","east-africa-land-measurement-guide"],
-"sources":[["fao-seed","Relationship of target population, row spacing, establishment, seed rate and emergence counts"],["nist811","Hectare, acre and length factors"]]}
+"sources":[["fao-seed","Relationship of target population, row spacing, establishment, seed rate and emergence counts"],["nist811","Hectare, acre and length factors"]],
+  "author": "amiin-abdi"}
 ---
 Two growers can plant the same variety on equal fields and need very different numbers of seedlings, simply because one spaces rows a little closer. Plant population connects spacing to area and therefore affects seed orders, nursery planning, labour and input calculations. The right spacing depends on the crop and local conditions; the arithmetic for a chosen spacing is covered here.
 

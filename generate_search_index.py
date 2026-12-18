@@ -114,6 +114,7 @@ GUIDE_ARTICLE_PAGES = frozenset({
     "currency-measurement-info.html", "length-info.html", "what-is-a-kilometer.html",
     "acre-vs-hectare.html", "pressure-units-guide.html", "weight-info.html",
     "temperature-info.html", "celsius-vs-fahrenheit.html", "digital-storage-units-guide.html",
+    "volume-units-info.html",
 })
 
 
@@ -160,6 +161,7 @@ STATIC_PAGE_KEYWORDS = {
     "sitemap.html": ["sitemap"],
     "privacy.html": ["privacy", "policy"],
     "terms.html": ["terms", "use"],
+    "volume-units-info.html": ["volume", "volume units", "volume units explained", "liter", "liters", "litre", "litres", "US gallon", "imperial gallon", "cubic meter", "cubic foot", "capacity", "dry volume", "liquid volume", "guide"],
 }
 
 # Curated extra names/abbreviations. Keys are unit ids (underscore form, singular).

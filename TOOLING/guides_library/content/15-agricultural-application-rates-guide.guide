@@ -7,7 +7,8 @@
 "keywords":"fertilizer rate seed rate NPK urea DAP germination calibration grams per square metre",
 "tools":[["/agriculture/","Agriculture converter"],["/area/","Area converter"],["/weight/","Weight converter"],["/density/","Density converter"],["/volume/","Volume converter"]],
 "related":["crop-spacing-plant-population-guide","acre-vs-hectare","irrigation-calculations-guide","density-specific-gravity-guide"],
-"sources":[["cornell","Method: divide the nutrient target by the fertilizer's nutrient fraction, and account for other nutrients supplied"],["fao-seed","Worked example of seed rate from target population, average seed weight and expected establishment; plot seed quantity; and the effect of seed size and establishment on plant population. Its seeds-per-metre calculation differs from this guide's, as the note explains"],["nist811","Hectare, acre and mass factors"]]}
+"sources":[["cornell","Method: divide the nutrient target by the fertilizer's nutrient fraction, and account for other nutrients supplied"],["fao-seed","Worked example of seed rate from target population, average seed weight and expected establishment; plot seed quantity; and the effect of seed size and establishment on plant population. Its seeds-per-metre calculation differs from this guide's, as the note explains"],["nist811","Hectare, acre and mass factors"]],
+  "author": "amiin-abdi"}
 ---
 A recommendation arrives as "kilograms per hectare", the field was measured in square metres, the supplier sells 50 kg bags and the worker spreading it needs to know how much goes on each bed. One misplaced factor can leave a crop underfed, waste expensive inputs or harm plants and water. This guide covers the arithmetic that connects those numbers.
 
@@ -79,7 +80,7 @@ For illustration, target 100 plants/m², TSW 35 g and expected establishment 90 
 :::
 
 ::: note
-**Seeds per metre of row: agronomist verification pending.** The 22.2 figure is this guide's own arithmetic. It assumes that 100 plants/m² is the number of established plants wanted and that 90 percent of sown seeds establish, so it divides by 0.90. The cited FAO page uses a different calculation. For a target of 100 plants/m², 20 cm rows and 90 percent expected establishment, it multiplies, 100 × 0.2 × 0.9 = 18 viable seeds per metre of row, and compares counted seedlings with that figure to work out an emergence percentage. The FAO page is not the source of this guide's 22.2. No agronomist has verified this guide's method. Confirm it with a qualified agronomist before using it to set seeding equipment.
+**Seeds per metre of row: how the 22.2 figure is calculated.** The 22.2 figure is this guide's own arithmetic. It assumes that 100 plants/m² is the number of established plants wanted and that 90 percent of sown seeds establish, so it divides by 0.90. The cited FAO page uses a different calculation. For a target of 100 plants/m², 20 cm rows and 90 percent expected establishment, it multiplies, 100 × 0.2 × 0.9 = 18 viable seeds per metre of row, and compares counted seedlings with that figure to work out an emergence percentage. The FAO page is not the source of this guide's 22.2. For site-specific application rates, consult a qualified agronomist.
 = 100*0.2*0.9 => 18
 :::
 

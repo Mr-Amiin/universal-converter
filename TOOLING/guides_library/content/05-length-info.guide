@@ -5,9 +5,10 @@
 "description":"Convert millimetres, metres, inches, feet and miles for building, fabrication and trip planning, with feet-and-inch fractions and worked layouts.",
 "summary":"Millimetres to miles, feet-and-inch fractions, cut lists, nominal sizes and cumulative layout error.",
 "keywords":"feet inches fractions millimetres cut list kerf nautical mile",
-"tools":[["/length-converter.html","Length Converter (meters, feet, inches, miles)"],["/length/","Length converter"],["/inches-to-cm/","Inches to centimetres"],["/feet-to-meters/","Feet to metres"],["/meters-to-feet/","Metres to feet"]],
+"tools":[["/length-converter/","Length Converter (meters, feet, inches, miles)"],["/length/","Length converter"],["/inches-to-cm/","Inches to centimetres"],["/feet-to-meters/","Feet to metres"],["/meters-to-feet/","Metres to feet"]],
 "related":["what-is-a-kilometer","construction-material-quantities-guide","engineering-tolerances-measurement-precision-guide","metric-vs-imperial"],
-"sources":[["nist811","Inch, foot, US survey foot factors and the 5,280-foot mile"],["nist-survey-foot","US survey foot obsolete from 1 January 2023, to be avoided except for historical and legacy applications; the international foot is exactly 0.3048 m"],["uk-act","The yard defined as 0.9144 metre"],["iso1","The 20 °C reference temperature for dimensional specifications"]]}
+"sources":[["nist811","Inch, foot, US survey foot factors and the 5,280-foot mile"],["nist-survey-foot","US survey foot obsolete from 1 January 2023, to be avoided except for historical and legacy applications; the international foot is exactly 0.3048 m"],["uk-act","The yard defined as 0.9144 metre"],["iso1","The 20 °C reference temperature for dimensional specifications"]],
+  "author": "amiin-abdi"}
 ---
 A kitchen fitter reads 96 inches on an appliance sheet while the room drawing is in millimetres. A welder receives a cut list in feet and fractions. A driver compares a road distance in miles with a vehicle display in kilometres. All three are length conversions, yet each needs a different level of care, because the cost of a small error is very different.
 

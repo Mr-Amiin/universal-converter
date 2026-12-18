@@ -7,7 +7,8 @@
 "keywords":"pascal kpa bar psi atm mmhg torr gauge absolute head",
 "tools":[["/pressure/","Pressure converter"],["/psi-to-bar/","PSI to bar"],["/force/","Force converter"],["/area/","Area converter"],["/references.html","Unit source references"]],
 "related":["hydraulic-pneumatic-pressure-guide","force-torque-power-guide","industrial-flow-pump-guide","density-specific-gravity-guide"],
-"sources":[["sp330","The pascal as a derived SI unit"],["nist811","Bar, atmosphere, torr, mmHg, psi factors"],["water","Density of water at 20 °C used in the liquid-column example"]]}
+"sources":[["sp330","The pascal as a derived SI unit"],["nist811","Bar, atmosphere, torr, mmHg, psi factors"],["water","Density of water at 20 °C used in the liquid-column example"]],
+  "author": "amiin-abdi"}
 ---
 A tyre label shows kPa and bar, a pump gauge reads psi, a weather map uses hectopascals and a blood pressure cuff reports mmHg. All describe pressure, which is force spread over area. The numbers differ widely because the units differ, and sometimes because they are measured from different zero points.
 

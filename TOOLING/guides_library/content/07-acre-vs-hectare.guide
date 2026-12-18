@@ -7,7 +7,8 @@
 "keywords":"acre hectare square metres field shoelace GPS",
 "tools":[["/acres-to-hectares/","Acres to hectares"],["/hectares-to-acres/","Hectares to acres"],["/area/","Area converter"],["/square-feet-to-square-meters/","Square feet to square metres"],["/agriculture/","Agriculture converter"],["/acre-to-hectare/","Acre to hectare"]],
 "related":["east-africa-land-measurement-guide","south-asia-land-units-guide","agricultural-application-rates-guide","crop-spacing-plant-population-guide"],
-"sources":[["uk-act","The acre defined as 4,840 square yards and the yard as 0.9144 metre"],["nist811","The hectare as 10,000 square metres and acre conversion factors"],["nist-survey-foot","US survey foot obsolete from 1 January 2023, to be avoided except for historical and legacy applications; the international foot is exactly 0.3048 m"]]}
+"sources":[["uk-act","The acre defined as 4,840 square yards and the yard as 0.9144 metre"],["nist811","The hectare as 10,000 square metres and acre conversion factors"],["nist-survey-foot","US survey foot obsolete from 1 January 2023, to be avoided except for historical and legacy applications; the international foot is exactly 0.3048 m"]],
+  "author": "amiin-abdi"}
 ---
 A seed supplier quotes a rate per acre, a soil report works per hectare and a sale agreement states square metres. A farmer or buyer who mixes these up can order the wrong quantity or misunderstand the size of a parcel. This guide defines the two units and shows how to calculate real field areas before converting them.
 
