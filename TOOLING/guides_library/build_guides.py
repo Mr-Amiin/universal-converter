@@ -11,7 +11,16 @@ worked examples, or an internal link that does not resolve to a file.
 
 Add a named contributor or reviewer in authors.json (type "Person"), then set
 "author": "<id>" or "reviewer": {"id": "<id>", "date": "YYYY-MM-DD"} in a guide's
-front matter. Record a reviewer only when that review really happened.
+front matter. Record a reviewer only when that review really happened, and give the
+evidence for it in the reviewer record ("evidence": a note, URL or document reference that
+stays in this source and is never printed).
+
+Public-content rule: published pages never display internal editorial or review workflow
+statuses (for example "review pending", "awaiting verification"). A reviewer line appears
+only when a documented, evidenced review exists. Review status for guides that have not been
+reviewed belongs in the private editorial workflow, not in guide sources, templates or pages.
+The build fails if a generated page contains such a status or a guide front matter carries a
+review-status key. See CONTENT-RULES.md.
 """
 import datetime as dt, html, json, math, re, sys
 from pathlib import Path
@@ -19,7 +28,7 @@ from pathlib import Path
 HERE = Path(__file__).resolve().parent
 ROOT = HERE.parent.parent
 BASE = "https://theuniversalconverter.com"   # matches the site's existing canonical host
-MIN_WORDS, MIN_EXAMPLES, TOTAL = 1000, 3, 30
+MIN_WORDS, MIN_EXAMPLES, TOTAL = 1000, 3, 31
 GUIDE_SITEMAP = "sitemap-rebuild-staging/sitemap-guides.xml"   # child sitemap listed in the root sitemap.xml
 # Dates are recorded facts, never defaults. Nothing here uses the current date or the build date.
 # "published": add to a guide's front matter only with verifiable evidence of public availability.
@@ -50,6 +59,29 @@ CATEGORIES = [
 CAT = dict(CATEGORIES)
 errors = []
 esc = lambda s: html.escape(str(s), quote=True)
+
+# Internal workflow statuses must never reach readers. This pattern is checked against every
+# generated page and against guide front matter. It targets status wording (review or
+# verification described as pending, awaiting, outstanding, in progress or not yet done); it does
+# not match honest statements about what a page is, such as "these checks are not an independent
+# technical review".
+INTERNAL_STATUS = re.compile(
+    r"(?:review|verification|fact[- ]?check(?:ing)?)(?:\s+status)?\s*(?:is|are|:|-|\u2013|\u2014)?\s*"
+    r"(?:pending|awaiting|outstanding|in progress|not yet (?:done|complete[d]?|started|reviewed|verified)|tbc|to be (?:done|confirmed))"
+    r"|(?:pending|awaiting|outstanding)\s+(?:independent\s+|technical\s+|expert\s+|editorial\s+|peer\s+)*(?:review|verification|fact[- ]?check)"
+    r"|not\s+yet\s+(?:independently\s+|technically\s+)?(?:reviewed|verified|fact[- ]?checked)",
+    re.I)
+FORBIDDEN_FRONT_MATTER = re.compile(r"review|verif|fact_?check", re.I)
+ALLOWED_FRONT_MATTER_REVIEW_KEYS = {"reviewer"}   # evidence-backed reviewer record only
+
+def internal_status_errors(pages):
+    out = []
+    for name, doc in pages.items():
+        if not name.endswith(".html"): continue
+        text = re.sub(r"<[^>]+>", " ", doc)
+        for m in INTERNAL_STATUS.finditer(text):
+            out.append(f"{name}: internal editorial status must not be published: {m.group(0)!r}")
+    return out
 nice = lambda d: f"{dt.date.fromisoformat(d).day} {dt.date.fromisoformat(d):%B %Y}"
 
 def inline(s):
@@ -180,7 +212,20 @@ def load():
         g["sources"] = [[SOURCES[k][0], SOURCES[k][1], note] for k, note in g["sources"]]
         g["file"] = g["slug"] + ".html"
         g["number"] = int(p.name.split("-")[0])
-        g.setdefault("author", "editorial-team")
+        if not isinstance(g.get("author"), str) or g["author"] not in AUTHORS:
+            errors.append(f"{p.name}: an explicit author ID from authors.json is required")
+        for key in g:
+            if FORBIDDEN_FRONT_MATTER.search(key) and key not in ALLOWED_FRONT_MATTER_REVIEW_KEYS and key not in ("sources",):
+                errors.append(f"{p.name}: front matter key {key!r} is not allowed; keep review status in the private editorial workflow")
+        rv = g.get("reviewer")
+        if rv is not None:
+            ra = AUTHORS.get(rv.get("id")) if isinstance(rv, dict) else None
+            if not ra or ra.get("type") != "Person":
+                errors.append(f"{p.name}: reviewer must be a named Person in authors.json")
+            if not isinstance(rv, dict) or not valid_date(rv.get("date")):
+                errors.append(f"{p.name}: reviewer needs a real YYYY-MM-DD review date")
+            if not isinstance(rv, dict) or not str(rv.get("evidence", "")).strip():
+                errors.append(f"{p.name}: reviewer needs an evidence note; a review is never displayed without one")
         for key in ("published", "modified"):   # a modification date says nothing about review
             if key in g and not valid_date(g[key]):
                 errors.append(f"{p.name}: {key} is not a YYYY-MM-DD date")
@@ -259,7 +304,13 @@ def crumbs(items):
 
 def author_ref(aid):
     a = AUTHORS[aid]
-    return {"@type": a["type"], "name": a["name"], "url": f"{BASE}/authors/{aid}.html"}
+    ref = {"@type": a["type"], "name": a["name"], "url": f"{BASE}/authors/{aid}.html"}
+    if a["type"] == "Person":
+        ref["jobTitle"] = a.get("job_title", a["role"])
+        if a.get("address_locality") and a.get("address_country"):
+            ref["address"] = {"@type": "PostalAddress", "addressLocality": a["address_locality"], "addressCountry": a["address_country"]}
+        ref["worksFor"] = {"@type": "Organization", "name": "Universal Converter", "url": BASE + "/", "@id": BASE + "/#organization"}
+    return ref
 
 def article(g, by):
     a = AUTHORS[g["author"]]
@@ -273,7 +324,7 @@ def article(g, by):
           "image": BASE + "/og-image.png?v=2", "author": author_ref(g["author"]),
           "publisher": {"@type": "Organization", "name": "Universal Converter", "url": BASE + "/", "@id": BASE + "/#organization", "logo": BASE + "/android-chrome-512x512.png?v=2"},
           "citation": [u for u, _, _ in g["sources"]]}
-    review = "Independent technical review: Pending"
+    review = ""   # shown only for a documented, evidenced review (validated in load())
     rv = g.get("reviewer")
     if rv:
         r = AUTHORS[rv["id"]]
@@ -286,7 +337,9 @@ def article(g, by):
     tools = "".join(f'<li><a href="{u}">{esc(t)}</a></li>' for u, t in g["tools"])
     rel = "".join(f'<li><a href="/{by[s]["file"]}">{esc(by[s]["title"])}</a><span>{esc(by[s]["summary"])}</span></li>' for s in g["related"])
     refs = "".join(f'<li><a href="{esc(u)}" rel="noopener">{esc(t)}</a><span>Used for: {esc(n)}</span></li>' for u, t, n in g["sources"])
-    first_pub = f'First published: <time datetime="{g["published"]}">{nice(g["published"])}</time> · ' if "published" in g else ""
+    first_pub = f'First published: <time datetime="{g["published"]}">{nice(g["published"])}</time>' if "published" in g else ""
+    meta_parts = " · ".join(x for x in (first_pub, review) if x)
+    meta_line = f'\n      <p class="gl-meta">{meta_parts}</p>' if meta_parts else ""
     return (head(g["seo_title"], g["description"], path, [ld, bc], "article") + '<body class="guide-article">\n' + CHROME +
 f'''  <main class="page-shell gl-shell">
     {vis}
@@ -294,8 +347,7 @@ f'''  <main class="page-shell gl-shell">
     <header class="page-hero gl-hero">
       <p class="eyebrow">{esc(CAT[g["category"]])}</p>
       <h1>{esc(g["title"])}</h1>
-      <p class="gl-meta">By <a href="/authors/{g["author"]}.html" rel="author">{esc(a["name"])}</a> · {g["minutes"]} min read</p>
-      <p class="gl-meta">{first_pub}{review}</p>
+      <p class="gl-meta">By <a href="/authors/{g["author"]}.html" rel="author">{esc(a["name"])}</a> · {g["minutes"]} min read</p>{meta_line}
     </header>
     <div class="gl-content">
 {g["intro"]}
@@ -306,7 +358,7 @@ f'''  <main class="page-shell gl-shell">
 <ul class="gl-tools">{tools}</ul>
 <h2 id="related-guides">Related guides</h2>
 <ul class="gl-list">{rel}</ul>
-<section class="gl-author" aria-label="About the publisher"><p><strong><a href="/authors/{g["author"]}.html">{esc(a["name"])}</a></strong></p><p>{esc(a["role"])}.</p><p>{esc(a["bio"])}</p></section>
+<section class="gl-author" aria-label="About the author"><p><strong><a href="/authors/{g["author"]}.html">{esc(a["name"])}</a></strong></p><p>{esc(a["role"])}.</p><p>{esc(a["bio"])}</p><p>Published by <a href="/authors/editorial-team.html">Universal Converter</a>.</p></section>
 <h2 id="references">References</h2>
 <ol class="gl-list">{refs}</ol>
 <p class="gl-disclaimer">Calculated tables and examples are arithmetic from the factors and assumptions stated on this page. Example project figures are illustrative. For legal, safety-critical or contractual work, confirm values against the governing standard, authority or specification.</p>
@@ -350,7 +402,7 @@ f'''  <main class="page-shell">
       <p class="eyebrow">Guides</p>
       <h1>Measurement Knowledge Centre</h1>
       <p>Understand the units behind the number. Each guide explains the formulas, works through practical problems, lists its sources and links to the matching converter.</p>
-      <p class="gl-meta">{len(guides)} guides in {len(CATEGORIES)} subjects · Published by <a href="/authors/editorial-team.html">Universal Converter</a> · Independent technical review: Pending</p>
+      <p class="gl-meta">{len(guides)} guides in {len(CATEGORIES)} subjects · Published by <a href="/authors/editorial-team.html">Universal Converter</a></p>
     </section>
     <section class="guides-toolbar gl-toolbar">
       <div class="guides-search"><span class="guides-search-icon" aria-hidden="true">&#128269;</span><input type="search" id="guidesSearch" placeholder="Search guides: acre, torque, cups, L/100 km" aria-label="Search guides"></div>
@@ -370,19 +422,37 @@ def author_pages(guides):
     out = {}
     cards = ""
     for aid, a in AUTHORS.items():
-        path = f"/authors/{aid}.html"
+        is_publisher = a["type"] == "Organization"
         mine = [g for g in guides if g["author"] == aid]
+        listed = guides if is_publisher else mine
+        path = f"/authors/{aid}.html"
         vis, bc = crumbs([("Home", "/"), ("Guides", "/guides.html"), ("Authors", "/authors/"), (a["name"], path)])
-        person = {"@context": "https://schema.org", **author_ref(aid), "description": a["bio"]}
-        note = ("Universal Converter is an organization, not a named individual. This attribution is not a claim of professional engineering, agronomy, nutrition or other accreditation. "
-                "Independent technical review is pending: none is recorded for the current guides. A reviewer will be named on an article only after that person has actually reviewed it.") if a["type"] == "Organization" else ""
-        lis = "".join(f'<li><a href="/{g["file"]}">{esc(g["title"])}</a></li>' for g in mine)
-        out[f"authors/{aid}.html"] = (head(f'{a["name"]} | Organization Profile' if a["type"] == "Organization" else f'{a["name"]} | Universal Converter',
-                                           f'{"Organization" if a["type"] == "Organization" else "Author"} profile and guides: {a["name"]}.', path, [person, bc]) + '<body class="guide-article">\n' + CHROME +
-            f'<main class="page-shell gl-shell">{vis}<header class="page-hero gl-hero"><p class="eyebrow">{"Organization profile" if a["type"] == "Organization" else "Author profile"}</p><h1>{esc(a["name"])}</h1><p>{esc(a["role"])}.</p></header><div class="gl-content"><p>{esc(a["bio"])}</p><p>{esc(note)}</p>'
+        ref = author_ref(aid)
+        if is_publisher:
+            profile_data = {"@context": "https://schema.org", **ref, "description": a["bio"]}
+        else:
+            person = {**ref, "@id": BASE + path + "#person"}
+            profile_data = {"@context": "https://schema.org", "@type": "ProfilePage", "url": BASE + path, "mainEntity": person}
+        note = ("Universal Converter is the publishing organization, not the individual author. Publication of these guides does not imply professional engineering, agronomy, nutrition or other accreditation. Individual authors are identified on their articles, and independent technical review is stated only when it has actually taken place."
+                if is_publisher else
+                "This profile identifies the person responsible for preparing and maintaining these guides. Automated checks verify selected arithmetic examples; they do not verify every statement or constitute an independent technical review or professional accreditation.")
+        lis = "".join(f'<li><a href="/{g["file"]}">{esc(g["title"])}</a></li>' for g in listed)
+        heading = "Published guides" if is_publisher else "Authored guides"
+        profile_title = f'{a["name"]} | Organization Profile' if is_publisher else f'{a["name"]} | Author Profile'
+        profile_desc = f'{"Publisher" if is_publisher else "Author"} profile and guides: {a["name"]}.'
+        role_label = "Publisher profile" if is_publisher else "Author profile"
+        schema = [profile_data, bc]
+        out[f"authors/{aid}.html"] = (
+            head(profile_title, profile_desc, path, schema) + '<body class="guide-article">\n' + CHROME +
+            f'<main class="page-shell gl-shell">{vis}<header class="page-hero gl-hero"><p class="eyebrow">{role_label}</p><h1>{esc(a["name"])}</h1><p>{esc(a["role"])}.</p></header><div class="gl-content"><p>{esc(a["bio"])}</p><p>{esc(note)}</p>'
             '<h2>How guides are prepared</h2><p>Each guide lists the sources used and what each one supports. Reference tables are calculated from stated factors, and checked worked-example results are recalculated by the page build. Those automated checks cover selected arithmetic only. They do not verify every statement, formula or example, and they are not an independent technical review. To report an error, use the <a href="/contact.html">contact page</a>.</p>'
-            f'<h2>Guides ({len(mine)})</h2><ul>{lis}</ul></div></main>\n' + foot())
-        cards += f'<li><a href="/authors/{aid}.html">{esc(a["name"])}</a><span>{esc(a["role"])} · {len(mine)} guides</span></li>'
+            f'<h2>{heading} ({len(listed)})</h2><ul>{lis}</ul></div></main>\n' + foot()
+        )
+        if is_publisher:
+            card_role = f'Publisher of the Universal Converter guides · {len(listed)} published guides'
+        else:
+            card_role = f'{a["role"]} · {len(listed)} authored guides'
+        cards += f'<li><a href="/authors/{aid}.html">{esc(a["name"])}</a><span>{esc(card_role)}</span></li>'
     vis, bc = crumbs([("Home", "/"), ("Guides", "/guides.html"), ("Authors", "/authors/")])
     out["authors/index.html"] = (head("Authors and Editorial Attribution | Universal Converter", "Who is responsible for the Universal Converter guides, and how authors and technical reviewers are attributed.", "/authors/", [bc]) + '<body class="guide-article">\n' + CHROME +
         f'<main class="page-shell gl-shell">{vis}<header class="page-hero gl-hero"><p class="eyebrow">Editorial</p><h1>Authors and editorial attribution</h1><p>Every guide carries a byline that links to a profile. Individual authors and technical reviewers are listed only when they are real, identified contributors.</p></header><div class="gl-content"><ul class="gl-list">{cards}</ul></div></main>\n' + foot())
@@ -451,6 +521,7 @@ def main():
         pages["guides.html"] = landing(guides)
         pages.update(author_pages(guides))
         check_links(pages)
+        errors.extend(internal_status_errors(pages))
         pages[GUIDE_SITEMAP] = sitemap(guides)
     if not errors:
         sw = (ROOT / "service-worker.js").read_text(encoding="utf-8")

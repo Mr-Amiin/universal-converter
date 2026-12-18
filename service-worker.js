@@ -1,4 +1,4 @@
-const CACHE_NAME = "universal-converter-v24";
+const CACHE_NAME = "universal-converter-v25";
 const APP_SHELL = [
 "/",
 "/index.html",
@@ -161,7 +161,8 @@ const GUIDE_PAGES = new Set([
   "/energy-vs-power-guide.html",
   "/fuel-economy-mpg-l-100km-guide.html",
   "/si-prefixes-scientific-notation-guide.html",
-  "/astronomical-distance-units-guide.html"
+  "/astronomical-distance-units-guide.html",
+  "/volume-units-info.html",
 ]);
 
 // A redirected response cannot be used to answer a navigation, so store a clean copy instead.

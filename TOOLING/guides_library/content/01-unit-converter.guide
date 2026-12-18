@@ -7,7 +7,8 @@
 "keywords":"conversion factor base unit floating point significant figures",
 "tools":[["/#converter","Open the unit converter"],["/length/","Length converter"],["/temperature/","Temperature converter"],["/fuel-economy/","Fuel economy converter"]],
 "related":["online-calculator","metric-vs-imperial","si-prefixes-scientific-notation-guide","currency-measurement-info"],
-"sources":[["sp330","SI base and derived units"],["nist811","Conversion factors, exact definitions, the 235.215 fuel economy relation and rounding rules"],["nist-temp","Temperature relationships"]]}
+"sources":[["sp330","SI base and derived units"],["nist811","Conversion factors, exact definitions, the 235.215 fuel economy relation and rounding rules"],["nist-temp","Temperature relationships"]],
+  "author": "amiin-abdi"}
 ---
 Type 25 into a converter, choose inches and millimetres, and 635 appears before you have finished looking up. The speed hides a short chain of decisions: which quantity you are converting, which reference unit links the two choices, which kind of formula applies, and how many digits to show. Knowing that chain lets you check any result, notice when a tool has been given the wrong unit, and explain your numbers to someone else.
 

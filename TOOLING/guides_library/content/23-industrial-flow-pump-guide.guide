@@ -7,7 +7,8 @@
 "keywords":"flow rate L/s L/min m3/h gpm pump power head efficiency velocity affinity laws water pumping",
 "tools":[["/flow-rate/","Flow rate converter"],["/volume/","Volume converter"],["/power/","Power converter"],["/pressure/","Pressure converter"],["/energy/","Energy converter"]],
 "related":["irrigation-calculations-guide","hydraulic-pneumatic-pressure-guide","energy-vs-power-guide","density-specific-gravity-guide"],
-"sources":[["doe-pump","Pump system performance, system curves, efficiency and affinity relationships"],["fao-pumps","Relationship between flow, head, power and energy in water lifting"],["nist811","US gallon, imperial gallon and standard gravity factors"],["uk-act","Imperial gallon definition"]]}
+"sources":[["doe-pump","Pump system performance, system curves, efficiency and affinity relationships"],["fao-pumps","Relationship between flow, head, power and energy in water lifting"],["nist811","US gallon, imperial gallon and standard gravity factors"],["uk-act","Imperial gallon definition"]],
+  "author": "amiin-abdi"}
 ---
 Pump data sheets, water meters and irrigation plans often use different flow units: L/s, L/min, m³/h and gallons per minute. A conversion puts them on the same footing. Then flow can be connected to pipe speed, filling time and power. This guide covers those steps and shows where a short formula stops being enough to select equipment.
 

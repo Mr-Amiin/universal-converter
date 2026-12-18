@@ -7,7 +7,8 @@
 "keywords":"imperial gallon us gallon pint ton fluid ounce SI",
 "tools":[["/length/","Length converter"],["/volume/","Volume converter"],["/weight/","Weight converter"],["/liter-to-gallon/","Liter to gallon"],["/kg-to-lbs/","Kilograms to pounds"],["/meter-to-feet/","Meter to feet"],["/miles-to-km/","Miles to kilometers"]],
 "related":["unit-converter","weight-info","fuel-economy-mpg-l-100km-guide","recipe-scaling-guide"],
-"sources":[["nist811","SI usage, inch and foot definitions, US gallon and survey foot factors"],["nist-survey-foot","US survey foot obsolete from 1 January 2023, to be avoided except for historical and legacy applications; the international foot is exactly 0.3048 m"],["uk-act","Imperial yard, gallon, pound and acre definitions"],["sp330","SI units and decimal structure"]]}
+"sources":[["nist811","SI usage, inch and foot definitions, US gallon and survey foot factors"],["nist-survey-foot","US survey foot obsolete from 1 January 2023, to be avoided except for historical and legacy applications; the international foot is exactly 0.3048 m"],["uk-act","Imperial yard, gallon, pound and acre definitions"],["sp330","SI units and decimal structure"]],
+  "author": "amiin-abdi"}
 ---
 A British recipe, an American paint tin and a European product label can all mention volume while meaning different sizes. "Metric versus imperial" is often presented as a two-way choice, but three systems are in everyday circulation: the metric system in its modern SI form, the British imperial system and United States customary measure. The last two share many names and several sizes, which is exactly why the exceptions cause trouble.
 

@@ -7,7 +7,8 @@
 "keywords":"dimensional analysis audit record spreadsheet rounding significant figures",
 "tools":[["/#converter","Open the unit converter"],["/#calculators","Calculators"],["/length/","Length converter"],["/weight/","Weight converter"],["/volume/","Volume converter"]],
 "related":["unit-converter","engineering-tolerances-measurement-precision-guide","si-prefixes-scientific-notation-guide","construction-material-quantities-guide"],
-"sources":[["nist811","Unit writing style, conversion factors and rounding rules"],["gum","Reference framework for expressing measurement uncertainty"],["sp330","Unit symbols and coherent derived units"]]}
+"sources":[["nist811","Unit writing style, conversion factors and rounding rules"],["gum","Reference framework for expressing measurement uncertainty"],["sp330","Unit symbols and coherent derived units"]],
+  "author": "amiin-abdi"}
 ---
 A correct result that nobody can reproduce is fragile. Weeks later, a colleague asks why an order was 2.4 tonnes, or a client questions a floor area, and the only evidence is a final number in a message. This guide gives a practical routine for calculating a conversion and writing it down so that mistakes are caught early and the work can be checked later.
 

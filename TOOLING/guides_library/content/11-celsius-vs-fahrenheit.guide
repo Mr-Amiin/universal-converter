@@ -7,7 +7,8 @@
 "keywords":"weather oven body temperature food thermometer mental math",
 "tools":[["/celsius-to-fahrenheit/","Celsius to Fahrenheit"],["/fahrenheit-to-celsius/","Fahrenheit to Celsius"],["/temperature/","Temperature converter"],["/cooking/","Cooking converter"]],
 "related":["temperature-info","recipe-scaling-guide","metric-vs-imperial","energy-vs-power-guide"],
-"sources":[["nist-temp","Exact Celsius–Fahrenheit relationship and interval size"],["fsis","US safe minimum internal temperatures for foods"],["fda-seafood","FDA cooking indicators for fin fish, shrimp, lobster, crabs, scallops, clams, oysters and mussels"],["sp330","SI temperature units"]]}
+"sources":[["nist-temp","Exact Celsius–Fahrenheit relationship and interval size"],["fsis","US safe minimum internal temperatures for foods"],["fda-seafood","FDA cooking indicators for fin fish, shrimp, lobster, crabs, scallops, clams, oysters and mussels"],["sp330","SI temperature units"]],
+  "author": "amiin-abdi"}
 ---
 A forecast of 30 degrees means a hot day in Nairobi or Lisbon and a freezing one in a Fahrenheit forecast. An oven dial marked 350 means something very different in each scale. Most real mistakes come not from hard mathematics but from not knowing which scale a bare number uses. This guide concentrates on everyday settings; the [temperature conversion guide](/temperature-info.html) covers kelvin and scientific work.
 

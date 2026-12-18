@@ -7,7 +7,8 @@
 "keywords":"si prefixes nano micro milli centi kilo mega giga scientific notation engineering notation powers of ten",
 "tools":[["/scientific/","Scientific converter"],["/length/","Length converter"],["/weight/","Weight converter"],["/area/","Area converter"],["/volume/","Volume converter"],["/digital/","Digital storage converter"]],
 "related":["digital-storage-units-guide","engineering-tolerances-measurement-precision-guide","astronomical-distance-units-guide","unit-converter"],
-"sources":[["bipm-prefix","Names, symbols and powers of ten of all SI prefixes"],["sp330","Rules for writing prefixed units, including no compound prefixes, the kilogram and powers of prefixed units"],["nist811","Number formatting and writing style for SI quantities"],["nist-binary","Binary prefixes such as kibi and mebi, distinct from SI prefixes"]]}
+"sources":[["bipm-prefix","Names, symbols and powers of ten of all SI prefixes"],["sp330","Rules for writing prefixed units, including no compound prefixes, the kilogram and powers of prefixed units"],["nist811","Number formatting and writing style for SI quantities"],["nist-binary","Binary prefixes such as kibi and mebi, distinct from SI prefixes"]],
+  "author": "amiin-abdi"}
 ---
 Science and engineering span huge ranges, from nanometre-scale features to distances of billions of metres. SI prefixes and scientific notation keep these readable. Used carefully, they make conversions simple; used carelessly, one letter's case can change a value a billionfold.
 
