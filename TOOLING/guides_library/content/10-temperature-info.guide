@@ -5,9 +5,10 @@
 "description":"Convert Celsius, Fahrenheit and kelvin, distinguish temperature readings from temperature differences, and avoid ratio mistakes in science and engineering.",
 "summary":"Absolute and offset scales, readings versus differences, tolerances, and thermometer accuracy.",
 "keywords":"kelvin absolute zero rankine temperature difference thermometer",
-"tools":[["/temperature-converter.html","Temperature Converter (Celsius, Fahrenheit, Kelvin)"],["/temperature/","Temperature converter"],["/celsius-to-fahrenheit/","Celsius to Fahrenheit"],["/fahrenheit-to-celsius/","Fahrenheit to Celsius"]],
+"tools":[["/temperature-converter/","Temperature Converter (Celsius, Fahrenheit, Kelvin)"],["/temperature/","Temperature converter"],["/celsius-to-fahrenheit/","Celsius to Fahrenheit"],["/fahrenheit-to-celsius/","Fahrenheit to Celsius"]],
 "related":["celsius-vs-fahrenheit","recipe-scaling-guide","energy-vs-power-guide","engineering-tolerances-measurement-precision-guide"],
-"sources":[["nist-temp","Kelvin, Celsius and Fahrenheit relationships"],["sp330","The kelvin as the SI base unit and its definition through the Boltzmann constant"],["iso1","20 °C reference temperature for dimensional specifications"]]}
+"sources":[["nist-temp","Kelvin, Celsius and Fahrenheit relationships"],["sp330","The kelvin as the SI base unit and its definition through the Boltzmann constant"],["iso1","20 °C reference temperature for dimensional specifications"]],
+  "author": "amiin-abdi"}
 ---
 A process sheet specifies 350 K, a thermometer reads in Fahrenheit and the report must be in Celsius. Temperature looks like any other conversion, but it has a trap that length and mass do not: the common scales start from different zero points. The right formula also depends on whether the number is a temperature or a change in temperature.
 

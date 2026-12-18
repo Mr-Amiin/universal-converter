@@ -7,7 +7,8 @@
 "keywords":"irrigation depth mm hectare pump run time evapotranspiration efficiency drip sprinkler",
 "tools":[["/flow-rate/","Flow rate converter"],["/volume/","Volume converter"],["/area/","Area converter"],["/power/","Power converter"],["/agriculture/","Agriculture converter"]],
 "related":["industrial-flow-pump-guide","crop-spacing-plant-population-guide","agricultural-application-rates-guide","energy-vs-power-guide"],
-"sources":[["fao-water","FAO training manual on crop water needs, effective rainfall and irrigation need"],["fao56","Crop evapotranspiration as ETc = Kc × ETo"],["fao-eff","Indicative conveyance and field application efficiencies"],["fao-pumps","Water pumping power from flow and head, pump efficiency and kWh to MJ"]]}
+"sources":[["fao-water","FAO training manual on crop water needs, effective rainfall and irrigation need"],["fao56","Crop evapotranspiration as ETc = Kc × ETo"],["fao-eff","Indicative conveyance and field application efficiencies"],["fao-pumps","Water pumping power from flow and head, pump efficiency and kWh to MJ"]],
+  "author": "amiin-abdi"}
 ---
 A pump label says litres per minute. The irrigation schedule says millimetres. The field is in hectares, and the question on the farm is simply: how long should the pump run? These calculations connect depth, area, volume, flow and time. They are straightforward once water depth is understood as a volume spread over land.
 

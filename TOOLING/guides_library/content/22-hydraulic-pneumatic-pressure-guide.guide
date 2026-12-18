@@ -7,7 +7,8 @@
 "keywords":"hydraulic pneumatic bar psi mpa kpa gauge absolute cylinder force compressed air power",
 "tools":[["/pressure/","Pressure converter"],["/psi-to-bar/","psi to bar"],["/force/","Force converter"],["/flow-rate/","Flow rate converter"],["/power/","Power converter"]],
 "related":["pressure-units-guide","industrial-flow-pump-guide","force-torque-power-guide","electrical-units-explained-guide"],
-"sources":[["nist811","psi, bar and pascal factors and the need to state whether pressure is gauge or absolute"],["sp330","Pascal as the SI unit of pressure and standard atmosphere"],["osha","US compressed-air cleaning rule used as an example that regulations constrain pressure use"]]}
+"sources":[["nist811","psi, bar and pascal factors and the need to state whether pressure is gauge or absolute"],["sp330","Pascal as the SI unit of pressure and standard atmosphere"],["osha","US compressed-air cleaning rule used as an example that regulations constrain pressure use"]],
+  "author": "amiin-abdi"}
 ---
 Hydraulic and pneumatic systems both use pressure to push, hold and move loads, usually with liquid in one and compressed gas in the other. Their gauges may read in bar, psi, kPa or MPa. Converting the number is straightforward. Knowing what the pressure is referenced to, and what it acts on, is where the engineering judgment begins.
 

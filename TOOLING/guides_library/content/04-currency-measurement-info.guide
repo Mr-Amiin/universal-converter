@@ -7,7 +7,8 @@
 "keywords":"exchange rate mid market spread fee reference rate ISO 4217 price per kilogram",
 "tools":[["/currency-measurement-converter.html","Currency and Measurement Converter"],["/currency/","Currency converter"],["/weight/","Weight converter"],["/volume/","Volume converter"],["/area/","Area converter"]],
 "related":["unit-converter","online-calculator","weight-info","fuel-economy-mpg-l-100km-guide"],
-"sources":[["ecb","How the ECB publishes reference rates and states they are for information only"],["iso4217","Three-letter currency codes and minor units"],["nist811","Fixed physical conversion factors used in the price examples"]]}
+"sources":[["ecb","How the ECB publishes reference rates and states they are for information only"],["iso4217","Three-letter currency codes and minor units"],["nist811","Fixed physical conversion factors used in the price examples"]],
+  "author": "amiin-abdi"}
 ---
 A metre-to-foot conversion done today will give the same answer next year. A dollar-to-shilling conversion may not give the same answer this afternoon. Both look like "enter a number, choose two units, read the result", but they rest on different foundations. Treating an exchange rate like a physical constant can distort a quotation, an import budget or an expense report.
 

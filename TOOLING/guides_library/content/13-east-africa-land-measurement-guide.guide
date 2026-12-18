@@ -7,7 +7,8 @@
 "keywords":"Kenya Uganda Tanzania Rwanda Ethiopia Somalia plot 50x100 eighth acre shamba",
 "tools":[["/area/","Area converter"],["/acres-to-hectares/","Acres to hectares"],["/square-feet-to-square-meters/","Square feet to square metres"],["/length/","Length converter"],["/agriculture/","Agriculture converter"]],
 "related":["acre-vs-hectare","crop-spacing-plant-population-guide","agricultural-application-rates-guide","south-asia-land-units-guide"],
-"sources":[["uk-act","Acre and yard definitions that underlie international acre figures"],["nist811","Square metre, hectare and foot factors"],["kenya-lra","Kenyan land registration relies on registration records and survey-office cadastral maps; the text consulted does not define a trade 'plot' size"]]}
+"sources":[["uk-act","Acre and yard definitions that underlie international acre figures"],["nist811","Square metre, hectare and foot factors"],["kenya-lra","Kenyan land registration relies on registration records and survey-office cadastral maps; the text consulted does not define a trade 'plot' size"]],
+  "author": "amiin-abdi"}
 ---
 In East African land conversations you may hear hectares from an agronomist, acres from a farmer, feet from a plot seller and a local expression from an elder, all about similar pieces of ground. The arithmetic between defined units is easy. The harder task is knowing what a spoken or advertised size actually refers to. This guide covers both and is careful about what it does not claim.
 

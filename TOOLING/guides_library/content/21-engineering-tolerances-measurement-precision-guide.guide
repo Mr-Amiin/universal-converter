@@ -7,7 +7,8 @@
 "keywords":"tolerance micrometre thou mil inch mm accuracy precision uncertainty resolution machining limits fits",
 "tools":[["/length/","Length converter"],["/engineering/","Engineering converter"],["/temperature/","Temperature converter"]],
 "related":["online-calculator","construction-material-quantities-guide","si-prefixes-scientific-notation-guide","force-torque-power-guide"],
-"sources":[["gum","Meaning and evaluation of measurement uncertainty, standard and expanded uncertainty"],["iso286","Scope of the ISO code system for tolerances and fits on linear sizes (catalogue abstract only; no tolerance table values are reproduced)"],["iso1","Standard reference temperature of 20 °C for geometrical and dimensional properties"],["nist811","Exact inch definition and rounding of converted values"]]}
+"sources":[["gum","Meaning and evaluation of measurement uncertainty, standard and expanded uncertainty"],["iso286","Scope of the ISO code system for tolerances and fits on linear sizes (catalogue abstract only; no tolerance table values are reproduced)"],["iso1","Standard reference temperature of 20 °C for geometrical and dimensional properties"],["nist811","Exact inch definition and rounding of converted values"]],
+  "author": "amiin-abdi"}
 ---
 A dimension of 25 mm on a drawing is not a promise that any part can be exactly 25 mm. Manufacturing varies and measurement has limits. A **tolerance** states how much variation the design permits; **uncertainty** describes how well a measurement result is known. This guide separates these ideas and shows the unit arithmetic that connects metric and inch work.
 

@@ -7,7 +7,8 @@
 "keywords":"cup of flour in grams sugar rice butter water oats cocoa honey baking scale",
 "tools":[["/cooking/","Cooking converter"],["/weight/","Weight converter"],["/volume/","Volume converter"]],
 "related":["recipe-scaling-guide","density-specific-gravity-guide","celsius-vs-fahrenheit","metric-vs-imperial"],
-"sources":[["kab","Gram weights per volume for every ingredient in the chart; these are one publisher's kitchen conventions"],["nist-kitchen","Weighing as best practice, differing cup sizes between countries and measuring technique"],["nist811","Volume of the US cup in millilitres"]]}
+"sources":[["kab","Gram weights per volume for every ingredient in the chart; these are one publisher's kitchen conventions"],["nist-kitchen","Weighing as best practice, differing cup sizes between countries and measuring technique"],["nist811","Volume of the US cup in millilitres"]],
+  "author": "amiin-abdi"}
 ---
 A recipe asks for one cup of flour and your scale reads grams. Search for an answer and you may find several numbers, none obviously wrong. The reason is that a cup measures **space**, while grams measure **mass**. How much mass fits in that space depends on the ingredient and how it got into the cup. This guide gives a separate chart for each ingredient and shows how to use them.
 

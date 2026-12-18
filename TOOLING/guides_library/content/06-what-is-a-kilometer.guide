@@ -7,7 +7,8 @@
 "keywords":"km to miles pace map scale speed limit marathon",
 "tools":[["/km-to-miles/","Kilometres to miles"],["/miles-to-km/","Miles to kilometres"],["/mph-to-kmh/","MPH to km/h"],["/speed/","Speed converter"],["/time/","Time converter"]],
 "related":["length-info","fuel-economy-mpg-l-100km-guide","metric-vs-imperial","astronomical-distance-units-guide"],
-"sources":[["nist811","International mile of 5,280 feet, inch and foot factors, rounding guidance"],["sp330","Definition of the metre and decimal prefixes"],["uk-act","The yard defined as 0.9144 metre"]]}
+"sources":[["nist811","International mile of 5,280 feet, inch and foot factors, rounding guidance"],["sp330","Definition of the metre and decimal prefixes"],["uk-act","The yard defined as 0.9144 metre"]],
+  "author": "amiin-abdi"}
 ---
 A hire car shows kilometres per hour, your travel notes give miles, and the next town is "80" on a sign. To plan fuel, time and speed correctly you need to know which unit each number uses. This guide explains the kilometre and the mile and then applies them to the calculations travellers, runners, drivers and students actually make.
 

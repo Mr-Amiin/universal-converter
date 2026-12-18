@@ -7,7 +7,8 @@
 "keywords":"astronomical unit au light year parsec km parallax arcsecond star distance light travel time",
 "tools":[["/astronomy/","Astronomy converter"],["/length/","Length converter"],["/scientific/","Scientific converter"],["/speed/","Speed converter"],["/time/","Time converter"]],
 "related":["si-prefixes-scientific-notation-guide","what-is-a-kilometer","engineering-tolerances-measurement-precision-guide","unit-converter"],
-"sources":[["sp330","Exact value of the astronomical unit in metres and the defined speed of light"],["iau-parsec","Parsec defined from the astronomical unit and a small angle"],["nasa","Plain-language descriptions of the AU, light-year and parsec and the distance to Alpha Centauri"],["esa","How parallax is used to measure stellar distances"],["esa-dist","Parsec relation to one arcsecond of parallax and the small angle units used by Gaia"]]}
+"sources":[["sp330","Exact value of the astronomical unit in metres and the defined speed of light"],["iau-parsec","Parsec defined from the astronomical unit and a small angle"],["nasa","Plain-language descriptions of the AU, light-year and parsec and the distance to Alpha Centauri"],["esa","How parallax is used to measure stellar distances"],["esa-dist","Parsec relation to one arcsecond of parallax and the small angle units used by Gaia"]],
+  "author": "amiin-abdi"}
 ---
 Writing the distance to a nearby star in kilometres produces a 14-digit number. Astronomers use units suited to the scale: the **astronomical unit** within the Solar System, and the **light-year** and **parsec** for stars and beyond. This guide shows what each means, how they connect and how some distances are measured.
 

@@ -3,6 +3,15 @@
     "type": "Organization",
     "name": "Universal Converter",
     "role": "Organization publishing the Universal Converter guides",
-    "bio": "Universal Converter publishes practical educational resources covering measurement systems, unit conversions and real-world calculations. Its guides explain measurement concepts through worked examples, conversion methods and references to relevant published sources. Independent technical review by qualified subject-matter experts is not implied unless explicitly documented for an individual guide."
+    "bio": "Universal Converter publishes practical educational resources covering measurement systems, unit conversions and real-world calculations. Its guides explain measurement concepts through worked examples, conversion methods and references to relevant published sources."
+  },
+  "amiin-abdi": {
+    "type": "Person",
+    "name": "Amiin Abdi",
+    "role": "Web Developer — Nairobi, Kenya",
+    "job_title": "Web Developer",
+    "address_locality": "Nairobi",
+    "address_country": "KE",
+    "bio": "Amiin Abdi is a web developer based in Nairobi, Kenya, and the creator and maintainer of The Universal Converter. Amiin develops the site's conversion tools and writes and edits its educational guides about measurement systems, unit relationships and practical calculations. The guides aim to explain the methods and assumptions behind conversions and point readers to published references they can check."
   }
 }
