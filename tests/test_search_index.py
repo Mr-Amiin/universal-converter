@@ -26,9 +26,10 @@ def page(title, canonical=None, extra_head=""):
 
 
 def conv(cat, slug, title, site):
-    d = site / cat / slug
+    folder = gsi.category_folder_slug(cat)
+    d = site / folder / slug
     d.mkdir(parents=True, exist_ok=True)
-    (d / "index.html").write_text(page(title, f"{BASE}/{cat}/{slug}/"), encoding="utf-8")
+    (d / "index.html").write_text(page(title, f"{BASE}/{folder}/{slug}/"), encoding="utf-8")
 
 
 class SearchIndexGeneratorTest(unittest.TestCase):
@@ -37,6 +38,7 @@ class SearchIndexGeneratorTest(unittest.TestCase):
         self.site = Path(self.tmp.name) / "site"
         self.out = Path(self.tmp.name) / "out"
         self.site.mkdir()
+        self.speed_folder = gsi.category_folder_slug("speed")
         (self.site / "index.html").write_text(page("Universal Converter", f"{BASE}/"), encoding="utf-8")
         for slug, title in [
             ("knot-to-mile-per-hour", "Knots to mph Converter — kn to mph"),
@@ -44,7 +46,7 @@ class SearchIndexGeneratorTest(unittest.TestCase):
             ("knot-to-kilometer-per-hour", "Knots to km/h Converter — kn to km/h"),
         ]:
             conv("speed", slug, title, self.site)
-        (self.site / "speed" / "index.html").write_text(page("Speed", f"{BASE}/speed/"), encoding="utf-8")
+        (self.site / self.speed_folder / "index.html").write_text(page("Speed", f"{BASE}/{self.speed_folder}/"), encoding="utf-8")
 
     def tearDown(self):
         self.tmp.cleanup()
@@ -78,21 +80,21 @@ class SearchIndexGeneratorTest(unittest.TestCase):
     def test_noindex_redirect_duplicate_pages_are_excluded(self):
         conv("speed", "knot-to-meter-per-second", "Knots to m/s Converter — kn to m/s", self.site)
         # noindex
-        d = self.site / "speed" / "knot-to-foot-per-second"
+        d = self.site / self.speed_folder / "knot-to-foot-per-second"
         d.mkdir()
-        (d / "index.html").write_text(page("Knots to ft/s Converter — kn to ft/s", f"{BASE}/speed/knot-to-foot-per-second/",
+        (d / "index.html").write_text(page("Knots to ft/s Converter — kn to ft/s", f"{BASE}/{self.speed_folder}/knot-to-foot-per-second/",
                                            '<meta name="robots" content="noindex, follow">'), encoding="utf-8")
         # meta refresh redirect stub
-        d = self.site / "speed" / "knot-to-mach"
+        d = self.site / self.speed_folder / "knot-to-mach"
         d.mkdir()
-        (d / "index.html").write_text(page("Redirect", None, '<meta http-equiv="refresh" content="0; url=/speed/">'), encoding="utf-8")
+        (d / "index.html").write_text(page("Redirect", None, '<meta http-equiv="refresh" content="0; url=/speed-converter/">'), encoding="utf-8")
         # duplicate whose canonical is another EXISTING page
-        d = self.site / "speed" / "knots-to-mph"
+        d = self.site / self.speed_folder / "knots-to-mph"
         d.mkdir()
-        (d / "index.html").write_text(page("Knots to mph Converter — kn to mph", f"{BASE}/speed/knot-to-mile-per-hour/"), encoding="utf-8")
+        (d / "index.html").write_text(page("Knots to mph Converter — kn to mph", f"{BASE}/{self.speed_folder}/knot-to-mile-per-hour/"), encoding="utf-8")
         self.assertEqual(self.run_gen(), 0)
         urls = self.urls()
-        for gone in ("/speed-converter/knot-to-foot-per-second/", "/speed/knot-to-mach/", "/speed/knots-to-mph/"):
+        for gone in (f"/{self.speed_folder}/knot-to-foot-per-second/", f"/{self.speed_folder}/knot-to-mach/", f"/{self.speed_folder}/knots-to-mph/"):
             self.assertNotIn(gone, urls)
         self.assertIn("/speed-converter/knot-to-meter-per-second/", urls)
         manifest, *_ = self.load()
@@ -102,7 +104,7 @@ class SearchIndexGeneratorTest(unittest.TestCase):
         self.assertEqual(reasons.get("canonical-elsewhere"), 1)
 
     def test_orphan_canonical_policy(self):
-        d = self.site / "speed" / "knot-to-yard-per-second"
+        d = self.site / self.speed_folder / "knot-to-yard-per-second"
         d.mkdir()
         (d / "index.html").write_text(page("Knots to yd/s Converter — kn to yd/s", f"{BASE}/knot-to-yard-per-second/"), encoding="utf-8")
         self.assertEqual(self.run_gen("--orphan-canonicals", "exclude"), 0)
@@ -116,9 +118,9 @@ class SearchIndexGeneratorTest(unittest.TestCase):
     def test_invalid_slugs_are_not_indexed(self):
         # two "-to-" separators, uppercase, same unit on both sides
         for slug in ("a-to-b-to-c", "Knot-to-Mph", "knot-to-knot"):
-            d = self.site / "speed" / slug
+            d = self.site / self.speed_folder / slug
             d.mkdir()
-            (d / "index.html").write_text(page("x", f"{BASE}/speed/{slug}/"), encoding="utf-8")
+            (d / "index.html").write_text(page("x", f"{BASE}/{self.speed_folder}/{slug}/"), encoding="utf-8")
         self.assertEqual(self.run_gen(), 0)
         urls = self.urls()
         self.assertFalse([u for u in urls if "a-to-b" in u or "Knot" in u or "knot-to-knot" in u])
@@ -196,21 +198,30 @@ class SearchIndexGeneratorTest(unittest.TestCase):
             self.assertEqual(len(slug.split("-to-")), 2, slug)
             self.assertEqual(len(row), 4, slug)
             self.assertTrue(row[0] and row[2], f"{slug}: names must not be empty")
-        self.assertEqual(len(gsi.POPULAR_ROOT_DISPLAY), 11)
+        self.assertEqual(len(gsi.POPULAR_ROOT_DISPLAY), 22)
 
     def test_uncurated_root_page_still_uses_its_title(self):
         # Behaviour for every root page not in the table is unchanged.
-        self.root_conv("gb-to-mb", "Gigabytes to Megabytes Converter — GB to MB")
+        uncurated_slug = next(
+            slug for slug in (
+                "gigabytes-to-megabytes", "terabytes-to-petabytes",
+                "kilobytes-to-bits", "astronomical-units-to-light-years",
+                "megawatt-hours-to-joules", "quectameters-to-decimeters",
+            )
+            if slug not in gsi.POPULAR_ROOT_DISPLAY
+        )
+        self.root_conv(uncurated_slug, "Gigabytes to Megabytes Converter — GB to MB")
         self.assertEqual(self.run_gen(), 0)
-        e = self.popular_entry("gb-to-mb")
+        e = self.popular_entry(uncurated_slug)
         self.assertEqual((e["f"]["n"], e["f"].get("y"), e["o"]["n"], e["o"].get("y")), ("Gigabytes", "GB", "Megabytes", "MB"))
 
     def test_category_page_with_unconventional_title_is_still_indexed(self):
-        # electricity/watts-to-amperes/ has the title "Watts to Amps Converter | TheUniversalConverter",
+        # electricity-converter/watts-to-amperes/ has the title "Watts to Amps Converter | TheUniversalConverter",
         # which does not match the "<names> Converter — <symbols>" pattern. It must still get its bit.
         conv("electricity", "watts-to-amperes", "Watts to Amps Converter | TheUniversalConverter", self.site)
         conv("electricity", "watts-to-kilowatts", "Watts to Kilowatts Converter — W to kW", self.site)
-        (self.site / "electricity" / "index.html").write_text(page("Electricity", f"{BASE}/electricity/"), encoding="utf-8")
+        electricity_folder = gsi.category_folder_slug("electricity")
+        (self.site / electricity_folder / "index.html").write_text(page("Electricity", f"{BASE}/{electricity_folder}/"), encoding="utf-8")
         self.assertEqual(self.run_gen(), 0)
         self.assertIn("/electricity-converter/watts-to-amperes/", self.urls())
         _, units, _, shards = self.load()
