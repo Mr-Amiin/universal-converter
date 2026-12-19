@@ -5,10 +5,12 @@ Unit-vs-Unit comparison table), sitemap.html and the mobile hamburger menu.
 Data check only (no browser needed):  python -m unittest tests.test_i18n_coverage
 Browser audit (needs Playwright + a local server): see tests/i18n_browser_audit.py
 """
-import json, re, unittest
+import json, re, sys, unittest
 from pathlib import Path
 
 ROOT = Path(__file__).resolve().parent.parent
+sys.path.insert(0, str(ROOT))
+import generate_search_index as gsi
 LANGS = "es fr de pt it ar zh ja ko hi tr id so".split()  # English is the page source
 APP_JS = (ROOT / "src" / "app.js").read_text(encoding="utf-8")
 VOCAB = json.loads((ROOT / "tests/fixtures/i18n_comparison_vocab.json").read_text(encoding="utf-8"))
@@ -85,7 +87,7 @@ class TestI18nCoverage(unittest.TestCase):
                 self.assertEqual(len(re.findall(rf"\b{key}: \"", APP_JS)), 14)
 
     def test_hub_inline_scripts_use_hooks(self):
-        hubs = [p for p in ROOT.glob("*/index.html") if "allConversionsCount" in p.read_text(encoding="utf-8")]
+        hubs = [p for p in ROOT.glob("*-converter/index.html") if "allConversionsCount" in p.read_text(encoding="utf-8")]
         self.assertEqual(len(hubs), 27)
         for p in hubs:
             t = p.read_text(encoding="utf-8")
@@ -99,11 +101,14 @@ class TestI18nCoverage(unittest.TestCase):
 
     def test_why_convert_bodies_cover_every_hub_with_matching_links(self):
         hubs = {}
-        for p in ROOT.glob("*/index.html"):
+        for p in ROOT.glob("*-converter/index.html"):
             t = p.read_text(encoding="utf-8")
             m = re.search(r'seo-why-convert">\s*<h2>.*?</h2>\s*<p>(.*?)</p>', t, re.S)
             if m:
-                hubs[p.parent.name] = len(re.findall(r"<a ", m.group(1)))
+                folder = p.parent.name
+                self.assertTrue(folder.endswith("-converter"), folder)
+                category_key = folder[:-len("-converter")]
+                hubs[category_key] = len(re.findall(r"<a ", m.group(1)))
         self.assertEqual(len(hubs), 26)
         for lang in LANGS:
             bodies = load(lang).get("whyConvertBody", {})
