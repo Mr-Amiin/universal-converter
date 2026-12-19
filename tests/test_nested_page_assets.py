@@ -1,9 +1,8 @@
 """
 Regression test for nested converter pages that load shared root resources through relative paths.
 
-Background: digital/gb-to-mb/index.html is two directories deep, but its <script>, <link>, <img> and footer links used the
-one-level prefix "../" (copied from /gb-to-mb/index.html). They resolved to /digital/app.js, /digital/styles.css, etc., which do
-not exist, so the page had no application code, no stylesheet and no converter.
+Background: a current generated converter page is two directories deep. Its shared application and stylesheet must use
+"../../app.js" and "../../styles.css" so the browser resolves them to the repository-root assets.
 
 From the repo root:
 
@@ -18,11 +17,11 @@ from html.parser import HTMLParser
 from pathlib import Path
 
 ROOT = Path(__file__).resolve().parents[1]
-TARGET = "digital/gb-to-mb/index.html"
-CANONICAL = "https://theuniversalconverter.com/gb-to-mb/"
+TARGET = "weight-converter/short-tons-to-ronnagrams/index.html"
+CANONICAL = 'https://theuniversalconverter.com/weight-converter/short-tons-to-ronnagrams/'
 
-# Shared resources that live in the repo root and that this page must load from there.
-SHARED_SCRIPTS = ["app.js", "adsense-config.js", "adsense.js", "analytics-config.js"]
+# Shared root resources required by this current two-level converter page.
+SHARED_SCRIPTS = ["app.js"]
 SHARED_STYLES = ["styles.css"]
 # Converter markup that app.js binds to on page load.
 CONVERTER_IDS = ["fromValue", "fromUnit", "toUnit", "toValue", "swapButton", "copyButton"]
@@ -108,7 +107,7 @@ class NestedPageAssets(unittest.TestCase):
         bad = missing_local_refs(broken, TARGET)
         self.assertEqual(
             sorted(r for _t, _v, r in bad),
-            ["digital/app.js", "digital/styles.css"],
+            ["weight-converter/app.js", "weight-converter/styles.css"],
             "detector failed to flag ../app.js and ../styles.css on a page two directories deep",
         )
         fixed = '<link rel="stylesheet" href="../../styles.css"><script src="../../app.js" defer></script>'

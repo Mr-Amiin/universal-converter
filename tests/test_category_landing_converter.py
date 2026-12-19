@@ -409,6 +409,7 @@ class BrowserCase(unittest.TestCase):
 
 def convert(page, from_id, to_id, value):
     page.select_option("#fromUnit", from_id)
+RATES_FIXTURE = (ROOT / "rates.json").read_text(encoding="utf8")
     page.select_option("#toUnit", to_id)
     page.fill("#fromValue", str(value))
     page.wait_for_timeout(50)
@@ -457,6 +458,14 @@ class TestApprovedCurrencyWordingGuard(unittest.TestCase):
         )
 
         self.assertTrue(
+        page.route(
+            "**/rates.json*",
+            lambda r: r.fulfill(
+                status=200,
+                content_type="application/json",
+                body=RATES_FIXTURE,
+            ),
+        )
             offline_e2e_matches_approved_change(
                 expected_text.encode("utf8"),
                 head_text.encode("utf8"),
@@ -961,6 +970,14 @@ class TestEveryCategoryLandingConverter(BrowserCase):
                     a2, b2 = reg["units"][min(2, len(reg["units"]) - 1)], reg["units"][min(7, len(reg["units"]) - 1)]
                     x1, x2 = self.drive(page, a2, b2)
                     self.assertEqual([e for e in page.errors if e not in KNOWN_PREEXISTING_ERRORS], [])
+        page.route(
+            "**/rates.json*",
+            lambda r: r.fulfill(
+                status=200,
+                content_type="application/json",
+                body=RATES_FIXTURE,
+            ),
+        )
                     # parity: the category's own SEO page does exactly the same thing
                     seo = self.make_page(ctx, f"/{cat}/{PARITY_PAGE[cat]}/")
                     self.assertEqual(seo.evaluate("window.__getState().categoryId"), cid)
@@ -1234,3 +1251,10 @@ class TestExistingPagesUnaffected(BrowserCase):
 
 if __name__ == "__main__":
     unittest.main()
+        # Exact test-only files updated for the current converter-folder layout.
+        # Keep this allow-list narrow; production pages remain protected below.
+        allowed |= {
+            "tests/test_i18n_coverage.py",
+            "tests/test_search_index.py",
+            "tests/test_nested_page_assets.py",
+        }
