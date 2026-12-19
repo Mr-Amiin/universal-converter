@@ -1,170 +1,180 @@
 """
-Tests for the collapsed-by-default "All <Category> Conversions" SEO link list on the 27 category landing pages
-(collapse_seo_links.py, v2: hidden panel + toggle button at the bottom-right of the grid). From the repo root:
+Tests for the current visible conversion list on category hubs.
 
-    python -m unittest tests.test_seo_links_disclosure -v
+The current hubs use allConversionsList. They do not use the older
+pre-3d3c585502d disclosure panel, toggle, or search controls.
 
-Static tests need no browser. Browser tests reuse BrowserCase from tests/test_category_landing_converter.py.
-Pages with more than BIG links (density 166k, flow-rate 102k, currency 24k) are toggled and state-checked but not fully
-laid out in the browser tests; laying out all of their links is slow and is exactly what this feature avoids.
+Run:
+    py -3 -m unittest tests.test_seo_links_disclosure -v
 """
+
 import re
+import sys
 import unittest
 
-from tests.test_category_landing_converter import BrowserCase, CONVERTER_CATEGORIES, GUIDE_LINK_RENAMES, ROOT, git_head
+from tests.test_category_landing_converter import (
+    BrowserCase,
+    CONVERTER_CATEGORIES,
+    GUIDE_LINK_RENAMES,
+    ROOT,
+    git_head,
+)
+
+sys.path.insert(0, str(ROOT))
+import generate_search_index as gsi
 
 PAGES = list(CONVERTER_CATEGORIES)
-BIG = 20000
-SMALL = 5000
 ANCHOR = re.compile(r"<a\b[^>]*>.*?</a>", re.S)
 
 
+def hub_folder(category):
+    return gsi.category_folder_slug(category)
+
+
+def hub_path(category):
+    return ROOT / hub_folder(category) / "index.html"
+
+
 def without_converter(html):
-    a = html.find('<section class="converter-section')
-    if a < 0:
+    start = html.find('<section class="converter-section')
+    if start < 0:
         return html
     depth = 0
-    for m in re.finditer(r"<section\b|</section>", html[a:]):
-        depth += -1 if m.group(0) == "</section>" else 1
+    for match in re.finditer(r"<section\b|</section>", html[start:]):
+        depth += -1 if match.group(0) == "</section>" else 1
         if depth == 0:
-            return html[:a] + html[a + m.end() :]
+            return html[:start] + html[start + match.end():]
+    return html
 
 
 def section(html):
-    a = html.index('<section class="all-conversions-hub" id="allConversions"')
+    start = html.find(
+        '<section class="all-conversions-hub" id="allConversions"'
+    )
+    if start < 0:
+        raise AssertionError("all-conversions-hub section is missing")
     depth = 0
-    for m in re.finditer(r"<section\b|</section>", html[a:]):
-        depth += -1 if m.group(0) == "</section>" else 1
+    for match in re.finditer(r"<section\b|</section>", html[start:]):
+        depth += -1 if match.group(0) == "</section>" else 1
         if depth == 0:
-            return html[a : a + m.end()]
+            return html[start:start + match.end()]
+    raise AssertionError("Could not find the end of all-conversions-hub")
 
 
 class TestStaticHtml(unittest.TestCase):
-    def test_every_page_has_a_hidden_panel_around_all_links_and_a_button_after_it(self):
-        for cat in PAGES:
-            with self.subTest(page=cat):
-                sec = section((ROOT / cat / "index.html").read_text(encoding="utf8"))
-                self.assertEqual(sec.count('id="allConversionsPanel"'), 1)
-                self.assertIn('<div class="seo-links-panel" id="allConversionsPanel" hidden>', sec)
-                p0 = sec.index('id="allConversionsPanel"')
-                grid = sec.index('id="allConversionsGrid"')
-                btn = sec.index('id="allConversionsToggle"')
-                self.assertTrue(p0 < grid < btn, "grid is inside the panel and the button comes AFTER it (keyboard order = visual order)")
-                panel_end = sec.index("</div>\n        <div class=\"seo-links-actions\">")
-                self.assertTrue(p0 < grid < panel_end < btn)
-                n = sec[p0:panel_end].count('<a class="conversion-card"')
-                self.assertGreater(n, 0)
-                tag = re.search(r'<button[^>]*id="allConversionsToggle"[^>]*>', sec).group(0)
-                self.assertIn('aria-expanded="false"', tag)
-                self.assertIn('aria-controls="allConversionsPanel"', tag)
-                self.assertIn(f"Show all {n:,} conversions", sec)
-                self.assertIn(f"Hide all {n:,} conversions", sec)
-                self.assertEqual(sec.count("<script>"), 1)
-                self.assertIn("<noscript><style>#allConversionsPanel[hidden]", sec)
-                self.assertLess(sec.index('id="allConversionsTitle"'), p0, "heading stays outside (always visible)")
+    def test_every_hub_has_the_current_visible_conversion_list(self):
+        obsolete_markers = (
+            'id="allConversionsPanel"',
+            'id="allConversionsGrid"',
+            'id="allConversionsToggle"',
+            'id="allConversionsSearch"',
+            'id="allConversionsCount"',
+            'class="seo-links-panel"',
+            'class="seo-links-actions"',
+            'class="seo-links-toggle"',
+            "<noscript>",
+        )
+        for category in PAGES:
+            with self.subTest(category=category):
+                sec = section(hub_path(category).read_text(encoding="utf-8"))
+                self.assertEqual(sec.count('id="allConversionsTitle"'), 1)
+                self.assertEqual(sec.count('id="allConversionsList"'), 1)
+                list_tag = re.search(
+                    r'<(?:ul|div)\b[^>]*\bid="allConversionsList"[^>]*>', sec
+                )
+                self.assertIsNotNone(list_tag)
+                self.assertIn('role="list"', list_tag.group(0))
+                self.assertNotRegex(list_tag.group(0), r"\shidden(?:\s|=|>)")
+                self.assertGreater(sec.count('class="conversion-card"'), 0)
+                for marker in obsolete_markers:
+                    self.assertNotIn(marker, sec, marker)
 
     def test_all_original_links_and_metadata_unchanged_vs_head(self):
         total = 0
-        for cat in PAGES:
-            with self.subTest(page=cat):
-                now = (ROOT / cat / "index.html").read_bytes().decode("utf8").replace("\r\n", "\n")
-                head = git_head(f"{cat}/index.html")
-                if cat in GUIDE_LINK_RENAMES:
-                    # the ONLY approved difference: the hub's "Converter Guide" link now targets the -info.html article.
-                    old_page, new_page = GUIDE_LINK_RENAMES[cat]
-                    old_href, new_href = f'href="../{old_page}"', f'href="../{new_page}"'
+        for category in PAGES:
+            with self.subTest(category=category):
+                now = (
+                    hub_path(category).read_bytes().decode("utf-8").replace("\r\n", "\n")
+                )
+                folder = hub_folder(category)
+                head_html = git_head(f"{folder}/index.html")
+                if category in GUIDE_LINK_RENAMES:
+                    # The approved guide-link migrations are already present in HEAD.
+                    # Compare both versions as-is; do not rewrite the working-tree HTML.
+                    old_page, new_page = GUIDE_LINK_RENAMES[category]
+                    old_href = f'href="../{old_page}"'
+                    new_href = f'href="../{new_page}"'
+
                     self.assertEqual(now.count(new_href), 1)
                     self.assertEqual(now.count(old_href), 0)
-                    now = now.replace(new_href, old_href, 1)
-                self.assertEqual(ANCHOR.findall(now), ANCHOR.findall(head))
-                total += len(ANCHOR.findall(now))
-                self.assertEqual(now[: now.index("</head>")], head[: head.index("</head>")])
-                ld = lambda h: re.findall(r'<script type="application/ld\+json"[^>]*>.*?</script>', h, re.S)
-                self.assertEqual(ld(now), ld(head))
-                hd = lambda h: re.findall(r"<h[1-3][^>]*>.*?</h[1-3]>", without_converter(h), re.S)
-                self.assertEqual(hd(now), hd(head))
-        print(f"\n[audit] anchors verified identical to HEAD across {len(PAGES)} pages: {total}")
+                    self.assertEqual(head_html.count(new_href), 1)
+                    self.assertEqual(head_html.count(old_href), 0)
 
-    def test_css_block_is_present_once_and_scoped(self):
-        css = (ROOT / "src" / "styles.css").read_text(encoding="utf8")
+                self.assertEqual(ANCHOR.findall(now), ANCHOR.findall(head_html))
+                total += len(ANCHOR.findall(now))
+                self.assertEqual(
+                    now[:now.index("</head>")],
+                    head_html[:head_html.index("</head>")],
+                )
+
+                def json_ld(html):
+                    return re.findall(
+                        r'<script type="application/ld\+json"[^>]*>.*?</script>',
+                        html,
+                        re.S,
+                    )
+
+                def headings(html):
+                    return re.findall(r"<h[1-3][^>]*>.*?</h[1-3]>", without_converter(html), re.S)
+
+                self.assertEqual(json_ld(now), json_ld(head_html))
+                self.assertEqual(headings(now), headings(head_html))
+        print(f"\n[audit] anchors identical to HEAD across {len(PAGES)} hubs: {total}")
+
+    def test_legacy_disclosure_css_block_remains_scoped(self):
+        css = (ROOT / "src" / "styles.css").read_text(encoding="utf-8")
         self.assertEqual(css.count("BEGIN seo-links-disclosure"), 1)
-        block = css[css.index("/* BEGIN seo-links-disclosure */") : css.index("/* END seo-links-disclosure */")]
+        block = css[
+            css.index("/* BEGIN seo-links-disclosure */"):
+            css.index("/* END seo-links-disclosure */")
+        ]
         selectors = re.findall(r"(?:^|\})\s*([^{}@/]+?)\s*\{", block)
-        self.assertTrue(selectors and all(".seo-links-" in s for s in selectors), selectors)
+        self.assertTrue(
+            selectors and all(".seo-links-" in item for item in selectors), selectors
+        )
 
 
 class TestBrowser(BrowserCase):
-    def page(self, cat, width=1280, height=900, js=True):
-        return self.open(f"/{cat}/", width, height)
+    def page(self, category, width=1280, height=900):
+        return self.open(f"/{hub_folder(category)}/", width, height)
 
-    def test_collapsed_by_default_toggle_keyboard_and_label(self):
-        for cat in PAGES:
-            with self.subTest(page=cat):
-                page = self.page(cat)
+    def test_conversion_lists_are_visible_by_default(self):
+        for category in PAGES:
+            with self.subTest(category=category):
+                html = hub_path(category).read_text(encoding="utf-8")
+                list_html = html.split('id="allConversionsList"', 1)[1].split(
+                    "</ul>", 1
+                )[0]
+                expected = list_html.count('class="conversion-card"')
+                page = self.page(category)
                 try:
-                    n = page.evaluate("document.querySelectorAll('#allConversionsGrid a').length")
-                    big = n > BIG
-                    self.assertTrue(page.evaluate("document.getElementById('allConversionsPanel').hidden"))
-                    self.assertEqual(page.get_attribute("#allConversionsToggle", "aria-expanded"), "false")
-                    self.assertTrue(page.is_visible("#allConversionsToggle"))
                     self.assertTrue(page.is_visible("#allConversionsTitle"))
-                    self.assertFalse(page.is_visible("#allConversionsGrid"), "links must not be rendered while collapsed")
-                    self.assertEqual(page.evaluate("document.querySelectorAll('#allConversionsGrid a').length"), n, "links remain in the DOM")
-                    self.assertEqual(page.inner_text("#allConversionsToggle").strip(), f"Show all {n:,} conversions")
-                    page.click("#allConversionsToggle")
-                    self.assertEqual(page.get_attribute("#allConversionsToggle", "aria-expanded"), "true")
-                    self.assertFalse(page.evaluate("document.getElementById('allConversionsPanel').hidden"))
-                    self.assertEqual(page.inner_text("#allConversionsToggle").strip(), f"Hide all {n:,} conversions")
-                    if not big:
-                        self.assertTrue(page.is_visible("#allConversionsGrid"))
-                        self.assertTrue(page.is_visible("#allConversionsSearch"))
-                    page.click("#allConversionsToggle")
-                    self.assertTrue(page.evaluate("document.getElementById('allConversionsPanel').hidden"))
-                    self.assertEqual(page.inner_text("#allConversionsToggle").strip(), f"Show all {n:,} conversions")
-                    page.focus("#allConversionsToggle")
-                    page.keyboard.press("Enter")
-                    self.assertFalse(page.evaluate("document.getElementById('allConversionsPanel').hidden"))
-                    page.keyboard.press("Space")
-                    self.assertTrue(page.evaluate("document.getElementById('allConversionsPanel').hidden"))
-                    self.assertEqual(page.errors, [], "no JavaScript errors")
+                    self.assertTrue(page.is_visible("#allConversionsList"))
+                    actual = page.locator(
+                        "#allConversionsList .conversion-card"
+                    ).count()
+                    self.assertEqual(actual, expected)
+                    self.assertGreater(actual, 0)
+                    self.assertEqual(page.locator("#allConversionsPanel").count(), 0)
+                    self.assertEqual(page.locator("#allConversionsToggle").count(), 0)
+                    self.assertEqual(page.errors, [])
                 finally:
                     page.close()
 
-    def test_button_sits_at_the_bottom_right_of_the_grid_one_card_wide(self):
-        """Reference screenshot: teal button under the grid, aligned with the 4th column, card-sized."""
-        for cat in PAGES:
-            n = (ROOT / cat / "index.html").read_text(encoding="utf8").count('class="conversion-card"')
-            if n > SMALL:
-                continue
-            for width, cols in ((1280, 4), (800, 2), (375, 1)):
-                with self.subTest(page=cat, width=width):
-                    page = self.page(cat, width, 900)
-                    try:
-                        page.click("#allConversionsToggle")
-                        m = page.evaluate(
-                            """() => {
-                              const g = document.getElementById('allConversionsGrid'), b = document.getElementById('allConversionsToggle');
-                              const cards = [...g.querySelectorAll('a')], c0 = cards[0].getBoundingClientRect();
-                              const row = cards.filter(c => Math.abs(c.getBoundingClientRect().top - c0.top) < 2);
-                              const right = Math.max(...row.map(c => c.getBoundingClientRect().right));
-                              const br = b.getBoundingClientRect(), gr = g.getBoundingClientRect();
-                              return {cols: getComputedStyle(g).gridTemplateColumns.split(' ').length, cardW: c0.width, btnW: br.width,
-                                      cardRight: right, btnRight: br.right, below: br.top - gr.bottom, h: br.height};
-                            }"""
-                        )
-                        self.assertEqual(m["cols"], cols)
-                        self.assertAlmostEqual(m["btnW"], m["cardW"], delta=2.0)
-                        self.assertAlmostEqual(m["btnRight"], m["cardRight"], delta=2.0)
-                        self.assertGreaterEqual(m["below"], 0, "button is below the grid, not over a link")
-                        self.assertLess(m["below"], 40)
-                        self.assertGreaterEqual(m["h"], 44, "tap target")
-                    finally:
-                        page.close()
-
     def test_converter_and_page_unaffected(self):
-        for cat in PAGES:
-            with self.subTest(page=cat):
-                page = self.page(cat)
+        for category in PAGES:
+            with self.subTest(category=category):
+                page = self.page(category)
                 try:
                     self.assertNotEqual(page.input_value("#toValue"), "")
                     self.assertEqual(page.locator("#categoryList button").count(), 1)
@@ -174,58 +184,44 @@ class TestBrowser(BrowserCase):
                 finally:
                     page.close()
 
-    def test_search_still_works_after_expanding(self):
-        for cat in PAGES:
-            n = (ROOT / cat / "index.html").read_text(encoding="utf8").count('class="conversion-card"')
-            if n > SMALL:
-                continue
-            with self.subTest(page=cat):
-                page = self.page(cat)
+    def test_mobile_conversion_list_has_no_horizontal_overflow(self):
+        for category in PAGES:
+            with self.subTest(category=category):
+                page = self.page(category, 375, 800)
                 try:
-                    page.click("#allConversionsToggle")
-                    total = page.evaluate("window.__categoryConversions.length")
-                    term = page.evaluate("window.__categoryConversions[0].title.split(' ')[0].toLowerCase()")
-                    expected = page.evaluate("(t) => window.__categoryConversions.filter(i => i.title.toLowerCase().includes(t)).length", term)
-                    page.fill("#allConversionsSearch", term)
-                    page.wait_for_timeout(80)
-                    self.assertEqual(page.locator("#allConversionsGrid a").count(), expected)
-                    self.assertEqual(page.inner_text("#allConversionsCount").replace(",", ""), f"{expected} of {total} conversions shown")
-                    page.fill("#allConversionsSearch", "zzzz-no-match-zzzz")
-                    page.wait_for_timeout(80)
-                    self.assertEqual(page.locator("#allConversionsGrid a").count(), 0)
-                    page.fill("#allConversionsSearch", "")
-                    page.wait_for_timeout(80)
-                    self.assertEqual(page.locator("#allConversionsGrid a").count(), total)
-                    self.assertTrue(page.is_visible("#allConversionsGrid"), "still expanded after searching")
-                finally:
-                    page.close()
-
-    def test_mobile_layout_and_no_horizontal_scroll(self):
-        for cat in PAGES:
-            with self.subTest(page=cat):
-                n = (ROOT / cat / "index.html").read_text(encoding="utf8").count('class="conversion-card"')
-                page = self.page(cat, 375, 800)
-                try:
-                    box = page.locator("#allConversionsToggle").bounding_box()
-                    self.assertGreaterEqual(box["height"], 44)
+                    self.assertTrue(page.is_visible("#allConversionsList"))
+                    box = page.locator("#allConversionsList").bounding_box()
+                    self.assertIsNotNone(box)
                     self.assertGreaterEqual(box["width"], 250)
-                    self.assertTrue(page.evaluate("document.documentElement.scrollWidth <= window.innerWidth + 1"))
-                    if n <= SMALL:
-                        page.click("#allConversionsToggle")
-                        page.wait_for_timeout(100)
-                        self.assertTrue(page.evaluate("document.documentElement.scrollWidth <= window.innerWidth + 1"))
-                        self.assertTrue(page.is_visible("#allConversionsGrid"))
+                    self.assertTrue(
+                        page.evaluate(
+                            "document.documentElement.scrollWidth <= window.innerWidth + 1"
+                        )
+                    )
+                    self.assertTrue(
+                        page.locator(
+                            "#allConversionsList .conversion-card"
+                        ).first.is_visible()
+                    )
                     self.assertEqual(page.errors, [])
                 finally:
                     page.close()
 
-    def test_without_javascript_the_links_are_visible_and_the_button_hidden(self):
-        ctx = self.browser.new_context(viewport={"width": 1280, "height": 900}, java_script_enabled=False, service_workers="block")
-        self.addCleanup(ctx.close)
-        page = ctx.new_page()
+    def test_without_javascript_conversion_links_remain_visible(self):
+        context = self.browser.new_context(
+            viewport={"width": 1280, "height": 900},
+            java_script_enabled=False,
+            service_workers="block",
+        )
+        self.addCleanup(context.close)
+        page = context.new_page()
         page.goto(self.base + "/torque-converter/", wait_until="load")
-        self.assertTrue(page.is_visible("#allConversionsGrid"))
-        self.assertFalse(page.is_visible("#allConversionsToggle"))
+        self.assertTrue(page.is_visible("#allConversionsTitle"))
+        self.assertTrue(page.is_visible("#allConversionsList"))
+        self.assertGreater(
+            page.locator("#allConversionsList .conversion-card").count(), 0
+        )
+        self.assertEqual(page.locator("#allConversionsToggle").count(), 0)
 
 
 if __name__ == "__main__":
