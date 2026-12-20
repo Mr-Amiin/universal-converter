@@ -1,0 +1,473 @@
+---
+{
+  "slug": "industrial-flow-pump-guide",
+  "modified": "2026-12-20",
+  "category": "pressure-flow",
+  "featured": true,
+  "schema": "TechArticle",
+  "title": "Industrial Flow Rates and Pump Calculations",
+  "seo_title": "Flow Rate and Pump Calculations: L/s, m³/h and GPM",
+  "description": "Convert L/s, L/min, m³/h and US or imperial GPM, then understand pipe velocity, total dynamic head, pump curves, NPSH, pump power, efficiency, energy and variable-speed pumping.",
+  "summary": "Flow conversion, measurement, pump types, system curves, total dynamic head, pump performance, BEP, NPSH, power, efficiency and affinity laws.",
+  "keywords": "flow rate L/s L/min m3/h US gpm imperial gpm pump types centrifugal positive displacement pump curve system curve total dynamic head BEP NPSH cavitation pump power efficiency affinity laws variable speed drive",
+  "tools": [
+    [
+      "/flow-rate-converter/",
+      "Flow rate converter"
+    ],
+    [
+      "/volume-converter/",
+      "Volume converter"
+    ],
+    [
+      "/power-converter/",
+      "Power converter"
+    ],
+    [
+      "/pressure-converter/",
+      "Pressure converter"
+    ],
+    [
+      "/energy-converter/",
+      "Energy converter"
+    ]
+  ],
+  "related": [
+    "irrigation-calculations-guide",
+    "hydraulic-pneumatic-pressure-guide",
+    "energy-vs-power-guide",
+    "density-specific-gravity-guide"
+  ],
+  "sources": [
+    [
+      "doe-pump",
+      "Pump system performance, system curves, efficiency and affinity relationships"
+    ],
+    [
+      "fao-pumps",
+      "Relationship between flow, head, power and energy in water lifting"
+    ],
+    [
+      "nist811",
+      "US gallon, imperial gallon and standard gravity factors"
+    ],
+    [
+      "uk-act",
+      "Imperial gallon definition"
+    ],
+    [
+      "hi-pump-types",
+      "Hydraulic Institute classification of rotodynamic and positive-displacement pump types"
+    ],
+    [
+      "hi-pump-curves",
+      "Pump performance curves, BEP, POR, AOR, absorbed power, NPSHR and operating limits"
+    ],
+    [
+      "hi-system-curves",
+      "Static head, frictional head, major and minor losses, system curves and pump-system operating points"
+    ],
+    [
+      "hi-pump-principles",
+      "Rotodynamic pump principles, NPSHA, NPSHR, NPSH3 and cavitation"
+    ],
+    [
+      "usda-nrcs-vsd-pumping",
+      "USDA NRCS technical guidance on irrigation pumping, variable-speed drives, pump curves and affinity-law limitations"
+    ],
+    [
+      "viking-pd-relief",
+      "Manufacturer guidance on rotary positive-displacement pump blockage, pressure protection and pump-specific exceptions"
+    ]
+  ],
+  "author": "amiin-abdi"
+}
+---
+Pump data sheets, water meters and irrigation plans often use different flow units: L/s, L/min, m³/h and gallons per minute. A conversion puts them on the same footing. Then flow can be connected to pipe speed, filling time and power. This guide covers those steps and shows where a short formula stops being enough to select equipment.
+
+::: note
+Examples use **illustrative** flows, heads and efficiencies. Pump selection and system design need pump curves, system curves, suction conditions, fluid properties and electrical protection checked by competent people.
+:::
+
+## Who needs this information
+
+Plant operators, irrigation and water-supply technicians, farmers, maintenance staff, students and purchasers comparing pump quotations can use these calculations to interpret flow data and understand pumping requirements.
+
+The guide progresses from unit conversion and direct flow measurement to pipe velocity, system head, pump performance curves, suction conditions, power and energy. It is useful for checking preliminary calculations, comparing published data and recording operating performance.
+
+The examples use illustrative values. They do not replace a manufacturer's certified pump curve, site measurements, a hydraulic design, electrical assessment or competent equipment selection. A final design must account for the actual fluid, duty range, installation, operating conditions and applicable requirements.
+
+## Types of industrial pumps
+
+Industrial pumps are commonly divided into two broad groups: **rotodynamic pumps** and **positive-displacement pumps**. The distinction matters because their flow, head, control and protection characteristics differ.
+
+**Centrifugal pumps** are a common type of rotodynamic pump. A rotodynamic pump transfers energy to the liquid through a rotating impeller, propeller or rotor. Common types include:
+
+- **Centrifugal or radial-flow pumps:** the impeller moves liquid outward and develops head through the rotating impeller and casing. These are widely used for water supply, circulation, process transfer and many high-flow applications.
+- **Mixed-flow pumps:** the impeller develops both radial and axial components of flow.
+- **Axial-flow pumps:** the impeller works more like a propeller, moving large quantities of liquid where the required head is comparatively low.
+
+A positive-displacement pump traps a volume of liquid and moves it from the inlet to the discharge during each stroke or shaft revolution. Examples include gear, screw, lobe, vane, piston, plunger and diaphragm pumps. Their delivered volume is closely related to displacement and speed, although leakage or slip, fluid properties and pressure affect actual output.
+
+As a broad selection guide, rotodynamic pumps are frequently suited to continuous higher-flow services, while positive-displacement pumps are often useful for accurate metering, viscous liquids or high-pressure, lower-flow duties. These are tendencies, not absolute rules. Pump choice also depends on fluid compatibility, solids, gas content, temperature, shear sensitivity, suction conditions, maintenance and the required operating range.
+
+**Positive-displacement pump overpressure protection depends on the pump design.** Rotary positive-displacement pumps such as gear, screw, vane and lobe pumps continue to displace liquid while the shaft turns. If a downstream path is blocked, pressure can rise rapidly and exceed the ratings of the pump, drive, piping or fittings. This blocked-discharge condition is often called **deadheading**.
+
+A correctly selected and installed **relief valve** or another suitable pressure-protection device is commonly used for rotary positive-displacement pumps. Its capacity, setting, discharge route and arrangement must be suitable for the pump's maximum possible flow and the system's weakest pressure-rated component. It must not be isolated from the pump by a valve. A relief valve is not a normal flow-control valve, and prolonged bypass operation may heat the liquid or damage the pump.
+
+Do not apply this statement indiscriminately to every positive-displacement pump. Many air-operated double-diaphragm pumps can be deadheaded under their manufacturer's stated conditions because their maximum discharge pressure is limited by the supplied air pressure. Verify the actual pump type, drive source and manufacturer's instructions. Never assume that one pump's built-in protection or operating limits apply to another.
+
+## Units and factors
+Flow rate here means **volume per unit time**. Mass flow, mass per unit time, is a different quantity.
+
+Table: Flow relationships
+| Unit | Equals | Status |
+| 1 L/s | 60 L/min = 3.6 m³/h | Exact |
+| 1 m³/h | 16.667 L/min | Rounded |
+| 1 US gallon | 3.785411784 L | Exact |
+| 1 imperial gallon | 4.54609 L | Exact |
+| 1 US gpm | 3.785411784 L/min | Exact |
+| 1 imperial gpm | 4.54609 L/min | Exact |
+
+$ L/min = L/s × 60
+$ m³/h = L/s × 3.6
+$ L/min = gpm × litres per gallon
+
+@calc Litres per second in other units || L/s ; L/min ; m³/h ; US gpm ; Imperial gpm || x*60:0 ; x*3.6:1 ; x*60/3.785411784:1 ; x*60/4.54609:1 || 1,2,5,10,15,25,50
+
+"GPM" alone is ambiguous. An imperial gallon is about 20.1 percent larger than a US gallon, so confirm which one a data sheet or meter uses.
+= (4.54609/3.785411784-1)*100 => 20.1
+
+::: example Reading a US pump rating
+A pump is listed at 250 US gpm at a stated head. Flow is 250 × 3.785411784 = 946.35 L/min. Divide by 60 for 15.77 L/s, or multiply L/s by 3.6 for 56.78 m³/h. That flow applies at the listed operating point. The same pump delivers a different flow at a different head, so do not convert the headline number and assume your installation will get it.
+= 250*3.785411784 => 946.35
+= 250*3.785411784/60 => 15.77
+= 250*3.785411784*60/1000 => 56.78
+:::
+
+## Measuring actual flow
+
+For a small, safe open discharge, a timed container can provide a simple check:
+
+$ flow rate = collected volume ÷ elapsed time
+
+A 20 L container filled in 8.4 s indicates 2.38 L/s, or about 8.57 m³/h. Repeat the measurement several times under a stable operating condition. Use a suitably calibrated or graduated container and a timing method that makes the start and finish points clear. A short filling time magnifies reaction-time errors, so use a longer interval or a suitable measuring instrument when practical.
+
+The method measures only the discharge condition during the test. Changing outlet height, pipe restriction, valve position or destination level can change the flow. Do not use an unsafe collection method around hot, corrosive, contaminated or high-pressure liquid.
+
+Closed pipes generally need a suitable flow meter installed according to its manufacturer's instructions. Meter type and size depend on the liquid, pipe material, internal diameter, velocity range, temperature, pressure, conductivity where relevant, and the presence of bubbles or solids. Some meters require specified straight pipe lengths, flow conditioning or a particular orientation. Check the meter installation rather than assuming every meter can be installed immediately beside a bend or valve.
+
+Instrument accuracy is not the same as repeatability. Record the meter type, range, calibration status, stated uncertainty, operating condition and whether the reading is instantaneous or averaged. A meter operating near the bottom or top of its range may not provide the accuracy required for the job. For important comparisons, record multiple readings and the corresponding suction and discharge conditions.
+
+= 20/8.4 => 2.38
+= 20/8.4*3.6 => 8.57
+
+## Tank filling and emptying
+$ time = usable volume ÷ net flow rate
+$ net flow = inflow − outflow
+
+A 50 m³ tank filled at a steady 15 L/s takes 50,000 ÷ 15 = 3,333 s, about 55.6 minutes. If 4 L/s leaves at the same time, net inflow is 11 L/s and filling takes about 75.8 minutes. Pump flow often changes as tank level changes head, so measure rather than assume constant flow when timing matters. Do not rely on a calculated time for overflow protection.
+= 50000/15/60 => 55.6
+= 50000/11/60 => 75.8
+
+## Turning a daily demand into a design flow
+
+A daily volume does not define a pumping rate until the available operating hours are known. Average required flow is daily volume divided by the planned pumping time. This is a starting calculation, not necessarily the pump's required peak duty.
+
+For an illustrative demand of 90 m³ per day pumped over 6 hours, the average is 15 m³/h, or 4.17 L/s. If maintenance, power interruptions or source recovery shorten the available pumping window to 4 hours, the rate rises to 22.5 m³/h, or 6.25 L/s. The arithmetic is correct, but the source, intake, borehole, treatment unit and downstream distribution system must all be able to support that rate.
+
+Distinguish average demand from **peak demand**. Some processes use water in short high-flow periods, and an average daily rate can hide those peaks. A storage tank can separate a relatively steady pumping schedule from variable consumption, but its usable capacity, minimum operating level, refill window and overflow protection must be considered.
+
+For a groundwater source, **source sustainable yield** and recovery are not established by a daily-demand calculation alone. A competent assessment may need pumping tests, drawdown and recovery observations, seasonal conditions and applicable abstraction permissions. Do not assume that a well can continuously supply a calculated design flow just because the daily volume can be divided by the available hours.
+
+Totals from a cumulative meter provide a useful check on instantaneous readings. If a meter total rises by 42.6 m³ in 3 hours, the average was 14.2 m³/h, or about 3.94 L/s. That average can conceal stops and peaks. Record start and finish times, meter units and any dial multiplier, and note whether the pump was operating continuously.
+
+= 90/6 => 15
+= 90/6/3.6 => 4.17
+= 90/4 => 22.5
+= 90/4/3.6 => 6.25
+= 42.6/3 => 14.2
+= 42.6/3/3.6 => 3.94
+
+## Pipe velocity
+$ velocity = flow rate ÷ internal area
+$ area = π × inside diameter² ÷ 4
+
+::: example Speed in a pipe
+At 15 L/s, or 0.015 m³/s, through a pipe with 100 mm **inside** diameter, area is 0.007854 m² and mean velocity is 1.91 m/s. In a 75 mm inside diameter, velocity rises to 3.40 m/s. Nominal pipe size is not necessarily inside diameter. Higher velocity usually means more friction loss and may increase noise, erosion or surge risk; acceptable limits depend on application and design criteria.
+= 3.14159265*0.1**2/4 => 0.007854
+= 0.015/(3.14159265*0.1**2/4) => 1.91
+= 0.015/(3.14159265*0.075**2/4) => 3.40
+:::
+
+## Head, pressure and system demand
+
+**Head** expresses the energy imparted to a liquid per unit weight as an equivalent height of that liquid. It allows pump performance to be compared without treating the pressure produced in one liquid as identical to the pressure produced in another liquid of different density.
+
+Pressure difference converts to head using:
+
+$ pressure head = pressure difference ÷ (density × g)
+
+For water at an assumed density of 1,000 kg/m³, a 200 kPa pressure difference represents about 20.39 m of water head. This is a pressure-head conversion, not automatically the total head required by a pumping system.
+
+**Total dynamic head (TDH)** is the total head that a pump must add to meet the system's energy requirement at a specified flow rate. It includes the elevation, pressure and velocity changes between the defined boundaries, together with all relevant frictional and component losses. TDH is therefore a system requirement at a particular operating condition, not simply the vertical height between two tanks.
+
+For a system between defined suction and discharge boundaries, the energy-head relationship can be written as:
+
+$ H_system = elevation difference + pressure head difference + velocity head difference + total head loss
+
+$ H_system = (z_2-z_1) + (p_2-p_1)/(ρg) + (v_2^2-v_1^2)/(2g) + h_L
+
+Here, elevation is measured from a consistent datum; pressure difference is taken between the selected boundaries; velocity terms describe the change in kinetic-energy head; and h_L represents the total head loss through the relevant suction and discharge piping, fittings, valves and equipment. The pressure and velocity terms must use consistent units and sign conventions.
+
+For a simple transfer between two large open tanks, both surfaces are at atmospheric pressure and their velocities are usually negligible. The required head is then the difference in liquid-surface elevation plus the frictional and component losses at the target flow. If the destination is pressurised, the required outlet pressure head must also be included.
+
+Static head includes the elevation and applicable pressure difference between the supply and destination. It is independent of flow for fixed boundary conditions. Frictional head, also called friction head, includes major pipe losses and minor losses through fittings, valves, bends, entrances and exits. These losses usually increase as flow and velocity rise. In many turbulent-flow systems, their variation is approximately proportional to the square of flow, although actual relationships depend on pipe dimensions, roughness, Reynolds number, fluid properties and component characteristics.
+
+For a straight pipe, the Darcy-Weisbach relationship expresses major friction loss as:
+
+$ h_f = f × (L/D) × (v^2/(2g))
+
+Here f is the Darcy friction factor, L is pipe length, D is internal diameter and v is mean velocity. Do not substitute a Fanning friction factor without converting it to the Darcy basis.
+
+Component losses are commonly expressed using a loss coefficient K:
+
+$ h_m = K × (v^2/(2g))
+
+For a system with several pipe sections and fittings, calculate the relevant losses for each part and add them using the correct local pipe velocity and dimensions. Do not use one diameter or one velocity for the entire installation when the system contains different pipe sizes.
+
+::: example Estimate total required head
+
+An illustrative system lifts liquid 18 m between its defined supply and delivery levels. The delivery boundary also requires 5 m of pressure head, and the combined suction-side, discharge-side and component losses at the target flow are 7 m. Assume the boundary velocity-head difference is negligible.
+
+Required system head is 18 + 5 + 7 = 30 m. This is the duty head to compare with the pump curve at the required flow. A change in flow, tank level, valve position, filter condition or outlet pressure changes the system requirement.
+
+= 18+5+7 => 30
+:::
+
+The **system curve** represents required total head over a range of flow rates. The pump operating point is determined by the intersection of the pump performance curve and the system curve. A system may have a family of curves if liquid levels, operating pressures, valve positions or filter conditions vary. Vertical lift alone often understates what a pump must overcome.
+
+= 200000/(1000*9.80665) => 20.39
+
+## Reading pump performance curves
+
+A manufacturer's pump performance curve describes the performance of a specific pump model, speed and impeller configuration over a range of flow rates. The head-flow curve shows the total head the pump develops at different flows. A complete published curve may also show efficiency, absorbed or input power and net positive suction head required (NPSHR).
+
+The horizontal axis is normally flow rate and the vertical axis is total head. At a fixed speed and impeller diameter, a rotodynamic pump commonly develops less head as flow increases. The exact curve shape is specific to the pump.
+
+The efficiency curve shows how efficiently the pump converts shaft input into hydraulic output at different flow rates. The **best efficiency point (BEP)** is the flow and head where efficiency reaches its maximum for the stated speed and impeller diameter. The BEP is an important reference, not a claim that every system must operate at one exact point under all conditions.
+
+The **preferred operating region (POR)** is the manufacturer's or applicable Hydraulic Institute guidance range around the BEP where hydraulic performance and reliability are expected to remain acceptable. The **allowable operating region (AOR)** is a wider range in which operation may be permissible but is limited by factors such as cavitation, heating, vibration, noise, shaft deflection and fatigue. Consult the exact manufacturer's curve and guidance; neither region should be assigned a universal percentage without reference to the particular pump.
+
+A performance curve may also show:
+
+- **Absorbed power:** the pump input or shaft power needed at each flow rate. Use it when assessing the driver and motor duty.
+- **NPSHR:** the suction head required by the pump at each flow rate.
+- **Shutoff head:** the head at zero flow with the pump running and primed. Prolonged operation at this point can cause heating and mechanical problems.
+- **Runout:** the high-flow end of the published performance curve. Operation near this limit may exceed motor, suction or mechanical limits.
+
+Maximum rated flow and maximum rated head are generally not available simultaneously. Each value belongs to its own point on the curve. Select the pump by matching the required flow and system head, then check power, efficiency, suction conditions, minimum-flow limits and the full anticipated duty range.
+
+A selection chart is useful for narrowing down possible models. A published curve provides more detail, while a certified curve relates to the specific pump, speed and impeller configuration supplied. Obtain the correct manufacturer curve for the offered equipment rather than relying only on a generic pump-family chart.
+
+The operating point is where the pump curve intersects the system curve. If the required duty lies far from the BEP or outside the manufacturer's recommended operating region, investigate a different pump, impeller, speed or system arrangement. A throttling valve can move the operating point, but may waste energy and should not be used to conceal a fundamentally unsuitable pump selection.
+
+Fluid properties matter. Viscosity, density, temperature, solids and gas content can affect the pump's head, flow, efficiency, power and suction requirements. A curve developed using water should not automatically be treated as the exact performance curve for a substantially more viscous or otherwise different liquid. Obtain appropriate manufacturer corrections and application data.
+
+## Suction conditions, NPSH and cavitation
+
+A rotodynamic pump requires sufficient pressure at its inlet to keep the liquid flowing into the impeller without unacceptable vapour formation. This is particularly important when the pump operates with suction lift, a long suction line, a restricted strainer or a warm liquid.
+
+**NPSH available (NPSHA)**, also called net positive suction head available, describes the absolute total suction head available at the pump above the liquid's vapour-pressure head:
+
+$ NPSHA = absolute total suction head - vapour pressure head
+
+For an open supply tank with negligible liquid-surface velocity, a simplified form is:
+
+$ NPSHA = atmospheric pressure head + signed static suction head - suction losses - vapour pressure head
+
+The static suction head is positive when the liquid surface is above the pump reference level and negative when the pump must lift liquid from below it. Include the suction-side velocity head and other terms as required by the complete energy balance and the manufacturer's measurement reference. For pressurised vessels and more complex installations, use the appropriate absolute pressure and elevation conditions.
+
+**NPSH required (NPSHR)**, also called net positive suction head required, is supplied by the pump manufacturer as a function of pump flow, speed and the relevant liquid conditions. Check the NPSHR curve over the complete expected operating range, not just at one duty point. NPSHA must exceed NPSHR by a margin appropriate to the pump, application and applicable Hydraulic Institute guidance.
+
+The term **NPSH3** is used for the required NPSH at the test criterion where the first-stage total head has fallen by 3% (three percent) due to cavitation. It does not mean every form of cavitation begins only at that exact point. A pump may experience cavitation-related noise, vibration or erosion even when a simplified comparison appears to show some NPSH margin.
+
+Cavitation occurs when local liquid pressure falls below vapour pressure and vapour bubbles form. As pressure recovers, the bubbles collapse. This can cause noise, vibration, loss of performance and surface erosion, and can damage impellers, seals and bearings.
+
+**Suction-side losses** include friction through the suction pipe, strainer, entrance, reducers, valves, fittings and bends. These losses reduce NPSHA and can make cavitation more likely, particularly when the liquid level is low or the pump operates at a high flow rate.
+
+NPSHA can fall when:
+
+- The liquid level in the supply vessel decreases.
+- The pump is installed higher above the source.
+- Suction piping is too small, too long, restricted or contains excessive fittings.
+- A suction strainer or filter becomes obstructed.
+- Liquid temperature rises and vapour pressure increases.
+- Atmospheric pressure is lower, as can occur at higher elevation.
+
+Reduce unnecessary suction losses, use suitable pipe sizes and verify operating levels and temperatures. Confirm the manufacturer's NPSHR and the required margin for the full duty range. Do not use a generic percentage as a universal design rule; the appropriate margin depends on pump type, service, liquid and applicable guidance. Follow the pump manufacturer's documentation and relevant Hydraulic Institute recommendations.
+
+## Pump power
+
+$ hydraulic power (W) = density × g × flow (m³/s) × total head (m)
+
+$ pump efficiency = hydraulic output power ÷ pump shaft input power
+
+$ pump shaft power = hydraulic power ÷ pump efficiency
+
+$ electrical input power = pump shaft power ÷ motor efficiency ÷ drive efficiency
+
+The energy imparted to the liquid is the hydraulic output. The pump needs greater shaft input because of hydraulic and mechanical losses. The motor requires greater electrical input because it is not perfectly efficient, and an electronic drive introduces additional losses.
+
+For a system in which power passes through a variable-frequency drive, motor and pump, approximate combined efficiency is:
+
+$ overall efficiency = pump efficiency × motor efficiency × drive efficiency
+
+$ electrical input power = hydraulic power ÷ overall efficiency
+
+Use efficiency values appropriate to the actual load and operating point. Pump efficiency changes along the pump curve, and motor and drive efficiency can also vary with load and speed. Do not treat the efficiency printed on a motor nameplate as the efficiency of the complete pumping system.
+
+::: example Power and energy
+
+Pump water at 15 L/s against 25 m total head, using 1,000 kg/m³ and 9.80665 m/s². Hydraulic power is 1,000 × 9.80665 × 0.015 × 25 = 3,677.5 W.
+
+With assumed pump efficiency of 68 percent, required pump shaft power is 3,677.5 ÷ 0.68 = about 5,408 W. If the combined motor-and-drive efficiency is 90 percent, electrical input is approximately 5,408 ÷ 0.90 = 6,009 W, or about 6.01 kW.
+
+Running for six hours uses approximately 36.1 kWh. The motor nameplate rating must be selected using the full operating range, actual absorbed power, starting conditions, applicable service factor and manufacturer requirements. Do not select a motor using only one simplified hydraulic-power calculation.
+
+= 1000*9.80665*0.015*25 => 3,677.5
+= 1000*9.80665*0.015*25/0.68 => 5,408
+= 1000*9.80665*0.015*25/0.68/0.9 => 6,009
+= 1000*9.80665*0.015*25/0.68/0.9*6/1000 => 36.1
+:::
+
+## Energy per cubic metre
+Dividing electrical input energy by delivered volume gives a practical performance record. In the six-hour example, 15 L/s delivers 324 m³. About 36.1 kWh divided by 324 m³ is 0.111 kWh/m³. Compare this figure only under similar static head, pressure and duty. A rising value can suggest a change in pump condition, friction, operating point or instruments, but it does not identify the cause. Record flow, suction and discharge pressures, electrical readings and speed together, because readings taken hours apart may describe different conditions.
+= 0.015*3600*6 => 324
+= 36.05/324 => 0.111
+
+To estimate electricity cost, multiply measured or estimated energy by the applicable tariff. Tariffs may include time-of-use rates, demand charges, fixed fees and taxes, so energy times one price may not reproduce a bill. See [energy versus power](/energy-vs-power-guide.html).
+
+## Data sheet checklist
+
+Before comparing pump quotations, put flow and head into one consistent set of units and confirm that quoted values describe the same duty point. Request the manufacturer's performance curve for the exact pump model, speed and impeller configuration being offered.
+
+Check the following information:
+
+- **Required duty:** minimum, normal and maximum flow; required total dynamic head; operating hours; expected starts and stops; and any standby or intermittent duty.
+- **System conditions:** supply and delivery levels, pressure requirements, suction and discharge pipe layouts, calculated friction losses, valve and filter losses, and changes in operating levels.
+- **Pump curve:** head-flow curve, duty-point location, BEP, POR, AOR, shutoff head, runout limit and the range over which the manufacturer permits operation.
+- **Power and driver:** absorbed pump power across the operating range, required motor output, motor efficiency, drive efficiency, supply voltage, frequency, starting method and allowable speed range.
+- **Suction:** NPSHA for the installation, NPSHR curve, required margin, liquid temperature, atmospheric pressure, source level, suction pipe losses and risk of air entering the suction line.
+- **Fluid:** density, specific gravity, viscosity, temperature, vapour pressure, corrosiveness, solids, gas content and whether performance corrections are needed.
+- **Construction:** casing and impeller materials, wear components, seals, elastomers, shaft arrangement, bearings and compatibility with the pumped medium.
+- **Protection and operation:** minimum flow requirements, overpressure protection where applicable, dry-running or low-level protection, controls, instrumentation, alarms and maintenance access.
+- **Documentation:** published or certified performance curves, tolerances, installation instructions, operating limits, maintenance requirements and manufacturer's recommended operating region.
+
+For a rotary positive-displacement pump, verify the overpressure-protection arrangement. Make sure the appropriate relief path cannot be isolated from the pump, and confirm its setting, capacity, return arrangement and maintenance requirements with the manufacturer and system designer. Some pump types have specific built-in protection or pressure-limiting characteristics, but these must be confirmed for the exact model.
+
+A quotation that gives only a maximum flow, maximum head and motor size is not enough to establish that the pump will meet the required duty efficiently and safely.
+
+## Mass flow
+$ mass flow = volume flow × density
+
+A process moving 12 m³/h of liquid at 1,030 kg/m³ carries 12,360 kg/h, about 3.43 kg/s. Density must correspond to operating temperature and composition. Gas flow needs even more care: a volume rate may be actual or referenced to defined standard or normal conditions, and those definitions vary. State pressure and temperature. See [density](/density-specific-gravity-guide.html).
+= 12*1030 => 12,360
+= 12*1030/3600 => 3.43
+
+## Speed changes and affinity laws
+
+For a given rotodynamic pump operating under similar conditions, the affinity laws describe approximate changes in flow, head and pump shaft power when rotational speed changes.
+
+$ Q_2/Q_1 = N_2/N_1
+
+$ H_2/H_1 = (N_2/N_1)^2
+
+$ P_2/P_1 = (N_2/N_1)^3
+
+Here Q is flow rate, H is pump head, P is pump shaft or brake power, and N is rotational speed. These relationships are useful for understanding variable-frequency drive operation and comparing similar pump conditions.
+
+At 90 percent of the original speed, the ideal relationships give approximately 90 percent of the original flow, 81 percent of the original head and 72.9 percent of the original pump shaft power.
+
+= 0.9**2*100 => 81
+= 0.9**3*100 => 72.9
+
+The cubic power relationship does not mean that the electrical bill always falls by exactly the same percentage. The pump and system operating point changes together. Static head, required process pressure, pump efficiency, motor efficiency and drive losses affect the actual result.
+
+When friction head dominates, the system response may allow useful energy savings as pump speed is reduced. When static head dominates, the system curve intersects different parts of the pump curve and efficiency contours. Savings can be smaller or more difficult to predict. Recalculate the pump-system operating point rather than assuming that the system follows ideal affinity-law ratios exactly.
+
+Affinity laws also describe idealised similarity relationships for changes in impeller diameter at constant speed, but impeller trimming can alter efficiency and curve shape. Do not assume that impeller-diameter changes follow the same accuracy as modest speed changes. Use manufacturer data for the actual pump.
+
+A variable-frequency drive can adjust motor frequency and pump speed, but the usable range remains subject to motor cooling, torque, minimum pump flow, suction conditions, vibration, resonance, mechanical limits and the pump manufacturer's instructions.
+
+For the new operating condition, review the full pump curve and system curve, absorbed power, NPSHR and required system flow or pressure. Use measured operating data and appropriate manufacturer guidance before treating estimated affinity-law savings as a guaranteed energy reduction.
+
+## Accuracy and common mistakes
+
+Conversion factors are usually much more precise than an installed meter or an unstable pumping system. Extra decimal places do not correct an inaccurate instrument or a measurement taken under a different operating condition.
+
+When comparing measurements, record the date and time, flow, suction and discharge pressure, liquid temperature, pump speed, valve position, tank level and meter identity. Where a measurement is important for operating decisions, include the instrument's range, calibration status and stated measurement uncertainty.
+
+Common mistakes include:
+
+- Confusing US gallons with imperial gallons.
+- Using nominal pipe size instead of measured or specified inside diameter.
+- Leaving L/s in a formula that requires m³/s.
+- Treating a pressure-head conversion as the total pump system head.
+- Counting friction loss on only the suction or only the discharge side.
+- Assuming maximum flow and maximum head occur at the same operating point.
+- Treating the maximum point on a curve as the preferred continuous duty.
+- Ignoring BEP, POR, AOR or minimum-flow restrictions.
+- Comparing NPSHA and NPSHR without an appropriate margin.
+- Treating NPSH3 as a guarantee that all cavitation is absent.
+- Applying water performance curves to a substantially different liquid without suitable corrections.
+- Treating pump shaft power as electrical input power.
+- Applying the cubic affinity relationship directly to the electricity bill.
+- Assuming the source can sustainably supply the calculated daily pumping rate.
+- Assuming that all positive-displacement pumps have the same deadheading behaviour.
+- Relying on a relief device without checking its capacity, setting, routing and maintenance condition.
+- Treating a calculated filling time as an overflow-protection system.
+
+A useful pump-performance comparison uses compatible measurements taken at the same operating condition. Flow, head, power, speed and suction conditions should be considered together rather than interpreted as isolated numbers.
+
+## Frequently asked questions
+
+### How many m³/h is 1 L/s?
+
+Exactly 3.6 m³/h.
+
+### Does a larger motor mean more water?
+
+Not necessarily. The pump, speed and system determine the operating point. A larger motor does not automatically increase the flow produced by a pump operating on the same pump curve and system curve.
+
+### Why is pump efficiency not fixed?
+
+It varies across the pump performance curve. Use the efficiency at the expected operating point, and check the manufacturer's stated operating range.
+
+### Can flow be computed from pressure alone?
+
+Not generally. It needs a device or system relationship with relevant fluid and geometry data. A pressure reading by itself does not identify flow.
+
+### What is the difference between a centrifugal pump and a positive-displacement pump?
+
+A centrifugal or other rotodynamic pump transfers energy through a rotating impeller or rotor, and its operating flow depends on the pump curve and system resistance. A positive-displacement pump traps and moves a defined volume during each stroke or shaft revolution. Actual performance depends on the specific pump, liquid and operating conditions.
+
+### What is the best efficiency point (BEP)?
+
+The BEP is the flow and head at which a pump reaches its maximum efficiency for the stated speed and impeller diameter. It is an important selection reference. Confirm the manufacturer's preferred and allowable operating regions rather than assuming that one percentage range applies to every pump.
+
+### What is the difference between NPSHA and NPSHR?
+
+NPSHA is the suction head available from the installation above the liquid vapour-pressure head. NPSHR is the pump's stated requirement at a particular flow, speed and liquid condition. The available value needs an appropriate margin above the required value, as determined using the applicable pump and application guidance.
+
+### Why can a rotary positive-displacement pump be damaged by a blocked discharge?
+
+The pump continues displacing liquid while its shaft turns. A downstream blockage can cause pressure to rise beyond the pump or system rating. The manufacturer's specified overpressure protection must be correctly selected, installed and maintained.
+
+### Can an air-operated double-diaphragm pump be deadheaded?
+
+Some air-operated double-diaphragm pumps can be deadheaded under their manufacturer's stated conditions because discharge pressure is limited by the supplied air pressure. Do not generalise this behaviour to every positive-displacement pump or assume that it removes all other system limits.
+
+### Why might reducing pump speed save less energy than the cube law suggests?
+
+The cube relationship is an idealised pump shaft-power relationship under similarity assumptions. The actual flow and head are determined by the intersection of the pump curve and system curve. Static head, efficiency changes, motor and drive losses, and operating limits can change the real electrical energy saving.

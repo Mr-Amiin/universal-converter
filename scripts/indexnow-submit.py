@@ -55,7 +55,7 @@ INITIAL_BASELINE_CREATED_AT = "2026-11-19T11:47:39Z"
 
 EXCLUDED_PARTS = {
     ".git", ".github", ".vscode", "node_modules", "tests", "test",
-    "scripts", "sitemap-rebuild-staging", "coverage", "vendor",
+    "scripts", "sitemaps", "coverage", "vendor",
 }
 
 

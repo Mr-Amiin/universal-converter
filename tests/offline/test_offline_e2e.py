@@ -593,8 +593,13 @@ def s14_fresh_install_v24(pw):
 
     block = re.search(r"const GUIDE_PAGES = new Set\(\[(.*?)\]\);", candidate_sw, re.S)
     guide_paths = re.findall(r'"([^"]+)"', block.group(1)) if block else []
-    check("v24 registers 31 unique guide navigation paths",
-          len(guide_paths) == 31 and len(set(guide_paths)) == 31, guide_paths)
+    with open(os.path.join(ROOT, "TOOLING", "guides_library", "manifest.json"), encoding="utf-8-sig") as f:
+        expected_guide_paths = {"/" + row["file"] for row in json.load(f)}
+    actual_guide_paths = set(guide_paths)
+    check(f"v24 registers all {len(expected_guide_paths)} unique guide navigation paths",
+          len(guide_paths) == len(actual_guide_paths) and actual_guide_paths == expected_guide_paths,
+          {"missing": sorted(expected_guide_paths - actual_guide_paths),
+           "extra": sorted(actual_guide_paths - expected_guide_paths)})
     missing_paths = [
         p for p in guide_paths
         if not os.path.isfile(os.path.join(ROOT, p.lstrip("/")))

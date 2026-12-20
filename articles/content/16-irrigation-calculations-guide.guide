@@ -1,0 +1,305 @@
+---
+{
+  "slug": "irrigation-calculations-guide",
+  "modified": "2026-12-19",
+  "category": "agriculture",
+  "featured": true,
+  "schema": "TechArticle",
+  "title": "Irrigation Calculations: Flow Rates, Water Depth and Hectares",
+  "seo_title": "Irrigation Calculations: L/s, m³/h, mm Depth and Hectares",
+  "description": "Convert irrigation flow units, turn millimetres of water into litres and cubic metres per hectare, apply efficiency and work out pump run time.",
+  "summary": "From millimetres of water to cubic metres, efficiency losses, pump run time and power.",
+  "keywords": "irrigation depth mm hectare pump run time evapotranspiration efficiency drip sprinkler",
+  "tools": [
+    [
+      "/flow-rate-converter/",
+      "Flow rate converter"
+    ],
+    [
+      "/volume-converter/",
+      "Volume converter"
+    ],
+    [
+      "/area-converter/",
+      "Area converter"
+    ],
+    [
+      "/power-converter/",
+      "Power converter"
+    ],
+    [
+      "/agriculture-converter/",
+      "Agriculture converter"
+    ]
+  ],
+  "related": [
+    "industrial-flow-pump-guide",
+    "crop-spacing-plant-population-guide",
+    "agricultural-application-rates-guide",
+    "energy-vs-power-guide"
+  ],
+  "sources": [
+    [
+      "fao-water",
+      "FAO training manual on crop water needs, effective rainfall and irrigation need"
+    ],
+    [
+      "fao56",
+      "Crop evapotranspiration as ETc = Kc × ETo"
+    ],
+    [
+      "fao-eff",
+      "Indicative conveyance and field application efficiencies"
+    ],
+    [
+      "fao-pumps",
+      "Water pumping power from flow and head, pump efficiency and kWh to MJ"
+    ],
+    [
+      "fao56-soil-water-stress",
+      "FAO-56 guidance on soil-water availability, root-zone depletion and crop-water stress"
+    ],
+    [
+      "fao-irrigation-distribution-uniformity",
+      "FAO definitions of irrigation distribution uniformity and application efficiency"
+    ],
+    [
+      "fao-pressurized-irrigation-tdh",
+      "FAO guidance on total dynamic head, emitter pressure and pipe-system losses"
+    ]
+  ],
+  "author": "amiin-abdi"
+}
+---
+A pump label says litres per minute. The irrigation schedule says millimetres. The field is in hectares, and the question on the farm is simply: how long should the pump run? These calculations connect depth, area, volume, flow and time. They are straightforward once water depth is understood as a volume spread over land.
+
+## Who needs this information
+Irrigating farmers, farm managers, extension staff, agriculture and water-engineering students, nursery operators and people choosing a small pump.
+
+## Why 1 mm equals 1 litre per square metre
+One millimetre is 0.001 m. Spread over 1 m², it has volume 0.001 m³, which is 1 L. Over 10,000 m² it is 10 m³. So:
+
+$ litres = depth (mm) × area (m²)
+$ m³ = depth (mm) × area (ha) × 10
+
+## Flow units
+Table: Flow conversions
+| Flow | L/s | L/min | m³/h |
+| 1 L/s | 1 | 60 | 3.6 |
+| 1 m³/h | 0.2778 | 16.67 | 1 |
+| 1 US gal/min | 0.06309 | 3.785 | 0.2271 |
+| 1 imperial gal/min | 0.07577 | 4.546 | 0.2728 |
+
+@calc L/s to other units || L/s ; L/min ; m³/h ; m³ in 10 hours || x*60:0 ; x*3.6:1 ; x*36:0 || 0.5,1,2,3,5,10,15,25,50
+
+## Net need, gross application and efficiency
+
+**Net irrigation depth** is the water that needs to reach and remain in the crop root zone to meet the calculated soil-water deficit. It is not automatically the same as the volume that must be diverted from a river, reservoir or pump source.
+
+**Field gross application depth** is the depth that must be delivered to the field to store the required net depth in the root zone. It accounts for field application losses:
+
+$ field gross depth = net depth ÷ field application efficiency
+
+**Conveyance efficiency** is the fraction of water diverted or pumped at the source that reaches the relevant field delivery point. When conveyance and field application are separate stages, the source requirement is:
+
+$ source diversion depth = net depth ÷ (conveyance efficiency × field application efficiency)
+
+$ overall efficiency = conveyance efficiency × field application efficiency
+
+Use efficiencies as fractions, such as 0.75 rather than 75. Multiply efficiencies only for distinct sequential stages. If an efficiency figure already describes the complete source-to-root-zone system, do not apply the same losses again. Where a separately measured distribution stage exists between conveyance and field application, include it only as an independent stage. Do not count any stage twice.
+
+FAO gives indicative field application efficiencies of about 60 percent for surface irrigation, 75 percent for sprinkler and 90 percent for drip. These are planning examples, not guaranteed performance values. Actual efficiency depends on design, soil, wind, slope, operation and maintenance. If water travels through a canal or pipeline, conveyance efficiency must be considered separately when calculating the source diversion.
+
+Table: Field gross depth for 25 mm net, using indicative field application efficiencies
+
+| Method | Field efficiency | Field gross depth | Field gross volume per ha |
+|---|---:|---:|---:|
+| Surface | 60% | 41.7 mm | 417 m³ |
+| Sprinkler | 75% | 33.3 mm | 333 m³ |
+| Drip | 90% | 27.8 mm | 278 m³ |
+
+@figure water-depth | One millimetre of water over one hectare is ten cubic metres.
+
+For example, 25 mm net with 75 percent field application efficiency requires 33.3 mm gross at the field. If conveyance efficiency is separately estimated at 80 percent, the source diversion requirement is 25 ÷ (0.80 × 0.75) = 41.7 mm. These two depths refer to different measurement points.
+## Where the depth comes from
+
+Crop water use is commonly estimated under standard, non-water-stressed conditions as:
+
+$ ETc = Kc × ETo
+
+ETo is reference evapotranspiration calculated from weather data. Kc is the crop coefficient, which reflects the crop and its growth stage. ETc is the estimated crop evapotranspiration under the standard conditions represented by that coefficient.
+
+When soil water becomes limiting, actual crop evapotranspiration can fall below the standard estimate. With the single crop-coefficient method, a simplified stress-adjusted expression is:
+
+$ ETc,adj = Ks × Kc × ETo
+
+Ks is the dimensionless soil-water stress coefficient. It is normally 1 when soil water does not restrict crop water uptake and falls below 1 when water stress reduces transpiration. Its value should come from an appropriate soil-water balance or locally validated scheduling method, not an arbitrary efficiency allowance.
+
+FAO-56 also describes a dual crop-coefficient approach:
+
+$ ETc,adj = (Ks × Kcb + Ke) × ETo
+
+Kcb represents basal crop transpiration and Ke represents soil evaporation. This method applies the stress coefficient to crop transpiration rather than simply reducing the combined crop-plus-soil-evaporation estimate. Use the crop-coefficient method appropriate to the data and scheduling guidance available.
+
+Irrigation need then considers effective rainfall and other water-balance terms such as root-zone soil-water storage, runoff, drainage and any contribution from groundwater. Rain-gauge rainfall is not automatically all effective rainfall. Use local weather data, crop coefficients, soil information and an appropriate irrigation schedule. A schedule copied from another climate may not suit your field.
+
+::: example An illustrative weekly water balance
+
+Assume ETo is 5.0 mm/day and Kc is 1.10 for a particular crop stage. Under the simplified non-stressed calculation, ETc is 5.5 mm/day, or 38.5 mm over seven days. Assume 8 mm of effective rainfall and no change in soil storage or other water sources. The illustrative net irrigation need is 30.5 mm.
+
+These are teaching assumptions, not advice for a specific crop. If the crop is already water-stressed, its actual evapotranspiration may be below the standard ETc estimate. Effective rainfall can be less than rain-gauge total because some water runs off or drains below the roots.
+
+\= 5*1.1 => 5.5
+\= 5.5*7 => 38.5
+\= 38.5-8 => 30.5
+:::
+## Pump run time
+
+$ hours = volume (m³) ÷ flow at the same measurement point (m³/h)
+
+$ hours = depth (mm) × area (ha) × 10 ÷ flow (m³/h)
+
+The volume and flow must refer to the same point in the system. When using field gross volume, use flow actually delivered to the field or irrigation zone. When calculating source pumping time, use the source diversion volume and the flow measured at that source point, accounting for conveyance losses between measurement points.
+
+Use **delivered** flow measured under actual operating conditions. A pump's maximum catalogue flow is often quoted at a different, sometimes very low, head and is not necessarily the flow available in the field.
+
+::: example How long to irrigate a field
+
+A 1.2 ha field needs 25 mm net and uses a sprinkler system assumed to have 75 percent field application efficiency. Field gross depth is 33.33 mm. The field-delivered volume is 33.33 × 1.2 × 10 = 400 m³. Measured flow delivered to the field zone is 8 L/s, equal to 28.8 m³/h. Run time is 400 ÷ 28.8 = 13.89 hours, about 13 hours 53 minutes.
+
+The system may need to operate in zones; run each according to its area and measured flow, and avoid applying water faster than the soil can absorb it. This example uses field-delivered flow and does not add a separate conveyance loss.
+
+\= 25/0.75 => 33.33
+\= 25/0.75*1.2*10 => 400
+\= 8*3.6 => 28.8
+\= 400/28.8 => 13.89
+:::
+## Measuring actual flow
+For a small source, time how long a known container takes to fill:
+
+$ L/s = container litres ÷ seconds
+
+A 200 L drum that fills in 40 s indicates 5 L/s. Repeat measurements and use a safe setup. This measurement applies at that outlet and pressure condition. Sprinklers and long pipelines change the operating point. A calibrated flow meter provides more useful field data.
+= 200/40 => 5
+
+## Drip systems
+For drip irrigation, total design flow is the number of working emitters multiplied by emitter flow, but pressure variation and blocked emitters can make actual delivery uneven. Application depth over the planted field follows total litres divided by the full area being budgeted:
+
+$ depth (mm) = delivered litres ÷ area (m²)
+
+For 1,000 emitters at a stated 2 L/h running for 3 h, nominal delivery is 6,000 L. Over 500 m² it is 12 mm. The wetted soil under drip lines can receive a different local depth because water is not spread uniformly over every square metre.
+= 1000*2*3 => 6,000
+= 6000/500 => 12
+
+## Pump power and energy
+
+Hydraulic power is:
+
+$ P (kW) = ρ × g × Q × H ÷ 1,000
+
+with water density ρ in kg/m³, g = 9.80665 m/s², Q in m³/s and total dynamic head H in metres.
+
+**Total dynamic head is not simply the vertical lift or the depth of the borehole.** It represents the head the pump must provide at the required operating flow. It accounts for the static elevation difference between the source and delivery point, the pressure required at the delivery point, friction and local losses in suction and delivery pipes, filters, valves, bends and fittings, and velocity-head differences where relevant.
+
+For pressurised irrigation, system head can include the operating pressure required at emitters or sprinklers, friction losses along laterals, manifolds and main pipelines, losses through valves, filters and fittings, and the elevation difference across the system. The total head required at the pumping unit must also account for the pumping lift from the source to the system. Keep the system-head and pumping-lift components consistent so the same elevation or loss is not counted twice.
+
+Input power is higher than hydraulic power after allowing for pump and motor efficiencies. The pump's actual flow and efficiency depend on its operating point. Compare the required flow and total dynamic head with the manufacturer's pump curve; a maximum catalogue flow by itself is not enough to size a system.
+
+::: example Energy estimate for the same irrigation
+
+At 8 L/s, Q is 0.008 m³/s. Assume the pump operates at this flow with total dynamic head H of 24 m, water density 1,000 kg/m³, pump efficiency 60 percent and motor efficiency 85 percent. Hydraulic power is 1.883 kW. Electrical input is 1.883 ÷ 0.60 ÷ 0.85 = 3.69 kW. Over 13.89 h, energy is about 51.3 kWh.
+
+These are assumptions; total dynamic head, actual flow and efficiency must be determined for the real installation and pump operating point. See [industrial flow and pump calculations](/industrial-flow-pump-guide.html).
+
+\= 1000*9.80665*0.008*24/1000 => 1.883
+\= 1000*9.80665*0.008*24/1000/0.6/0.85 => 3.69
+\= 1000*9.80665*0.008*24/1000/0.6/0.85*(400/28.8) => 51.3
+:::
+## Safety, water quality and permits
+Electricity near water requires properly designed protective equipment and qualified installation. Fuel pumps in enclosed spaces can create carbon monoxide hazards. Water abstraction may require permission, and water quality can affect crops, soils and emitters. These issues are outside unit conversion.
+
+## Rainfall, storage and soil limits
+
+Soil acts as a limited water store. Irrigation added beyond what the active root zone can hold may drain below it or run off. A calculated deficit is therefore not always best replaced in one application.
+
+Four soil-water terms help explain the limit:
+
+- **Field capacity (FC):** the water content remaining after excess gravitational water has drained and downward drainage has slowed substantially.
+- **Permanent wilting point (PWP):** the soil-water content at which plants permanently wilt because the remaining water is no longer extractable at a sufficient rate.
+- **Total available water (TAW):** the water held between field capacity and permanent wilting point across the effective root depth.
+- **Readily available water (RAW):** the portion of TAW that the crop can use before water stress begins under the relevant conditions.
+
+For volumetric soil-water contents, TAW can be estimated as:
+
+$ TAW (mm) = (θFC − θPWP) × Zr (mm)
+
+θFC and θPWP are volumetric water contents in m³/m³, and Zr is the effective root-zone depth in millimetres. For example, if θFC is 0.30, θPWP is 0.15 and effective root depth is 600 mm, TAW is 90 mm. This is an illustrative calculation, not a universal soil value.
+
+The crop's readily available water is estimated as:
+
+$ RAW = p × TAW
+
+p is the fraction of total available water that can be depleted before the crop begins to experience water stress. It varies with crop, growth stage and atmospheric demand. Root depth must represent the effective depth from which the crop is extracting water, not simply the deepest root observed.
+
+A sandy soil usually holds less available water per metre of depth than a finer-textured soil and may need smaller, more frequent applications. The appropriate amount and timing also depend on crop sensitivity, rooting depth, infiltration rate and soil-water measurements. Obtain local soil and crop guidance rather than assuming one value applies to every field.
+
+## Application efficiency and distribution uniformity
+
+Application efficiency and distribution uniformity describe different aspects of irrigation performance.
+
+**Application efficiency** concerns how much of the average water depth applied to the field is stored in the root zone. Water lost to runoff, evaporation or deep percolation reduces the amount stored.
+
+**Distribution uniformity** concerns how evenly the water is distributed over the field. A system can deliver the expected total volume and still leave some parts too dry while others receive excess water.
+
+For surface irrigation, one commonly used low-quarter measure is:
+
+$ DU_lq (%) = average infiltrated depth in the lowest quarter ÷ average infiltrated depth over the field × 100
+
+For sprinkler systems, a low-quarter measure can be calculated from representative catch-can depths. For drip systems, assess emitter discharge and operating pressure at representative positions, including the beginning and end of laterals. Use the evaluation method appropriate to the irrigation system and identify which measure is being reported.
+
+A high application efficiency does not by itself prove that water is distributed evenly. Assess both water stored in the root zone and the pattern of water received across the field.
+
+## Application rate and soil infiltration
+
+**Application rate** is the average depth applied per unit of time over the area receiving water at once. It is found by dividing the delivered flow by that area:
+
+$ mm per hour = delivered m³/h ÷ (area in ha × 10)
+
+If 28.8 m³/h is delivered to a zone of 0.20 ha, the average gross application rate is 14.4 mm per hour. To apply 33.33 mm gross to that zone takes about 2.31 hours.
+
+\= 28.8/(0.2*10) => 14.4
+\= (25/0.75)/14.4 => 2.31
+
+If water ponds or runs off at this rate, simply extending the run time may worsen losses. Check infiltration, pressure, system design and distribution. Depending on the soil and system, shorter application cycles separated by infiltration time may help; the schedule must still deliver the intended depth without exceeding what the soil can accept.
+## Supply check before planting
+For instance, an assumed net need of 5 mm/day on 2 ha at 75 percent field application efficiency requires about 133.3 m³/day delivered to the field. With 10 available pumping hours, required field-delivery flow is 13.33 m³/h, or about 3.70 L/s. This calculation does not include a separate conveyance loss. If the pump flow is measured at the source, allow for the conveyance efficiency between the source and field. The example also leaves no allowance for breakdowns or seasonal decline in the source; consider those separately.
+= 5/0.75*2*10 => 133.3
+= 5/0.75*2*10/10 => 13.33
+= 5/0.75*2*10/10/3.6 => 3.70
+
+## Accuracy and common mistakes
+
+- Converting depth to volume without including area.
+- Using gross rainfall as effective rainfall without justification.
+- Entering 75 rather than 0.75 as an efficiency fraction.
+- Applying conveyance losses twice, or multiplying efficiencies that already include the same stage.
+- Mixing a source-pumping volume with a field-delivery flow without accounting for conveyance losses.
+- Planning with maximum pump flow rather than actual delivered flow at the required head.
+- Treating total dynamic head as only the vertical lift while ignoring pressure and pipe-system losses.
+- Assuming a correct field-average depth proves uniform water distribution.
+- Applying water faster than the soil can absorb it.
+- Applying the whole volume to a field served in separately managed zones without checking each zone.
+
+Measure actual flow and applied volume, inspect representative parts of the field, and monitor soil moisture in the active root zone. Update the plan after changes in weather, crop stage, soil conditions or equipment.
+## Frequently asked questions
+### How many litres is 10 mm on one hectare?
+100,000 L, or 100 m³.
+
+### Does one L/s water one hectare?
+It delivers 86.4 m³ in 24 h, equivalent to 8.64 mm gross at the measurement point over a hectare if run continuously. The net amount stored in the root zone will be lower when conveyance or field application losses occur.
+
+### Is drip always 90 percent efficient?
+No. FAO gives an indicative value; poorly designed or maintained systems can perform differently.
+
+### Does rain always replace irrigation millimetre for millimetre?
+No. Only the effective fraction helps meet the root-zone water requirement.

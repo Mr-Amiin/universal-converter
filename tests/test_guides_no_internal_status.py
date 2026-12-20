@@ -4,6 +4,7 @@ Offline and fast: reads the generated HTML, the guide sources and the builder.
 Run: python -B -m unittest tests.test_guides_no_internal_status
 """
 import importlib.util
+import json
 import re
 import sys
 import unittest
@@ -28,7 +29,9 @@ PUBLISHED = [g["file"] for g in GUIDES] + ["guides.html", "authors/index.html", 
 
 class TestPublishedPages(unittest.TestCase):
     def test_label_absent_from_every_published_guide_page(self):
-        self.assertEqual(len(GUIDES), 31)
+        manifest = json.loads((ROOT / "TOOLING" / "guides_library" / "manifest.json").read_text(encoding="utf-8-sig"))
+        self.assertGreaterEqual(len(GUIDES), 31)
+        self.assertEqual(len(GUIDES), len(manifest))
         for name in PUBLISHED:
             text = (ROOT / name).read_text(encoding="utf-8")
             self.assertNotRegex(text, r"(?i)technical review:\s*pending", name)
