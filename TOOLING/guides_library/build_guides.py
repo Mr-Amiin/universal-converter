@@ -4,8 +4,8 @@
     python3 TOOLING/guides_library/build_guides.py            # write pages
     python3 TOOLING/guides_library/build_guides.py --check    # fail if pages are stale
 
-Sources: content/*.guide, authors.json, figures/*.svg.
-Outputs: root guide pages, guides.html, authors/, sitemap-rebuild-staging/sitemap-guides.xml.
+Sources: articles/content/*.guide, authors.json, figures/*.svg.
+Outputs: root guide pages, guides.html, authors/, sitemaps/sitemap-guides.xml.
 The build fails on a wrong worked-example check, a short article, fewer than three
 worked examples, or an internal link that does not resolve to a file.
 
@@ -27,9 +27,10 @@ from pathlib import Path
 
 HERE = Path(__file__).resolve().parent
 ROOT = HERE.parent.parent
+ARTICLE_CONTENT = ROOT / "articles" / "content"
 BASE = "https://theuniversalconverter.com"   # matches the site's existing canonical host
-MIN_WORDS, MIN_EXAMPLES, TOTAL = 1000, 3, 31
-GUIDE_SITEMAP = "sitemap-rebuild-staging/sitemap-guides.xml"   # child sitemap listed in the root sitemap.xml
+MIN_WORDS, MIN_EXAMPLES = 1000, 3
+GUIDE_SITEMAP = "sitemaps/sitemap-guides.xml"   # child sitemap listed in the root sitemap.xml
 # Dates are recorded facts, never defaults. Nothing here uses the current date or the build date.
 # "published": add to a guide's front matter only with verifiable evidence of public availability.
 #              A repository commit date alone is not such evidence. Absent means no date is shown or emitted.
@@ -204,7 +205,7 @@ def render(name, body):
 
 def load():
     guides = []
-    for p in sorted((HERE / "content").glob("*.guide")):
+    for p in sorted(ARTICLE_CONTENT.glob("*.guide")):
         raw = p.read_text(encoding="utf-8")
         _, meta, body = raw.split("---\n", 2)
         g = json.loads(meta)
@@ -240,7 +241,21 @@ def load():
 
 def head(title, desc, path, schemas, og="website"):
     url = BASE + path
-    ld = "\n".join('  <script type="application/ld+json">%s</script>' % json.dumps(s, ensure_ascii=False).replace("</", "<\\/") for s in schemas)
+    def serialize_schema(schema):
+        if isinstance(schema, dict) and schema.get("@type") == "BreadcrumbList":
+            serialized = json.dumps(schema, ensure_ascii=False)
+        else:
+            serialized = json.dumps(
+                schema,
+                ensure_ascii=False,
+                separators=(",", ":")
+            )
+        return serialized.replace("</", "<\\/")
+
+    ld = "\n".join(
+        '  <script type="application/ld+json">%s</script>' % serialize_schema(schema)
+        for schema in schemas
+    )
     return f'''<!doctype html>
 <html lang="en" data-theme="light">
 <head>
@@ -494,7 +509,7 @@ def main():
     guides = load()
     by = {g["slug"]: g for g in guides}
     if not partial:
-        if len(guides) != TOTAL: errors.append(f"expected {TOTAL} guides, found {len(guides)}")
+        if not guides: errors.append("no guide source files found in articles/content")
         for g in guides:
             for s in g["related"]:
                 if s not in by: errors.append(f'{g["slug"]}: unknown related guide {s}')

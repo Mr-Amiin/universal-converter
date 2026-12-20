@@ -1,0 +1,215 @@
+---
+{
+  "slug": "cups-to-grams-ingredient-guide",
+  "modified": "2026-12-19",
+  "category": "cooking",
+  "featured": true,
+  "title": "Cups to Grams by Ingredient: Flour, Sugar, Rice, Butter and More",
+  "seo_title": "Cups to Grams by Ingredient: Cooking Weight Charts",
+  "description": "Ingredient-specific cups to grams charts for flour, sugar, rice, butter, water, oats and more, with why one cup has no single gram value.",
+  "summary": "Separate weight charts for each ingredient, with the reason a cup has no single gram value.",
+  "keywords": "cup of flour in grams sugar rice butter water oats cocoa honey baking scale",
+  "tools": [
+    [
+      "/cooking-converter/",
+      "Cooking converter"
+    ],
+    [
+      "/weight-converter/",
+      "Weight converter"
+    ],
+    [
+      "/volume-converter/",
+      "Volume converter"
+    ]
+  ],
+  "related": [
+    "recipe-scaling-guide",
+    "density-specific-gravity-guide",
+    "celsius-vs-fahrenheit",
+    "metric-vs-imperial"
+  ],
+  "sources": [
+    [
+      "kab",
+      "Gram weights per volume for every ingredient in the chart; these are one publisher's kitchen conventions"
+    ],
+    [
+      "nist-kitchen",
+      "Weighing as best practice, differing cup sizes between countries and measuring technique"
+    ],
+    [
+      "nist811",
+      "Volume of the US cup in millilitres"
+    ],
+    [
+      "nist-hb44-2026",
+      "NIST Handbook 44 (2026), Appendix C: a US measuring cup is 8 US fluid ounces, approximately 237 mL"
+    ],
+    [
+      "usgs-water-density",
+      "USGS water-density table: approximately 0.99802 g/mL at 21 °C"
+    ]
+  ],
+  "author": "amiin-abdi"
+}
+---
+A recipe asks for one cup of flour and your scale reads grams. Search for an answer and you may find several numbers, none obviously wrong. The reason is that a cup measures **space**, while grams measure **mass**. How much mass fits in that space depends on the ingredient and how it got into the cup. This guide gives a separate chart for each ingredient and shows how to use them.
+
+## Who needs this information
+Home bakers, cooks following recipes from another country, recipe writers, catering staff, food students and anyone scaling a dish.
+
+## Why a cup has no single gram value
+
+**Density** is mass divided by volume. A cup measures space, while grams measure mass. Different ingredients therefore have different masses when they occupy the same volume. Even the same ingredient can give different results when its physical condition or measuring method changes.
+
+The amount that fits in a cup can change because of:
+
+- **Packing:** flour scooped directly from a bag can become more compact than flour spooned gently into a cup.
+- **Particle size:** fine and coarse salt leave different amounts of space between particles, so equal volumes can have different masses.
+- **Moisture:** grains, sugar and coconut can gain or lose water, changing their mass and sometimes their flow or packing.
+- **Cut and shape:** a cup of whole nuts occupies space differently from a cup of finely chopped nuts.
+- **Levelling and heaping:** a level cup and a cup with a mound on top do not contain the same volume.
+
+For a chosen ingredient and a defined measuring method:
+
+$ grams = cups × grams per cup for that ingredient
+
+$ cups = grams ÷ grams per cup for that ingredient
+
+There is no universal grams-per-cup value. A conversion chart is useful only when its ingredient, cup convention and measuring method are appropriate for the recipe.
+
+## Which cup?
+
+The cup must be identified before using a conversion chart. A US customary measuring cup is 8 US fluid ounces. NIST Handbook 44 (2026), Appendix C, gives this as approximately 237 mL. For a more precise conversion, NIST SP 811 gives the US customary cup as approximately 236.588 mL.
+
+Some recipes use a 250 mL metric cup instead. That is a different volume: it is about 5.7 percent larger than a US customary cup. Do not treat the two cup sizes as interchangeable when a recipe depends on accurate proportions.
+
+NIST notes that customary measures such as cups, teaspoons and tablespoons can mean different things in different countries. Older, regional and family recipes may also use their own cup and spoon conventions. Check the recipe's origin or stated measuring system before choosing a chart.
+
+For the US customary cup:
+
+= 3.785411784/16*1000 => 236.59
+= (250/236.5882365-1)*100 => 5.7
+
+## Master chart
+
+The following figures are based on King Arthur Baking's ingredient weight chart and use a US customary cup as the reference. The chart is one publisher's practical kitchen convention, not a universal physical constant. Ingredient brands, grind, moisture, packing and measuring technique can change the result.
+
+Some entries are listed directly per cup. Others are calculated from the smaller portion shown in the source chart. The basis is identified in the last column so that derived values are not mistaken for separately measured one-cup entries.
+
+Table: Approximate grams per US cup, based on King Arthur Baking
+| Ingredient | 1 cup (g) | How the figure was obtained |
+| All-purpose flour | 120 | Listed per cup |
+| Bread flour | 120 | Listed per cup |
+| Whole wheat flour (premium) | 113 | Listed per cup |
+| Granulated white sugar | 198 | Listed per cup |
+| Brown sugar, packed | 213 | Listed per cup |
+| Confectioners' sugar, unsifted | 113 | Listed per cup |
+| Butter | 226 | Calculated from 113 g per ½ cup |
+| Long-grain rice, dry | 198 | Calculated from 99 g per ½ cup |
+| Rolled oats (King Arthur) | 113 | Listed per cup |
+| Cocoa, unsweetened | 84 | Calculated from 42 g per ½ cup |
+| Cornstarch | 112 | Calculated from 28 g per ¼ cup |
+| Cornmeal, whole | 138 | Listed per cup |
+| Vegetable oil | 198 | Listed per cup |
+| Milk, fresh | 227 | Listed per cup |
+| Water | 227 | Listed per cup; see the water note below |
+| Maple syrup | 312 | Calculated from 156 g per ½ cup |
+| Honey | 336 | Calculated from 21 g per tablespoon × 16 tablespoons |
+
+The figures calculated from smaller portions inherit the rounding of those source values. Honey is especially approximate because its one-cup estimate is scaled from a tablespoon entry. Use the original recipe's gram value when one is provided. If it is not, treat this chart as a starting point and measure the ingredient using a consistent method.
+
+::: note
+**Why does the chart list 227 g of water when a US cup holds about 236 g?**
+
+King Arthur lists one cup of water as 227 g, equivalent to 8 ounces by mass. That is a convenient kitchen-chart value. It is not the physical mass implied by the exact US customary cup volume and water density at a stated temperature.
+
+The US customary cup is approximately 236.588 mL. The USGS water-density table gives water a density of approximately 0.99802 g/mL at 21 °C. Multiplying those values gives approximately 236.12 g of water.
+
+= 236.5882365*0.99802 => 236.12
+
+For ordinary recipe work, follow the recipe's own stated weight or measuring convention. For brewing ratios, formulation or laboratory work, use the actual mass and record the relevant temperature rather than treating 227 g and 236 g as equivalent.
+:::
+
+## Flour chart
+@calc All-purpose flour at 120 g per cup || Cups ; Grams || x*120:0 || 0.25,0.5,0.75,1,1.5,2,3,4
+
+## Sugar chart
+@calc Sugars || Cups ; Granulated (g) ; Brown, packed (g) ; Confectioners' (g) || x*198:0 ; x*213:0 ; x*113:0 || 0.25,0.5,1,2,3
+
+## Rice, butter and water chart
+@calc Dry long-grain rice, butter and water || Cups ; Rice (g) ; Butter (g) ; Water, chart value (g) || x*198:0 ; x*226:0 ; x*227:0 || 0.25,0.5,1,2,3
+
+Quarter-cup results are calculated and rounded to a gram; a household scale or the original package marking may round differently. The rice figure refers to **dry** rice. Cooked rice contains absorbed water and has a different weight per cup.
+
+::: example Converting a cake's dry ingredients
+A recipe written for US cups uses 2 ½ cups all-purpose flour, 1 ¼ cups granulated sugar and ½ cup cocoa. Using the chart: flour is 2.5 × 120 = 300 g; sugar is 1.25 × 198 = 247.5 g, which a 1 g scale shows as about 248 g; cocoa is 0.5 × 84 = 42 g. If the recipe's author measured flour at 140 g per cup, your 300 g would be 50 g short of the 350 g intended. Use the author's gram values or stated measuring method when available.
+= 2.5*120 => 300
+= 1.25*198 => 247.5
+= 0.5*84 => 42
+= 2.5*140 => 350
+:::
+
+::: example Grams back to cups
+You have 500 g of dry long-grain rice and a recipe in cups. At 198 g per cup, you have 500 ÷ 198 = 2.53 cups, about 2 ½ cups. For all-purpose flour the same 500 g would be 4.17 cups. The mass is identical, yet the volumes differ because the ingredients do.
+= 500/198 => 2.53
+= 500/120 => 4.17
+:::
+
+::: example Making your own value
+
+Your local flour is not on the chart. Tare an empty, level US cup measure on a scale. Fill it using the same method you normally use, level it and record the mass. Suppose three trials give 132 g, 128 g and 130 g.
+
+The average is 130 g per cup. The observed range is 128–132 g, a 4 g difference between the lowest and highest trial. Keep the same filling method for later measurements. More trials can help show whether the result is repeatable.
+
+For a recipe using 3½ cups measured in that same way, the estimated mass is 455 g. This value describes your ingredient and your method; it is not a universal conversion for every flour or recipe.
+
+= (132+128+130)/3 => 130
+= 132-128 => 4
+= 3.5*130 => 455
+:::
+## Spoon quantities
+
+In the US customary system, one cup contains 16 US tablespoons and one US tablespoon contains 3 US teaspoons. These relationships are useful only when the recipe uses those same spoon definitions.
+
+Tablespoons and teaspoons are not identical in every regional recipe system. NIST warns that customary measures can vary between countries. Some metric recipe conventions use a 15 mL tablespoon, while some countries use a 20 mL tablespoon. Check the recipe's origin rather than assuming that every tablespoon is the same volume.
+
+For small amounts of salt and leaveners, spoon measures are common because many household scales cannot reliably resolve very small masses. The chart lists table salt at 18 g per tablespoon and baking powder at 4 g per teaspoon. Coarse salts can differ substantially in mass per spoon, so do not substitute one salt for another by volume without checking the recipe or product.
+
+## Getting repeatable results
+
+For weighing, place a bowl on a stable, level surface of the scale, tare it, add the ingredient and wait for the reading to settle. Use a scale whose resolution is appropriate for the quantity. For example, a scale that changes only in 5 g increments is unsuitable for accurately measuring 7 g of yeast. A finer display does not guarantee accuracy by itself, so check the scale's capacity, repeatability and instructions.
+
+For dry ingredients, use a dry measuring cup where the recipe specifies volume. For flour, spoon it gently into the cup and level the top rather than plunging the cup into the bag, which can pack in extra flour. Record whether the recipe calls for sifted, packed, chopped or another preparation.
+
+For liquids, use a transparent graduated liquid measure on a level surface. Read the meniscus at eye level, using the appropriate part of the curve for the liquid. Avoid holding the cup in the air or reading it from above. NIST recommends a level surface and eye-level meniscus reading, and advises striking off excess dry ingredients when using a dry metric cup.
+
+Use the same ingredient, measuring vessel and filling technique when repeating a recipe. If your own measurements differ consistently from a published chart, record your method and use the recipe author's gram values whenever they are available.
+
+## Commercial and recipe-writing use
+Write ingredient mass first, then an optional cup guide. Name the ingredient precisely, including "dry", "packed", "sifted" or "chopped". "1 cup sifted flour" means sift then measure; "1 cup flour, sifted" usually means measure then sift. For food businesses, nutrition and allergen labelling follow legal requirements that go beyond kitchen conversions.
+
+## Accuracy and rounding
+Cup charts are approximations. Rounding 247.5 g to 248 g is harmless, but being precise to a tenth of a gram does not repair a 10 or 15 percent difference in how a cup was filled. For baking, keep a consistent method and note changes with each trial.
+
+## Common mistakes
+- Using water's weight for flour, oil or sugar.
+- Reading an ounce by weight as a fluid ounce.
+- Mixing US and 250 mL cup values.
+- Converting cooked rice using the dry-rice chart.
+- Packing flour when the recipe expected loose measurement.
+- Assuming a converter's ingredient value matches the recipe writer's.
+
+## Frequently asked questions
+### How many grams are in one cup?
+It depends on the ingredient and which cup. Using this chart, all-purpose flour is 120 g and granulated sugar 198 g per US cup.
+
+### Should I use weight or volume for baking?
+Weighing is usually more repeatable, as NIST notes. Use the recipe author's grams where provided.
+
+### Why does this chart differ from my package?
+Packaging, brand, grind, moisture and measuring method differ. Follow the recipe or package intended for the product.
+
+### Can this tool calculate nutrition?
+No. A weight conversion provides mass only. Nutrition depends on a food-composition data source and product details.

@@ -1,0 +1,305 @@
+---
+{
+  "slug": "fuel-economy-mpg-l-100km-guide",
+  "modified": "2026-12-20",
+  "category": "energy",
+  "title": "Fuel Economy: US MPG, Imperial MPG and L/100 km",
+  "seo_title": "US MPG vs Imperial MPG vs L/100 km Explained",
+  "description": "Convert US MPG, imperial MPG, km/L and L/100 km, understand the inverse relationship, and calculate trip fuel and fleet averages correctly.",
+  "summary": "Two gallons, an inverse relationship, correct averages, full-tank tests and trip estimates.",
+  "keywords": "mpg us imperial uk l/100km km/l fuel consumption economy trip cost fleet average",
+  "tools": [
+    [
+      "/fuel-economy-converter/",
+      "Fuel economy converter"
+    ],
+    [
+      "/volume-converter/",
+      "Volume converter"
+    ],
+    [
+      "/length-converter/",
+      "Length converter"
+    ],
+    [
+      "/km-to-miles/",
+      "Kilometres to miles"
+    ]
+  ],
+  "related": [
+    "what-is-a-kilometer",
+    "energy-vs-power-guide",
+    "currency-measurement-info",
+    "metric-vs-imperial"
+  ],
+  "sources": [
+    [
+      "nist811",
+      "US gallon, mile and litre relationships"
+    ],
+    [
+      "uk-act",
+      "Imperial gallon and mile definitions"
+    ],
+    [
+      "epa-fuel-economy-testing",
+      "EPA test cycles and weighted procedures for official MPG and EV range estimates"
+    ],
+    [
+      "epa-mpge-equivalence",
+      "33.7 kWh per US gallon gasoline-equivalent convention and charging-loss boundary for MPGe"
+    ],
+    [
+      "fueleconomy-driving-factors",
+      "Driving conditions, vehicle use and maintenance factors that affect fuel economy"
+    ],
+    [
+      "fueleconomy-cold-weather",
+      "Cold-weather and short-trip fuel economy effects under the stated US test conditions"
+    ],
+    [
+      "eia-fuel-heat-content",
+      "Fuel heat content and gross (higher) versus net (lower) heating value"
+    ],
+    [
+      "ec-wltp-type-approval",
+      "EU WLTP and Real Driving Emissions procedures within vehicle type approval"
+    ],
+    [
+      "eea-obfcm-real-world",
+      "EU on-board fuel and energy consumption monitoring and official-to-real-world comparisons"
+    ],
+    [
+      "glec-transport-intensity",
+      "GLEC Framework v3.2 transport activity in tonne-kilometres and fuel-intensity measurement"
+    ]
+  ],
+  "author": "amiin-abdi"
+}
+---
+A car advertised at 40 mpg in one country and 40 mpg in another may not use the same fuel. The US and imperial gallons differ. Metric countries usually report **litres per 100 kilometres**, where smaller is better, the opposite of mpg. This guide covers the conversions, the inverse relationship that distorts intuition, and how to average results correctly.
+
+## A short history of fuel-economy reporting
+
+Fuel-economy figures grew out of several measurement traditions. Miles per gallon describes distance travelled per unit of fuel volume and is common on US vehicle labels. Imperial miles per gallon uses a larger gallon, while many countries report litres per 100 kilometres because it expresses fuel used for a fixed distance directly. The metric form is a consumption rate; MPG is its reciprocal form. None of the three is a direct measure of engine thermal efficiency, because the vehicle's fuel, drivetrain, mass, test conditions and useful work also matter.
+
+The mile and gallon definitions are important to exact conversions. The international mile is exactly 1,609.344 metres. The US liquid gallon is exactly 3.785411784 litres, while the imperial gallon is exactly 4.54609 litres. Those definitions are not interchangeable. When vehicle specifications cross borders, keep the original market and unit convention with the number until the conversion is complete. The [fuel-economy converter](/fuel-economy-converter/) can express a known value in another convention, but it cannot determine which convention an unlabeled advertisement intended.
+
+## Fuel economy, fuel consumption and efficiency
+
+Fuel economy and fuel consumption describe the same distance-and-fuel relationship in opposite directions. MPG asks how far a vehicle travels on one unit of fuel; L/100 km asks how much fuel it uses over a fixed distance. A higher MPG is better, while a lower L/100 km is better. A km/L figure behaves like MPG: more distance per litre means less fuel used for the same journey.
+
+Thermal efficiency is a different concept. It compares useful mechanical or electrical energy delivered with the chemical energy supplied by the fuel. A vehicle's road fuel consumption also reflects aerodynamic drag, rolling resistance, acceleration, gradients, idling, accessories, transmission losses, auxiliary loads and how much useful work the vehicle performs. Two vehicles with the same L/100 km may carry different payloads or provide different passenger capacity. For a fair comparison, define the service being compared, not just the unit on the dashboard.
+
+Do not treat a fuel-economy rating as a universal property that stays fixed in every journey. The value is measured or estimated under a defined test or operating period. A label helps compare vehicles on a common basis; a driver's own repeated measurements describe a particular route, load, season and driving style.
+
+## Who needs this information
+Drivers, vehicle buyers comparing markets, fleet managers, delivery operators, travellers estimating trip fuel and students.
+
+## The units
+- **US mpg:** miles per US gallon of 3.785411784 L.
+- **Imperial mpg:** miles per imperial gallon of 4.54609 L.
+- **L/100 km:** litres used per 100 km. Lower means less fuel.
+- **km/L:** distance per litre. Higher means less fuel.
+
+A mile is exactly 1.609344 km. An imperial gallon is about 20.1 percent larger than a US gallon, so the same car shows a higher imperial mpg number.
+= (4.54609/3.785411784-1)*100 => 20.1
+
+## Deriving and checking the conversion factors
+
+A conversion factor can be derived from the distance and volume definitions. One US mpg means one US gallon per mile. Over 100 km, the distance is 100 ÷ 1.609344 miles; multiplying that distance by 3.785411784 litres per gallon gives (100 ÷ 1.609344) × 3.785411784 = 235.214583 L/100 km for 1 US mpg. The imperial constant uses 4.54609 litres per gallon and is 282.480936.
+
+The inverse formulas are useful when a specification is reported in consumption units:
+
+$ US mpg = 235.214583 ÷ (L/100 km)
+$ Imperial mpg = 282.480936 ÷ (L/100 km)
+$ L/100 km = 100 ÷ (km/L)
+$ US mpg = Imperial mpg ÷ 1.20095
+
+Check the direction before entering a value. Multiplying MPG by 235.2146 is not the way to obtain L/100 km; divide by the MPG value. A quick plausibility check is that 30 US mpg is about 7.84 L/100 km, while 10 US mpg is about 23.52 L/100 km. As fuel consumption rises, the MPG number must fall. The [volume converter](/volume-converter/) and [length converter](/length-converter/) can verify the component gallon and distance units separately. When a trip record is in kilometres but a quoted rate is in miles per gallon, use the [kilometres-to-miles converter](/km-to-miles/) to keep the distance basis consistent.
+
+Keep enough digits in intermediate steps. The exact gallon and mile definitions make the derived constants stable, but displayed results should reflect the precision of the source data. Reporting 39.2024305 mpg from a dashboard value rounded to 6.0 L/100 km implies more certainty than the measurement provides. Round the final result to a sensible number of significant figures and retain the original value alongside it.
+
+## Conversion formulas
+$ L/100 km = 235.2146 ÷ US mpg
+$ L/100 km = 282.4809 ÷ imperial mpg
+$ imperial mpg = US mpg × 1.20095
+$ km/L = 100 ÷ L/100 km
+
+The constants come from exact gallon and mile definitions, rounded: 235.2146 = 100 × 3.785411784 ÷ 1.609344.
+= 100*3.785411784/1.609344 => 235.2146
+= 100*4.54609/1.609344 => 282.4809
+= 4.54609/3.785411784 => 1.20095
+
+@calc The same consumption in three units || US mpg ; Imperial mpg ; L/100 km ; km/L || x*1.200950:1 ; 235.214583/x:2 ; x*0.425144:2 || 15,20,25,30,35,40,50,60
+
+@calc From L/100 km || L/100 km ; US mpg ; Imperial mpg || 235.214583/x:1 ; 282.480936/x:1 || 4,5,6,7,8,10,12,15
+
+::: example One car, two labels
+A car using 6.0 L/100 km achieves 235.2146 ÷ 6 = 39.2 US mpg or 282.4809 ÷ 6 = 47.1 imperial mpg. Nothing about the car changed. Quoting just "47 mpg" to a US reader would make it seem much more efficient.
+= 235.214583/6 => 39.2
+= 282.480936/6 => 47.1
+:::
+
+## Why MPG improvements do not translate linearly into fuel savings
+
+The reciprocal relationship causes the so-called MPG illusion. The gallons used over a fixed distance are distance divided by MPG. Consequently, the fuel saved by an improvement depends on both the size of the MPG change and the starting point. An improvement from 10 to 15 mpg saves more fuel over a given distance than an improvement from 30 to 35 mpg, even though both are five-MPG gains.
+
+For example, over 1,000 miles, a vehicle at 10 mpg uses 100 gallons and one at 15 mpg uses 66.7 gallons, a saving of about 33.3 gallons. Moving from 30 to 35 mpg reduces use from 33.3 to 28.6 gallons, a saving of about 4.8 gallons. The same increase in the displayed MPG number therefore has very different practical consequences. Compare gallons or litres saved over the distance actually driven, not just the difference between MPG figures.
+
+L/100 km often makes this arithmetic easier because it is fuel per distance. A reduction of 1 L/100 km saves 1 litre for every 100 km driven, regardless of the starting rate. Annual distance still matters: a small improvement on a high-mileage fleet vehicle can save more fuel than a larger improvement on a rarely used car.
+
+## The inverse relationship
+Mpg is distance per fuel, while consumption is fuel per distance. Equal steps in mpg do not save equal fuel. Over 10,000 miles:
+
+Table: US gallons used over 10,000 miles
+| US mpg | Gallons |
+| 10 | 1,000 |
+| 15 | 666.7 |
+| 20 | 500 |
+| 30 | 333.3 |
+| 60 | 166.7 |
+
+Moving from 10 to 15 mpg saves 333.3 gallons. Moving from 30 to 60 mpg, a much bigger mpg jump, saves only 166.7 gallons. L/100 km shows fuel saving directly: a drop of 2 L/100 km saves 2 L every 100 km, at any starting point. When prioritising fleet replacements, compare **fuel volume saved** at each vehicle's actual distance.
+= 10000/10-10000/15 => 333.3
+= 10000/30-10000/60 => 166.7
+
+## Averaging correctly
+$ overall consumption = total fuel ÷ total distance × 100
+
+Do not take a simple average of mpg values from equal distances.
+
+::: example Two equal legs
+A driver covers 100 miles at 20 US mpg and 100 miles at 40 US mpg. Fuel is 5 + 2.5 = 7.5 gallons for 200 miles, so overall economy is 26.67 mpg, not 30. In L/100 km, equal distances **can** be averaged arithmetically because it is fuel per distance. For unequal distances, weight by distance.
+= 200/(100/20+100/40) => 26.67
+:::
+
+::: example A small fleet
+Van A covers 3,000 km at 8.0 L/100 km and van B 1,000 km at 12.0. Fuel is 240 + 120 = 360 L over 4,000 km, so the fleet figure is 9.0 L/100 km. A simple average of 10.0 would overstate it, because the lower-consumption van drove more.
+= 3000*8/100+1000*12/100 => 360
+= 360/4000*100 => 9.0
+:::
+
+## Factors that change real-world consumption
+
+The most useful comparison holds the vehicle and route as constant as possible. Fuel use can rise with high speed, rapid acceleration and braking, extended idling, towing, heavy payloads, roof boxes, low tyre pressure, poor alignment, rough roads, steep gradients, headwinds and frequent cold starts. Air conditioning and other electrical accessories add load, although the effect varies by vehicle design and weather. Maintenance condition, tyre choice, fuel formulation and vehicle-to-vehicle variation also matter.
+
+Speed affects aerodynamic drag strongly. At higher road speeds, the engine or motor must supply more power to overcome air resistance, and the extra energy required can outweigh the shorter travel time. The best cruising speed is not a single universal number: it depends on vehicle shape, gearing, traffic, safety limits and the operating conditions. Avoid using a claimed MPG improvement from a different route as proof that one vehicle modification caused the change.
+
+Cold-weather results need context. FuelEconomy.gov reports that, in its stated US comparison, a conventional gasoline car's city fuel economy is roughly 15 percent lower at 20 °F than at 77 °F and can fall more on short trips. The figures depend on vehicle type, trip length and temperature; they are not universal deductions to apply to every country or journey. Cold starts, thicker lubricants, denser air, lower tyre pressure and cabin heating can all contribute. In hot climates, air conditioning and high ambient temperatures can also affect use, so the actual route and weather should be recorded when tracking a vehicle.
+
+For repeat measurements, note route, time, traffic, average speed if available, payload, tyre condition, weather, fuel type and accessory use. A change in consumption is a signal to investigate, not a diagnosis by itself. Compare several representative journeys before attributing a difference to a mechanical problem or a driving change.
+
+## Measuring your own consumption
+One practical method is **full-to-full**: fill the tank, reset the trip distance, drive, refill the same way and divide litres added by distance. Pumps cut off differently, slopes change filling, and odometers have their own error, so use several fills.
+
+::: example Full-to-full
+After 520 km, 38.2 L refills the tank. Consumption is 38.2 ÷ 520 × 100 = 7.35 L/100 km, equivalent to about 32.0 US mpg or 38.5 imperial mpg. A single short fill could be skewed by a different pump cut-off.
+= 38.2/520*100 => 7.35
+= 235.214583/(38.2/520*100) => 32.0
+= 282.480936/(38.2/520*100) => 38.5
+:::
+
+## Trip fuel and cost
+$ fuel (L) = distance (km) × L/100 km ÷ 100
+$ fuel cost = fuel × price per litre
+
+For 450 km at 6.8 L/100 km, fuel is 30.6 L. At an illustrative 1.50 currency units per litre, cost is 45.90 units. If planning with miles and gallons, make sure the price uses the same gallon as the mpg. Keep a reserve: traffic, speed, load, terrain, temperature, wind, roof racks, tyre pressure and idling all change consumption.
+= 450*6.8/100 => 30.6
+= 30.6*1.5 => 45.90
+
+## Range from tank volume
+An estimate of range is usable fuel divided by consumption. For an illustrative 45 L usable quantity at 7.5 L/100 km, theoretical distance is 45 ÷ 7.5 × 100 = 600 km. It is not a target to drive to empty. Tank capacity quoted by a maker, usable fuel and the amount a pump delivers can differ, and the gauge is not a laboratory instrument. Plan refuelling with a margin that suits road conditions and station spacing, especially on remote routes.
+= 45/7.5*100 => 600
+
+## Fuel energy content, fuel type and cost comparisons
+
+A litre is a volume, not a fixed amount of chemical energy. The energy in a litre of petrol or diesel varies with composition, season, blend and supply. EIA publishes reference heat-content factors for fuels and explains that heat content can be reported on a gross (higher heating value, HHV) or net (lower heating value, LHV) basis. HHV includes the latent heat recovered when water vapour in combustion products condenses; LHV excludes that recovered heat. Efficiencies calculated on different bases can therefore appear different even when the equipment is unchanged.
+
+Do not use one fuel's heat-content factor for another fuel or assume that all batches have exactly the same energy per litre. EIA's published factors are useful reference values for its stated data context, not a universal guarantee for each station or country. For precise engineering, emissions or contractual work, use the fuel specification and applicable local data. For everyday budgeting, record the fuel type and actual amount purchased, then calculate the price per distance from your own consumption and current pump price.
+
+A lower L/100 km does not automatically mean a lower trip cost when fuel prices differ. Calculate litres used for the same distance, multiply by each fuel's price per litre, and include any maintenance or tax differences only when they are known. When comparing petrol and diesel vehicles, keep energy content, vehicle service, emissions rules and local price separate rather than assuming equal litre volumes provide equal work.
+
+## Fuel saved per year
+Converting to volume per year turns a rating into something you can budget. Annual litres equal annual distance times L/100 km divided by 100. At 15,000 km a year, a vehicle at 8.5 L/100 km uses 1,275 L, while one at 6.5 uses 975 L, a difference of 300 L. At an illustrative 1.50 currency units per litre, that is 450 units a year. A purchase decision also depends on price, maintenance, insurance, taxes, resale, fuel type and how closely your driving matches the test figures, so the fuel line is only one part of the comparison.
+= 15000*8.5/100 => 1,275
+= 15000*6.5/100 => 975
+= 300*1.5 => 450
+
+If the two vehicles use different fuels, compare cost with each fuel's own price. Litres of petrol and litres of diesel do not hold the same energy or produce the same emissions, so equal L/100 km values are not equal on those measures.
+
+## Recording fleet data
+A consistent log makes problems visible. Record date, vehicle, odometer, litres, whether the tank was filled fully, route type, load and notes. Calculate consumption only between full fills, adding any partial fills in between to the litres total. A sudden change can point to a data entry mistake, a different route, a leak, unauthorised use or a mechanical issue; the number alone does not say which. Check the odometer entries and receipts first, then investigate the vehicle. Use totals for monthly and fleet summaries rather than averaging each row's result, for the same weighting reason shown above.
+
+For payload operations, fuel per distance can penalise a larger vehicle that carries more. A measure such as litres per tonne-kilometre divides fuel by cargo mass times distance. As an illustration, 30 L used to carry 10 tonnes for 100 km is 0.030 L per tonne-km. Define how you treat empty return legs before comparing operators or routes.
+= 30/(10*100) => 0.030
+
+## Payload and freight fuel intensity
+
+For commercial vehicles, litres per 100 km describes vehicle movement but does not show how much useful freight was carried. A lightly loaded truck and a fully loaded truck can have similar distance-based fuel consumption while delivering very different transport work. Fleet analysis may therefore add tonne-kilometres: transported cargo mass in tonnes multiplied by the distance travelled in kilometres. Fuel intensity can then be expressed as litres per tonne-kilometre or, under a specified fuel-density conversion, kilograms of fuel per tonne-kilometre.
+
+For an illustrative operation that uses 60 L to move 12 tonnes over 250 km, transport activity is 3,000 tonne-km and fuel intensity is 0.020 L per tonne-km. Define whether the 250 km includes empty repositioning, whether the payload is actual cargo mass and whether the fuel total covers the same operational boundary. If fuel for empty return legs is included but the tonne-kilometres count only loaded service, state that method so comparisons remain understandable. The GLEC Framework provides structured guidance for transport activity, actual fuel data, empty running and intensity measures; a simple vehicle MPG conversion is not a substitute for that accounting method.
+
+A payload-adjusted measure should not be used to hide poor route planning or unsafe overloading. Compare similar vehicle classes, routes, load factors and reporting boundaries. Keep the straightforward fuel-per-distance figure as well as the payload-adjusted result so an operator can see both vehicle consumption and transport productivity.
+
+## How official vehicle test ratings are produced
+
+Official ratings are designed to make vehicles comparable under a controlled procedure, not to promise the exact result every driver will obtain. In the United States, EPA's fuel-economy process combines results from defined city, highway, higher-speed/aggressive-driving, hot-weather and cold-weather test cycles. Manufacturers submit data under prescribed procedures, and EPA performs checks and testing. The weighted label figure is intended to represent typical use more broadly than a single constant-speed laboratory run.
+
+The European Union uses the Worldwide harmonised Light vehicles Test Procedure (WLTP) in its type-approval framework. WLTP uses a defined laboratory driving cycle and test requirements to support repeatable comparisons. The European Commission explains that laboratory figures cannot perfectly reproduce every road condition: ambient temperature, humidity, wind, traffic and driving style change from trip to trip. A WLTP figure and an EPA figure therefore should not be compared as though they came from identical tests. Compare vehicles within the same market's test method when possible, and check the model year and vehicle configuration.
+
+The EU also uses on-board fuel and energy consumption monitoring (OBFCM) data to assess how official values compare with real-world use. The European Environment Agency describes monitoring devices in relevant new cars and vans and the analysis of the gap between monitored use and official WLTP values. This does not mean each vehicle's official label is wrong; it shows why authorities examine large real-world datasets and keep test procedures under review.
+
+A converted rating changes the unit, not the test cycle. Converting a WLTP value to US mpg does not turn it into an EPA rating. Keep the original market, model year, test method, drivetrain and vehicle trim in comparison records. For used imports, the certificate or original market label may be more informative than an advertisement that only says “mpg”.
+
+## Comparing official figures
+Published ratings come from standard test procedures that differ between regions and change over time. Converting units makes numbers share a **unit**, not a **test method**. A converted rating from one market is not automatically comparable with a rating from another. Compare vehicles under the same test cycle where possible, and expect your own results to differ.
+
+For electric vehicles, consumption is usually given as kWh/100 km or miles per kWh. These need no gallon conversion. Charging losses may mean energy from the wall exceeds energy used from the battery. Conversions between fuel mpg and "mpg equivalent" rely on an assumed fuel energy content, so state it.
+
+## Electric vehicles, MPGe and charging energy
+
+Electric vehicles do not consume liquid fuel, so their direct efficiency is normally expressed as kWh/100 km, kWh/100 miles or miles per kWh. These are energy-consumption measures and can be compared directly only when the measurement boundary is similar. Battery-side energy and electricity drawn from a wall outlet differ because charging equipment and the battery incur losses.
+
+EPA uses miles per gallon gasoline equivalent (MPGe) to place plug-in vehicles on an energy-equivalent comparison basis. Its convention treats one US gallon of gasoline as equivalent to 33.7 kWh. A vehicle that uses 33.7 kWh to travel 100 miles therefore corresponds to 100 MPGe on that energy basis. EPA's label MPGe values include specified Level 2 AC charging losses, so they are not necessarily the same as a vehicle display that reports battery energy alone. State whether a figure is measured at the battery, charger or electricity meter.
+
+For an EV that uses 18 kWh/100 km at the battery, a 400 km trip needs 72 kWh at the battery before allowing for reserve. If the charging process is 90 percent efficient for an illustrative estimate, energy taken from the supply is 72 ÷ 0.90 = 80 kWh. The 90 percent is an assumption for the example, not a universal charging efficiency. Temperature, charging power, battery conditioning, vehicle speed and accessories alter actual results. For cost, multiply the metered kWh by the applicable tariff, not by the battery-only figure if charging losses are excluded.
+
+For a plug-in hybrid, electric operation and liquid-fuel operation should be recorded separately where possible. A combined official value depends on the test procedure and assumed utility factor; it may not match a driver's charging frequency. MPGe is an energy-equivalence label, not a direct claim that one gallon of petrol was physically consumed or displaced.
+
+## Measurement quality and uncertainty
+
+A single tank is a useful observation but may be affected by pump shutoff, vehicle angle, fuel temperature, odometer error or a small difference in how full the tank was. Over longer distances, these effects are usually a smaller fraction of the total, but repeat measurements are still preferable. Keep receipts and distance records, include partial fills in the total fuel, and calculate the fleet or vehicle figure from total fuel divided by total distance.
+
+If distance has an uncertainty of ±1 percent and measured fuel has an uncertainty of ±0.5 percent, the calculated L/100 km also has uncertainty from both inputs. For independent small relative uncertainties, a useful approximation for the combined relative uncertainty is the square root of the sum of their squares. The example would be about 1.12 percent, before adding systematic effects such as a consistently inaccurate odometer or a repeatable pump-fill bias. Do not claim this estimate covers every source of error; state the method and assumptions.
+
+When comparing small changes, use comparable routes, similar loads and repeated full-to-full intervals. A change from 7.4 to 7.3 L/100 km may be within measurement variation for a short test. A longer sequence of consistent records is more persuasive. Round the published result to the precision supported by the data, and retain the distance, fuel volume and date range so another person can reproduce the calculation.
+
+## Comparing trip cost on the same basis
+
+For two vehicles covering the same distance, calculate fuel volume separately before multiplying by the fuel price. For example, over 450 km, a vehicle using 6.8 L/100 km needs 30.6 L. At an illustrative price of 1.50 currency units per litre, the fuel cost is 45.90 units. Another vehicle using 5.9 L/100 km needs 26.55 L; at 1.70 units per litre, its cost is about 45.14 units. The second vehicle uses less fuel but the higher unit price narrows the saving. The prices are examples only; use the same date, location and fuel grade when comparing actual offers.
+
+For cross-border comparisons, convert the fuel quantity and distance first, then apply a price quoted in the matching currency and volume unit. Do not compare a price per US gallon with a consumption figure based on imperial gallons without converting one side. Exchange rates, taxes and fuel grades can change, so keep the monetary calculation separate from the physical fuel-economy conversion.
+
+## Accuracy and common mistakes
+Retain enough digits during conversion, then round to about one decimal for daily use. Common mistakes:
+- Using the US constant for UK mpg.
+- Multiplying mpg by a factor to get L/100 km instead of dividing.
+- Averaging mpg values arithmetically.
+- Comparing ratings from different test procedures.
+- Mixing fuel prices per US gallon and per litre.
+- Treating one tank as typical.
+
+## Frequently asked questions
+### Is 30 mpg good?
+It depends on which gallon and vehicle. 30 US mpg is 7.84 L/100 km.
+
+### Why is lower L/100 km better?
+It means less fuel for the same distance.
+
+### How do I convert imperial mpg to US mpg?
+Divide by about 1.20095.
+
+### Does a converter predict my fuel use?
+No. It converts a figure you provide. Real consumption depends on conditions.
+= 235.214583/30 => 7.84

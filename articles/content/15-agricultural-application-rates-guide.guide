@@ -1,0 +1,155 @@
+---
+{"slug":"agricultural-application-rates-guide","modified":"2026-12-19","category":"agriculture",
+"title":"Agricultural Application Rates: kg/ha, kg/acre and Grams per Plot",
+"seo_title":"Application Rates: kg/ha, kg/acre and Grams per Plot",
+"description":"Convert fertilizer and seed rates between kg/ha, kg/acre and grams per plot, work from fertilizer grades, and adjust seed rate for germination.",
+"summary":"Fertilizer from nutrient grade, seed rate from germination, and quantities for plots and rows.",
+"keywords":"fertilizer rate seed rate NPK urea DAP germination calibration grams per square metre",
+"tools":[["/agriculture-converter/","Agriculture converter"],["/area-converter/","Area converter"],["/weight-converter/","Weight converter"],["/density-converter/","Density converter"],["/volume-converter/","Volume converter"]],
+"related":["crop-spacing-plant-population-guide","acre-vs-hectare","irrigation-calculations-guide","density-specific-gravity-guide"],
+"sources":[["cornell","Method: divide the nutrient target by the fertilizer's nutrient fraction, and account for other nutrients supplied"],["fao-seed","Worked example of seed rate from target population, average seed weight and expected establishment; plot seed quantity; and the effect of seed size and establishment on plant population. Its seeds-per-metre calculation differs from this guide's, as the note explains"],["nist811","Hectare, acre and mass factors"],["fao-fertilizer-specifications","Fertilizer grade definitions and conventional N-P2O5-K2O percentage-by-weight labelling"],["penn-state-p-and-k-oxide","Approximate conversions between phosphate and elemental phosphorus, and potash and elemental potassium"],["cornell-liquid-fertilizer-density","Liquid fertilizer nutrient calculations using product-specific weight per unit volume"],["nt-machinery-calibration","Practical planter and spreader calibration, measured travel distance, outlet sampling, effective spread width and overlap"]],
+  "author": "amiin-abdi"}
+---
+A recommendation arrives as "kilograms per hectare", the field was measured in square metres, the supplier sells 50 kg bags and the worker spreading it needs to know how much goes on each bed. One misplaced factor can leave a crop underfed, waste expensive inputs or harm plants and water. This guide covers the arithmetic that connects those numbers.
+
+::: note
+The rates in this guide are **illustrative numbers for arithmetic**. They are not recommendations. Take real rates from a soil test, your national or local agricultural advisory service, a qualified agronomist and the product label. For pesticides, the label and law govern.
+:::
+
+## Who needs this information
+Farmers, extension workers, input dealers, agriculture students, research-plot teams, landscapers and gardeners.
+
+## Rate units and factors
+An application rate is a quantity divided by an area. 1 ha is 10,000 m² and 1 international acre is about 4,046.856 m².
+
+Table: Useful rate relationships
+| From | To | Operation |
+| kg/ha | g/m² | ÷ 10 |
+| g/m² | kg/ha | × 10 |
+| kg/ha | kg/acre | × 0.40468564224 |
+| kg/acre | kg/ha | ÷ 0.40468564224 |
+| lb/acre | kg/ha | × 1.12085 (rounded) |
+| L/ha | mL/m² | ÷ 10 |
+
+One kilogram is 1,000 g and a hectare is 10,000 m², so 1 kg/ha is 0.1 g/m².
+
+@calc kg/ha to kg/acre and g/m² || kg/ha ; kg/acre ; g/m² ; grams on a 100 m² plot || x*0.40468564224:2 ; x/10:1 ; x*10:0 || 5,10,20,25,50,100,150,200,250,500
+
+## The two core calculations
+$ quantity = rate × area treated
+$ grams on a plot = rate (kg/ha) × plot area (m²) ÷ 10
+
+Use the area actually treated, excluding paths and uncropped strips. For band application, be clear whether a rate refers to the whole field area or only the treated band.
+
+## Nutrient rate is not product rate
+A fertilizer grade such as 10-20-10 usually gives guaranteed nutrient percentages by mass in the order N-P₂O₅-K₂O. The N figure is elemental nitrogen. P₂O₅ and K₂O are conventional oxide-equivalent ways of reporting phosphorus and potassium; they do not necessarily mean those oxides are physically present as such in the product. Labels and recommendations can use different reporting bases, so check both before comparing them. For approximate conversions, elemental P = P₂O₅ x 0.44 and elemental K = K₂O x 0.83; in the reverse direction P₂O₅ = P x 2.29 and K₂O = K x 1.20. Use the precision and conversion basis required by the product label or advisory authority.
+
+$ product rate = nutrient rate ÷ (nutrient percentage ÷ 100)
+$ nutrient supplied = product rate × nutrient percentage ÷ 100
+
+If a product contains several nutrients, choosing its rate to meet one nutrient also fixes how much of the others is applied. For liquid fertilizers, check whether the label expresses nutrient concentration by mass or by volume. If the analysis is a mass percentage but the application rate is measured in litres, use the product-specific density, such as kg/L, to convert liquid volume into product mass before calculating the nutrient quantity. Do not assume that 1 litre of fertilizer weighs 1 kilogram. Follow a label that provides a direct mass-per-volume analysis.
+
+::: example Product needed for a nitrogen target
+An illustrative target is 60 kg N/ha. Urea labelled 46-0-0 contains 46 percent N, so the product rate is 60 ÷ 0.46 = 130.43 kg/ha. For a 1.33 ha field the product quantity is 173.48 kg. That is 3.47 bags of 50 kg, so a buyer obtains 4 bags if only whole bags are sold, but applies only the calculated 173.5 kg. The leftover is stored safely, not spread to empty the bag.
+= 60/0.46 => 130.43
+= 60/0.46*1.33 => 173.48
+= 60/0.46*1.33/50 => 3.47
+:::
+
+::: example What else a compound fertilizer supplies
+A target of 46 kg P₂O₅/ha is to be met with a product labelled 18-46-0. The product rate is 46 ÷ 0.46 = 100 kg/ha. It also supplies 18 kg N/ha. If the illustrative nitrogen target is 60 kg/ha, the remaining N is 42 kg/ha, which as urea is 42 ÷ 0.46 = 91.30 kg/ha. Whether and when the two products should be applied, or blended, is an agronomic and compatibility question the arithmetic cannot answer.
+= 46/0.46 => 100
+= 100*0.18 => 18
+= 60-18 => 42
+= 42/0.46 => 91.30
+:::
+
+## Seed rate from target population
+Seed mass depends on how many established plants you want, the seed's thousand-seed weight (TSW) and the proportion of sown seed expected to become established plants under field conditions. With TSW in grams:
+
+$ seed rate (kg/ha) = target plants per m² × TSW (g) ÷ establishment fraction ÷ 100
+
+For this formula, the establishment fraction is the overall proportion of the seed units being weighed and sown that are expected to become established plants. It should reflect the seed lot and relevant field conditions. A laboratory germination percentage is not automatically a field-establishment percentage: soil moisture, sowing depth, weather, pests and disease can reduce emergence or survival. If your field-establishment estimate already incorporates seed purity, germination and field losses, do not multiply by those factors again. If you start with a laboratory germination test alone, estimate likely field establishment separately using local experience or agronomic advice. Base the estimate on local field results where possible.
+
+::: example Seed rate for a drilled crop
+For illustration, target 100 established plants/m², TSW 35 g and expected establishment 90 percent. Seed rate = 100 x 35 / 0.90 / 100 = 38.89 kg/ha. For a 0.25 ha field that is 9.72 kg. At 20 cm (0.20 m) row spacing, one metre of row represents 0.20 m², so the target is 100 x 0.20 = 20 established plants per metre. Divide by 0.90 to find the sowing quantity: 20 / 0.90 = 22.22 seeds per metre. If establishment were only 70 percent, the same population target would require 50 kg/ha. Raising seed rate is not always the right response to poor conditions; investigate the cause.
+= 100*35/0.9/100 => 38.89
+= 100*35/0.9/100*0.25 => 9.72
+= 100*0.2 => 20
+= 100*0.2/0.9 => 22.2
+= 100*35/0.7/100 => 50
+:::
+
+::: note
+**Sowing quantity and the FAO emergence-count benchmark are different calculations.** This guide first calculates the required established plants per metre: 100 plants/m2 x 0.20 m row spacing = 20 plants per metre. To sow enough seed for those 20 established plants at 90 percent expected establishment, divide 20 by 0.90, giving 22.22 seeds to sow per metre.
+
+The cited FAO chapter separately gives 100 x 0.2 x 0.9 = 18 as the denominator in its emergence-count example. It then compares the number of seedlings actually observed against that 18-seed benchmark. That is the FAO example's emergence-monitoring calculation; it is not the sowing quantity needed to obtain 20 established plants per metre at 90 percent establishment. Do not substitute 18 for 22.22 in the sowing-rate calculation. The FAO source is useful for explaining seed quality, establishment and field emergence, but its row-based emergence example is not the source of this guide's sowing formula.
+
+For site-specific sowing rates, use tested seed-lot information, local field results and qualified agronomic advice.
+= 100*0.2*0.9 => 18
+:::
+
+## Plots, beds and rows
+For a plot, calculate area from length and width. For rows:
+
+$ area represented by one row (m²) = row length × row spacing
+$ grams per row = rate (kg/ha) × row length × row spacing ÷ 10
+
+For a 30 m row with 0.75 m spacing at 100 kg/ha, the row represents 22.5 m² and receives 225 g, or 7.5 g per metre. Container measures can be calibrated only by weighing what the container holds with that batch of product. A cup of one fertilizer does not weigh the same as a cup of another.
+= 30*0.75 => 22.5
+= 100*22.5/10 => 225
+= 225/30 => 7.5
+
+## Calibrating the equipment
+A computed rate is applied only if equipment delivers it. Calibrate with the actual product or seed lot and the machine settings and operating conditions intended for the job. For a spreader, one method is to load a known quantity, measure the area it covers evenly, and divide the product used by that area. For a planter, collect output from the seed outlets while the machine travels a measured distance at the intended gear and operating speed, weigh the collected seed, and calculate the tested area from travel distance multiplied by effective planter width. If only a sample of many outlets is collected, use a representative sample and scale the average output per sampled outlet to the actual number of outlets. Record how many outlets were sampled and the total outlet count. The simple mass-per-area formula below applies once the collected output represents the full machine width:
+
+$ delivered kg/ha = collected grams ÷ tested m² × 10
+
+If 480 g is delivered over 50 m², the rate is 96 kg/ha. Against a target of 100 kg/ha it is 4 percent low. This checks the total application rate; it does not by itself prove uniform distribution. For a spreader, measure the effective spread width under the actual crop and surface conditions, account for particle-size effects and allow for overlap between adjoining passes. Check that material is distributed evenly across the covered width. For seeders, check distribution among outlets as well as total output, because a correct overall kg/ha can hide blocked or over-delivering rows. Adjust the settings and repeat the test on another measured section. Recalibrate each season and when product characteristics, machine wear, settings or operating conditions materially change. For liquid sprayers, follow an approved sprayer-calibration method and the product label; clean-water tests and protective-equipment practices matter.
+= 480/50*10 => 96
+= (100-96)/100*100 => 4
+
+## Rounding and tolerances
+Weigh small plots on a scale whose resolution suits the quantity. Round the final amount, not the area or factor. For bag purchasing, round up whole bags and report expected leftover. For dosing, keep enough resolution to avoid systematic bias across many beds. Record product name, analysis, rate basis, treated area, date and actual amount used.
+
+## Planning a season's order
+Build the order field by field, not from the farm's total titled area. For each field list the cropped area, the product, the planned rate and the number of applications. Multiply, then add by product. Keep different grades on separate lines, because kilograms of one fertilizer cannot stand in for kilograms of another.
+
+For example, three fields of 1.33, 0.80 and 0.45 ha total 2.58 ha. At an illustrative 150 kg/ha of one product, the requirement is 387 kg. In 50 kg bags that is 7.74 bags, so eight are purchased and about 13 kg remains if application matches the plan. Rounding each field up to whole bags separately would suggest 4, 3 and 2 bags, or nine in total. Round once for purchasing, after adding fields that share the same product.
+= 1.33+0.8+0.45 => 2.58
+= 2.58*150 => 387
+= 387/50 => 7.74
+= 8*50-387 => 13
+
+## Comparing products by nutrient cost
+The cheapest bag is not necessarily the cheapest nutrient. For a product supplying only the nutrient you are comparing:
+
+$ cost per kg of nutrient = bag price ÷ (bag mass × nutrient fraction)
+
+With invented prices, a 50 kg bag of a 46 percent product costing 4,600 currency units gives 23 kg of nutrient at 200 per kg. A 50 kg bag of a 21 percent product costing 2,520 gives 10.5 kg at 240 per kg. The second bag is cheaper to buy but dearer per kilogram of nutrient. This simple comparison ignores other nutrients such as sulphur, effects on soil, transport, handling and suitability, all of which can justify a different choice.
+= 4600/(50*0.46) => 200
+= 2520/(50*0.21) => 240
+
+## Application records
+After the work, record what actually happened: date, field, treated area, product name and analysis, quantity loaded, quantity left over, and weather or equipment problems. Divide the quantity used by the treated area to find the achieved rate and compare it with the plan. A large gap may reveal an area error, a calibration problem or missed strips. Records also stop a second person from repeating an application by mistake. Follow label and legal record requirements, which may ask for more than this list.
+
+## Common mistakes
+- Treating a nutrient target as a product quantity.
+- Reading P₂O₅ as elemental P without checking conversion basis.
+- Multiplying a per-hectare rate by acres.
+- Applying leftover product because the bag is open.
+- Using germination percentage as field establishment without judgment.
+- Measuring different fertilizers with one cup-to-gram value.
+
+## Frequently asked questions
+### How many grams per square metre is 100 kg/ha?
+Ten grams.
+
+### How do I use a per-acre recommendation on square metres?
+Divide square metres by 4,046.8564224 and multiply by the per-acre rate.
+
+### Does a higher percentage product need a different mass?
+Yes, for the same nutrient target, a higher nutrient percentage means less product, though other nutrients and product properties also change.
+
+### Can the converter choose the fertilizer rate?
+No. It converts units; it does not assess soil, crop, climate or regulation.

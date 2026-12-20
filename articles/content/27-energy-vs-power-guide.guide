@@ -1,0 +1,300 @@
+---
+{
+  "slug": "energy-vs-power-guide",
+  "modified": "2026-12-20",
+  "category": "energy",
+  "featured": true,
+  "title": "Energy vs Power: kW, kWh, MJ and BTU Explained",
+  "seo_title": "Energy vs Power: kW, kWh, MJ and BTU Explained",
+  "description": "Tell kW from kWh, convert kWh, MJ and BTU, estimate appliance use, and read an industrial load profile with demand and load factor.",
+  "summary": "Rates versus totals, appliance estimates, load profiles, demand, load factor and BTU ratings.",
+  "keywords": "kw kwh mj btu therm energy power appliance consumption electricity bill demand load factor",
+  "tools": [
+    [
+      "/energy-converter/",
+      "Energy converter"
+    ],
+    [
+      "/power-converter/",
+      "Power converter"
+    ],
+    [
+      "/electricity-converter/",
+      "Electricity converter"
+    ],
+    [
+      "/time-converter/",
+      "Time converter"
+    ]
+  ],
+  "related": [
+    "electrical-units-explained-guide",
+    "industrial-flow-pump-guide",
+    "force-torque-power-guide",
+    "fuel-economy-mpg-l-100km-guide"
+  ],
+  "sources": [
+    [
+      "sp330",
+      "Joule and watt as SI units of energy and power"
+    ],
+    [
+      "nist811",
+      "Kilowatt hour and British thermal unit factors, including that several Btu definitions exist"
+    ],
+    [
+      "eia",
+      "Meaning of the Btu, the therm and electricity-to-Btu values"
+    ],
+    [
+      "eia-measuring-electricity",
+      "Power in watts and energy in watt-hours; reading electricity units over time"
+    ],
+    [
+      "eia-load-factor",
+      "Load factor as average load divided by peak load over a stated interval"
+    ],
+    [
+      "eia-demand-intervals",
+      "Demand intervals, demand charges and demand response terminology"
+    ],
+    [
+      "eia-time-of-use-pricing",
+      "EIA explanation of the limits of its retail tariff and time-based price data"
+    ],
+    [
+      "eia-capacity-factor",
+      "Generator capacity factor compared with actual energy output"
+    ],
+    [
+      "nrel-battery-power-energy",
+      "Battery power capacity in kW, energy capacity in kWh and storage duration"
+    ],
+    [
+      "doe-heat-pump-cop",
+      "Heat-pump coefficient of performance and thermal output versus electrical input"
+    ],
+    [
+      "eia-heat-content-hhv-lhv",
+      "Gross and net fuel heat content; higher and lower heating value"
+    ]
+  ],
+  "author": "amiin-abdi"
+}
+---
+A kilowatt and a kilowatt-hour look almost identical and mean different things. **Power** is how fast energy is transferred. **Energy** is the total amount. A heater's rating in kW says how quickly it can use energy; your meter's kWh says how much was used. Getting this straight makes appliance estimates, equipment comparisons and bills much easier.
+
+## Who needs this information
+Households checking bills, facility staff, students, solar users, small businesses and anyone comparing heating or cooling equipment.
+
+## The core relationship
+$ energy = power × time (constant power)
+$ average power = energy ÷ time
+$ energy (kWh) = power (kW) × time (hours)
+
+When power varies, add the energy of each interval. A speed-and-distance analogy helps: kW is like a rate, and kWh like a total. "kW per hour" is almost never what someone means when talking about consumption.
+
+## Variable power and interval energy
+
+The simple relationship between power and energy is exact when power is constant over the interval. When power changes, energy is the area under the power-versus-time curve. For readings taken in separate intervals, calculate each interval's energy and add the results:
+
+$ E = Σ(Pᵢ × Δtᵢ)
+
+Here each Pᵢ is the average power during its own interval and Δtᵢ is that interval's duration. Keep the units consistent. If power is in kW and duration is in hours, the result is kWh. If power is in W and duration is in seconds, the result is joules after using the appropriate conversion.
+
+For example, a process uses 2 kW for half an hour, 4 kW for one hour and 1 kW for one and a half hours. Its energy is (2 × 0.5) + (4 × 1) + (1 × 1.5) = 6.5 kWh over three hours. Average power is 6.5 ÷ 3 ≈ 2.167 kW. The average does not mean that the process continuously drew 2 kW; it is a time-weighted summary of a changing load.
+
+For continuously varying power, the mathematical form is E = ∫P(t)dt. In practical billing and monitoring, instruments normally integrate or accumulate measurements over sampling intervals. Short peaks can be hidden by long averaging intervals, so choose a measurement interval that matches the question being asked. Energy totals are useful for consumption; fast power changes may matter for equipment limits, motor starting and grid operation.
+
+A change in power per unit time can be expressed in kW/h, but it describes a ramp rate, not energy consumption. A generator rising from 10 kW to 30 kW in two hours has an average ramp of 10 kW/h. That does not mean it used 10 kWh. For conversion between the rate and total concepts, use the [power converter](/power-converter/) and [energy converter](/energy-converter/) for their respective units; a converter cannot supply a missing operating time.
+
+## Units and conversion factors
+Table: Energy conversions
+| From | To | Status |
+| 1 kWh | 3.6 MJ | Exact |
+| 1 kWh | 3,600,000 J | Exact |
+| 1 Btu (International Table) | 1,055.056 J | Rounded |
+| 1 kWh | 3,412.14 Btu (IT) | Rounded |
+| 1 MJ | 0.277778 kWh | Rounded |
+| 1 therm | 100,000 Btu | As used by EIA |
+
+More than one Btu definition exists, and they differ slightly. The US EIA describes a Btu as the heat needed to raise one pound of water by 1 °F, and lists electricity at 3,412 Btu per kWh. For contracts, use the definition the contract or meter standard names.
+
+@calc kWh in other energy units || kWh ; MJ ; Btu (IT) || x*3.6:1 ; x*3412.142:0 || 0.5,1,5,10,50,100,500
+
+## Reading energy units and prefixes
+
+The joule (J) is the SI unit of energy. One joule is one watt-second, while one watt-hour is 3,600 joules because an hour contains 3,600 seconds. A kilowatt-hour is therefore 3.6 million joules, or 3.6 megajoules. A megawatt-hour is 1,000 kWh. Prefixes change scale, not the physical quantity: kW and MW are power; kWh and MWh are energy.
+
+A British thermal unit is a non-SI unit of heat energy. Several definitions exist, including the International Table Btu and thermochemical Btu. Their values differ slightly. The International Table Btu is approximately 1,055.056 J, so 1 kWh is approximately 3,412.142 International Table Btu. Do not combine a Btu factor from one convention with a contract or equipment rating that specifies another. Record the Btu definition when precision matters. The EIA's published summaries often use rounded values, which are appropriate for many explanatory comparisons but not necessarily for contractual settlement.
+
+A therm is commonly 100,000 Btu in US natural-gas reporting, but the governing tariff or contract determines the convention. It is energy, not a rate. Btu/h is a rate; divide by about 3,412.142 to obtain kW when the International Table Btu is intended.
+
+The distinction between energy and power also applies to prefixes and meter registers. A meter may show kWh, a generator kW and a thermal appliance Btu/h. Read the full symbol, including its time denominator. The [electricity converter](/electricity-converter/) helps with electrical-unit prefixes; energy conversions still need the Btu convention.
+
+## Appliance estimates
+::: example A space heater
+A 1.5 kW heater running at full power for 3 hours uses 4.5 kWh, or 16.2 MJ. At an illustrative tariff of 0.20 currency units per kWh, that part of the cost is 0.90 units. If a thermostat switches it on only half the time, energy over the same 3 hours is about half. Real bills can include fixed charges, tax and tiered or time-based rates.
+= 1.5*3 => 4.5
+= 4.5*3.6 => 16.2
+= 4.5*0.2 => 0.90
+:::
+
+::: example Lighting and standby
+Replacing one 60 W lamp with a 9 W lamp, each used 4 hours a day for 365 days, saves 51 W × 1,460 hours = 74.46 kWh a year, assuming similar light output and the same use. A device drawing 6 W continuously uses 6 × 8,760 ÷ 1,000 = 52.56 kWh per year. Small power over long times can matter, while large power used briefly may not.
+= 51*4*365/1000 => 74.46
+= 6*8760/1000 => 52.56
+:::
+
+## Devices that cycle
+Refrigerators, ovens and pumps often cycle, so nameplate power multiplied by clock time overstates use. A plug-in energy meter rated for the load, or an energy label measured under stated test conditions, gives better information. An illustrative appliance using 300 kWh per year has an average power of 300 ÷ 8,760 = 34.2 W, even though its instantaneous draw is zero at some times and much higher at others. Do not use an average to size cables or inverters; starting and peak demand matter.
+= 300/8760*1000 => 34.2
+
+## Appliance measurement and duty cycles
+
+An appliance's rated input is usually a value at a specified operating condition, not a promise that it draws that amount throughout the day. A compressor may cycle on and off; a variable-speed pump may reduce power at lower demand; an oven may alternate between full heating and no heating. The time-average power depends on the load, control settings, environment, maintenance and user behaviour. For a meaningful comparison, compare the same service: for example, the energy to cool a room to the same temperature or to heat the same mass of water by the same temperature rise.
+
+A duty cycle is the fraction of a defined period during which a device is in a particular operating state. If a 1 kW element is energized for 20 minutes of each hour, its ideal average over that hour is about 0.333 kW and its energy is about 0.333 kWh. This estimate is valid only if the element is either at its rated power or off. Modern equipment can modulate continuously, so a simple on/off duty fraction may not describe it.
+
+A plug-in meter can help measure accumulated energy, but check its voltage, current, waveform and safety ratings; some are unsuitable for high-current or motor loads. A brief measurement may miss defrost or standby cycles. Convert operating durations with the [time converter](/time-converter/), while ensuring the measured period represents the actual cycle.
+
+## Industrial load profiles
+### Demand intervals and maximum demand
+
+Energy meters accumulate kWh. A demand register often calculates average kW over a defined interval, such as 15, 30 or 60 minutes. The applicable tariff and meter configuration specify the interval, whether intervals are fixed or rolling, and how the billing maximum is selected. A 15-minute interval with an average demand of 80 kW represents 20 kWh during that quarter-hour (80 × 0.25). It does not prove that instantaneous power never exceeded 80 kW; a brief higher peak can be averaged with lower readings.
+
+A demand charge, where a tariff includes one, is based on a defined billing-demand measure rather than simply the kWh total. Some tariffs use the highest interval in a month, some include time-of-day windows, and others apply ratchets or seasonal rules. The exact tariff controls. EIA's glossary defines demand intervals and demand charges, but EIA does not publish the retail time-of-use prices or demand charges for individual utility customers. Obtain the current schedule from the utility or supplier.
+
+### Load factor is not capacity factor
+
+Load factor compares average load with peak load during the same stated interval:
+
+$ load factor = average load ÷ peak load × 100%
+
+A high load factor means demand was relatively steady compared with its peak. It does not by itself establish that equipment is efficient, that a generator is highly utilized, or that the site has spare capacity. The interval and boundary must be stated. The existing 24-hour plant example uses 760 kWh ÷ 24 h = 31.7 kW average load, then divides by the 100 kW peak to obtain 31.7 percent.
+
+Capacity factor is a different measure, normally used for a generating unit. It compares energy actually generated over a period with the energy that would have been generated if the unit had operated continuously at its stated capacity for that entire period. A 100 kW generator could produce at most 2,400 kWh in 24 hours at constant full output. If it actually produced 1,200 kWh, its capacity factor for that day would be 50 percent. Planned maintenance, fuel availability, dispatch decisions and renewable-resource variation can all affect the result. Do not call a site's load factor its generator capacity factor.
+
+### Shifting demand without changing energy
+
+Moving a flexible process from a high-demand interval to a lower-demand interval can reduce a site's peak or change the time at which energy is purchased, while total kWh remains similar. This is load shifting. Demand response is a broader arrangement in which a customer changes consumption in response to a signal, event or agreed programme. It may involve shifting a task, reducing output temporarily, using storage or controlling equipment. A reduction in peak demand does not automatically reduce energy use; conversely, efficiency measures can reduce kWh without moving the peak.
+
+::: example One day of a small plant
+A plant draws 40 kW for 6 hours, 100 kW for 2 hours and 20 kW for 16 hours. Energy is 240 + 200 + 320 = 760 kWh. Average power over 24 hours is 31.7 kW. Peak power in this simplified profile is 100 kW, so load factor, average divided by peak, is 31.7 percent.
+= 40*6+100*2+20*16 => 760
+= 760/24 => 31.7
+= 760/24/100*100 => 31.7
+:::
+
+Utilities that charge for **demand** often measure it as average power over a set interval, which may be 15 or 30 minutes depending on the tariff. A brief spike may or may not affect the billing demand. Read the tariff for the interval, reset period and any power-factor terms. Reducing peak power can lower a demand charge without lowering kWh, and the reverse also happens.
+
+::: example Moving a load
+In the profile, suppose a 20 kW process currently running during the 2-hour peak can move to the low period. Peak falls from 100 to 80 kW while daily energy stays 760 kWh, and the load factor rises to 39.6 percent. Whether this is allowed or saves money depends on production needs and the tariff.
+= 760/24/80*100 => 39.6
+:::
+
+## Reading an electricity bill and time-based tariff
+
+A bill can contain several different quantities. The energy charge is commonly based on kWh consumed. A demand charge, if present, is calculated from the tariff's billing-demand rule. Fixed customer or meter charges may apply regardless of consumption. Taxes, levies, fuel adjustments, power-factor penalties or credits may also appear depending on the country and rate schedule. Do not infer a bill from kWh alone until every applicable component is understood.
+
+A time-of-use tariff applies different energy prices to defined time periods, often described as peak, shoulder and off-peak. The clock, weekdays, holidays and seasons are defined by the supplier. A demand charge is conceptually different: it can depend on the highest qualifying average power during a billing period. Some tariffs include both. The same kWh total can therefore lead to different bills if consumption occurs at different times or if the demand profile changes.
+
+For an illustrative energy-only tariff, assume 30 kWh can be shifted from a period priced at 0.20 currency units/kWh to a period priced at 0.10 units/kWh. The energy-charge reduction is 30 × (0.20 − 0.10) = 3 currency units, while total energy remains 30 kWh lower in the expensive period and 30 kWh higher in the cheaper one. This excludes fixed charges, demand charges, taxes, losses and any constraints on when the process can run. Check the actual supplier tariff before making an operating decision. EIA describes time-based pricing programmes and their concepts; it is not a source of an individual customer's current tariff.
+
+## Heating water: energy for a task
+Comparing devices by the job they do is clearer than comparing their ratings. The energy to warm water, ignoring losses and the container, is mass times specific heat capacity times temperature rise. Using an assumed specific heat of 4.18 kJ/(kg·K), warming 1.5 kg of water from 20 °C to 100 °C takes about 502 kJ, or 0.139 kWh, before any boiling off.
+
+::: example Two kettles, one job
+With an assumed 85 percent transfer efficiency, each kettle needs about 0.164 kWh from the supply. A 2 kW kettle would take roughly 4.9 minutes and a 3 kW kettle roughly 3.3 minutes. The faster one draws more power but, in this equal-efficiency model, uses the same energy. Real efficiencies and standby losses differ, so measure if the difference matters. Heating only the water you need reduces energy roughly in proportion to its mass.
+= 1.5*4.18*80 => 502
+= 1.5*4.18*80/3600 => 0.139
+= 1.5*4.18*80/3600/0.85 => 0.164
+= 1.5*4.18*80/3600/0.85/2*60 => 4.9
+= 1.5*4.18*80/3600/0.85/3*60 => 3.3
+:::
+
+## Sensible heat, phase change and thermal energy
+
+For a temperature change without a phase change, a useful first estimate is sensible heat: Q = m c ΔT. Mass m is in kilograms, specific heat capacity c is in joules per kilogram-kelvin, and temperature difference ΔT is in kelvin or degrees Celsius for a temperature interval. This relationship assumes the specific heat is adequately represented by the value used and that the material remains in the same phase. Specific heat can vary with temperature and composition.
+
+During melting or boiling, energy can be added while temperature stays close to the phase-change temperature. The relevant estimate is latent heat: Q = m L, where L is the specific latent heat for the transition. For example, vaporizing 0.10 kg of water at its boiling point requires roughly 0.10 × 2,257 = 225.7 kJ of latent heat under the stated reference conditions. That energy is additional to warming the liquid to the boiling point. Real kettles also heat the vessel and lose heat to the surroundings; evaporation and local pressure affect the result.
+
+For a complete heating task, separate sensible heating, any phase change and heat losses. A hot-water tank may also lose stored energy while waiting for use. Thermal insulation reduces those losses, but the actual result depends on surface area, insulation thickness, temperature difference, airflow and time. Compare equipment over the same useful task rather than assuming a higher input kW always means proportionally more delivered heat.
+
+## Heating and cooling ratings
+Heating and cooling equipment may be rated in Btu/h, a **power** unit, sometimes loosely shortened to "BTU". A rating of 12,000 Btu/h equals about 3.517 kW of heat transfer. That is not electrical input: a heat pump or air conditioner moves heat and can deliver more thermal power than it draws, depending on conditions. Input power is thermal power divided by the coefficient of performance. With an illustrative COP of 3.2, input would be about 1.10 kW. Ratings and seasonal measures depend on test conditions.
+= 12000*1055.05585/3600/1000 => 3.517
+= 12000*1055.05585/3600/1000/3.2 => 1.10
+
+## Fuels and efficiency
+Fuel heat content can be stated on a higher-heating-value (HHV) or lower-heating-value (LHV) basis. HHV includes the heat that could be recovered if water formed during combustion were condensed; LHV excludes that latent heat because the water leaves as vapour. The difference depends on fuel composition, including hydrogen content, and on the reference conditions. EIA generally reports gross heat content, corresponding to HHV, in its energy statistics.
+
+Efficiency comparisons must use the same heating-value basis in numerator and denominator. A condensing boiler may be reported above 100 percent when its useful output is divided by an LHV input, because the LHV denominator excludes latent heat recovered by condensation. This does not violate conservation of energy. On an HHV basis, the same physical performance is below 100 percent. Always read the test method and rating basis before comparing fuel appliances or generators.
+
+For a simple example, if a fuel input is stated as 100 MJ on a specified basis and a device delivers 90 MJ of useful output on that same basis, its efficiency is 90 percent. If the input is instead quoted on another heating-value basis, do not reuse the same percentage without converting consistently. Volume-based fuel figures also need a stated temperature and pressure reference where density or gas compressibility matters.
+
+Fuel has chemical energy content, often listed per litre, gallon, kilogram or cubic metre. The US EIA lists average heat contents, for example for gasoline and diesel, and notes factors are recalculated as fuel composition changes. For useful heat or work:
+
+$ useful energy = fuel energy input × efficiency
+
+Heating values can be quoted as higher or lower heating value, which changes the apparent efficiency. State which basis was used before comparing. A direct conversion of fuel energy to kWh does not mean a generator produces that many electrical kWh.
+
+## Batteries and generation
+### Battery power, energy and discharge duration
+
+A battery or energy-storage system needs at least two separate ratings. Power capacity in kW is the rate at which it can charge or discharge under specified conditions. Energy capacity in kWh is the amount of energy it can store or deliver over a cycle or operating window. A 10 kW / 20 kWh system is not the same as a 20 kW / 10 kWh system: the first has lower maximum power but a larger energy store. The ideal duration at a constant output is usable energy divided by output power, but real systems have limits and losses.
+
+For example, 5 kWh of usable energy supplying a steady 2 kW load would last 2.5 hours in an ideal calculation. In practice, usable energy can fall with temperature, age, discharge rate, reserve settings and the battery-management system's limits. Inverter efficiency and standby consumption reduce energy delivered to an AC load. The maximum discharge power may also be lower at a low state of charge or outside the specified temperature range. Check both the continuous and short-duration power ratings, not only the energy figure.
+
+Round-trip efficiency compares the energy returned during discharge with the energy required to charge the storage system over a defined test. If 10 kWh is delivered after 12 kWh was used to charge it, round-trip efficiency for that cycle is about 83.3 percent. The result depends on measurement boundaries, power, temperature, state-of-charge window and auxiliaries. Do not apply a single efficiency value to every operating point or assume that nameplate capacity is fully usable.
+
+### Solar power rating and energy yield
+
+A photovoltaic array's kW rating is measured under specified test conditions. Actual output varies with irradiance, module temperature, orientation, shading, soiling, inverter limits, wiring and system availability. Daily energy is therefore not simply the rated kW multiplied by all 24 hours. A planning estimate may use peak-sun-hours or a site-specific production model, but a representative year and seasonal variation are important for system design.
+
+For an illustrative estimate, a 5 kW array receiving four equivalent peak-sun-hours with an assumed performance ratio of 0.80 would produce about 5 × 4 × 0.80 = 16 kWh for that day. This is an estimate, not a guarantee. Weather, shading, temperature and outages can move actual production materially. A solar system can have a high midday kW output while its daily kWh remains modest; storage and inverter power limits add further constraints.
+
+Generator capacity factor and photovoltaic yield should not be used as synonyms. Capacity factor divides actual energy over a period by the energy that would be produced at rated power throughout the period. Solar yield may also be stated as kWh per installed kW over a day or year. State the metric and period whenever comparing systems or sites.
+
+A solar array rated in kW describes power under specified test conditions. Its daily energy depends on sunlight, temperature, orientation, shading and losses. A battery has both an energy capacity in kWh and a power limit in kW. A 5 kWh usable capacity cannot necessarily deliver 10 kW; if it could, ideal run time would be half an hour, but the power limit and losses decide. Compare both numbers.
+
+## Planning an energy measurement
+
+Before collecting data, state the question: total consumption, average power, maximum demand, operating duration, conversion efficiency or energy for a particular task. Each requires a suitable measurement boundary and time interval. A whole-building meter includes every load behind it; a submeter includes only the circuit or equipment connected to it. If a generator's output is measured, its auxiliary consumption may sit outside the boundary. Do not compare readings with different boundaries as though they were the same quantity.
+
+Record the start and end times, time zone, meter register, units, sampling interval and operating conditions. For interval data, check whether timestamps mark the start or end of the interval and whether missing intervals are present. Daylight-saving changes can create unusual day lengths in some regions. Billing periods may not align with calendar months. A short measurement may miss weekly cycles, seasonal loads, defrost periods or production batches; longer monitoring often gives a more representative total.
+
+Meters have accuracy limits and may report rounded values. Clamp meters, plug-in meters, utility meters and plant analysers serve different tasks. Verify instrument ratings and installation requirements. Do not open energized equipment or connect test instruments to mains circuits unless qualified and equipped to follow applicable safety procedures. For a billing dispute, use the supplier's or regulator's recognized verification process.
+
+Uncertainty can also come from timing, sensor placement, transformer ratios, waveform distortion, missing data and averaging intervals. Do not report more precision than the measurements support. Near a contractual or equipment limit, use a suitable calibrated instrument, documented method and uncertainty assessment.
+
+## A short history of energy and power units
+
+The watt is named after James Watt and is the SI derived unit of power. It expresses one joule of energy transferred per second. The joule is named after James Prescott Joule and is the SI unit of energy. The watt-hour arose as a practical way to express the energy associated with a power level maintained over an hour; the kilowatt-hour is now widely used for electrical consumption because household and commercial energy totals are conveniently sized in that unit.
+
+The British thermal unit developed from measurements of heat associated with changing the temperature of water. Its historic definitions were tied to specified water-temperature conditions, which is one reason several Btu conventions remain in use. Modern standards and energy statistics specify a particular definition or use rounded factors. The therm is used in natural-gas billing and statistics, but its exact implementation and the gas volume reference conditions are determined by the applicable system.
+
+The unit history is useful context, but a familiar unit name does not replace a definition. In technical specifications, identify the unit, prefix, time basis and reference convention. A figure such as 12,000 Btu/h is a heat-transfer rate; 12,000 Btu is an amount of energy. The distinction is the same one that separates kW from kWh.
+
+## Accuracy and common mistakes
+Use meter data when possible, and keep time units consistent. Minutes must become hours before multiplying by kW. Round bill estimates in line with tariff precision. Common mistakes:
+- Writing kW where kWh is meant.
+- Multiplying W by hours and calling the result kWh without dividing by 1,000.
+- Treating Btu/h and Btu as the same.
+- Assuming nameplate power equals average use.
+- Confusing thermal output with electrical input.
+- Applying one price when the tariff has tiers or demand charges.
+- Assuming rated solar kW delivers that power all day.
+
+## Frequently asked questions
+### How many MJ is 1 kWh?
+Exactly 3.6 MJ.
+
+### Does a higher kW appliance always use more energy?
+Not necessarily. A faster kettle may run for less time; compare energy for the same job.
+
+### What does BTU on an air conditioner mean?
+Usually a cooling capacity in Btu per hour.
+
+### Why does my estimate differ from the bill?
+Billing periods, cycling, other loads, tariff structure and meter data can all differ from your assumptions.

@@ -1,0 +1,365 @@
+---
+{
+  "slug": "si-prefixes-scientific-notation-guide",
+  "modified": "2026-12-20",
+  "category": "science",
+  "title": "SI Prefixes and Scientific Notation: Nano to Giga and Beyond",
+  "seo_title": "SI Prefixes and Scientific Notation: Nano to Giga",
+  "description": "Use SI prefixes from nano to giga and beyond, write scientific and engineering notation, and convert squared and cubed units correctly.",
+  "summary": "Prefix table, scientific and engineering notation, powered units and binary look-alikes.",
+  "keywords": "si prefixes nano micro milli centi kilo mega giga scientific notation engineering notation powers of ten",
+  "tools": [
+    [
+      "/scientific-converter/",
+      "Scientific converter"
+    ],
+    [
+      "/length-converter/",
+      "Length converter"
+    ],
+    [
+      "/weight-converter/",
+      "Weight converter"
+    ],
+    [
+      "/area-converter/",
+      "Area converter"
+    ],
+    [
+      "/volume-converter/",
+      "Volume converter"
+    ],
+    [
+      "/digital-converter/",
+      "Digital storage converter"
+    ]
+  ],
+  "related": [
+    "digital-storage-units-guide",
+    "engineering-tolerances-measurement-precision-guide",
+    "astronomical-distance-units-guide",
+    "unit-converter"
+  ],
+  "sources": [
+    [
+      "bipm-prefix",
+      "Names, symbols and powers of ten of all SI prefixes"
+    ],
+    [
+      "sp330",
+      "Rules for writing prefixed units, including no compound prefixes, the kilogram and powers of prefixed units"
+    ],
+    [
+      "nist811",
+      "Number formatting and writing style for SI quantities"
+    ],
+    [
+      "nist-binary",
+      "Binary prefixes such as kibi and mebi, distinct from SI prefixes"
+    ],
+    [
+      "bipm-si-brochure-2026",
+      "Current SI definitions, decimal prefixes and the revised binary-prefix list; 9th edition updated in 2026"
+    ],
+    [
+      "cgpm-2022-prefixes",
+      "Adoption of ronna, quetta, ronto and quecto in 2022"
+    ],
+    [
+      "iec-80000-13-2025",
+      "Information-science units and binary prefixes, including the 2025 technical revision (existing registry record reused; exact URL match)"
+    ],
+    [
+      "iso-80000-1-2022",
+      "General rules for quantities, units, quantity symbols and unit symbols"
+    ],
+    [
+      "iso-80000-2-2019",
+      "Mathematical symbols, meanings and applications; corrected 2021 version"
+    ],
+    [
+      "nist-tn1297-guidelines",
+      "Evaluating, combining and reporting measurement uncertainty; main NIST TN 1297 guidance page"
+    ],
+    [
+      "jcgm-gum-2026-amd1",
+      "2026 amendment addressing nonlinearity in measurement models in the GUM"
+    ],
+    [
+      "microsoft-excel-precision",
+      "Excel stores and calculates numerical values with 15 significant digits"
+    ]
+  ],
+  "author": "amiin-abdi"
+}
+---
+
+Science and engineering span huge ranges, from nanometre-scale features to distances of billions of metres. SI prefixes and scientific notation keep these readable. Used carefully, they make conversions simple; used carelessly, one letter's case can change a value a billionfold.
+
+## Who needs this information
+Students, laboratory staff, technicians, engineers, writers of technical documents and anyone reading product specifications.
+
+## What a prefix does
+A prefix multiplies a unit by a power of ten. "kilometre" means 1,000 metres and "milligram" one thousandth of a gram.
+
+### How the decimal prefix system developed
+
+SI prefixes are agreed names and symbols for exact decimal factors. They let the same unit cover very different scales without changing the underlying quantity: a nanometre and a kilometre are both lengths, but their numerical values are suited to different applications. Prefixes do not create new base units, and they do not change a measurement into a different physical quantity.
+
+The prefix list has grown as science and technology have needed a wider range. In November 2022, the 27th General Conference on Weights and Measures added **ronna** (R, 10²⁷), **quetta** (Q, 10³⁰), **ronto** (r, 10⁻²⁷) and **quecto** (q, 10⁻³⁰). Those additions extended both ends of the decimal range; they did not replace the existing prefixes. The BIPM's SI Brochure is the authoritative general reference, and its ninth edition was updated again in June 2026. Older textbooks, datasheets and software may therefore show a shorter prefix list.
+
+The factor belongs to the prefix, not to a particular unit. For example, 1 QW is 10³⁰ W, while 1 qg is 10⁻³⁰ g. Prefix symbols are case-sensitive: Q and q differ by sixty powers of ten. Never infer a symbol's meaning from its appearance; consult a current SI table when a value is unfamiliar.
+
+Use the [scientific converter](/scientific-converter/) to explore powers of ten. The [length converter](/length-converter/) is useful for checking familiar examples such as nanometres, micrometres, millimetres and kilometres.
+
+
+Table: Everyday SI prefixes
+| Prefix | Symbol | Power | Example |
+| giga | G | 10⁹ | GW |
+| mega | M | 10⁶ | MPa |
+| kilo | k | 10³ | km |
+| hecto | h | 10² | hPa |
+| deca | da | 10¹ | dam |
+| deci | d | 10⁻¹ | dL |
+| centi | c | 10⁻² | cm |
+| milli | m | 10⁻³ | mm |
+| micro | µ | 10⁻⁶ | µm |
+| nano | n | 10⁻⁹ | nm |
+
+Table: Larger and smaller prefixes
+| Large | Power | Small | Power |
+| tera (T) | 10¹² | pico (p) | 10⁻¹² |
+| peta (P) | 10¹⁵ | femto (f) | 10⁻¹⁵ |
+| exa (E) | 10¹⁸ | atto (a) | 10⁻¹⁸ |
+| zetta (Z) | 10²¹ | zepto (z) | 10⁻²¹ |
+| yotta (Y) | 10²⁴ | yocto (y) | 10⁻²⁴ |
+| ronna (R) | 10²⁷ | ronto (r) | 10⁻²⁷ |
+| quetta (Q) | 10³⁰ | quecto (q) | 10⁻³⁰ |
+
+The ronna, quetta, ronto and quecto prefixes were added in 2022, so older tables and software may not include them.
+
+## Converting between prefixes
+$ value in new unit = value × 10^(old power − new power)
+
+::: example Micrometres to millimetres
+A coating is 75 µm thick. Micro is 10⁻⁶ and milli is 10⁻³, so multiply by 10^(−6 − (−3)) = 10⁻³. The result is 0.075 mm. A quick check: a larger unit should give a smaller number.
+= 75*10**(-3) => 0.075
+:::
+
+@calc Nanometres, micrometres and millimetres || nm ; µm ; mm || x/1000:3 ; x/1000000:6 || 100,500,1000,25000,100000,1000000
+
+## Writing rules that prevent errors
+- Symbol case matters: **m** is milli and **M** is mega. k is lowercase.
+- Do not stack prefixes: write nm, not mµm.
+- Put a space between number and unit: 25 mm.
+- Symbols do not take a plural "s": 5 kg, not 5 kgs.
+- The **kilogram** is the SI base unit even though it carries a prefix. Prefixes for mass attach to gram: mg and µg, not µkg.
+- Where µ cannot be typed, "u" sometimes appears, as in "um". State it clearly, particularly in dose or lab records, where a misread µ can be dangerous. Follow your organisation's rules.
+
+### Number and unit typography
+
+A number and its unit symbol are separate parts of an expression. In ordinary technical prose, write a space between them: 25 mm, 12 V and 5 kg. The space also helps distinguish a quantity from a product of symbols. Unit symbols are not abbreviations: they do not take a plural ending or a full stop merely because they occur at the end of a sentence. The symbols remain upright, while quantity symbols in equations are conventionally italic.
+
+For readability, group long numbers in threes using spaces rather than commas as digit-group separators: 12 345 678. A decimal marker may be a point or a comma according to the publication's language and style; do not use the same punctuation ambiguously as both a decimal marker and a group separator. In a table or dataset, choose one convention and apply it consistently. A thin space is often used for digit grouping in typeset scientific material.
+
+A prefix is attached directly to its unit symbol: km, µs, MPa. Do not put a space between the prefix and the unit, and do not combine two prefixes. Prefix symbols are case-sensitive and are not changed when the unit symbol is plural in words. The value 3 mm is three millimetres; the symbol remains mm.
+
+The kilogram is the SI base unit of mass even though its name already contains kilo. Additional mass prefixes attach to gram: mg, µg and Mg. Avoid constructions such as mkg. When a unit is raised to a power, the exponent applies to the whole prefixed unit, which is why 1 mm² is not 1 000 mm² and 1 mm³ is not 1 000 mm³. For general conventions, see ISO 80000-1 and the BIPM SI Brochure.
+
+
+## Squared and cubed units
+A prefix is bound to its unit **before** the power applies. 1 km² means (1 km)², not "a thousand square metres".
+
+$ 1 km² = (1,000 m)² = 1,000,000 m²
+$ 1 cm³ = (0.01 m)³ = 0.000001 m³
+$ 1 m³ = 1,000,000 cm³
+
+::: example Cubic millimetres to litres
+A part's volume is 2,400,000 mm³. One mm³ is 10⁻⁹ m³, so the volume is 0.0024 m³, equal to 2.4 L. Using the length factor 1,000 only once would give an answer a million times too large.
+= 2400000*1e-9 => 0.0024
+= 2400000*1e-9*1000 => 2.4
+:::
+
+## Prefixes in compound units
+
+### Check the dimension before applying a factor
+
+When a unit contains a square or cube, convert the base length first and then apply the power. Since 1 mm = 10⁻³ m, a square millimetre is (10⁻³ m)² = 10⁻⁶ m², and a cubic millimetre is (10⁻³ m)³ = 10⁻⁹ m³. The factor is squared or cubed along with the unit. This is the source of many thousandfold and millionfold mistakes.
+
+For example, 25 mm² is 25 × 10⁻⁶ m² = 0.000 025 m². A volume of 2.5 cm³ is 2.5 × 10⁻⁶ m³, or 2.5 mL. The numerical value may become smaller or larger depending on whether the new unit is larger or smaller; check the physical size as well as the arithmetic.
+
+A useful check is to write the conversion as a fraction equal to one, with units shown: 25 mm² × (0.001 m / 1 mm)². The millimetres cancel twice, leaving square metres. For an area or volume calculation, use the [area converter](/area-converter/) or [volume converter](/volume-converter/) after checking the dimensional factor.
+
+Units made from several parts need each part handled. A speed in km/s converts to m/s by multiplying by 1,000, but a quantity per square kilometre must be divided by 1,000,000 to become per square metre, because the prefixed unit sits in the denominator and is squared. A prefix in the denominator works in the opposite direction from one on top.
+
+$ 1 g/cm³ = 0.001 kg ÷ 0.000001 m³ = 1,000 kg/m³
+$ 1 N/mm² = 1 N ÷ 0.000001 m² = 1,000,000 Pa = 1 MPa
+$ 1 mg/L = 1 g/m³
+
+The second identity is why stress values in N/mm² and MPa are numerically equal in engineering documents.
+
+### Prefixes in numerators and denominators
+
+In a compound unit, a prefix in a denominator changes the scale in the opposite direction from a prefix in a numerator. For example, 1 km/h is not 1 000 m/s: it is 1 000 m divided by 3 600 s, or about 0.277 8 m/s. Likewise, a concentration expressed per cubic metre changes by the cube of a length factor, not by the factor for a single metre.
+
+Keep the unit with every intermediate number. In dimensional analysis, cancel only matching units with the same powers. If a result is a rate, its denominator must remain visible: m/s is a length per time, while m·s is a length multiplied by time. A spreadsheet formula that drops the denominator can still return a plausible-looking number, so unit cancellation is a separate validation step.
+
+For mass and force comparisons, remember that kg is a mass unit, not a force unit. The [weight converter](/weight-converter/) can help with unit conversions, but converting kg to N also requires a gravitational acceleration model.
+
+
+::: example A rate with two prefixes
+A flow is 2.5 mL/s. One millilitre is 10⁻⁶ m³, so this is 2.5 × 10⁻⁶ m³/s. Multiply by 3,600 to get 0.009 m³/h, or 9 L/h. Writing each factor beside its unit shows which ones cancel. If an answer is off by a power of one thousand, check whether a prefix was applied once when the unit was squared or cubed.
+= 2.5e-6*3600 => 0.009
+= 2.5*3600/1000 => 9
+:::
+
+## Scientific notation
+Scientific notation writes a number as a coefficient from 1 up to but not including 10, times a power of ten.
+
+$ number = a × 10ⁿ, where 1 ≤ |a| < 10
+
+For example, 149,600,000 km is 1.496 × 10⁸ km, and 0.00000053 m is 5.3 × 10⁻⁷ m, or 530 nm. Calculators may show "5.3E-7". Here E means "times ten to the power of", not the exa prefix or the number e.
+
+**Engineering notation** restricts exponents to multiples of three, so the coefficient is from 1 to under 1,000 and maps directly to prefixes: 47,000 Ω = 47 × 10³ Ω = 47 kΩ.
+
+### Scientific notation and engineering notation serve different purposes
+
+Scientific notation normalises a non-zero number so that the magnitude of its coefficient is at least 1 and less than 10. Engineering notation instead uses exponents that are multiples of three, which aligns naturally with kilo, mega, giga, milli, micro and nano. Both are valid; the best choice depends on whether a calculation, a specification or a human-readable table is being prepared.
+
+For example, 0.000 004 7 m is 4.7 × 10⁻⁶ m, or 4.7 µm. In engineering notation, 0.000 004 7 m can be written as 4.7 × 10⁻⁶ m as well because −6 is a multiple of three. A value such as 47 000 Ω is 4.7 × 10⁴ Ω in scientific notation and 47 × 10³ Ω in engineering notation. Do not force a prefixed form when it makes a table less readable or conflicts with an industry convention.
+
+A calculator display such as 4.7E-6 usually means 4.7 × 10⁻⁶. The letter E is a display convention for “times ten to the power of”; it is not the SI exa prefix, and it is not Euler's number. Copying an E-form value between software packages is usually safe as a number, but copying it into a text field or identifier may change how that field is interpreted.
+
+
+Table: The same values in three forms
+| Decimal | Scientific | Engineering with prefix |
+| 0.0047 A | 4.7 × 10⁻³ A | 4.7 mA |
+| 230,000 V | 2.3 × 10⁵ V | 230 kV |
+| 0.000000035 m | 3.5 × 10⁻⁸ m | 35 nm |
+| 2,400,000,000 Hz | 2.4 × 10⁹ Hz | 2.4 GHz |
+
+## Calculating in scientific notation
+Multiply coefficients and add exponents; divide coefficients and subtract exponents. For addition, first express both with the same power of ten.
+
+::: example A frequency calculation
+Light travels at 299,792,458 m/s in vacuum. A signal at 2.40 GHz has wavelength c ÷ f = 2.99792458 × 10⁸ ÷ 2.40 × 10⁹ ≈ 0.1249 m before rounding, or 0.125 m (12.5 cm) to three significant figures. The powers combine to 10⁻¹, and the coefficient ratio is about 1.249. In another medium, wave speed differs.
+= 299792458/2.40e9 => 0.1249
+:::
+
+## Operations step by step
+To multiply (3.0 × 10⁴) by (2.0 × 10⁻⁷), multiply the coefficients to get 6.0 and add the exponents, 4 + (−7) = −3. The result is 6.0 × 10⁻³. To divide 8.4 × 10⁶ by 2.1 × 10², divide coefficients to get 4.0 and subtract exponents, giving 4.0 × 10⁴. If a coefficient leaves the 1 to 10 range, renormalise: 25 × 10³ becomes 2.5 × 10⁴.
+
+For addition, 4.2 × 10⁵ + 3.1 × 10⁴ is 42 × 10⁴ + 3.1 × 10⁴ = 45.1 × 10⁴, or 4.51 × 10⁵. Adding exponents here would be wrong. Round according to the least certain place in the measured values: here the first term, if known only to the nearest 10⁴, limits the sum to about 4.5 × 10⁵.
+
+### A dimensional and magnitude check after arithmetic
+
+After calculating, check three things separately. First, verify the operation on the coefficients and exponents. Second, normalise the coefficient into the required range. Third, check whether the order of magnitude is plausible for the physical quantity. A result that differs from an estimate by exactly 10³, 10⁶ or 10⁹ often signals a missed milli, micro, square or cube factor.
+
+For multiplication, the powers of ten add; for division, they subtract; for raising a power, multiply the exponent by that power. Addition and subtraction are different: the exponents must be aligned before combining coefficients. For instance, 4.2 × 10⁵ + 3.1 × 10⁴ becomes 42 × 10⁴ + 3.1 × 10⁴. The sum is 45.1 × 10⁴, which is 4.51 × 10⁵ before rounding to the precision supported by the inputs.
+
+A result's unit must follow the operation too. Multiplying two lengths gives an area, and dividing a distance by a time gives a speed. Scientific notation makes scale visible; dimensional analysis checks whether the result describes the intended quantity.
+
+
+Table: Exponent rules at a glance
+| Operation | Rule |
+| Multiply | Add exponents |
+| Divide | Subtract exponents |
+| Raise to a power | Multiply the exponent by the power |
+| Add or subtract | Match exponents first |
+| Negative exponent | Means one divided by the positive power |
+
+## Spreadsheets and data entry
+Spreadsheets and instruments often switch to E notation automatically. The stored value normally keeps more digits than are displayed, so change the cell format to see them, and avoid retyping the rounded display into later calculations. Long identification codes, such as serial numbers, are not quantities; store them as text so they are not converted to scientific notation and truncated. When sharing a data file, put the unit in the column heading, for example "thickness (µm)", and confirm the receiving software reads the micro sign correctly. A column that silently mixes mm and µm is a common source of thousandfold errors, which a quick sort or plot will usually reveal.
+
+### Spreadsheet precision and identifiers
+
+Microsoft Excel stores and calculates numeric values with a limit of 15 significant digits. A longer identifier entered as a number can therefore lose digits, even when the cell is formatted to display more places. Serial numbers, barcodes, account references, product IDs and long postal codes are labels, not measured quantities; import or format them as text before entering the values. Scientific notation is appropriate for a measurement such as 6.02E23, but not for a code that must be preserved character by character.
+
+A displayed cell may show fewer decimal places than the stored number. Formatting a cell to show 2.50 does not necessarily change an underlying value of 2.5031. The reverse is also important: Excel has a “Set precision as displayed” option that can permanently replace stored values with their rounded display values for that workbook. Avoid enabling it casually, because later calculations cannot recover discarded digits.
+
+When exchanging CSV files, specify the decimal separator, delimiter, encoding and unit convention. A value such as 1,234 may mean one thousand two hundred thirty-four in one locale or 1.234 in another. Use column headings such as “length (mm)” and “mass (g)”, and do not mix units in one column without an explicit unit field. Check imported values before performing batch conversions.
+
+
+## Significant figures
+Scientific notation shows significant figures clearly. 1,500 may have two, three or four significant figures depending on context; 1.50 × 10³ shows three. A conversion factor that is exact does not limit precision, but the measurement does. Round at the end. See [accurate conversion calculations](/online-calculator.html) and [tolerances](/engineering-tolerances-measurement-precision-guide.html).
+
+### Precision, resolution and uncertainty are not synonyms
+
+Significant figures communicate how a value is written; they do not, by themselves, provide a complete uncertainty statement. Resolution describes the smallest step an instrument can display or distinguish. Repeatability describes the spread of repeated results under specified conditions. Measurement uncertainty characterises the range of values reasonably attributable to the measured quantity, using the measurement model and available evidence.
+
+A digital display that reads 12.34 mm does not prove the true length is known to ±0.01 mm. Instrument calibration, alignment, temperature, method, repeatability and the properties of the object may contribute additional uncertainty. Conversely, a calculation can be carried out with many guard digits even though its final report should be rounded to the precision justified by the measurement.
+
+Exact definitions and exact conversion factors do not add uncertainty to a conversion. If a measured length has uncertainty, converting that length to another unit scales the value and its uncertainty by the same exact factor. Do not treat the number of digits printed by a calculator as a substitute for an uncertainty assessment.
+
+## Measurement uncertainty and converted results
+
+A measured quantity is normally the output of a model, not just a raw display. The model identifies the inputs, conversion factors, assumptions and corrections used to obtain the result. NIST TN 1297 and the JCGM Guide to the Expression of Uncertainty in Measurement explain how uncertainty components are evaluated, combined and reported. The 2026 JCGM amendment specifically addresses nonlinearity in measurement models; for a strongly nonlinear calculation, a simple first-order approximation may not be adequate.
+
+For a simple example, suppose a rectangular surface is measured as 25.0 mm by 10.0 mm. If the independent standard uncertainties of the two dimensions are 0.2 mm and 0.1 mm, the calculated area is 250 mm². For independent inputs and a first-order model, the relative combined standard uncertainty is approximately the square root of the sum of the squared relative uncertainties: √[(0.2/25.0)² + (0.1/10.0)²], about 1.28 percent. The corresponding standard uncertainty in area is about 3.2 mm². A suitable rounded report is approximately 250 mm² with a standard uncertainty of 3 mm², provided the stated assumptions apply.
+
+If the same area is converted to square metres, both the result and its uncertainty are multiplied by the exact factor 10⁻⁶. Conversion does not make the measurement more accurate. If inputs are correlated, include covariance rather than treating them as independent. If a model is nonlinear over the relevant uncertainty range, assess whether linear propagation is adequate or whether a distribution-based method is needed.
+
+A good technical record states the measured value, unit, uncertainty, coverage convention if applicable, instrument or method, environmental conditions and significant assumptions. Keep intermediate guard digits, combine uncertainty at the appropriate stage, and round only the final reported result. Do not add unsupported decimal places simply because a conversion factor has many digits.
+
+
+
+## SI versus binary prefixes
+In SI, kilo always means 1,000. For binary multiples, IEC prefixes such as **kibi** (Ki, 1,024) and **mebi** (Mi, 1,048,576) exist so that the two are not confused. Software sometimes labels binary quantities with MB or GB. See [digital storage units](/digital-storage-units-guide.html).
+
+### The current binary-prefix family
+
+The binary prefixes used in information technology are separate from the decimal SI prefixes. IEC 80000-13:2025 revised the information-science standard and added new binary prefixes; the BIPM's 2025 update to its SI Brochure also updated the binary-prefix list. The ten names, symbols and exact powers are:
+
+| Prefix | Symbol | Exact factor |
+|---|---|---:|
+| kibi | Ki | 2¹⁰ |
+| mebi | Mi | 2²⁰ |
+| gibi | Gi | 2³⁰ |
+| tebi | Ti | 2⁴⁰ |
+| pebi | Pi | 2⁵⁰ |
+| exbi | Ei | 2⁶⁰ |
+| zebi | Zi | 2⁷⁰ |
+| yobi | Yi | 2⁸⁰ |
+| robi | Ri | 2⁹⁰ |
+| quebi | Qi | 2¹⁰⁰ |
+
+This distinction matters most in digital storage. A decimal kilobyte (kB) is 1 000 bytes, while a kibibyte (KiB) is 1 024 bytes. A decimal megabyte (MB) is 1 000 000 bytes, while a mebibyte (MiB) is 1 048 576 bytes. The ratios are not equal, and the difference grows at higher magnitudes. A manufacturer may use decimal capacity while an operating system or application displays a binary-derived quantity or uses an informal label. Read the unit convention rather than assuming that MB and MiB are interchangeable.
+
+Binary prefixes are not replacements for SI prefixes. Use kB, MB and GB when the quantity is defined in decimal bytes; use KiB, MiB and GiB when it is defined in powers of two. The same care applies to transfer rates, memory sizes and file-size limits. For practical comparisons, use the [digital converter](/digital-converter/) and retain the exact unit symbol in your notes.
+
+
+## Choosing a prefix
+Choose one that gives readable numbers, often between 0.1 and 1,000, and keep one unit within a table column so comparisons are easy. On drawings, follow the project's unit convention: many mechanical drawings use millimetres even for large numbers, and switching prefixes partway invites errors.
+
+### A practical prefix-selection workflow
+
+1. Identify the physical quantity and its unit before changing the prefix. A mass, force, length and data size are not interchangeable just because their numbers can be scaled.
+2. Write the current value as a coefficient multiplied by a power of ten. Include the sign of the exponent and retain the unit.
+3. Select the destination unit that makes the comparison or specification easiest to read. Prefer one consistent unit in a table or drawing.
+4. Apply the factor to the whole unit, including any square, cube or denominator. Cancel units explicitly when working with compound quantities.
+5. Check symbol case, decimal convention, significant figures and uncertainty. Confirm whether a digital quantity uses decimal SI multiples or binary prefixes.
+6. Test the result with an estimate or a second conversion path. If two independent routes disagree, inspect the factors and unit powers before trusting either result.
+
+For example, a laboratory reading of 0.000 075 m can be presented as 75 µm. The physical length is unchanged; only its numerical representation is more convenient. A database should still retain an explicit unit field so that another system does not interpret the value as millimetres or nanometres.
+
+
+## Common mistakes
+- Typing MW for milliwatt or mΩ for megohm.
+- Converting area or volume with a length factor.
+- Reading E notation as a unit.
+- Using kilo for 1,024 without saying so.
+- Adding quantities with different exponents without aligning them.
+- Dropping a negative sign in an exponent.
+
+## Frequently asked questions
+### What is 1 nanometre in metres?
+10⁻⁹ m.
+
+### Is a micron the same as a micrometre?
+"Micron" is an older name for the micrometre. SI uses micrometre, µm.
+
+### Why is the kilogram special?
+It is the base unit of mass despite having a prefix in its name, so other mass prefixes attach to gram.
+
+### Is 1 MB 1,000,000 bytes?
+Under SI prefixes, yes. Some software uses 1,048,576 bytes, properly written 1 MiB.
