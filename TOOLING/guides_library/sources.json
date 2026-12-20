@@ -1,45 +1,634 @@
 {
-"nist811":["https://nvlpubs.nist.gov/nistpubs/Legacy/SP/nistspecialpublication811e2008.pdf","NIST Special Publication 811 (2008), Guide for the Use of the International System of Units"],
-"sp330":["https://nvlpubs.nist.gov/nistpubs/SpecialPublications/NIST.SP.330-2019.pdf","NIST Special Publication 330 (2019), The International System of Units (SI)"],
-"bipm-prefix":["https://www.bipm.org/en/measurement-units/si-prefixes","BIPM, SI prefixes"],
-"gum":["https://www.bipm.org/en/doi/10.59161/jcgm100-2008e","JCGM 100:2008, Guide to the Expression of Uncertainty in Measurement (BIPM listing)"],
-"uk-act":["https://www.legislation.gov.uk/ukpga/1985/72/schedule/1","UK Weights and Measures Act 1985, Schedule 1 (legislation.gov.uk; check the page for later amendments)"],
-"nist-temp":["https://www.nist.gov/pml/weights-and-measures/si-units-temperature","NIST, SI Units: Temperature"],
-"nist-mass":["https://www.nist.gov/pml/weights-and-measures/si-units-mass","NIST, SI Units: Mass"],
-"nist-binary":["https://www.physics.nist.gov/cgi-bin/cuu/Info/Units/binary.html","NIST Reference on Constants, Units and Uncertainty: Prefixes for binary multiples"],
-"nist-kitchen":["https://www.nist.gov/pml/owm/metric-kitchen-culinary-measurement-tips","NIST, Metric Kitchen: Culinary Measurement Tips"],
-"nist-kitchen-eq":["https://www.nist.gov/pml/owm/metric-si/metric-kitchen/metric-kitchen-cooking-measurement-equivalencies","NIST, Metric Kitchen: Cooking Measurement Equivalencies"],
-"kab":["https://www.kingarthurbaking.com/learn/ingredient-weight-chart","King Arthur Baking, Ingredient Weight Chart"],
-"fsis":["https://www.fsis.usda.gov/es/node/3293","USDA Food Safety and Inspection Service, safe minimum internal temperature guidance"],
-"nist-survey-foot":["https://www.nist.gov/pml/us-surveyfoot","NIST — U.S. Survey Foot"],
-"fda-seafood":["https://fda.gov/media/107000/download","U.S. Food and Drug Administration, Safe Minimum Internal Temperature chart (August 2017), cooking indicators for fin fish and shellfish"],
-"fao-water":["https://www.fao.org/4/s2022e/s2022e00.htm","FAO Irrigation Water Management Training Manual No. 3, Irrigation Water Needs"],
-"fao-eff":["https://www.fao.org/3/T7202E/t7202e08.htm","FAO, indicative irrigation conveyance and field application efficiencies"],
-"fao56":["https://www.fao.org/4/X0490E/x0490e0a.htm","FAO Irrigation and Drainage Paper 56, crop evapotranspiration (ETc = Kc × ETo)"],
-"fao-pumps":["https://www.fao.org/4/ah810e/ah810e04.htm","FAO Irrigation and Drainage Paper 43, Water Lifting Devices: power and energy"],
-"fao-seed":["https://www.fao.org/4/y5146e/y5146e07.htm","FAO, seed rate, plant population and row spacing calculations"],
-"cornell":["https://nrcca.cals.cornell.edu/nutrient/CA4/CA4_SoftChalk/CA412.html","Cornell University, NRCCA study resource: fertilizer rate calculations"],
-"doe-pump":["https://www.energy.gov/sites/prod/files/2014/05/f16/pump.pdf","US Department of Energy, Improving Pumping System Performance: A Sourcebook for Industry"],
-"eia":["https://www.eia.gov/EnergyExplained/units-and-calculators/british-thermal-units.php","US Energy Information Administration, British thermal units"],
-"nrmca":["https://www.nrmca.org/wp-content/uploads/2021/01/08pr.pdf","National Ready Mixed Concrete Association, Concrete in Practice 8: concrete yield and ordering"],
-"iso286":["https://www.iso.org/standard/45975.html","ISO 286-1:2010, ISO code system for tolerances on linear sizes (catalogue abstract)"],
-"iso1":["https://cdn.standards.iteh.ai/samples/80702/17080fbc3edd438f98fb84b33a40e1da/ISO-1-2022.pdf","ISO 1:2022, standard reference temperature (publisher preview sample)"],
-"osha":["https://www.ecfr.gov/current/title-29/subtitle-B/chapter-XVII/part-1910/subpart-P/section-1910.242","US 29 CFR 1910.242, compressed air used for cleaning (eCFR)"],
-"water":["https://nvlpubs.nist.gov/nistpubs/jres/097/jresv97n3p335_a1b.pdf","NIST Journal of Research 97(3), density of water formulation"],
-"imo":["https://imo.org/en/OurWork/Safety/Pages/Verification-of-the-gross-mass.aspx","International Maritime Organization, verification of the gross mass of a packed container"],
-"maersk":["https://www.maersk.com/logistics-explained/transportation-and-freight/2025/03/10/air-cargo-chargeable-weight","Maersk, air cargo chargeable weight (carrier explanation, not a tariff)"],
-"nasa":["https://science.nasa.gov/universe/cosmic-distances/","NASA Science, Cosmic Distances"],
-"esa":["https://www.esa.int/Science_Exploration/Space_Science/Gaia/Parallax","European Space Agency, Gaia: Parallax"],
-"iau-parsec":["https://ar5iv.labs.arxiv.org/html/1510.06262","IAU 2015 Resolution B2 (text as posted on arXiv:1510.06262), including the parsec definition"],
-"ecb":["https://www.ecb.europa.eu/stats/eurofxref/index.en.html","European Central Bank, euro foreign exchange reference rates"],
-"iso4217":["https://www.iso.org/iso-4217-currency-codes.html","ISO, ISO 4217 currency codes"],
-"kenya-lra":["https://faolex.fao.org/docs/pdf/ken112133a.pdf","Kenya, Land Registration Act (FAOLEX copy of the 2012 revised edition; check for later amendments)"],
- "esa-dist": ["https://www.esa.int/Science_Exploration/Space_Science/Gaia/Cosmic_distances", "European Space Agency, Gaia: Cosmic distances"],
-"nist-glp10":["https://nvlpubs.nist.gov/nistpubs/ir/2019/NIST.IR.7383-2019.pdf","NIST IR 7383 (2019), Selected Procedures for Volumetric Calibrations (water density in GLP 10)"],
-"gort":["https://mahayashada.org/readmore/SG5lc2dPT0NabXduUHZBQzJRNWhFdz09/TWNDNFoxQit0M3FicG9ad3ROQzZEZz09","YASHADA, Glossary of Revenue Terms Published by CoELAM, YASHADA and DoLR: institutional publication page linking to the glossary (posted 6 February 2026)"],
-"pib-gort":["https://www.pib.gov.in/PressReleasePage.aspx?PRID=2210204&reg=3&lang=2","Press Information Bureau, Government of India: announcement dated 31 December 2025 on the Glossary of Revenue Terms release and DoLR collaboration with CoE-LAM at YASHADA"],
- "nist-hb133-2027": ["https://www.nist.gov/system/files/documents/2026/12/04/2027_NIST_HB133_AppendixE-20261201.pdf","NIST Handbook 133 (2027), Appendix E: General Tables of Units of Measurement"],
- "bipm-litre-1901": ["https://www.bipm.org/en/committees/cg/cgpm/3-1901/resolution-1","BIPM, Declaration 1 of the 3rd CGPM (1901): Definition of the litre"],
- "bipm-litre-1964": ["https://www.bipm.org/en/-/resolution-cgpm-12-6","BIPM, Resolution 6 of the 12th CGPM (1964): Litre"],
- "uk-act-1824": ["https://www.legislation.gov.uk/ukpga/1824/74/pdfs/ukpga_18240074_en.pdf","Imperial Weights and Measures Act 1824, section VI: Imperial standard gallon"]
+  "nist811": [
+    "https://nvlpubs.nist.gov/nistpubs/Legacy/SP/nistspecialpublication811e2008.pdf",
+    "NIST Special Publication 811 (2008), Guide for the Use of the International System of Units"
+  ],
+  "nist-hb44-2027": [
+    "https://www.nist.gov/system/files/documents/2026/12/08/appc-27-HB44-20261202.pdf",
+    "NIST Handbook 44 (2027), Appendix C: General Tables of Units of Measurement"
+  ],
+  "nist-hb130-2027": [
+    "https://doi.org/10.6028/NIST.HB.130-2027",
+    "NIST Handbook 130-2027, Section IV-B2.10 and Table IV-B.2: Softwood Lumber Sizes"
+  ],
+  "sp330": [
+    "https://nvlpubs.nist.gov/nistpubs/SpecialPublications/NIST.SP.330-2019.pdf",
+    "NIST Special Publication 330 (2019), The International System of Units (SI)"
+  ],
+  "bipm-prefix": [
+    "https://www.bipm.org/en/measurement-units/si-prefixes",
+    "BIPM, SI prefixes"
+  ],
+  "gum": [
+    "https://www.bipm.org/en/doi/10.59161/jcgm100-2008e",
+    "JCGM 100:2008, Guide to the Expression of Uncertainty in Measurement (BIPM listing)"
+  ],
+  "uk-act": [
+    "https://www.legislation.gov.uk/ukpga/1985/72/schedule/1",
+    "UK Weights and Measures Act 1985, Schedule 1 (legislation.gov.uk; check the page for later amendments)"
+  ],
+  "nist-temp": [
+    "https://www.nist.gov/pml/weights-and-measures/si-units-temperature",
+    "NIST, SI Units: Temperature"
+  ],
+  "nist-mass": [
+    "https://www.nist.gov/pml/weights-and-measures/si-units-mass",
+    "NIST, SI Units: Mass"
+  ],
+  "nist-kilogram-history": [
+    "https://www.nist.gov/nist-museum/defining-international-system-units-si",
+    "NIST Museum, Defining the International System of Units (SI): kilogram history"
+  ],
+  "nottingham-historical-weights": [
+    "https://www.nottingham.ac.uk/manuscriptsandspecialcollections/researchguidance/weightsandmeasures/weights.aspx",
+    "University of Nottingham, Historical Weights: Avoirdupois, Troy and Apothecaries' Systems"
+  ],
+  "nist-binary": [
+    "https://www.physics.nist.gov/cgi-bin/cuu/Info/Units/binary.html",
+    "NIST Reference on Constants, Units and Uncertainty: Prefixes for binary multiples"
+  ],
+  "nist-kitchen": [
+    "https://www.nist.gov/pml/owm/metric-kitchen-culinary-measurement-tips",
+    "NIST, Metric Kitchen: Culinary Measurement Tips"
+  ],
+  "nist-kitchen-eq": [
+    "https://www.nist.gov/pml/owm/metric-si/metric-kitchen/metric-kitchen-cooking-measurement-equivalencies",
+    "NIST, Metric Kitchen: Cooking Measurement Equivalencies"
+  ],
+  "kab": [
+    "https://www.kingarthurbaking.com/learn/ingredient-weight-chart",
+    "King Arthur Baking, Ingredient Weight Chart"
+  ],
+  "fsis": [
+    "https://www.fsis.usda.gov/es/node/3293",
+    "USDA Food Safety and Inspection Service, safe minimum internal temperature guidance"
+  ],
+  "nist-survey-foot": [
+    "https://www.nist.gov/pml/us-surveyfoot",
+    "NIST — U.S. Survey Foot"
+  ],
+  "fda-seafood": [
+    "https://fda.gov/media/107000/download",
+    "U.S. Food and Drug Administration, Safe Minimum Internal Temperature chart (August 2017), cooking indicators for fin fish and shellfish"
+  ],
+  "fao-water": [
+    "https://www.fao.org/4/s2022e/s2022e00.htm",
+    "FAO Irrigation Water Management Training Manual No. 3, Irrigation Water Needs"
+  ],
+  "fao-eff": [
+    "https://www.fao.org/3/T7202E/t7202e08.htm",
+    "FAO, indicative irrigation conveyance and field application efficiencies"
+  ],
+  "fao56": [
+    "https://www.fao.org/4/X0490E/x0490e0a.htm",
+    "FAO Irrigation and Drainage Paper 56, crop evapotranspiration (ETc = Kc × ETo)"
+  ],
+  "fao-pumps": [
+    "https://www.fao.org/4/ah810e/ah810e04.htm",
+    "FAO Irrigation and Drainage Paper 43, Water Lifting Devices: power and energy"
+  ],
+  "fao-seed": [
+    "https://www.fao.org/4/y5146e/y5146e07.htm",
+    "FAO, seed rate, plant population and row spacing calculations"
+  ],
+  "cornell": [
+    "https://nrcca.cals.cornell.edu/nutrient/CA4/CA4_SoftChalk/CA412.html",
+    "Cornell University, NRCCA study resource: fertilizer rate calculations"
+  ],
+  "doe-pump": [
+    "https://www.energy.gov/sites/prod/files/2014/05/f16/pump.pdf",
+    "US Department of Energy, Improving Pumping System Performance: A Sourcebook for Industry"
+  ],
+  "eia": [
+    "https://www.eia.gov/EnergyExplained/units-and-calculators/british-thermal-units.php",
+    "US Energy Information Administration, British thermal units"
+  ],
+  "nrmca": [
+    "https://www.nrmca.org/wp-content/uploads/2021/01/08pr.pdf",
+    "National Ready Mixed Concrete Association, Concrete in Practice 8: Discrepancies in Yield"
+  ],
+  "iso286": [
+    "https://www.iso.org/standard/45975.html",
+    "ISO 286-1:2010, ISO code system for tolerances on linear sizes (catalogue abstract)"
+  ],
+  "iso1": [
+    "https://www.iso.org/standard/80702.html",
+    "ISO 1:2022, Geometrical product specifications — Standard reference temperature for geometrical and dimensional properties (official ISO listing)"
+  ],
+  "osha": [
+    "https://www.ecfr.gov/current/title-29/subtitle-B/chapter-XVII/part-1910/subpart-P/section-1910.242",
+    "US 29 CFR 1910.242, compressed air used for cleaning (eCFR)"
+  ],
+  "water": [
+    "https://nvlpubs.nist.gov/nistpubs/jres/097/jresv97n3p335_a1b.pdf",
+    "NIST Journal of Research 97(3), density of water formulation"
+  ],
+  "imo": [
+    "https://imo.org/en/OurWork/Safety/Pages/Verification-of-the-gross-mass.aspx",
+    "International Maritime Organization, verification of the gross mass of a packed container"
+  ],
+  "maersk": [
+    "https://www.maersk.com/logistics-explained/transportation-and-freight/2025/03/10/air-cargo-chargeable-weight",
+    "Maersk, air cargo chargeable weight (carrier explanation, not a tariff)"
+  ],
+  "nasa": [
+    "https://science.nasa.gov/universe/cosmic-distances/",
+    "NASA Science, Cosmic Distances"
+  ],
+  "esa": [
+    "https://www.esa.int/Science_Exploration/Space_Science/Gaia/Parallax",
+    "European Space Agency, Gaia: Parallax"
+  ],
+  "iau-parsec": [
+    "https://ar5iv.labs.arxiv.org/html/1510.06262",
+    "IAU 2015 Resolution B2 (text as posted on arXiv:1510.06262), including the parsec definition"
+  ],
+  "ecb": [
+    "https://www.ecb.europa.eu/stats/eurofxref/index.en.html",
+    "European Central Bank, euro foreign exchange reference rates"
+  ],
+  "iso4217": [
+    "https://www.iso.org/iso-4217-currency-codes.html",
+    "ISO, ISO 4217 currency codes"
+  ],
+  "kenya-lra": [
+    "https://faolex.fao.org/docs/pdf/ken112133a.pdf",
+    "Kenya, Land Registration Act (FAOLEX copy of the 2012 revised edition; check for later amendments)"
+  ],
+  "esa-dist": [
+    "https://www.esa.int/Science_Exploration/Space_Science/Gaia/Cosmic_distances",
+    "European Space Agency, Gaia: Cosmic distances"
+  ],
+  "nist-glp10": [
+    "https://nvlpubs.nist.gov/nistpubs/ir/2019/NIST.IR.7383-2019.pdf",
+    "NIST IR 7383 (2019), Selected Procedures for Volumetric Calibrations (water density in GLP 10)"
+  ],
+  "gort": [
+    "https://mahayashada.org/readmore/SG5lc2dPT0NabXduUHZBQzJRNWhFdz09/TWNDNFoxQit0M3FicG9ad3ROQzZEZz09",
+    "YASHADA, Glossary of Revenue Terms Published by CoELAM, YASHADA and DoLR: institutional publication page linking to the glossary (posted 6 February 2026)"
+  ],
+  "pib-gort": [
+    "https://www.pib.gov.in/PressReleasePage.aspx?PRID=2210204&reg=3&lang=2",
+    "Press Information Bureau, Government of India: announcement dated 31 December 2025 on the Glossary of Revenue Terms release and DoLR collaboration with CoE-LAM at YASHADA"
+  ],
+  "nist-hb133-2027": [
+    "https://www.nist.gov/system/files/documents/2026/12/04/2027_NIST_HB133_AppendixE-20261201.pdf",
+    "NIST Handbook 133 (2027), Appendix E: General Tables of Units of Measurement"
+  ],
+  "bipm-si-2026": [
+    "https://doi.org/10.59161/AUEZ1291",
+    "BIPM, The International System of Units (SI), 9th edition, version 4.01 (June 2026)"
+  ],
+  "nist-pressure-measurements": [
+    "https://www.nist.gov/system/files/documents/calibrations/pmc-2.pdf",
+    "Charles R. Tilford (1992), Pressure and Vacuum Measurements, Chapter 2 in Physical Methods of Chemistry, Volume 6 (NIST-hosted copy)"
+  ],
+  "bipm-litre-1901": [
+    "https://www.bipm.org/en/committees/cg/cgpm/3-1901/resolution-1",
+    "BIPM, Declaration 1 of the 3rd CGPM (1901): Definition of the litre"
+  ],
+  "bipm-litre-1964": [
+    "https://www.bipm.org/en/-/resolution-cgpm-12-6",
+    "BIPM, Resolution 6 of the 12th CGPM (1964): Litre"
+  ],
+  "uk-act-1824": [
+    "https://www.legislation.gov.uk/ukpga/1824/74/pdfs/ukpga_18240074_en.pdf",
+    "Imperial Weights and Measures Act 1824, section VI: Imperial standard gallon"
+  ],
+  "nist-temperature-history": [
+    "https://www.nist.gov/si-redefinition/kelvin/kelvin-history",
+    "NIST, Kelvin: History ? Fahrenheit, Celsius and Kelvin scale development"
+  ],
+  "edinburgh-rankine-history": [
+    "https://esat2024.eng.ed.ac.uk/sites/esat2024.eng.ed.ac.uk/files/attachments/Booklet%2006%2006%202024.pdf",
+    "University of Edinburgh, ESAT 2024: William Rankine and the 1859 Rankine temperature scale, page 11"
+  ],
+  "max-planck-negative-temperature": [
+    "https://www.mpg.de/research/negative-absolute-temperature",
+    "Max Planck Society, A temperature below absolute zero: bounded energy spectra and population inversion"
+  ],
+  "nist-tn1297": [
+    "https://www.nist.gov/pml/nist-technical-note-1297/nist-tn-1297-appendix-d1-terminology",
+    "NIST Technical Note 1297, Appendix D.1: Accuracy as a qualitative concept and quantitative measurement uncertainty"
+  ],
+  "cie-cct-2020": [
+    "https://www.cie.co.at/eilvterm/17-23-068",
+    "CIE S 017:2020, International Lighting Vocabulary, definition 17-23-068: correlated colour temperature"
+  ],
+  "fda-safe-food-handling": [
+    "https://www.fda.gov/food/buy-store-serve-safe-food/safe-food-handling",
+    "FDA, Safe Food Handling: safe cooking temperatures and thermometer use"
+  ],
+  "fda-seafood-current": [
+    "https://www.fda.gov/food/buy-store-serve-safe-food/selecting-and-serving-fresh-and-frozen-seafood-safely",
+    "FDA, Selecting and Serving Fresh and Frozen Seafood Safely: cooking temperatures and seafood indicators"
+  ],
+  "iec-80000-13-2025": [
+    "https://webstore.iec.ch/en/publication/87379",
+    "IEC 80000-13:2025, Quantities and units - Part 13: Information science and technology"
+  ],
+  "50x2030-land-area-2024": [
+    "https://www.50x2030.org/sites/default/files/resources/documents/2025-02/50x2030%20Technical%20Note%20-%20Land%20Area%20Measurement_June2024.pdf",
+    "50x2030, Technical Note on Land Area Measurement (June 2024)"
+  ],
+  "kenya-50x100-market": [
+    "https://kenyapropertycentre.com/glossary/eighth-acre",
+    "Kenya Property Centre, Eighth Acre: Kenyan property-market convention"
+  ],
+  "kenya-land-survey-searches": [
+    "https://www.lands.go.ke/land-survey-searches",
+    "Kenya State Department for Lands, Land Survey Searches"
+  ],
+  "kenya-rim-cadastral": [
+    "https://www.lands.go.ke/rim-amendmentscadastral-plan-prep",
+    "Kenya State Department for Lands, RIM Amendments and Cadastral Plan Preparation"
+  ],
+  "gort-regional-examples-2026": [
+    "https://mahayashada.org/yashada/extra_uploads/698b21102a316.pdf",
+    "Department of Land Resources, CoE-LAM YASHADA, Glossary of Revenue Terms (2026)"
+  ],
+  "bangladesh-minland-area-units": [
+    "https://minland.gov.bd/pages/static-pages/694032ae35ce18e1c0560717",
+    "Bangladesh Ministry of Land, Standard Units for Land Measurement in Bangladesh"
+  ],
+  "nepal-cdc-mathematics-grade9-2022": [
+    "https://giwmscdnone.gov.np/media/pdf_upload/Mathematics%20Grade%209%20%28English%20Translation%29%20Part%201_lnvm4wp.pdf",
+    "Government of Nepal, Curriculum Development Centre, Mathematics Grade 9, English Translation, First Edition 2022"
+  ],
+  "punjab-settlement-manual-ch12": [
+    "https://www.punjab-zameen.gov.pk/assets/documents/laws/Chapter%20XII%20of%20the%20Punjab%20Settlement%20Manual.pdf",
+    "Punjab Settlement Manual, Chapter XII, Survey, paragraph 243"
+  ],
+  "ruda-eia-industrial-zone-2022": [
+    "https://ruda.gov.pk/system/files/EIA%20VolUME-I%20Development%20of%20Infrastructure%20in%20Industrial%20Zone%20Phase-II%20%282A%20%26%202B%29.pdf",
+    "Ravi Urban Development Authority, Environmental Impact Assessment, Volume I, Industrial Zone Phase-II (2A and 2B), November 2022"
+  ],
+  "fao-fertilizer-specifications": [
+    "https://www.fao.org/agriculture/crops/thematic-sitemap/theme/spi/plantnutrition/fertspecs/en/",
+    "FAO, Plant Production and Protection Division: Fertilizer Specifications"
+  ],
+  "penn-state-p-and-k-oxide": [
+    "https://extension.psu.edu/how-much-phosphorus-and-potassium-are-really-in-your-fertilizer",
+    "Penn State Extension, How Much Phosphorus and Potassium Are Really in Your Fertilizer?"
+  ],
+  "cornell-liquid-fertilizer-density": [
+    "https://nrcca.cals.cornell.edu/nutrient/CA4/CA0432.php",
+    "Cornell University, Certified Crop Advisor Study Resources: Fertilizer Calculations and Liquid Fertilizer Density"
+  ],
+  "nt-machinery-calibration": [
+    "https://daf.nt.gov.au/publications/publications-search/publications-database/primary-industry/crop/711.pdf",
+    "Northern Territory Government, Machinery Calibration: Boom-sprays, Seeders and Fertiliser Applicators, Agnote C31 (2019)"
+  ],
+  "fao56-soil-water-stress": [
+    "https://www.fao.org/4/X0490E/x0490e0e.htm",
+    "FAO-56 Chapter 8: Crop evapotranspiration under soil-water stress and soil-water availability"
+  ],
+  "fao-irrigation-distribution-uniformity": [
+    "https://www.fao.org/4/w4367e/w4367e0c.htm",
+    "FAO: Inter-relationships between irrigation scheduling methods and on-farm irrigation systems"
+  ],
+  "fao-pressurized-irrigation-tdh": [
+    "https://www.fao.org/4/a1336e/a1336e.pdf",
+    "FAO Technical Handbook on Pressurized Irrigation Techniques: total dynamic head and system losses"
+  ],
+  "nist-hb44-2026": [
+    "https://nvlpubs.nist.gov/nistpubs/hb/2026/NIST.HB.44-2026.pdf",
+    "NIST Handbook 44 (2026), Appendix C: General Tables of Units of Measurement"
+  ],
+  "uidaho-planting-patterns": [
+    "https://www.uidaho.edu/-/media/UIdaho-Responsive/Files/cals/departments/aelc/educators/Ag-340-Applied-Greenhouse-Nursery-Management.pdf",
+    "University of Idaho: Greenhouse and Nursery Management, planting designs and triangular-hexagonal layouts"
+  ],
+  "ncsu-plant-stand-assessment": [
+    "https://content.ces.ncsu.edu/how-to-conduct-plant-stand-assessments-in-corn",
+    "NC State Extension: How to Conduct Plant Stand Assessments in Corn"
+  ],
+  "usgs-water-density": [
+    "https://www.usgs.gov/water-science-school/science/water-density",
+    "USGS Water Science School: Water Density"
+  ],
+  "nist-metric-recipes-2026": [
+    "https://www.nist.gov/publications/nist-metric-recipes-measure-mix-learn",
+    "NIST Metric Recipes: Measure. Mix. Learn. (NIST SP 1290e2026)"
+  ],
+  "kingarthur-bakers-math": [
+    "https://www.kingarthurbaking.com/pro/reference/bakers-percentage",
+    "King Arthur Baking: Baker's Percentage"
+  ],
+  "foodsafety-safe-temps": [
+    "https://www.foodsafety.gov/food-safety-charts/safe-minimum-internal-temperatures",
+    "FoodSafety.gov: Safe Minimum Internal Temperatures"
+  ],
+  "fda-food-cooling": [
+    "https://www.fda.gov/food/fda-food-code/food-code-2026",
+    "FDA Food Code 2026: Cooling Requirements and Methods"
+  ],
+  "nrmca-cip31": [
+    "https://www.nrmca.org/wp-content/uploads/2021/01/31pr.pdf",
+    "National Ready Mixed Concrete Association, Concrete in Practice 31: Ordering Ready Mixed Concrete"
+  ],
+  "fhwa-earthwork-design": [
+    "https://highways.fhwa.dot.gov/federal-lands/pddm/dpg/earthwork-design",
+    "Federal Highway Administration: Earthwork Design, average end-area volumes and shrink/swell factors"
+  ],
+  "cmha-modular-layout": [
+    "https://www.cmha.org/resource/tek-05-12/",
+    "Concrete Masonry & Hardscapes Association, TEK 05-12: Modular Layout of Concrete Masonry"
+  ],
+  "cmha-masonry-estimating": [
+    "https://www.cmha.org/resource/tek-04-02a/",
+    "Concrete Masonry & Hardscapes Association, TEK 04-02A: Estimating Concrete Masonry Materials"
+  ],
+  "duracoat-paint-coverage": [
+    "https://www.duracoat.com/faq",
+    "DuraCoat / Basco Products Kenya: Surface Preparation and Paint Coverage Guidance"
+  ],
+  "iso286-2": [
+    "https://www.iso.org/standard/54915.html",
+    "ISO 286-2:2010, Geometrical product specifications — ISO code system for tolerances on linear sizes — Part 2: Tables of standard tolerance classes and limit deviations for holes and shafts"
+  ],
+  "iso14253-1": [
+    "https://www.iso.org/standard/70137.html",
+    "ISO 14253-1:2017, Geometrical product specifications — Inspection by measurement of workpieces and measuring equipment — Part 1: Decision rules for verifying conformity or nonconformity with specifications"
+  ],
+  "nist-tn1297-guidelines": [
+    "https://www.nist.gov/pml/nist-technical-note-1297/nist-guidelines-evaluating-and-expressing-uncertainty-nist-measurement",
+    "NIST Technical Note 1297 (1994), Guidelines for Evaluating and Expressing the Uncertainty of NIST Measurement Results"
+  ],
+  "nist-metrological-traceability": [
+    "https://www.nist.gov/metrology/metrological-traceability",
+    "NIST Metrological Traceability: Frequently Asked Questions and NIST Policy"
+  ],
+  "iso4413": [
+    "https://www.iso.org/standard/44781.html",
+    "ISO 4413:2010, Hydraulic fluid power — General rules and safety requirements for systems and their components"
+  ],
+  "iso4414": [
+    "https://www.iso.org/standard/44790.html",
+    "ISO 4414:2010, Pneumatic fluid power — General rules and safety requirements for systems and their components"
+  ],
+  "osha-lockout-tagout": [
+    "https://www.osha.gov/laws-regs/regulations/standardnumber/1910/1910.147",
+    "US Occupational Safety and Health Administration, 29 CFR 1910.147: The control of hazardous energy (lockout/tagout)"
+  ],
+  "osha-air-receivers": [
+    "https://www.osha.gov/laws-regs/regulations/standardnumber/1910/1910.169",
+    "US Occupational Safety and Health Administration, 29 CFR 1910.169: Air receivers"
+  ],
+  "hse-pressure-testing": [
+    "https://www.hse.gov.uk/pubns/gs4.htm",
+    "UK Health and Safety Executive, Guidance Note GS4: Safety requirements for pressure testing, Fourth edition"
+  ],
+  "hse-hydraulic-injection": [
+    "https://www.hse.gov.uk/safetybulletins/hydraulic-injection-injury.htm",
+    "UK Health and Safety Executive, Safety Bulletin: Hydraulic injection injury"
+  ],
+  "hi-pump-types": [
+    "https://datatool.pumps.org/introduction-definitions-references/pump-types",
+    "Hydraulic Institute, Pump Types: rotodynamic and positive-displacement pump classifications"
+  ],
+  "hi-pump-curves": [
+    "https://datatool.pumps.org/pump-fundamentals/pump-curves",
+    "Hydraulic Institute, Pump Curves: head, efficiency, input power, NPSHR, BEP and operating regions"
+  ],
+  "hi-system-curves": [
+    "https://datatool.pumps.org/pump-fundamentals/sys-curves.html",
+    "Hydraulic Institute, System Curves: static head, frictional losses, component losses and system operating curves"
+  ],
+  "hi-pump-principles": [
+    "https://datatool.pumps.org/pump-fundamentals/pump-principles",
+    "Hydraulic Institute, Pump Principles: NPSH, cavitation and rotodynamic pump principles"
+  ],
+  "usda-nrcs-vsd-pumping": [
+    "https://www.nrcs.usda.gov/sites/default/files/2026-12/tn-eng-wm-210-01-variable-speed-drive-vsd-for-irrigation-pumping.pdf",
+    "USDA Natural Resources Conservation Service, Water Management Technical Note No. 1, September 2014: Variable Speed Drive for Irrigation Pumping"
+  ],
+  "viking-pd-relief": [
+    "https://www.vikingpump.com/blog/pressure-relief-valves",
+    "Viking Pump, Pressure Relief Valves: positive-displacement pump overpressure protection and pump-specific exceptions"
+  ],
+  "iupac-density": [
+    "https://goldbook.iupac.org/terms/view/D01590",
+    "IUPAC Gold Book: density — mass of a sample or body divided by its volume"
+  ],
+  "iupac-relative-density": [
+    "https://goldbook.iupac.org/terms/view/R05262",
+    "IUPAC Gold Book: relative density — ratio to a stated reference density; specific gravity is the older synonym"
+  ],
+  "nist-two-sinker-densimeter": [
+    "https://www.nist.gov/publications/apparatus-wide-ranging-high-accuracy-fluid-p-r-t-measurements-based-compact-two-sinker",
+    "NIST: apparatus for wide-ranging, high-accuracy fluid pressure-density-temperature measurements using a two-sinker densimeter"
+  ],
+  "astm-d4052": [
+    "https://store.astm.org/standards/d4052",
+    "ASTM D4052-22: density, relative density and API gravity of liquids by digital density meter"
+  ],
+  "iso-1183-1-2025": [
+    "https://www.iso.org/standard/85977.html",
+    "ISO 1183-1:2025: density methods for non-cellular plastics — immersion, liquid pycnometer and titration methods"
+  ],
+  "fao-bulk-density-sop": [
+    "https://doi.org/10.4060/cc7568en",
+    "FAO GLOSOLAN: standard operating procedure for soil bulk density using the cylinder method"
+  ],
+  "nasa-ideal-gas": [
+    "https://www1.grc.nasa.gov/beginners-guide-to-aeronautics/equation-of-state-ideal-gas-2/",
+    "NASA Glenn: ideal-gas equation of state and the relationship among pressure, temperature and density"
+  ],
+  "openstax-rotational-motion": [
+    "https://openstax.org/books/university-physics-volume-1/pages/10-summary",
+    "OpenStax University Physics Volume 1, Chapter 10 summary: rotational dynamics, work and power"
+  ],
+  "nasa-power": [
+    "https://www1.grc.nasa.gov/beginners-guide-to-aeronautics/power/",
+    "NASA Glenn Research Center: What is Power?"
+  ],
+  "bipm-newton-history": [
+    "https://www.bipm.org/utils/common/pdf/si-brochure/SI-Brochure-9.pdf#page=162",
+    "BIPM SI Brochure, ninth edition: historical adoption of the name newton for the MKS unit of force (1948)"
+  ],
+  "nist-horsepower-history": [
+    "https://nvlpubs.nist.gov/nistpubs/Legacy/circ/nbscircular34.pdf",
+    "National Bureau of Standards Circular No. 34: The Relation of the Horsepower to the Kilowatt (1912)"
+  ],
+  "iso6789-1": [
+    "https://www.iso.org/standard/62549.html",
+    "ISO 6789-1:2017: hand torque tool design, conformance testing and marking requirements"
+  ],
+  "iso6789-2": [
+    "https://www.iso.org/standard/62550.html",
+    "ISO 6789-2:2017: hand torque tool calibration and measurement uncertainty"
+  ],
+  "nist-torque-traceability": [
+    "https://www.nist.gov/metrology/metrological-traceability",
+    "NIST: Metrological Traceability, Frequently Asked Questions and Policy"
+  ],
+  "nist-torque-realization-2025": [
+    "https://www.nist.gov/publications/leveraging-revised-international-system-units-torque-fundamental-constants",
+    "NIST (2025): Leveraging the revised International System of Units, torque from the fundamental constants"
+  ],
+  "iec-80000-6": [
+    "https://webstore.iec.ch/en/publication/60010",
+    "IEC 80000-6:2022, Quantities and units — Part 6: Electromagnetism"
+  ],
+  "openstax-electrical-circuits": [
+    "https://openstax.org/books/college-physics/pages/20-section-summary",
+    "OpenStax College Physics, Chapter 20 summary: current, Ohm's law, resistivity, circuits and electric power"
+  ],
+  "schneider-reactive-power": [
+    "https://www.electrical-installation.org/enwiki/Definition_of_reactive_power",
+    "Schneider Electric Electrical Installation Guide: Definition of reactive power, apparent power and sinusoidal power relationships"
+  ],
+  "schneider-power-factor-harmonics": [
+    "https://www.electrical-installation.org/enwiki/Harmonic_distortion_indicators_-_Power_factor",
+    "Schneider Electric Electrical Installation Guide: power factor and displacement power factor when harmonics distort current"
+  ],
+  "fluke-true-rms": [
+    "https://www.fluke.com/en-gb/learn/blog/electrical/what-is-true-rms",
+    "Fluke: What is true-RMS? Measurement of sinusoidal and non-sinusoidal AC waveforms"
+  ],
+  "nrel-battery-om": [
+    "https://www.nrel.gov/docs/fy19osti/73822.pdf",
+    "NREL/TP-7A40-73822 (2018), Best Practices for Operation and Maintenance of Photovoltaic and Energy Storage Systems, 3rd edition"
+  ],
+  "nist-traceability": [
+    "https://www.nist.gov/metrology/metrological-traceability",
+    "NIST: Metrological Traceability, Frequently Asked Questions and NIST Policy"
+  ],
+  "cdc-niosh-electrical-safety": [
+    "https://www.cdc.gov/niosh/electrical-safety/about/",
+    "CDC/NIOSH: Electrical Safety in the Workplace"
+  ],
+  "eia-measuring-electricity": [
+    "https://www.eia.gov/energyexplained/electricity/measuring-electricity.php",
+    "U.S. Energy Information Administration, Measuring Electricity"
+  ],
+  "eia-load-factor": [
+    "https://www.eia.gov/tools/glossary/index.php?id=Load_factor",
+    "U.S. Energy Information Administration, Glossary: Load Factor"
+  ],
+  "eia-demand-intervals": [
+    "https://www.eia.gov/tools/glossary/index.php?id=demand",
+    "U.S. Energy Information Administration, Glossary: Demand, Demand Charge, Demand Interval and Demand Response"
+  ],
+  "eia-time-of-use-pricing": [
+    "https://www.eia.gov/TOOLS/FAQS/faq.php?id=20&t=5",
+    "U.S. Energy Information Administration, FAQ: Retail electricity rates, tariffs and time-based pricing data"
+  ],
+  "eia-capacity-factor": [
+    "https://www.eia.gov/tools/glossary/index.php?id=Capacity_factor",
+    "U.S. Energy Information Administration, Glossary: Capacity Factor"
+  ],
+  "nrel-battery-power-energy": [
+    "https://www.nrel.gov/docs/fy19osti/73822.pdf",
+    "NREL, Best Practices for Operation and Maintenance of Photovoltaic and Energy Storage Systems"
+  ],
+  "doe-heat-pump-cop": [
+    "https://betterbuildingssolutioncenter.energy.gov/sites/default/files/attachments/87812.pdf",
+    "U.S. Department of Energy and NREL, Decarbonizing Building Thermal Systems: A How-to Guide for Heat Pump Systems and Beyond"
+  ],
+  "eia-heat-content-hhv-lhv": [
+    "https://www.eia.gov/tools/glossary/index.php?id=heat_content",
+    "U.S. Energy Information Administration, Glossary: Heat Content, Higher Heating Value and Lower Heating Value"
+  ],
+  "epa-fuel-economy-testing": [
+    "https://www.epa.gov/greenvehicles/fuel-economy-and-ev-range-testing",
+    "U.S. EPA, Fuel Economy and EV Range Testing: test cycles, label estimates and EV range"
+  ],
+  "epa-mpge-equivalence": [
+    "https://www.fueleconomy.gov/feg/label/learn-more-electric-label.shtml",
+    "U.S. EPA and DOE FuelEconomy.gov, Electric Vehicle Label: kWh per 100 miles and MPGe"
+  ],
+  "fueleconomy-driving-factors": [
+    "https://www.fueleconomy.gov/feg/factors.shtml",
+    "U.S. EPA and DOE FuelEconomy.gov, Many Factors Affect MPG"
+  ],
+  "fueleconomy-cold-weather": [
+    "https://www.fueleconomy.gov/feg/coldweather.shtml",
+    "U.S. EPA and DOE FuelEconomy.gov, Fuel Economy in Cold Weather"
+  ],
+  "eia-fuel-heat-content": [
+    "https://www.eia.gov/tools/glossary/index.php?id=Heat+content",
+    "U.S. Energy Information Administration, Glossary: Heat Content, Higher Heating Value and Lower Heating Value"
+  ],
+  "ec-wltp-type-approval": [
+    "https://eur-lex.europa.eu/summary/EN/4390810",
+    "European Union, EUR-Lex summary: Worldwide harmonised Light-duty vehicles Test Procedure (WLTP) and Real Driving Emissions (RDE)"
+  ],
+  "eea-obfcm-real-world": [
+    "https://climate-energy.eea.europa.eu/topics/transport/real-world-emissions/intro",
+    "European Environment Agency, Real-world emissions: on-board fuel and energy consumption monitoring"
+  ],
+  "glec-transport-intensity": [
+    "https://smart-freight-centre-media.s3.amazonaws.com/documents/GLEC_FRAMEWORK_v3.2_21_10_25_1.pdf",
+    "Smart Freight Centre, Global Logistics Emissions Council Framework for Logistics Emissions Accounting and Reporting, Version 3.2"
+  ],
+  "bipm-si-brochure-2026": [
+    "https://www.bipm.org/en/si-brochure-9",
+    "BIPM, The International System of Units (SI), 9th edition, updated June 2026; includes the current SI prefix presentation and the 2025 binary-prefix update"
+  ],
+  "cgpm-2022-prefixes": [
+    "https://www.bipm.org/en/cgpm-2022/resolution-3",
+    "27th CGPM Resolution 3 (2022), adoption of ronna, quetta, ronto and quecto"
+  ],
+  "iso-80000-1-2022": [
+    "https://www.iso.org/standard/76921.html",
+    "ISO 80000-1:2022, Quantities and units — Part 1: General"
+  ],
+  "iso-80000-2-2019": [
+    "https://www.iso.org/standard/64973.html",
+    "ISO 80000-2:2019, Quantities and units — Part 2: Mathematics; corrected version 2021"
+  ],
+  "jcgm-gum-2026-amd1": [
+    "https://doi.org/10.59161/PPDI3267",
+    "JCGM 100:2008/Amd.1:2026, Evaluation of measurement data — Guide to the expression of uncertainty in measurement; Amendment 1 on nonlinearity in measurement models"
+  ],
+  "microsoft-excel-precision": [
+    "https://support.microsoft.com/en-us/excel/change-formula-recalculation-iteration-or-precision-in-excel",
+    "Microsoft Support, Excel calculation precision and its 15-significant-digit limit"
+  ],
+  "ras-bessel-1838-parallax": [
+    "https://academic.oup.com/mnras/article-pdf/4/17/152/3658493/mnras4-0152.pdf",
+    "Monthly Notices of the Royal Astronomical Society, 1838, Bessel: On the parallax of 61 Cygni"
+  ],
+  "iau-2015-parsec-resolution": [
+    "https://www.iau.org/static/resolutions/IAU2015_English.pdf",
+    "International Astronomical Union, 2015 Resolutions; parsec definition and astronomical-unit context"
+  ],
+  "jpl-astrodynamic-parameters": [
+    "https://ssd.jpl.nasa.gov/astro_par.html",
+    "NASA Jet Propulsion Laboratory, Astrodynamic Parameters"
+  ],
+  "esa-gaia-dr4-parallax-systematics": [
+    "https://gea.esac.esa.int/archive/documentation/GDR4/Data_processing/chap_cu3ast/sec_cu3ast_results/sec_cu3ast_syst.html",
+    "ESA Gaia Data Release 4 Documentation, section 4.6.3: Systematic errors"
+  ],
+  "esa-gaia-dr4-formal-uncertainties": [
+    "https://gea.esac.esa.int/archive/documentation/GDR4/Data_processing/chap_cu3ast/sec_cu3ast_results/sec_cu3ast_form.html",
+    "ESA Gaia Data Release 4 Documentation, section 4.6.2: Formal uncertainties"
+  ],
+  "bailer-jones-distance-inference": [
+    "https://iopscience.iop.org/article/10.1086/683116",
+    "Bailer-Jones (2015), Estimating Distances from Parallaxes, Publications of the Astronomical Society of the Pacific 127, 994"
+  ],
+  "nasa-hubble-distance-ladder": [
+    "https://science.nasa.gov/asset/hubble/three-steps-to-measuring-the-hubble-constant/",
+    "NASA/ESA Hubble, Three Steps to Measuring the Hubble Constant"
+  ],
+  "nasa-cosmological-redshift": [
+    "https://science.nasa.gov/mission/hubble/science/science-behind-the-discoveries/hubble-cosmological-redshift/",
+    "NASA Hubble, Hubble Cosmological Redshift"
+  ],
+  "nist-ir-7383-2019-volumetric": [
+    "https://doi.org/10.6028/NIST.IR.7383-2019",
+    "Harris and Miller, NISTIR 7383 (2019), Selected Procedures for Volumetric Calibrations"
+  ],
+  "nist-sp-250-72-liquid-volume": [
+    "https://doi.org/10.6028/NIST.SP.250-72",
+    "NIST SP 250-72, Calibration Services for Liquid Volume"
+  ],
+  "oiml-r120-2010": [
+    "https://www.oiml.org/en/publications/recommendations/120/2010/",
+    "OIML Recommendation R 120:2010, Standard Capacity Measures for Testing Measuring Systems for Liquids Other Than Water (listed as current by OIML)"
+  ]
 }

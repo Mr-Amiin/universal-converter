@@ -107,7 +107,7 @@ def category_folder_slug(category_id):
 CATEGORY_FOLDER_TO_ID = {category_folder_slug(category_id): category_id for category_id in CATEGORY_LABELS}
 
 # These 12 pages began as converter landing pages and are now full articles in the Guides library
-# (TOOLING/guides_library/content/*.guide). Their file names do not match the Guides naming rules
+# (articles/content/*.guide). Their file names do not match the Guides naming rules
 # below, so they are listed here; otherwise a regeneration would file them under "Tools" again.
 GUIDE_ARTICLE_PAGES = frozenset({
     "unit-converter.html", "metric-vs-imperial.html", "online-calculator.html",
@@ -122,7 +122,7 @@ def guide_front_matter_keywords(root: Path = ROOT) -> dict:
     """<slug>.html -> keywords taken from each .guide file's JSON front matter (the single source of
     truth for guide metadata). Nothing is invented: a guide with no keywords field gets none."""
     out = {}
-    for f in sorted((root / "TOOLING" / "guides_library" / "content").glob("*.guide")):
+    for f in sorted((root / "articles" / "content").glob("*.guide")):
         try:
             meta = json.loads(f.read_text(encoding="utf-8").split("---", 2)[1])
         except (OSError, IndexError, ValueError):

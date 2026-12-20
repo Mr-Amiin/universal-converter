@@ -1,0 +1,343 @@
+---
+{
+  "slug": "astronomical-distance-units-guide",
+  "modified": "2026-12-20",
+  "category": "science",
+  "title": "Astronomical Distance Units: AU, Light-Years, Parsecs and Kilometres",
+  "seo_title": "AU, Light-Year, Parsec and km: Astronomy Distance Units",
+  "description": "Compare kilometres, astronomical units, light-years and parsecs, see how parallax defines the parsec, and calculate light travel times.",
+  "summary": "AU, light-year, parsec and km, light travel time, parallax and uncertainty at great distances.",
+  "keywords": "astronomical unit au light year parsec km parallax arcsecond star distance light travel time",
+  "tools": [
+    [
+      "/astronomy-converter/",
+      "Astronomy converter"
+    ],
+    [
+      "/length-converter/",
+      "Length converter"
+    ],
+    [
+      "/scientific-converter/",
+      "Scientific converter"
+    ],
+    [
+      "/speed-converter/",
+      "Speed converter"
+    ],
+    [
+      "/time-converter/",
+      "Time converter"
+    ]
+  ],
+  "related": [
+    "si-prefixes-scientific-notation-guide",
+    "what-is-a-kilometer",
+    "engineering-tolerances-measurement-precision-guide",
+    "unit-converter"
+  ],
+  "sources": [
+    [
+      "sp330",
+      "Exact value of the astronomical unit in metres and the defined speed of light"
+    ],
+    [
+      "iau-parsec",
+      "Parsec defined from the astronomical unit and a small angle"
+    ],
+    [
+      "nasa",
+      "Plain-language descriptions of the AU, light-year and parsec and the distance to Alpha Centauri"
+    ],
+    [
+      "esa",
+      "How parallax is used to measure stellar distances"
+    ],
+    [
+      "esa-dist",
+      "Parsec relation to one arcsecond of parallax and the small angle units used by Gaia"
+    ],
+    [
+      "ras-bessel-1838-parallax",
+      "Primary 1838 publication of Bessel's parallax observations of 61 Cygni and his distance estimate"
+    ],
+    [
+      "iau-2015-parsec-resolution",
+      "IAU resolution material for the exact parsec definition and astronomical distance conventions"
+    ],
+    [
+      "jpl-astrodynamic-parameters",
+      "Julian year, speed of light, astronomical unit and one-au light-time values used in mission calculations"
+    ],
+    [
+      "esa-gaia-dr4-parallax-systematics",
+      "Gaia DR4 parallax zero point and systematic-error dependencies on source properties and sky position"
+    ],
+    [
+      "esa-gaia-dr4-formal-uncertainties",
+      "Gaia DR4 formal astrometric uncertainty limitations and typical underestimation factors"
+    ],
+    [
+      "bailer-jones-distance-inference",
+      "Statistical distance inference from parallaxes, including non-positive measurements and prior dependence"
+    ],
+    [
+      "nasa-hubble-distance-ladder",
+      "Geometric parallax calibration, Cepheid variables and Type Ia supernovae in the cosmic distance ladder"
+    ],
+    [
+      "nasa-cosmological-redshift",
+      "Wavelength stretching by cosmic expansion and interpretation of cosmological redshift"
+    ]
+  ],
+  "author": "amiin-abdi"
+}
+---
+Writing the distance to a nearby star in kilometres produces a 14-digit number. Astronomers use units suited to the scale: the **astronomical unit** within the Solar System, and the **light-year** and **parsec** for stars and beyond. This guide shows what each means, how they connect and how some distances are measured.
+
+
+## How astronomical distance measurement developed
+
+For much of history, astronomers could measure the apparent positions of stars far more easily than their distances. The obstacle was the tiny annual change in a nearby star's direction as Earth moves around the Sun. A successful measurement had to separate this parallax shift from atmospheric effects, instrument errors and the star's own motion across the sky.
+
+In 1838, Friedrich Wilhelm Bessel published observations of 61 Cygni in *Monthly Notices of the Royal Astronomical Society*. His Fraunhofer heliometer measurements provided the first widely accepted stellar distance from trigonometric parallax. Friedrich Struve and Thomas Henderson also made important independent parallax measurements around the same period, so the history is best described as a cluster of successful nineteenth-century measurements rather than a single isolated achievement. The original Bessel paper is available in the [Monthly Notices archive](https://academic.oup.com/mnras/article-pdf/4/17/152/3658493/mnras4-0152.pdf).
+
+Later photographic astrometry, the Hipparcos satellite and the Gaia mission greatly increased the number and quality of stellar parallaxes. Space-based instruments avoid much of the image blurring caused by Earth's atmosphere and can repeatedly observe huge samples across the sky. Their catalogues still require calibration models and quality checks: a satellite measurement is not automatically free of systematic error.
+
+This history also explains why the units are linked. The astronomical unit supplies a convenient Solar-System baseline, the parsec turns a one-arcsecond parallax into a distance, and the light-year expresses distance using the defined speed of light and a stated year convention.
+
+## Who needs this information
+Students, teachers, amateur astronomers, science writers and curious readers who meet these units in news and books.
+
+## The units
+- **Kilometre (km):** 1,000 metres, useful for planets, moons and spacecraft.
+- **Astronomical unit (au):** exactly 149,597,870,700 m. It began as roughly the Earth–Sun distance and is now a fixed definition. NASA and many writers use "AU".
+- **Light-year (ly):** the distance light travels in vacuum in one year. With a Julian year of 365.25 days it is 9,460,730,472,580.8 km. It is a **distance**, not a time.
+- **Parsec (pc):** the distance at which 1 au subtends an angle of one arcsecond, as set out by the IAU as 648,000 ÷ π au.
+
+
+The modern astronomical unit is a defined length, not a measurement that changes as Earth's orbit is perturbed. The IAU fixed it at exactly 149,597,870,700 m. NASA JPL lists this value alongside the Julian year and the speed of light in its [Astrodynamic Parameters](https://ssd.jpl.nasa.gov/astro_par.html). The historical phrase “mean Earth–Sun distance” is a useful memory aid, but it should not be treated as a claim that the instantaneous Earth–Sun distance is constant.
+
+The parsec follows from the geometry of a small angle. One arcsecond is 1/3,600 of a degree, or π/648,000 radians. At a distance of one parsec, a transverse baseline of one astronomical unit subtends that angle. Therefore:
+
+$ 1 pc = (648,000 ÷ π) au
+
+This is approximately 206,264.806 au, or 3.08567758 × 10¹³ km. A kiloparsec (kpc) is 1,000 pc; a megaparsec (Mpc) is 1,000,000 pc. These prefixes are useful when describing the Milky Way and distances between galaxies. The [IAU 2015 resolutions](https://www.iau.org/static/resolutions/IAU2015_English.pdf) state the exact parsec relationship, while JPL documents the fixed astronomical-unit value.
+
+The Julian light-year uses a Julian year of exactly 365.25 days. It is not based on the length of a tropical year, a calendar year or the time between two particular equinoxes. Always state the convention when comparing high-precision values from different sources.
+
+$ 1 au = 149,597,870.7 km (exact)
+$ 1 ly = 299,792,458 m/s × 31,557,600 s
+$ 1 pc = 648,000 ÷ π au
+= 299792458*31557600/1000 => 9,460,730,472,580.8
+
+Table: Approximate relationships
+| From | km | au | ly |
+| 1 au | 1.496 × 10⁸ | 1 | 0.0000158 |
+| 1 ly | 9.461 × 10¹² | 63,241 | 1 |
+| 1 pc | 3.086 × 10¹³ | 206,265 | 3.2616 |
+= 9460730472580.8/149597870.7 => 63,241
+= 648000/3.14159265358979 => 206,265
+= 648000/3.14159265358979*149597870.7/9460730472580.8 => 3.2616
+
+@calc Parsecs to light-years and au || pc ; ly ; au || x*3.261564:2 ; x*206264.806:0 || 1,1.3,10,100,1000
+
+## Light travel time
+$ time = distance ÷ speed of light
+
+The speed of light in vacuum is exactly 299,792,458 m/s.
+
+
+For the conventional Julian year, 365.25 days × 86,400 seconds per day gives 31,557,600 seconds. Multiplying this duration by the defined speed of light gives the conventional light-year distance. Because both the speed of light and the Julian-year duration are defined, the numerical result follows from definitions; the number of significant digits used in a particular article should still reflect the purpose of the calculation.
+
+JPL gives the one-way light time across one astronomical unit as about 499.0048 seconds. This is the basis for the familiar “eight minutes and twenty seconds” description of sunlight travel. It is a reference value for exactly one au, not an assertion that Earth's actual distance from the Sun is fixed at one au throughout its orbit.
+
+::: example Sunlight to Earth
+Light crosses 1 au in 149,597,870,700 ÷ 299,792,458 = 499.0 s, about 8 minutes 19 seconds. We see the Sun as it was a little over eight minutes earlier. Earth's actual distance varies during its orbit, so the time varies slightly too.
+= 149597870700/299792458 => 499.0
+:::
+
+::: example A radio delay across the Solar System
+For an illustrative separation of 5 au, a one-way signal takes about 2,495 s, or 41.6 minutes. A round trip takes about 83.2 minutes before any processing time. Real separations change as the bodies move, so mission teams use computed positions for each moment.
+= 5*149597870700/299792458 => 2,495
+= 5*149597870700/299792458/60 => 41.6
+= 10*149597870700/299792458/60 => 83.2
+:::
+
+For comparison, an illustrative Earth–Moon distance of 384,400 km corresponds to about 1.28 light-seconds. The Moon's distance changes through its orbit.
+
+
+### Radio and radar ranging
+
+Distances inside the Solar System can also be determined from the travel time of a radio or radar signal. If a signal is transmitted, reflected or coherently returned by a target, and received again, the measured round-trip light time corresponds to twice the one-way path. In a simplified stationary-target calculation:
+
+$ one-way distance = speed of light × round-trip time ÷ 2
+
+For example, a hypothetical round-trip delay of 600 seconds corresponds to about 89,937,737 km one way before detailed corrections. The division by two is essential: the measured signal travels from the observing station to the target and back. Modern ranging must also account for station and spacecraft motion, clock and instrument delays, the propagation medium, geometry and relativistic effects where required.
+
+Spacecraft navigation combines radio range with Doppler measurements, which track changes in signal frequency and help determine line-of-sight velocity. Mission teams use precise ephemerides and time standards rather than treating the target as stationary. A simple light-time calculation is excellent for understanding scale, but it is not a substitute for an operational navigation solution.
+= 384400000/299792458 => 1.28
+
+## Stars: the light-year and parsec
+NASA gives the distance to the Alpha Centauri system as about 4.3 light-years, which is about 1.32 pc, or about 272,000 au. ESA notes that even the nearest star is about 40 trillion kilometres away.
+
+
+### The cosmic distance ladder
+
+Parallax is geometric and provides an important first rung of the distance ladder, but it becomes difficult when the angle is too small to measure reliably. Astronomers therefore calibrate other methods using objects whose distances can be established more directly, then apply those methods to greater distances.
+
+Cepheid variable stars pulsate in a way that links their pulsation period to their intrinsic luminosity. Once that relationship is calibrated using nearby Cepheids with geometric distance information, the observed brightness of Cepheids in another galaxy can estimate that galaxy's distance. RR Lyrae stars and the tip of the red-giant branch are other useful distance indicators in appropriate stellar populations and environments.
+
+Type Ia supernovae can be observed in much more distant galaxies. After their light curves and colours are standardised, they provide a way to compare intrinsic and observed brightness. Nearby galaxies containing both Cepheids and Type Ia supernovae help connect the calibrations. NASA's [three-step explanation of the Hubble constant measurement](https://science.nasa.gov/asset/hubble/three-steps-to-measuring-the-hubble-constant/) illustrates the parallax-to-Cepheid-to-supernova chain.
+
+The ladder is a network of calibrations, not a single magical ruler. Each rung has measurement uncertainty, population effects and possible systematic errors. If a calibration changes, distances and the inferred expansion rate can change as well. Independent methods, such as geometric maser distances, surface-brightness fluctuations, gravitational-lens time delays and other standardisable candles, provide cross-checks. Researchers compare methods to identify disagreements rather than assuming all distance indicators are interchangeable.
+= 4.3/3.261564 => 1.32
+= round(4.3*63241.077,-3) => 272,000
+
+## Parallax
+As Earth orbits the Sun, a nearby star appears to shift against more distant background objects. Half the total annual shift, using a baseline of 1 au, is the **parallax angle**.
+
+@figure parallax | Parallax geometry, not to scale. The real angle is far smaller than drawn.
+
+$ distance (pc) ≈ 1 ÷ parallax (arcseconds)
+$ distance (pc) ≈ 1,000 ÷ parallax (milliarcseconds)
+
+
+### What the parallax angle represents
+
+Over six months, Earth moves from one side of its orbit to the other. The full observing baseline is approximately 2 au; the conventional parallax angle is half the apparent annual displacement relative to a very distant reference frame. The angle is small because even nearby stars are extremely far away compared with the size of Earth's orbit.
+
+One degree contains 60 arcminutes, and one arcminute contains 60 arcseconds. One arcsecond contains 1,000 milliarcseconds (mas), and one mas contains 1,000 microarcseconds (µas). Unit conversion is therefore critical: a value recorded in mas cannot be inserted into a formula expecting arcseconds without the appropriate factor of 1,000.
+
+Parallax is only one component of a star's apparent motion. Proper motion is the star's angular drift across the sky due to its real motion relative to the Solar System. Radial velocity describes motion along the line of sight and is usually inferred from spectral shifts. Astrometric catalogues model these motions together with parallax so that the annual geometric signal is not confused with a steady drift.
+
+The astronomy converter can help with distance-unit comparisons, the [length converter](/length-converter/) handles the underlying metric lengths, and the [scientific converter](/scientific-converter/) is useful for checking powers of ten in tiny angles and very large distances.
+
+An **arcsecond** is 1/3,600 of a degree. The small-angle formula gives the parsec its simplicity.
+
+::: example Distance from parallax
+A star with measured parallax 20 milliarcseconds is about 1,000 ÷ 20 = 50 pc away, about 163 light-years. A smaller parallax of 4 mas corresponds to about 250 pc. The relationship is inverse: halving parallax doubles distance.
+= 1000/20 => 50
+= 1000/20*3.261564 => 163
+= 1000/4 => 250
+:::
+
+## Uncertainty grows with distance
+::: example Why a small angle error matters
+Suppose a parallax is 2.0 ± 0.2 mas. The naive distance is 500 pc, while the interval ends give about 455 and 556 pc. The range is asymmetric around 500 because distance is the reciprocal of parallax. When relative uncertainty is large, simply inverting the measured parallax gives a biased estimate, so astronomers use statistical methods.
+
+
+### Why statistical distance estimates are sometimes needed
+
+The reciprocal relation makes the uncertainty in distance non-linear. A symmetric parallax interval does not become a symmetric distance interval. In addition, a measured parallax can be zero or negative when the true signal is small compared with measurement noise. A negative measured parallax is not a negative physical distance; it is a possible outcome of a noisy estimate centred near zero.
+
+For a simple illustration, a measured parallax of 0.5 ± 0.2 mas has a reciprocal central value of 2,000 pc. Inverting the one-standard-deviation endpoints gives approximately 1,429 pc at 0.7 mas and 3,333 pc at 0.3 mas. This interval is strongly asymmetric, and it is not automatically a statistically valid confidence or credible interval for distance.
+
+A more complete approach treats distance as an inference problem. In simplified notation, the posterior probability of a distance is proportional to the parallax likelihood multiplied by a distance prior. The likelihood describes how probable the measured parallax is for a proposed distance, including the measurement uncertainty and any justified zero-point treatment. The prior describes what distances are plausible for the selected population and direction in the Galaxy. Selection effects and the source catalogue's observing limits can also matter.
+
+Bailer-Jones explains why direct inversion becomes unreliable when fractional parallax errors are large, and how priors can produce physically meaningful distance distributions even for non-positive measured parallaxes. His [2015 tutorial paper](https://iopscience.iop.org/article/10.1086/683116) is a useful introduction. For a scientific result, report the method, prior, catalogue release and uncertainty interval rather than presenting 1/p as though it were always an exact distance.
+= 1000/2 => 500
+= 1000/2.2 => 455
+= 1000/1.8 => 556
+:::
+
+ESA's Gaia mission measures positions with microarcsecond-level precision for many stars; precision depends strongly on brightness and other factors. For much more distant objects, other techniques are used, such as standard candles whose true brightness is inferred, and for very distant galaxies, redshift combined with a cosmological model. NASA notes that redshift describes how light has been stretched by expansion. At cosmological scales, "distance" has more than one definition, and a light-travel time is not simply the present separation.
+
+
+### Different meanings of cosmological distance
+
+For nearby objects, a distance in kilometres, au, light-years or parsecs usually describes a spatial separation in a familiar geometric sense. In an expanding universe, several distance measures are useful because the scale of space changes while light travels. A report should identify which quantity it uses.
+
+- **Lookback time** is the time elapsed between emission of the light and its arrival at the observer. It is a time, not a distance.
+- **Comoving distance** factors out the overall cosmic expansion. In the ideal homogeneous model, a galaxy following the Hubble flow has a fixed comoving coordinate.
+- **Proper distance** is the physical separation measured at a specified cosmic time. “Present-day distance” often refers to proper distance at the current epoch.
+- **Luminosity distance** is defined through the relationship between intrinsic luminosity and observed flux. It is useful when interpreting the brightness of standard candles.
+- **Angular-diameter distance** relates an object's physical transverse size to its observed angular size. It is used for objects whose apparent angular extent is measured.
+
+These measures need not have the same numerical value for a distant galaxy. Multiplying the lookback time by the speed of light gives a light-travel distance, but it does not generally give the galaxy's present proper distance because space expanded during the journey.
+
+Cosmological redshift is commonly written as z = (observed wavelength − emitted wavelength) ÷ emitted wavelength. For light travelling through an expanding universe, the wavelength is stretched along with the scale factor of space. At small redshift, a simplified Hubble-law approximation can be useful, but at larger redshift the relationship between redshift and each distance measure depends on the cosmological model and its parameters. Peculiar velocities also affect nearby galaxies, so a redshift alone is not a universal distance converter.
+
+NASA's [Hubble cosmological-redshift explanation](https://science.nasa.gov/mission/hubble/science/science-behind-the-discoveries/hubble-cosmological-redshift/) describes how expansion stretches light and why redshift is used to study distant galaxies. Use a cosmology calculator or a published model when a model-dependent distance is required; do not treat redshift as a fixed unit conversion.
+
+
+### Reading Gaia astrometry with its uncertainties
+
+A catalogue parallax is an estimate produced by a measurement and calibration model. The quoted formal uncertainty describes the uncertainty within that model; it does not necessarily include every systematic effect. Users should check the data-release documentation, the astrometric solution type, quality flags, source brightness and colour, and whether the source is single or may have unresolved companions or other complexity.
+
+The Gaia Data Release 4 documentation, release 1.0, describes two limitations that matter when turning catalogue parallaxes into distances. First, its formal astrometric uncertainties are generally underestimated by a moderate factor, usually around 1.05 to 1.3. The documentation does not prescribe one universal correction for all applications; researchers must decide how to handle the uncertainty for their sample and scientific model. See [Gaia DR4 formal uncertainties](https://gea.esac.esa.int/archive/documentation/GDR4/Data_processing/chap_cu3ast/sec_cu3ast_results/sec_cu3ast_form.html).
+
+Second, Gaia DR4 has parallax systematics. The median parallax of a large quasar reference sample gives a global offset of about −46 µas in the documentation's simple zero-point diagnostic. This is a sample-level summary, not a correction that should automatically be added to or subtracted from every star. The parallax bias varies with source magnitude, colour, sky position and local environment. The release provides a tentative parallax-bias estimate for users to assess, but a source-specific analysis is still necessary. See [Gaia DR4 systematic errors](https://gea.esac.esa.int/archive/documentation/GDR4/Data_processing/chap_cu3ast/sec_cu3ast_results/sec_cu3ast_syst.html).
+
+A sensible workflow is to record the catalogue release and source identifier, inspect the astrometric quality information, understand the parallax zero-point model used, and preserve the published uncertainty. Do not report a distance to many decimal places merely because a catalogue column contains many digits. Formal precision, systematic accuracy and the precision of a derived distance are different things.
+
+## Speeds and travel times
+Distance units become intuitive when converted to travel time at a stated speed. Imagine a constant, illustrative 17 km/s, with no acceleration, gravity or orbital motion. Covering 1 au would take about 8.8 million seconds, roughly 102 days. Covering 4.3 light-years at that speed would take about 76,000 years. These figures are a thought experiment about scale, not a description of any real trajectory: spacecraft follow curved paths, their speed changes, and their targets move.
+= 149597870.7/17/86400 => 102
+= round(4.3*9460730472580.8/17/31557600,-3) => 76,000
+
+$ travel time = distance ÷ speed
+
+Notice the unit handling. Divide kilometres by kilometres per second to get seconds, then divide by 86,400 for days or 31,557,600 for Julian years.
+
+## Angles that set the scale
+Astronomers measure the apparent size of objects and the separation between them as angles. For a small angle, physical size is approximately distance times the angle in radians. In convenient units, an angle of one arcsecond at a distance of one parsec spans one au. By extension, an angle in arcseconds multiplied by a distance in parsecs gives a transverse size in au.
+
+$ size (au) ≈ angle (arcsec) × distance (pc)
+
+
+The underlying small-angle relation is physical transverse size ≈ distance × angle in radians. It assumes the angle is small and the size is perpendicular to the line of sight. If the angle is measured in arcseconds and the distance in parsecs, the convenient numerical relation gives size in au. This is a projected size: depth along the line of sight is not measured by the angular extent alone.
+
+For example, an object spanning 0.02 arcseconds at 100 pc has a projected transverse size of about 2 au. If the same angular size is measured at 1,000 pc, the projected size is about 20 au. The result is only as reliable as the angular measurement, distance estimate and assumption that the chosen feature really marks the object's physical boundary.
+
+The [speed converter](/speed-converter/) can help compare signal speeds and the [time converter](/time-converter/) can help express light-travel intervals in seconds, minutes, days or years. Use the astronomy converter for the astronomical distance units themselves.
+
+::: example Separation of a pair
+Two objects appear 0.5 arcseconds apart at an assumed distance of 40 pc. Their separation across our line of sight is about 20 au. Their true separation could be larger, because this method does not show how far apart they are along the line of sight. Physical association also needs evidence beyond looking close in the sky.
+= 0.5*40 => 20
+:::
+
+## Reading distances in news and sources
+Check which quantity is being reported. A press article may round a catalogue value, convert parsecs to light-years and then add digits that the measurement does not support. A converted figure of 3,261.564 light-years from a source's "1,000 parsecs" suggests far more precision than a rounded kiloparsec carries; "about 3,300 light-years" is honest. For research or coursework, cite the catalogue or paper, its release and the method. Values for particular stars are revised as observations improve, so older books may differ from newer databases without either one having made a conversion error.
+
+## Choosing a unit
+Table: Typical unit choices
+| Context | Usual unit |
+| Satellites and moons | km |
+| Planets and spacecraft | au or km |
+| Nearby stars | ly or pc |
+| Across a galaxy | kpc (1,000 pc) |
+| Between galaxies | Mpc (1,000,000 pc) |
+
+Public writing often uses light-years because they connect to travel time. Research papers often use parsecs because they connect directly to parallax. State the unit every time.
+
+
+For larger structures, astronomers often use kiloparsecs for the scale of a galaxy and megaparsecs for distances between galaxies. A gigaparsec (Gpc) is 1,000 Mpc and appears in cosmology. Prefixes make the values easier to read, but the prefix does not change the underlying distance definition. The [scientific converter](/scientific-converter/) and SI-prefix guide can help check powers of ten when moving between pc, kpc and Mpc. Use the [astronomy converter](/astronomy-converter/) for the astronomical distance units themselves.
+
+A useful reporting habit is to put the number, unit and method together: for example, “a parallax-based distance estimate of 50 pc, using the stated catalogue release and distance prior.” For a cosmological result, include the distance definition and cosmological parameters. A number without those details may be impossible to compare fairly with another publication.
+
+## Scale models
+At a scale where 1 au is 1 metre, 1 light-year is about 63.2 km, and Alpha Centauri at 4.3 ly is about 272 km away. Models like this help make the gaps between stars intuitive; planet sizes at the same scale would be tiny.
+= 63241.077/1000 => 63.2
+= 4.3*63241.077/1000 => 272
+
+## Accuracy and common mistakes
+Defined factors are exact, but measured distances carry uncertainty that is usually much larger than conversion rounding. Report only digits supported by the source. Common mistakes:
+- Treating a light-year as a unit of time.
+- Mixing au and ly, which differ by a factor of about 63,000.
+- Using total annual angular shift in place of parallax.
+- Forgetting to convert milliarcseconds before using 1 ÷ p.
+- Giving a distance to many decimals without a source.
+
+## Frequently asked questions
+### How many light-years is one parsec?
+About 3.26 ly.
+
+### Is the au the average Earth–Sun distance?
+It was historically linked to that distance. It is now defined as exactly 149,597,870,700 m.
+
+### Why not use km for everything?
+You can, but the numbers become unwieldy. Scientific notation helps; see [SI prefixes](/si-prefixes-scientific-notation-guide.html).
+
+### Do we see stars as they are now?
+No. Light from a star 100 light-years away left about 100 years ago, ignoring relative motion and cosmological effects.

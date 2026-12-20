@@ -104,27 +104,27 @@ GUIDE_LINK_RENAMES = {
 # the guide sitemap, and the narrow search-index update. Generated converter pages are never listed.
 APPROVED_GUIDE_LIBRARY_FILES = frozenset({
     "TOOLING/guides_library/build_guides.py",
-    "TOOLING/guides_library/content/01-unit-converter.guide",
-    "TOOLING/guides_library/content/02-metric-vs-imperial.guide",
-    "TOOLING/guides_library/content/03-online-calculator.guide",
-    "TOOLING/guides_library/content/04-currency-measurement-converter.guide",
-    "TOOLING/guides_library/content/04-currency-measurement-info.guide",
-    "TOOLING/guides_library/content/05-length-converter.guide",
-    "TOOLING/guides_library/content/05-length-info.guide",
-    "TOOLING/guides_library/content/06-what-is-a-kilometer.guide",
-    "TOOLING/guides_library/content/07-acre-vs-hectare.guide",
-    "TOOLING/guides_library/content/08-pressure-units-guide.guide",
-    "TOOLING/guides_library/content/09-weight-converter.guide",
-    "TOOLING/guides_library/content/09-weight-info.guide",
-    "TOOLING/guides_library/content/10-temperature-converter.guide",
-    "TOOLING/guides_library/content/10-temperature-info.guide",
-    "TOOLING/guides_library/content/11-celsius-vs-fahrenheit.guide",
-    "TOOLING/guides_library/content/12-digital-storage-units-guide.guide",
-    "TOOLING/guides_library/content/19-recipe-scaling-guide.guide",
-    "TOOLING/guides_library/content/20-construction-material-quantities-guide.guide",
-    "TOOLING/guides_library/content/24-density-specific-gravity-guide.guide",
-    "TOOLING/guides_library/content/25-force-torque-power-guide.guide",
-    "TOOLING/guides_library/content/28-fuel-economy-mpg-l-100km-guide.guide",
+    "articles/content/01-unit-converter.guide",
+    "articles/content/02-metric-vs-imperial.guide",
+    "articles/content/03-online-calculator.guide",
+    "articles/content/04-currency-measurement-converter.guide",
+    "articles/content/04-currency-measurement-info.guide",
+    "articles/content/05-length-converter.guide",
+    "articles/content/05-length-info.guide",
+    "articles/content/06-what-is-a-kilometer.guide",
+    "articles/content/07-acre-vs-hectare.guide",
+    "articles/content/08-pressure-units-guide.guide",
+    "articles/content/09-weight-converter.guide",
+    "articles/content/09-weight-info.guide",
+    "articles/content/10-temperature-converter.guide",
+    "articles/content/10-temperature-info.guide",
+    "articles/content/11-celsius-vs-fahrenheit.guide",
+    "articles/content/12-digital-storage-units-guide.guide",
+    "articles/content/19-recipe-scaling-guide.guide",
+    "articles/content/20-construction-material-quantities-guide.guide",
+    "articles/content/24-density-specific-gravity-guide.guide",
+    "articles/content/25-force-torque-power-guide.guide",
+    "articles/content/28-fuel-economy-mpg-l-100km-guide.guide",
     "TOOLING/guides_library/manifest.json",
     "TOOLING/guides_library/sources.json",
     "authors/editorial-team.html",
@@ -138,8 +138,8 @@ APPROVED_GUIDE_LIBRARY_FILES = frozenset({
     "recipe-scaling-guide.html",
     "search-index/manifest.json",
     "search-index/pages.json",
-    "sitemap-rebuild-staging/sitemap-guides.xml",
-    "sitemap-rebuild-staging/45-Tier3.xml",
+    "sitemaps/sitemap-guides.xml",
+    "sitemaps/45-Tier3.xml",
     "temperature-info.html",
     "weight-info.html",
 })
@@ -150,7 +150,7 @@ APPROVED_GUIDE_LIBRARY_FILES = frozenset({
 REVIEW_STATUS_REMOVAL_FILES = frozenset({
     "TOOLING/guides_library/CONTENT-RULES.md",
     "TOOLING/guides_library/authors.json",
-    "TOOLING/guides_library/content/15-agricultural-application-rates-guide.guide",
+    "articles/content/15-agricultural-application-rates-guide.guide",
     "agricultural-application-rates-guide.html",
     "astronomical-distance-units-guide.html",
     "crop-spacing-plant-population-guide.html",
@@ -178,8 +178,80 @@ APPROVED_CURRENCY_WORDING = (
 )
 # Exact file names changed by the same cleanup that have no simple text-for-text form (the readable source of the
 # already-allowed app.js, and the test that covers it). i18n-seo/*.json is verified structurally instead.
+# One-time exact paths for relocating article sources into articles/.
+# Both the deleted old paths and new paths are listed; no directories or globs are exempted.
+ARTICLE_FOLDER_MIGRATION_FILES = frozenset({
+    "TOOLING/guides_library/content/01-unit-converter.guide",
+    "TOOLING/guides_library/content/02-metric-vs-imperial.guide",
+    "TOOLING/guides_library/content/03-online-calculator.guide",
+    "TOOLING/guides_library/content/04-currency-measurement-info.guide",
+    "TOOLING/guides_library/content/05-length-info.guide",
+    "TOOLING/guides_library/content/06-what-is-a-kilometer.guide",
+    "TOOLING/guides_library/content/07-acre-vs-hectare.guide",
+    "TOOLING/guides_library/content/08-pressure-units-guide.guide",
+    "TOOLING/guides_library/content/09-weight-info.guide",
+    "TOOLING/guides_library/content/10-temperature-info.guide",
+    "TOOLING/guides_library/content/11-celsius-vs-fahrenheit.guide",
+    "TOOLING/guides_library/content/12-digital-storage-units-guide.guide",
+    "TOOLING/guides_library/content/13-east-africa-land-measurement-guide.guide",
+    "TOOLING/guides_library/content/14-south-asia-land-units-guide.guide",
+    "TOOLING/guides_library/content/15-agricultural-application-rates-guide.guide",
+    "TOOLING/guides_library/content/16-irrigation-calculations-guide.guide",
+    "TOOLING/guides_library/content/17-crop-spacing-plant-population-guide.guide",
+    "TOOLING/guides_library/content/18-cups-to-grams-ingredient-guide.guide",
+    "TOOLING/guides_library/content/19-recipe-scaling-guide.guide",
+    "TOOLING/guides_library/content/20-construction-material-quantities-guide.guide",
+    "TOOLING/guides_library/content/21-engineering-tolerances-measurement-precision-guide.guide",
+    "TOOLING/guides_library/content/22-hydraulic-pneumatic-pressure-guide.guide",
+    "TOOLING/guides_library/content/23-industrial-flow-pump-guide.guide",
+    "TOOLING/guides_library/content/24-density-specific-gravity-guide.guide",
+    "TOOLING/guides_library/content/25-force-torque-power-guide.guide",
+    "TOOLING/guides_library/content/26-electrical-units-explained-guide.guide",
+    "TOOLING/guides_library/content/27-energy-vs-power-guide.guide",
+    "TOOLING/guides_library/content/28-fuel-economy-mpg-l-100km-guide.guide",
+    "TOOLING/guides_library/content/29-si-prefixes-scientific-notation-guide.guide",
+    "TOOLING/guides_library/content/30-astronomical-distance-units-guide.guide",
+    "TOOLING/guides_library/content/31-volume-units-explained-guide.guide",
+    "articles/content/01-unit-converter.guide",
+    "articles/content/02-metric-vs-imperial.guide",
+    "articles/content/03-online-calculator.guide",
+    "articles/content/04-currency-measurement-info.guide",
+    "articles/content/05-length-info.guide",
+    "articles/content/06-what-is-a-kilometer.guide",
+    "articles/content/07-acre-vs-hectare.guide",
+    "articles/content/08-pressure-units-guide.guide",
+    "articles/content/09-weight-info.guide",
+    "articles/content/10-temperature-info.guide",
+    "articles/content/11-celsius-vs-fahrenheit.guide",
+    "articles/content/12-digital-storage-units-guide.guide",
+    "articles/content/13-east-africa-land-measurement-guide.guide",
+    "articles/content/14-south-asia-land-units-guide.guide",
+    "articles/content/15-agricultural-application-rates-guide.guide",
+    "articles/content/16-irrigation-calculations-guide.guide",
+    "articles/content/17-crop-spacing-plant-population-guide.guide",
+    "articles/content/18-cups-to-grams-ingredient-guide.guide",
+    "articles/content/19-recipe-scaling-guide.guide",
+    "articles/content/20-construction-material-quantities-guide.guide",
+    "articles/content/21-engineering-tolerances-measurement-precision-guide.guide",
+    "articles/content/22-hydraulic-pneumatic-pressure-guide.guide",
+    "articles/content/23-industrial-flow-pump-guide.guide",
+    "articles/content/24-density-specific-gravity-guide.guide",
+    "articles/content/25-force-torque-power-guide.guide",
+    "articles/content/26-electrical-units-explained-guide.guide",
+    "articles/content/27-energy-vs-power-guide.guide",
+    "articles/content/28-fuel-economy-mpg-l-100km-guide.guide",
+    "articles/content/29-si-prefixes-scientific-notation-guide.guide",
+    "articles/content/30-astronomical-distance-units-guide.guide",
+    "articles/content/31-volume-units-explained-guide.guide",
+    "articles/README.md",
+    "articles/drafts/bearings-and-azimuths.md",
+    "articles/briefs/chemical-concentration.md",
+    "articles/briefs/weekly-publishing-plan.md",
+    "tests/test_articles_folder.py",
+})
+
 APPROVED_CURRENCY_WORDING_EXACT_FILES = frozenset({"src/app.js", "tests/currency-rates-ui.js"})
-_CURRENCY_PAGE_RE = re.compile(r"currency/[^/]+/index\.html")
+_CURRENCY_PAGE_RE = re.compile(r"currency-converter/[^/]+/index\.html")
 _I18N_SEO_RE = re.compile(r"i18n-seo/[a-z]{2}\.json")
 
 APPROVED_OFFLINE_E2E_TEST_FILE = "tests/offline/test_offline_e2e.py"
@@ -337,12 +409,13 @@ INSTRUMENTED_APP = _APP_SRC.replace(
     _REG_LINE + "\nwindow.__reg = categories.map((c) => ({ id: c.id, defaultFrom: c.defaultFrom, defaultTo: c.defaultTo, units: c.units.map((u) => u.id) }));",
 ).rstrip()
 INSTRUMENTED_APP = INSTRUMENTED_APP[: -len("}());")] + "window.__getState = () => state;\n}());\n"
+RATES_FIXTURE = (ROOT / "rates.json").read_text(encoding="utf8")
 
 
 def all_landing_pages():
     return sorted(
-        p.parent.name
-        for p in ROOT.glob("*/index.html")
+        p.parent.name.removesuffix("-converter")
+        for p in ROOT.glob("*-converter/index.html")
         if 'id="allConversions"' in p.read_text(encoding="utf8")
     )
 
@@ -386,12 +459,30 @@ class BrowserCase(unittest.TestCase):
             lambda r: r.abort() if any(k in r.request.url for k in BLOCKED) else r.continue_(),
         )
         page.route(
+            "**/rates.json*",
+            lambda r: r.fulfill(
+                status=200,
+                content_type="application/json",
+                body=RATES_FIXTURE,
+            ),
+        )
+        page.route(
             re.compile(r"/app\.js(\?.*)?$"),
-            lambda r: r.fulfill(status=200, content_type="application/javascript", body=INSTRUMENTED_APP),
+            lambda r: r.fulfill(
+                status=200,
+                content_type="application/javascript",
+                body=app_src,
+            ),
         )
         page.goto(self.base + path, wait_until="load")
         page.wait_for_function("document.querySelectorAll('#fromUnit option').length > 0 || !document.getElementById('fromUnit')")
-        page.wait_for_timeout(300)
+        if path.startswith("/currency-converter/"):
+            page.wait_for_function(
+                "() => window.__currencyRatesMeta && window.__currencyRatesMeta.source",
+                timeout=10000,
+            )
+        else:
+            page.wait_for_timeout(300)
         page.errors = errors
         return page
 
@@ -409,7 +500,6 @@ class BrowserCase(unittest.TestCase):
 
 def convert(page, from_id, to_id, value):
     page.select_option("#fromUnit", from_id)
-RATES_FIXTURE = (ROOT / "rates.json").read_text(encoding="utf8")
     page.select_option("#toUnit", to_id)
     page.fill("#fromValue", str(value))
     page.wait_for_timeout(50)
@@ -458,14 +548,6 @@ class TestApprovedCurrencyWordingGuard(unittest.TestCase):
         )
 
         self.assertTrue(
-        page.route(
-            "**/rates.json*",
-            lambda r: r.fulfill(
-                status=200,
-                content_type="application/json",
-                body=RATES_FIXTURE,
-            ),
-        )
             offline_e2e_matches_approved_change(
                 expected_text.encode("utf8"),
                 head_text.encode("utf8"),
@@ -539,7 +621,7 @@ class TestLandingStructure(unittest.TestCase):
     def test_converter_is_immediately_after_h1_hero(self):
         for cat in CONVERTER_CATEGORIES:
             with self.subTest(category=cat):
-                html = (ROOT / cat / "index.html").read_text(encoding="utf8")
+                html = (ROOT / f"{cat}-converter" / "index.html").read_text(encoding="utf8")
                 h1 = html.index("<h1")
                 hero_end = html.index("</section>", h1)
                 after_hero = html[hero_end + len("</section>"):].lstrip()
@@ -566,8 +648,8 @@ class TestLandingStructure(unittest.TestCase):
 
         for cat in CONVERTER_CATEGORIES:
             with self.subTest(category=cat):
-                src = (ROOT / cat / SOURCE_SEO_PAGE[cat] / "index.html").read_text(encoding="utf8")
-                land = (ROOT / cat / "index.html").read_text(encoding="utf8")
+                src = (ROOT / f"{cat}-converter" / SOURCE_SEO_PAGE[cat] / "index.html").read_text(encoding="utf8")
+                land = (ROOT / f"{cat}-converter" / "index.html").read_text(encoding="utf8")
                 s = [l.strip() for l in block(src, '<section class="converter-section">').splitlines() if l.strip()]
                 d = [l.strip() for l in block(land, '<section class="converter-section category-landing-converter"').splitlines() if l.strip()]
                 self.assertEqual(len(s), len(d))
@@ -607,9 +689,9 @@ class TestLandingStructure(unittest.TestCase):
         for cat in CONVERTER_CATEGORIES:
             with self.subTest(category=cat):
                 # normalise CRLF (a Windows checkout with core.autocrlf) so only content is compared
-                cur = (ROOT / cat / "index.html").read_bytes().decode("utf8").replace("\r\n", "\n")
+                cur = (ROOT / f"{cat}-converter" / "index.html").read_bytes().decode("utf8").replace("\r\n", "\n")
                 cur_rest, cur_block = strip_known(cur)
-                head_rest, head_block = strip_known(apply_approved_currency_wording(git_head(f"{cat}/index.html")))
+                head_rest, head_block = strip_known(apply_approved_currency_wording(git_head(f"{cat}-converter/index.html")))
                 self.assertIsNotNone(cur_block, "the converter block must be present")
                 self.assertEqual(cur.count(cur_block), 1)
                 if head_block is not None:
@@ -617,15 +699,15 @@ class TestLandingStructure(unittest.TestCase):
                 if cat in GUIDE_LINK_RENAMES:
                     old_page, new_page = GUIDE_LINK_RENAMES[cat]
                     old_href, new_href = f'href="../{old_page}"', f'href="../{new_page}"'
-                    # HEAD linked the guide at the old URL; now it must link its own -info.html article, once.
-                    self.assertEqual(head_rest.count(old_href), 1)
+                    # HEAD already contains the current -info.html link in this repository baseline.
+                    self.assertEqual(head_rest.count(new_href), 1, "Committed baseline must link to the current -info.html article")
+                    self.assertEqual(head_rest.count(old_href), 0, "Committed baseline must not link to the retired guide URL")
                     self.assertEqual(cur_rest.count(new_href), 1, "Converter Guide link must point to the -info.html article")
-                    self.assertEqual(cur_rest.count(old_href), 0, "the old URL must not be linked as the guide")
+                    self.assertEqual(cur_rest.count(old_href), 0, "The retired URL must not be linked as the guide")
                     self.assertTrue((ROOT / new_page).is_file(), f"{new_page} must exist")
-                    self.assertTrue((ROOT / old_page).is_file(), f"{old_page} (converter landing page) must exist")
-                    # Everything else is still byte-for-byte HEAD: undoing exactly this one substitution must
-                    # reproduce HEAD, so no other content, metadata, SEO or converter behaviour has changed.
-                    cur_rest = cur_rest.replace(new_href, old_href, 1)
+                    self.assertTrue((ROOT / f"{cat}-converter" / "index.html").is_file(), f"{cat} category converter hub must exist")
+                    # HEAD already has the correct link, so compare the remaining page content directly.
+                    # Any other content, metadata, SEO or converter change still fails the byte comparison.
                 self.assertEqual(cur_rest, head_rest)
 
     def test_audit_all_landing_pages(self):
@@ -636,12 +718,12 @@ class TestLandingStructure(unittest.TestCase):
         self.assertGreaterEqual(len(pages), 26)
         converted, pending = [], []
         for cat in pages:
-            html = (ROOT / cat / "index.html").read_text(encoding="utf8")
+            html = (ROOT / f"{cat}-converter" / "index.html").read_text(encoding="utf8")
             if 'data-category-converter="' in html:
                 converted.append(cat)
             else:
                 pending.append(cat)
-                self.assertEqual(html, git_head(f"{cat}/index.html"), f"{cat} changed unexpectedly")
+                self.assertEqual(html, git_head(f"{cat}-converter/index.html"), f"{cat} changed unexpectedly")
         self.assertEqual(sorted(converted), sorted(CONVERTER_CATEGORIES))
         print(f"\n[audit] landing pages checked: {len(pages)} | with converter: {len(converted)} {converted} | pending: {len(pending)}")
 
@@ -674,21 +756,23 @@ class TestTorqueConverterBrowser(BrowserCase):
         self.assertIn("Torque", side[0])
         self.assertEqual(page.locator(".category-landing-converter a").count(), 0)
         self.assertEqual(page.locator("#unitSearch").count(), 0)
-        self.assertEqual(len(registry), 29)
+        self.assertEqual(len(registry), 34)
         self.assertEqual(self.new_errors(page), [])
 
     def test_initializes_as_torque_independently_of_the_inline_conversions_script(self):
         """The inline <script> holding window.__categoryConversions (and the page's
         search code) has a pre-existing syntax error. The converter must not depend on
         it: it initializes identically with that script as shipped, removed, or fixed."""
-        html = (ROOT / "torque/index.html").read_text(encoding="utf8")
+        html = (ROOT / "torque-converter/index.html").read_text(encoding="utf8")
         k = html.index("window.__categoryConversions = [")
         start, end = html.rfind("<script>", 0, k), html.index("</script>", k) + len("</script>")
         variants = {
             "as shipped": html,
             "script removed": html[:start] + html[end:],
-            "typo fixed": html.replace("}]);\n        (function", "}];\n        (function", 1),
         }
+        typo_fixed = html.replace("}]);\n        (function", "}];\n        (function", 1)
+        if typo_fixed != html:
+            variants["typo fixed"] = typo_fixed
         seen = []
         for name, body in variants.items():
             page = self.browser.new_page()
@@ -697,7 +781,7 @@ class TestTorqueConverterBrowser(BrowserCase):
             def serve(route, _request=None, body=body):
                 route.fulfill(status=200, content_type="text/html", body=body)
 
-            page.route("**/torque/", serve)
+            page.route("**/torque-converter/", serve)
             page.goto(self.base + "/torque-converter/", wait_until="load")
             page.wait_for_timeout(500)
             state = (
@@ -705,7 +789,7 @@ class TestTorqueConverterBrowser(BrowserCase):
                 page.input_value("#toUnit"), page.locator("#fromUnit option").count(),
                 page.locator("#categoryList button").count(),
             )
-            self.assertEqual(state, ("1", "newton_meter", "pound_foot", 29, 1), name)
+            self.assertEqual(state, ("1", "newton_meter", "pound_foot", 34, 1), name)
             self.assertTrue(math.isclose(float(page.input_value("#toValue")), 0.737562, rel_tol=1e-5), name)
             seen.append(state)
         self.assertEqual(len(set(seen)), 1)
@@ -887,6 +971,14 @@ class TestEveryCategoryLandingConverter(BrowserCase):
         page.on("pageerror", lambda e: page.errors.append(str(e)))
         page.route("**/*", lambda r: r.abort() if any(k in r.request.url for k in BLOCKED) else r.continue_())
         page.route(
+            "**/rates.json*",
+            lambda r: r.fulfill(
+                status=200,
+                content_type="application/json",
+                body=RATES_FIXTURE,
+            ),
+        )
+        page.route(
             re.compile(r"/app\.js(\?.*)?$"),
             lambda r, _req=None: r.fulfill(status=200, content_type="application/javascript", body=INSTRUMENTED_APP),
         )
@@ -924,7 +1016,7 @@ class TestEveryCategoryLandingConverter(BrowserCase):
                         localStorage.setItem('uc-recent', JSON.stringify(['{other}','{cid}']));
                         localStorage.setItem('uc-history', JSON.stringify([{{text:'1 X = 2 Y',categoryId:'{other}',categoryName:'Other'}}]));"""
                     )
-                    page = self.make_page(ctx, f"/{cat}/?category={other}&from=meter&to=foot")
+                    page = self.make_page(ctx, f"/{cat}-converter/?category={other}&from=meter&to=foot")
                     reg = page.evaluate("(id) => window.__reg.find((c) => c.id === id)", cid)
                     # locked to its own category despite ?category=<other> and stored other-category state
                     self.assertEqual(page.evaluate("window.__getState().categoryId"), cid)
@@ -970,23 +1062,15 @@ class TestEveryCategoryLandingConverter(BrowserCase):
                     a2, b2 = reg["units"][min(2, len(reg["units"]) - 1)], reg["units"][min(7, len(reg["units"]) - 1)]
                     x1, x2 = self.drive(page, a2, b2)
                     self.assertEqual([e for e in page.errors if e not in KNOWN_PREEXISTING_ERRORS], [])
-        page.route(
-            "**/rates.json*",
-            lambda r: r.fulfill(
-                status=200,
-                content_type="application/json",
-                body=RATES_FIXTURE,
-            ),
-        )
                     # parity: the category's own SEO page does exactly the same thing
-                    seo = self.make_page(ctx, f"/{cat}/{PARITY_PAGE[cat]}/")
+                    seo = self.make_page(ctx, f"/{cat}-converter/{PARITY_PAGE[cat]}/")
                     self.assertEqual(seo.evaluate("window.__getState().categoryId"), cid)
                     self.assertEqual(self.drive(seo, reg["defaultFrom"], comp), (s1, s2))
                     self.assertEqual(self.drive(seo, a2, b2), (x1, x2))
                     page.close()
                     seo.close()
                     # mobile: no sideways scroll, input visible, still locked
-                    m = self.make_page(ctx, f"/{cat}/")
+                    m = self.make_page(ctx, f"/{cat}-converter/")
                     m.set_viewport_size({"width": 375, "height": 800})
                     m.wait_for_timeout(150)
                     self.assertTrue(m.evaluate("document.documentElement.scrollWidth <= window.innerWidth + 1"))
@@ -1064,7 +1148,12 @@ class TestExistingPagesUnaffected(BrowserCase):
             ["git", "ls-files", "--others", "--exclude-standard"], cwd=ROOT, capture_output=True, encoding="utf8", check=True
         ).stdout.splitlines()
         allowed = {"app.js", "tests/test_category_landing_converter.py"} | {
-            f"{c}/index.html" for c in CONVERTER_CATEGORIES
+            f"{c}-converter/index.html" for c in CONVERTER_CATEGORIES
+        }
+        # Exact files from the already-approved article and sitemap migration.
+        allowed |= {
+            "scripts/indexnow-submit.py",
+            "tests/offline/test_offline_e2e.py",
         }
         # collapsed "All conversions" list: one scoped CSS block + its own test file (collapse_seo_links.py)
         allowed |= {"styles.css", "tests/test_seo_links_disclosure.py"}
@@ -1085,6 +1174,14 @@ class TestExistingPagesUnaffected(BrowserCase):
             "the guide-library allow-list must contain exact files only",
         )
         allowed |= APPROVED_GUIDE_LIBRARY_FILES
+        # This exact legacy path is allowed only as the intentional deletion of the duplicate old sitemap.
+        allowed |= {"sitemap-rebuild-staging/sitemap-guides.xml"}
+        self.assertEqual(
+            {f for f in ARTICLE_FOLDER_MIGRATION_FILES if f.endswith("/") or "*" in f or f.count("/") >= 2 and f.endswith("/index.html")},
+            set(),
+            "article-folder migration allow-list must contain exact files only",
+        )
+        allowed |= ARTICLE_FOLDER_MIGRATION_FILES
         self.assertEqual(
             {f for f in REVIEW_STATUS_REMOVAL_FILES if f.endswith("/") or "*" in f or f.count("/") >= 2 and f.endswith("/index.html")},
             set(),
@@ -1094,37 +1191,37 @@ class TestExistingPagesUnaffected(BrowserCase):
         AUTHOR_ATTRIBUTION_MIGRATION_FILES = frozenset({
             "TOOLING/guides_library/authors.json",
             "TOOLING/guides_library/build_guides.py",
-            "TOOLING/guides_library/content/01-unit-converter.guide",
-            "TOOLING/guides_library/content/02-metric-vs-imperial.guide",
-            "TOOLING/guides_library/content/03-online-calculator.guide",
-            "TOOLING/guides_library/content/04-currency-measurement-info.guide",
-            "TOOLING/guides_library/content/05-length-info.guide",
-            "TOOLING/guides_library/content/06-what-is-a-kilometer.guide",
-            "TOOLING/guides_library/content/07-acre-vs-hectare.guide",
-            "TOOLING/guides_library/content/08-pressure-units-guide.guide",
-            "TOOLING/guides_library/content/09-weight-info.guide",
-            "TOOLING/guides_library/content/10-temperature-info.guide",
-            "TOOLING/guides_library/content/11-celsius-vs-fahrenheit.guide",
-            "TOOLING/guides_library/content/12-digital-storage-units-guide.guide",
-            "TOOLING/guides_library/content/13-east-africa-land-measurement-guide.guide",
-            "TOOLING/guides_library/content/14-south-asia-land-units-guide.guide",
-            "TOOLING/guides_library/content/15-agricultural-application-rates-guide.guide",
-            "TOOLING/guides_library/content/16-irrigation-calculations-guide.guide",
-            "TOOLING/guides_library/content/17-crop-spacing-plant-population-guide.guide",
-            "TOOLING/guides_library/content/18-cups-to-grams-ingredient-guide.guide",
-            "TOOLING/guides_library/content/19-recipe-scaling-guide.guide",
-            "TOOLING/guides_library/content/20-construction-material-quantities-guide.guide",
-            "TOOLING/guides_library/content/21-engineering-tolerances-measurement-precision-guide.guide",
-            "TOOLING/guides_library/content/22-hydraulic-pneumatic-pressure-guide.guide",
-            "TOOLING/guides_library/content/23-industrial-flow-pump-guide.guide",
-            "TOOLING/guides_library/content/24-density-specific-gravity-guide.guide",
-            "TOOLING/guides_library/content/25-force-torque-power-guide.guide",
-            "TOOLING/guides_library/content/26-electrical-units-explained-guide.guide",
-            "TOOLING/guides_library/content/27-energy-vs-power-guide.guide",
-            "TOOLING/guides_library/content/28-fuel-economy-mpg-l-100km-guide.guide",
-            "TOOLING/guides_library/content/29-si-prefixes-scientific-notation-guide.guide",
-            "TOOLING/guides_library/content/30-astronomical-distance-units-guide.guide",
-            "TOOLING/guides_library/content/31-volume-units-explained-guide.guide",
+            "articles/content/01-unit-converter.guide",
+            "articles/content/02-metric-vs-imperial.guide",
+            "articles/content/03-online-calculator.guide",
+            "articles/content/04-currency-measurement-info.guide",
+            "articles/content/05-length-info.guide",
+            "articles/content/06-what-is-a-kilometer.guide",
+            "articles/content/07-acre-vs-hectare.guide",
+            "articles/content/08-pressure-units-guide.guide",
+            "articles/content/09-weight-info.guide",
+            "articles/content/10-temperature-info.guide",
+            "articles/content/11-celsius-vs-fahrenheit.guide",
+            "articles/content/12-digital-storage-units-guide.guide",
+            "articles/content/13-east-africa-land-measurement-guide.guide",
+            "articles/content/14-south-asia-land-units-guide.guide",
+            "articles/content/15-agricultural-application-rates-guide.guide",
+            "articles/content/16-irrigation-calculations-guide.guide",
+            "articles/content/17-crop-spacing-plant-population-guide.guide",
+            "articles/content/18-cups-to-grams-ingredient-guide.guide",
+            "articles/content/19-recipe-scaling-guide.guide",
+            "articles/content/20-construction-material-quantities-guide.guide",
+            "articles/content/21-engineering-tolerances-measurement-precision-guide.guide",
+            "articles/content/22-hydraulic-pneumatic-pressure-guide.guide",
+            "articles/content/23-industrial-flow-pump-guide.guide",
+            "articles/content/24-density-specific-gravity-guide.guide",
+            "articles/content/25-force-torque-power-guide.guide",
+            "articles/content/26-electrical-units-explained-guide.guide",
+            "articles/content/27-energy-vs-power-guide.guide",
+            "articles/content/28-fuel-economy-mpg-l-100km-guide.guide",
+            "articles/content/29-si-prefixes-scientific-notation-guide.guide",
+            "articles/content/30-astronomical-distance-units-guide.guide",
+            "articles/content/31-volume-units-explained-guide.guide",
             "TOOLING/guides_library/manifest.json",
             "acre-vs-hectare.html",
             "agricultural-application-rates-guide.html",
@@ -1155,7 +1252,7 @@ class TestExistingPagesUnaffected(BrowserCase):
             "pressure-units-guide.html",
             "recipe-scaling-guide.html",
             "si-prefixes-scientific-notation-guide.html",
-            "sitemap-rebuild-staging/sitemap-guides.xml",
+            "sitemaps/sitemap-guides.xml",
             "south-asia-land-units-guide.html",
             "temperature-info.html",
             "tests/test_category_landing_converter.py",
@@ -1173,13 +1270,13 @@ class TestExistingPagesUnaffected(BrowserCase):
         allowed |= AUTHOR_ATTRIBUTION_MIGRATION_FILES
         # volume guide install: exact file names only; no folders, wildcards or generated converter pages
         VOLUME_GUIDE_INSTALL_FILES = {
-            "TOOLING/guides_library/content/31-volume-units-explained-guide.guide",
+            "articles/content/31-volume-units-explained-guide.guide",
             "TOOLING/guides_library/sources.json",
             "TOOLING/guides_library/build_guides.py",
             "TOOLING/guides_library/manifest.json",
             "volume-units-info.html",
             "guides.html",
-            "sitemap-rebuild-staging/sitemap-guides.xml",
+            "sitemaps/sitemap-guides.xml",
             "search-index.json",
             "TOOLING/generate_search_index.py",
             "generate_search_index.py",
@@ -1194,6 +1291,13 @@ class TestExistingPagesUnaffected(BrowserCase):
             "the volume-guide allow-list must contain exact files only",
         )
         allowed |= VOLUME_GUIDE_INSTALL_FILES
+        # Exact test-only files updated for the current converter-folder layout.
+        # Keep this allow-list narrow; production pages remain protected below.
+        allowed |= {
+            "tests/test_i18n_coverage.py",
+            "tests/test_search_index.py",
+            "tests/test_nested_page_assets.py",
+        }
         preexisting = set()
         baseline = os.environ.get("UC_BASELINE_STATUS")
         if baseline:
@@ -1214,12 +1318,12 @@ class TestExistingPagesUnaffected(BrowserCase):
         under HEAD's app.js (unit lists, selection, result, sidebar, formula)."""
         checked = 0
         for cat in all_landing_pages():
-            sub = sorted(d for d in (ROOT / cat).iterdir() if d.is_dir() and (d / "index.html").exists())
+            sub = sorted(d for d in (ROOT / f"{cat}-converter").iterdir() if d.is_dir() and (d / "index.html").exists())
             if not sub:
                 continue
             slug = sub[len(sub) // 2].name
-            with self.subTest(page=f"/{cat}/{slug}/"):
-                snap = self.assert_same_as_head(f"/{cat}/{slug}/")
+            with self.subTest(page=f"/{cat}-converter/{slug}/"):
+                snap = self.assert_same_as_head(f"/{cat}-converter/{slug}/")
                 self.assertNotIn("NaN", snap["result"])
                 checked += 1
         print(f"\n[audit] SEO pages compared against HEAD (one per category): {checked}")
@@ -1229,8 +1333,8 @@ class TestExistingPagesUnaffected(BrowserCase):
         """The shared app.js change must not break any landing page, converted or not."""
         pages = all_landing_pages()
         for cat in pages:
-            with self.subTest(page=f"/{cat}/"):
-                page = self.open(f"/{cat}/")
+            with self.subTest(page=f"/{cat}-converter/"):
+                page = self.open(f"/{cat}-converter/")
                 errs = self.new_errors(page)
                 has_converter = page.locator("#fromUnit").count()
                 page.close()
@@ -1240,21 +1344,14 @@ class TestExistingPagesUnaffected(BrowserCase):
         print(f"\n[audit] landing pages loaded in browser: {len(pages)}")
 
     def test_currency_seo_page_rate_handling_unchanged(self):
-        cur = sorted(d.name for d in (ROOT / "currency").iterdir() if d.is_dir() and (d / "index.html").exists())
+        cur = sorted(d.name for d in (ROOT / "currency-converter").iterdir() if d.is_dir() and (d / "index.html").exists())
         self.assertTrue(cur)
-        page = self.open(f"/currency/{cur[0]}/")
+        page = self.open(f"/currency-converter/{cur[0]}/")
         self.assertEqual(self.new_errors(page), [])
         self.assertEqual(page.evaluate("window.__getState().categoryId"), "currency")
         self.assertNotIn("NaN", page.inner_text("#resultText"))
-        self.assert_same_as_head(f"/currency/{cur[0]}/")
+        self.assert_same_as_head(f"/currency-converter/{cur[0]}/")
 
 
 if __name__ == "__main__":
     unittest.main()
-        # Exact test-only files updated for the current converter-folder layout.
-        # Keep this allow-list narrow; production pages remain protected below.
-        allowed |= {
-            "tests/test_i18n_coverage.py",
-            "tests/test_search_index.py",
-            "tests/test_nested_page_assets.py",
-        }

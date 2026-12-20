@@ -1,0 +1,257 @@
+---
+{
+  "slug": "engineering-tolerances-measurement-precision-guide",
+  "modified": "2026-12-20",
+  "category": "engineering",
+  "featured": true,
+  "schema": "TechArticle",
+  "title": "Engineering Tolerances and Measurement Precision",
+  "seo_title": "Engineering Tolerances, Precision and Uncertainty Explained",
+  "description": "Understand nominal size, tolerance, accuracy, precision and uncertainty, convert mm, µm, inches and thou, and work through machining examples.",
+  "summary": "Nominal, tolerance, accuracy, precision and uncertainty, with micrometres, thou and machining examples.",
+  "keywords": "tolerance micrometre thou mil inch mm accuracy precision uncertainty resolution machining limits fits",
+  "tools": [
+    [
+      "/length-converter/",
+      "Length converter"
+    ],
+    [
+      "/engineering-converter/",
+      "Engineering converter"
+    ],
+    [
+      "/temperature-converter/",
+      "Temperature converter"
+    ]
+  ],
+  "related": [
+    "online-calculator",
+    "construction-material-quantities-guide",
+    "si-prefixes-scientific-notation-guide",
+    "force-torque-power-guide"
+  ],
+  "sources": [
+    [
+      "gum",
+      "Meaning and evaluation of measurement uncertainty, standard and expanded uncertainty"
+    ],
+    [
+      "iso286",
+      "Scope of the ISO code system for tolerances and fits on linear sizes (catalogue abstract only; no tolerance table values are reproduced)"
+    ],
+    [
+      "iso1",
+      "Standard reference temperature of 20 °C for geometrical and dimensional properties"
+    ],
+    [
+      "nist811",
+      "Exact inch definition and rounding of converted values"
+    ],
+    [
+      "iso286-2",
+      "ISO 286-2 tables of standard tolerance classes and limit deviations for holes and shafts; no copyrighted tolerance-table values are reproduced"
+    ],
+    [
+      "iso14253-1",
+      "Decision rules for verifying conformity or nonconformity while taking measurement uncertainty into account"
+    ],
+    [
+      "nist-tn1297-guidelines",
+      "NIST guidance on Type A and Type B evaluations, combined and expanded uncertainty, coverage factors and uncertainty reporting"
+    ],
+    [
+      "nist-metrological-traceability",
+      "NIST explanation of measurement-result traceability, documented calibration chains and fitness for purpose"
+    ]
+  ],
+  "author": "amiin-abdi"
+}
+---
+A dimension of 25 mm on a drawing is not a promise that any part can be exactly 25 mm. Manufacturing varies and measurement has limits. A **tolerance** states how much variation the design permits; **uncertainty** describes how well a measurement result is known. This guide separates these ideas and shows the unit arithmetic that connects metric and inch work.
+
+::: note
+Dimensions, tolerances, coefficients and readings in the examples are **illustrative**. Use the controlling drawing, the applicable standard and your quality system for real parts. This guide does not reproduce tolerance tables from any standard.
+:::
+
+## Who needs this information
+Machinists, inspectors, fabricators, engineering and technician students, buyers checking supplier reports and anyone converting drawing dimensions.
+
+## Five terms that are often confused
+Table: Different ideas that sound similar
+| Term | What it describes | Example |
+| Nominal size | The reference size used to name a feature | A "25 mm" shaft |
+| Tolerance | Permitted variation, set by the designer | 24.980 to 25.000 mm |
+| Accuracy | Qualitative closeness of a result to the true value | An instrument that agrees well with a reference |
+| Precision | Closeness of repeated results to each other | Five readings within 0.004 mm |
+| Uncertainty | A quantified doubt about a result | 25.013 mm ± 0.0015 mm, with its basis stated |
+
+A gauge can be precise but inaccurate: it repeats closely yet reads consistently high. **Resolution** is different again. It is the smallest change a display or scale can indicate. A display reading to 0.001 mm does not by itself make a measurement accurate to 0.001 mm.
+
+## Units: millimetres, micrometres, inches and thou
+The inch is defined as exactly 25.4 mm. A **thou** is one thousandth of an inch, also called a **mil** in some US industries. A mil is **not** a millimetre.
+
+$ 1 mm = 1,000 µm
+$ 1 in = 25.4 mm (exact)
+$ 1 thou = 0.001 in = 0.0254 mm = 25.4 µm (exact)
+
+@calc Micrometres, millimetres and thou || µm ; mm ; thou (rounded) || x/1000:3 ; x/25.4:3 || 1,5,10,25,50,100,250,500
+
+@calc Inch dimensions in millimetres (exact) || in ; mm || x*25.4:4 || 0.001,0.005,0.01,0.125,0.25,0.5,1,2
+
+## Writing a tolerance
+
+Common styles include **bilateral** tolerance, such as 25.00 ± 0.05; **unequal** deviations, such as 25.00 with +0.02 and −0.05; and **limit dimensions**, such as 24.95 to 25.05. Each defines upper and lower limits.
+
+$ upper limit = nominal + upper deviation
+$ lower limit = nominal + lower deviation
+$ tolerance = upper limit − lower limit
+
+A ± 0.05 mm tolerance has a total tolerance width of 0.10 mm. Confusing the half-width with the total width is a frequent error.
+
+ISO 286 is the ISO system for tolerances on linear sizes. **ISO 286-1** describes the basis and principles of the system; **ISO 286-2** provides tables of standard tolerance classes and limit deviations for holes and shafts. Read the applicable class, size range and edition from the controlling specification. This guide does not reproduce the standard's tolerance tables.
+
+Size tolerance is not the same as geometrical tolerance. A shaft may meet its permitted diameter limits at the measured sections yet still be bowed or have an axis that is not correctly oriented to a mating feature. Straightness, roundness, cylindricity, perpendicularity, position and other geometrical requirements need their own applicable drawing controls and inspection methods. A size limit alone does not establish those characteristics.
+
+A geometrical tolerance controls a specified geometrical characteristic relative to a datum reference frame where the drawing requires one. Read the feature-control frame, datum references and drawing notes together; do not infer a geometrical requirement from the number of decimal places in a size dimension.
+
+## Fits between a hole and a shaft
+$ minimum clearance = smallest hole − largest shaft
+$ maximum clearance = largest hole − smallest shaft
+
+A negative result means interference.
+
+::: example A clearance check
+An illustrative drawing gives a hole of 20.000 to 20.021 mm and a shaft of 19.980 to 19.993 mm. Minimum clearance is 20.000 − 19.993 = 0.007 mm, or 7 µm. Maximum clearance is 20.021 − 19.980 = 0.041 mm, or 41 µm. Every pair within limits has some clearance by size. Whether it assembles and runs well also depends on form, surface finish, temperature, lubrication and load.
+= (20.000-19.993)*1000 => 7
+= (20.021-19.980)*1000 => 41
+:::
+
+## Converting a toleranced dimension
+Convert the **limits**, then round so that the converted limits do not silently permit parts the original rejects. Rounding the lower limit upward and the upper limit downward keeps the converted range inside the original. Any such conversion should be controlled; the original units normally remain authoritative.
+
+::: example Metric limits to inches
+A feature is 25.000 mm ± 0.020 mm: limits 24.980 and 25.020 mm. Dividing by 25.4 gives about 0.983465 in and 0.985039... in. To four decimals, round inward: lower 0.9835 in, upper 0.9850 in. The total tolerance 0.040 mm is about 1.575 thou. The four-decimal inch range is slightly narrower than the metric original, so a part at 24.9805 mm is inside the metric limits yet converts to 0.983484 in, below 0.9835. The authoritative metric limit decides acceptance.
+= 24.98/25.4 => 0.983465
+= 25.02/25.4 => 0.985039
+= 0.04/0.0254 => 1.575
+:::
+
+## Temperature changes dimensions
+
+ISO 1:2022 defines 20 °C as the standard reference temperature for geometrical and dimensional properties. This is a reference condition for specifications, not a claim that every part or inspection room is always at 20 °C. Materials expand or contract as their temperature changes.
+
+$ change in length = expansion coefficient × length × temperature change
+
+A temperature difference of 10 °C has the same numerical size as a difference of 10 K. Absolute Celsius and kelvin temperatures use different zero points: 20 °C is 293.15 K.
+
+::: example A warm part on the bench
+
+A steel part about 500 mm long is measured at 30 °C. Using an **illustrative** coefficient of 12 × 10⁻⁶ per kelvin, expansion from 20 °C is 0.000012 × 500 × 10 = 0.060 mm, or 60 µm. That is larger than a ±0.02 mm tolerance.
+
+The part and measuring instrument may both change size with temperature. A real correction must therefore consider the workpiece material, the scale or instrument material, their respective temperatures and the relevant expansion coefficients. The simple calculation above estimates the workpiece's expansion only. Let the part and instrument stabilise near the agreed reference conditions, and use verified coefficients for the actual materials.
+
+= 12e-6*500*10 => 0.060
+= 12e-6*500*10*1000 => 60
+:::
+
+## Evaluating uncertainty: a worked example
+
+The GUM and NIST Technical Note 1297 describe ways to evaluate measurement uncertainty. A **Type A evaluation** uses statistical analysis of repeated observations. A **Type B evaluation** uses other information, such as calibration data, instrument specifications, resolution, reference data or prior technical knowledge. The labels describe methods of evaluation, not different kinds of error.
+
+The following is a simplified teaching budget. It treats the repeatability component and the display-resolution component as separate and independent. A real uncertainty budget must identify the measurand and measurement process, list the relevant components, assign appropriate distributions and account for correlations where they matter.
+
+::: example Five micrometer readings
+
+Readings are 25.012, 25.015, 25.011, 25.014 and 25.013 mm. The mean is 25.013 mm. The sample standard deviation is about 0.00158 mm, and the standard uncertainty of the mean is 0.00158 ÷ √5 = 0.00071 mm.
+
+For this teaching example, a 0.001 mm display step is modelled as a uniform distribution over a half-width of 0.0005 mm. Its standard uncertainty is 0.0005 ÷ √3 = 0.00029 mm. Treating that component as independent of repeatability gives a combined standard uncertainty of about 0.00076 mm. With an illustrative coverage factor k = 2, the expanded uncertainty is about 0.0015 mm.
+
+This resolution term is included separately only because the example assumes its effect is not already adequately represented in the observed repeatability. In a real budget, adding a separate resolution term when the same effect is already captured in repeated readings may double-count it. Decide from the measurement model and data, not from a rule that every instrument needs another resolution term.
+
+A real budget would also consider calibration, temperature, probing force, operator, alignment, part form and any relevant corrections. Combine independent standard uncertainty components using an appropriate model; if components are correlated, covariance terms may be needed.
+
+A coverage factor of 2 does not automatically mean 95 percent coverage. The coverage probability depends on the uncertainty distribution, effective degrees of freedom and assumptions behind the model. State the coverage factor and its basis.
+
+= (25.012+25.015+25.011+25.014+25.013)/5 => 25.013
+= 0.00158/5**0.5 => 0.00071
+= 0.0005/3**0.5 => 0.00029
+= (0.000707**2+0.000289**2)**0.5 => 0.00076
+= 2*(0.000707**2+0.000289**2)**0.5 => 0.0015
+:::
+
+## Acceptance near a limit
+
+Measurement uncertainty matters when a result is close to a specification limit. ISO 14253-1 sets out decision rules for verifying conformity or nonconformity while taking measurement uncertainty into account. The applicable rule should be agreed and documented before inspection. A contract, drawing, regulation or quality procedure may specify the rule that must be used.
+
+Suppose the upper limit is 25.020 mm and the measured result is 25.019 mm with expanded uncertainty U = 0.0015 mm. A simple interval is:
+
+$ 25.019 − 0.0015 = 25.0175 mm
+$ 25.019 + 0.0015 = 25.0205 mm
+
+The interval crosses the upper limit. Under a guard-banded rule that requires the result's uncertainty interval to remain entirely within the specification, this result does not demonstrate conformity. The overlap does not, by itself, prove nonconformity either. The decision depends on the agreed rule and the evidence required by it.
+
+Do not decide informally that a result passes because its displayed value is below the limit, or fails solely because an uncertainty interval touches a boundary. Record the measured value, uncertainty, specification, decision rule and resulting conformity statement. Choosing an instrument and method with uncertainty small relative to the tolerance makes ambiguous decisions less frequent.
+
+= 25.019-0.0015 => 25.0175
+= 25.019+0.0015 => 25.0205
+:::
+
+## Tolerance stack-up
+
+When parts are assembled in a chain, their variations accumulate. A **worst-case** analysis adds the tolerance magnitudes so that every combination of in-limit parts is covered. A **statistical** analysis, such as root-sum-square (RSS), can estimate a narrower combined variation when its assumptions are justified. It must not be used merely because it gives a more comfortable number.
+
+::: example Four spacers in a row
+
+Four illustrative spacers are each 10.00 ± 0.05 mm. The stack's nominal length is 40.00 mm. Worst case is 4 × 0.05 = 0.20 mm, giving 39.80 to 40.20 mm. This is the guaranteed envelope if every spacer is within its individual limits and the dimensions combine as assumed.
+
+The simple RSS combination of the four tolerance magnitudes is √4 × 0.05 = 0.10 mm, giving an illustrative 39.90 to 40.10 mm band. This is an RSS estimate, not a guaranteed range and not automatically a stated probability or confidence interval. To predict assembly yield or a defined coverage probability, use a suitable statistical model based on actual process distributions, centring, independence or correlation, and the meaning of each component tolerance.
+
+If a housing must never exceed 40.15 mm, the worst-case result shows that the four drawing limits alone do not guarantee the requirement. A narrower statistical estimate cannot replace that worst-case requirement unless the design authority has explicitly accepted the associated risk.
+
+= 4*0.05 => 0.20
+= 4**0.5*0.05 => 0.10
+:::
+
+## Choosing a measuring method
+
+Start with the tolerance, then ask whether the measurement method can distinguish conforming from nonconforming parts under the applicable decision rule. Consider the feature's size and shape, access, surface, temperature, alignment, measurement force, range and the instrument's uncertainty. A steel rule suits coarse layout, while calipers, micrometers, bore gauges and coordinate measuring machines serve different needs. Instrument names alone do not establish capability: instruments of the same type can differ widely, and the operator, fixture and procedure contribute to the result.
+
+Check the instrument's condition and zero, use a suitable reference where appropriate, and follow a controlled method. Record the instrument identity, calibration status, measurement conditions, value and units. When results from two methods disagree, investigate the measurement setup, contact points, alignment, temperature, calibration and uncertainty before choosing the more convenient result.
+
+**Calibration**, **metrological traceability** and **fitness for purpose** are related but different. Calibration establishes a relationship between reference values and instrument indications under specified conditions, with associated uncertainties. Traceability is a property of a **measurement result**, not simply of an instrument, certificate, laboratory or organisation.
+
+A traceability claim requires a documented, unbroken chain of calibrations or comparisons to a specified reference, with each link contributing to the uncertainty. The measurement process, reference standards, calibration records and uncertainty information must be understood and documented. A calibration certificate by itself does not automatically make every later result obtained with that instrument traceable.
+
+Traceability alone does not guarantee that a result is suitable for the job. The uncertainty must be sufficiently small for the tolerance and decision rule being applied. A traceable instrument can still be unsuitable for checking a very tight tolerance if the method's uncertainty is too large.
+
+## Significant figures and rounding
+
+Extra digits from a calculator do not add measurement information. Keep full precision during calculation and round the final result consistently with its uncertainty and the purpose of the report. Do not round intermediate values in a way that changes a pass/fail decision.
+
+A measurement report should identify the measurand and state the measured value, units, associated uncertainty and the coverage factor or other basis used for an expanded uncertainty. Include the main uncertainty components and relevant measurement conditions when they are needed to interpret or reproduce the result.
+
+For example, report 25.013 mm with expanded uncertainty 0.0015 mm and k = 2, rather than 25.01300000 mm. The reported value and uncertainty should be rounded consistently; retaining extra digits in the display does not make them significant.
+
+Remember that trailing zeros can carry meaning: 25.000 mm on a controlled drawing may imply a different tolerance convention in some companies than 25 mm. Follow the drawing's general tolerance note and applicable specification rather than guessing from decimal places.
+
+## Common mistakes
+- Treating mil as millimetre.
+- Rounding converted limits outward and loosening the part.
+- Reading ± as the total tolerance width.
+- Using display resolution as accuracy.
+- Comparing measurements taken at very different temperatures.
+- Averaging several readings and then judging individual features that vary in form.
+- Quoting uncertainty without a coverage factor or basis.
+
+## Frequently asked questions
+### How many micrometres are in one thou?
+Exactly 25.4 µm.
+
+### Is tighter tolerance always better?
+No. Tighter limits can increase cost, inspection effort and rejection without improving function.
+
+### Does calibration remove uncertainty?
+No. Calibration establishes a relationship to references and itself has uncertainty.
+
+### Can an online converter decide whether a part passes?
+No. It converts values. Acceptance depends on the drawing, the measurement method and the decision rule.

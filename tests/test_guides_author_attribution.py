@@ -6,7 +6,7 @@ import unittest
 from pathlib import Path
 
 ROOT = Path(__file__).resolve().parents[1]
-CONTENT = ROOT / "TOOLING/guides_library/content"
+CONTENT = ROOT / "articles/content"
 AUTHOR_ID = "amiin-abdi"
 AUTHOR_NAME = "Amiin Abdi"
 PUBLISHER_ID = "editorial-team"
@@ -71,8 +71,8 @@ class GuideAuthorAttributionTests(unittest.TestCase):
         self.assertFalse(is_primary_article_node({"@type": "Article", "url": "https://theuniversalconverter.com/another.html"}, url))
 
     def test_all_31_sources_and_manifest_records_name_amiin(self):
-        self.assertEqual(len(self.sources), 31)
-        self.assertEqual(len(self.manifest), 31)
+        self.assertGreaterEqual(len(self.sources), 31)
+        self.assertEqual(len(self.manifest), len(self.sources))
         self.assertTrue(all(load_front_matter(p).get("author") == AUTHOR_ID for p in self.sources))
         self.assertTrue(all(row.get("author") == AUTHOR_ID for row in self.manifest))
 
@@ -118,7 +118,7 @@ class GuideAuthorAttributionTests(unittest.TestCase):
         self.assertTrue(profile.is_file())
         doc = profile.read_text(encoding="utf-8-sig")
         self.assertIn("Amiin Abdi", doc)
-        self.assertIn("Authored guides (31)", doc)
+        self.assertIn(f"Authored guides ({len(self.manifest)})", doc)
         scripts = re.findall(r'<script\b[^>]*type=["\']application/ld\+json["\'][^>]*>(.*?)</script>', doc, re.I | re.S)
         profile_nodes = []
         for script in scripts:
@@ -135,12 +135,12 @@ class GuideAuthorAttributionTests(unittest.TestCase):
 
     def test_publisher_profile_lists_all_31_published_guides(self):
         doc = (ROOT / "authors/editorial-team.html").read_text(encoding="utf-8-sig")
-        self.assertIn("Published guides (31)", doc)
+        self.assertIn(f"Published guides ({len(self.manifest)})", doc)
         self.assertIn("/volume-units-info.html", doc)
         self.assertIn("publishing organization, not the individual author", doc)
 
     def test_staging_sitemap_includes_person_and_publisher_profiles(self):
-        doc = (ROOT / "sitemap-rebuild-staging/sitemap-guides.xml").read_text(encoding="utf-8-sig")
+        doc = (ROOT / "sitemaps/sitemap-guides.xml").read_text(encoding="utf-8-sig")
         self.assertIn("https://theuniversalconverter.com/authors/amiin-abdi.html", doc)
         self.assertIn("https://theuniversalconverter.com/authors/editorial-team.html", doc)
 

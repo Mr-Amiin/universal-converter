@@ -1,0 +1,280 @@
+---
+{
+  "slug": "volume-units-info",
+  "modified": "2026-12-20",
+  "category": "science",
+  "title": "Volume Units Explained: Liters, Gallons, Cups and Cubic Measures",
+  "seo_title": "Volume Units Explained: Liters, Gallons, Cups and Cubic Measures",
+  "description": "Learn how volume and capacity are measured, how liters relate to cubic units, and how U.S. liquid, U.S. dry and imperial measures differ. Includes conversion factors and checked examples.",
+  "summary": "A practical reference to metric, cubic, U.S. customary and imperial volume units, with clear distinctions between liquid and dry measures.",
+  "keywords": "volume units explained, volume measurement units, liter, litre, milliliter, cubic meter, cubic foot, US gallon, imperial gallon, liquid volume, dry volume, capacity, volume conversion, cup to milliliters",
+  "tools": [
+    [
+      "/volume-converter/",
+      "Volume converter"
+    ],
+    [
+      "/density-converter/",
+      "Density converter"
+    ],
+    [
+      "/flow-rate-converter/",
+      "Flow-rate converter"
+    ],
+    [
+      "/cooking-converter/",
+      "Cooking converter"
+    ]
+  ],
+  "related": [
+    "recipe-scaling-guide",
+    "density-specific-gravity-guide",
+    "industrial-flow-pump-guide"
+  ],
+  "sources": [
+    [
+      "nist-hb133-2027",
+      "Current reference tables for metric, cubic, U.S. customary, liquid and dry volume relationships."
+    ],
+    [
+      "sp330",
+      "SI units, unit symbols and the litre as a special name for the cubic decimetre."
+    ],
+    [
+      "bipm-litre-1901",
+      "Historical 1901 water-based definition of the litre."
+    ],
+    [
+      "bipm-litre-1964",
+      "The 1964 decision replacing the water-based litre definition with the cubic-decimetre relationship."
+    ],
+    [
+      "uk-act-1824",
+      "The 1824 statutory standardization of the imperial gallon."
+    ],
+    [
+      "uk-act",
+      "The original statutory capacity-unit definition and subsequent amendments to the UK schedule."
+    ],
+    [
+      "nist-kitchen-eq",
+      "Approximate household cooking equivalents; useful for explaining rounded kitchen measures."
+    ],
+    [
+      "nist-ir-7383-2019-volumetric",
+      "NISTIR 7383: good measurement, laboratory and operating procedures for gravimetric and volume-transfer calibration of volumetric standards."
+    ],
+    [
+      "nist-sp-250-72-liquid-volume",
+      "NIST SP 250-72: liquid-volume prover calibration methods, volume transfer, gravimetric methods and example uncertainty analyses."
+    ],
+    [
+      "oiml-r120-2010",
+      "OIML R 120:2010: characteristics, calibration and use of standard capacity measures for testing measuring systems for liquids other than water."
+    ]
+  ],
+  "author": "amiin-abdi"
+}
+---
+
+Volume describes the three-dimensional space occupied by a substance or object. It is used to describe a tank of water, a bottle of oil, a concrete pour, a medicine dose, a storage vessel or the space inside a machine. The same physical quantity can be expressed in several unit systems. A small liquid quantity may be stated in milliliters, a household container in liters or gallons, and a room or excavation in cubic meters, cubic feet or cubic yards. The unit changes, but the measured quantity remains volume.
+
+Volume and capacity are closely related, but they are not quite the same idea in everyday language. Volume can describe the space occupied by an object, including a solid object. Capacity usually describes how much a container can hold. A rectangular tank may have an internal capacity of 1,000 liters, while the material used to make its walls also occupies volume. When measuring a vessel, use its internal dimensions if the goal is the amount it can contain. External dimensions include the wall thickness and can overstate usable capacity.
+
+A volume unit is three-dimensional. Length uses one dimension, area uses two, and volume uses three. That difference matters during conversion: a length factor is not a volume factor. Converting a cubic measurement requires applying the length relationship in all three dimensions, or using a published cubic conversion factor.
+
+## Metric volume units and their relationships
+
+The metric system builds volume units around the liter and cubic units based on the meter. The liter is not an SI base unit; it is a special name accepted for the cubic decimeter. This gives a direct relationship between a container measure and a geometric measure: one liter is exactly one cubic decimeter. A milliliter is one-thousandth of a liter and is equal to one cubic centimeter. One cubic meter contains exactly 1,000 liters.
+
+The common metric scale is straightforward because its prefixes are decimal. A kiloliter is 1,000 liters; a hectoliter is 100 liters; a dekaliter is 10 liters; a deciliter is one-tenth of a liter; a centiliter is one-hundredth; and a milliliter is one-thousandth. The prefixes are useful, but the units are not interchangeable without changing the numerical value. For example, 750 mL is 0.75 L, while 2.5 m³ is 2,500 L.
+
+Cubic units use powers of a length unit. A cubic centimeter is a cube measuring one centimeter on each edge. A cubic meter is a cube measuring one meter on each edge. Because each edge is measured in three dimensions, a cubic meter contains one million cubic centimeters and one thousand cubic decimeters. Since one cubic decimeter is one liter, the cubic meter-to-liter relationship follows directly.
+
+Table: Exact metric volume relationships
+| Relationship | Equivalent | Status |
+|---|---:|---|
+| 1 m³ | 1,000 L | Exact |
+| 1 dm³ | 1 L | Exact |
+| 1 cm³ | 1 mL | Exact |
+| 1 L | 1,000 mL | Exact |
+| 1 kL | 1,000 L | Exact |
+| 1 m³ | 1,000,000 cm³ | Exact |
+
+## How modern volume standards developed
+
+Volume measures grew out of practical needs: storing water and other liquids, selling grain, brewing, cooking and measuring building materials. Different towns and trades once used measures that shared names but did not always contain the same amount. That created problems when goods crossed local boundaries. Modern metrology therefore depends on stated definitions and traceable standards, not on the appearance of a vessel or the name printed on it.
+
+The imperial gallon was standardized by British legislation in the early nineteenth century. The Weights and Measures Act 1824 established a standard capacity measure based on ten avoirdupois pounds of distilled water under specified temperature and barometric conditions. Later legislation expressed the imperial gallon as exactly 4.54609 cubic decimeters. This history explains why an imperial gallon is a distinct, legally defined measure rather than a larger spelling or regional version of the U.S. gallon.
+
+The litre also has a history that matters for precision. In 1901, the General Conference on Weights and Measures defined the litre for high-accuracy determinations through the volume occupied by one kilogram of pure water at its maximum density under normal atmospheric pressure. In 1964, the Conference withdrew that water-based definition and permitted the litre to be used as a special name for the cubic decimeter. The modern relationship is therefore geometric and exact: one liter equals one cubic decimeter. The earlier water definition is historical context, not the definition to use for present-day conversions.
+
+## U.S. customary and imperial volume units
+
+The word gallon can refer to different units. A U.S. liquid gallon and a British imperial gallon are not equal. One U.S. liquid gallon is exactly 3.785411784 liters. One imperial gallon is exactly 4.54609 liters. The imperial gallon is therefore larger. A conversion request that simply says “gallons” is incomplete when the source or destination system is not known. Identify the system before calculating, especially for fuel, water, shipping or trade quantities.
+
+U.S. liquid measures are arranged in familiar groups: four U.S. liquid quarts make one U.S. liquid gallon, two liquid pints make one liquid quart, and 128 U.S. fluid ounces make one U.S. liquid gallon. These are capacity relationships. A fluid ounce measures volume; an ordinary ounce by weight measures mass. The shared word ounce does not make those quantities interchangeable. A liquid's density is needed to relate its volume to its mass.
+
+The imperial system has its own gallon, quart, pint and fluid ounce. The conversion factor for an imperial gallon is 4.54609 liters. Its legal history traces to the Imperial Standard Gallon established by the 1824 Act. The original Schedule 1 of the Weights and Measures Act 1985 also stated the gallon as 4.54609 cubic decimeters. The legal change is more specific than saying that these units disappeared. The Units of Measurement Regulations 1994, effective for these amendments on 1 October 1995, removed the gallon, quart and gill definitions from Part IV of Schedule 1. The same regulations substituted Part VI, headed ‘Definitions of certain units which may not be used for trade except as supplementary indications’; Part VI continues to state capacity relationships for the gallon, quart and gill. The distinction is between where the definitions appear and the circumstances in which the units may be used for trade. Do not infer from the Part IV omission that the units have no defined volume, or that they may be used as primary trade units. Check the current legislation and the rules applying to the particular transaction. This is an important distinction. A stable conversion factor does not, by itself, establish which units may currently be used in a particular UK trade transaction. Check current trade-measurement rules when the legal status of a unit matters. A U.S. pint and an imperial pint represent different amounts, so always keep the system label with the unit symbol when a document could be read in more than one country.
+
+Dry volume is another distinction. U.S. dry pints, dry quarts, pecks and bushels are used for certain dry commodities and are not the same units as U.S. liquid pints and liquid quarts. A dry bushel is a traditional measure with its own defined capacity. Do not use a dry-volume conversion table for a liquid fuel or water calculation. NIST tables list dry and liquid measures separately, and the word “dry” should be included when the distinction matters.
+
+### Comparing common U.S. dry and liquid measures
+
+The same unit name can describe different capacities when it is qualified as dry or liquid. NIST Handbook 133 keeps the tables separate. The following values are rounded metric equivalents; see [NIST Handbook 133 (2027), Appendix E](https://doi.org/10.6028/NIST.HB.133-2027) for the full tables and use the applicable legal definition when a controlled measurement is required.
+
+| U.S. measure | Approximate volume | Important distinction |
+|---|---:|---|
+| Liquid pint | 473.176 mL | 16 U.S. fluid ounces |
+| Liquid quart | 946.353 mL | 2 liquid pints |
+| Liquid gallon | 3.785412 L | 4 liquid quarts |
+| Dry pint | 1.101221 L | A distinct dry-capacity unit |
+| Dry quart | 2.202441 L | 2 dry pints |
+| Peck | 8.809768 L | 8 dry quarts |
+| U.S. bushel, struck | 35.239070 L | 4 pecks; a level measure, not a heaped one |
+
+The dry bushel is a struck measure: the container is filled and the excess is removed level with the top. A heaped measure is a different quantity. NIST's 2027 tables give the dry bushel as 2,150.42 cubic inches and distinguish dry pints and quarts from liquid measures. If a commodity contract says bushel, verify the commodity, jurisdiction, struck or heaped basis, and any mass-per-bushel grade standard. A bushel used as a capacity is not itself a fixed mass: grain moisture, variety, packing and test weight affect the mass contained.
+
+
+## Cups, spoons and recipe measurements
+
+Kitchen measurements often use cups, teaspoons, tablespoons and fluid ounces. A U.S. measuring cup is eight U.S. fluid ounces, or half a U.S. liquid pint. NIST lists the cup as 237 milliliters in its general reference table; that milliliter figure is rounded, while the fluid-ounce relationship is exact. NIST's household cooking guidance also uses convenient approximate equivalents such as 240 mL for one cup. These figures serve different purposes: an exact unit relationship is appropriate for a conversion calculation, while a rounded kitchen equivalent can be practical for ordinary recipes.
+
+A recipe may use a national measuring convention, a marked cup, or a rounded metric equivalent. A printed “cup” should therefore not automatically be treated as 250 mL or as exactly 240 mL. Check the recipe's stated system or the measuring vessel's markings. For high-precision baking, formulation or nutrition work, use the specified standard and ingredient-specific mass data rather than assuming that a volume measure has the same mass for every ingredient. Flour, sugar, oil and water do not have identical density.
+
+Teaspoons and tablespoons also have customary definitions and practical approximations. A level measuring spoon is different from an ordinary eating spoon. A fluid ounce is a volume unit, but an ounce on a food scale is usually a mass unit. When scaling a recipe, keep volume quantities as volume unless a reliable ingredient density or weight chart is available. The [recipe scaling guide](/recipe-scaling-guide.html) explains why doubling a recipe's volume does not always mean that every cooking condition should be doubled.
+
+## Cubic volume and container geometry
+
+A regular container can often be measured from its internal dimensions. For a rectangular box or tank, multiply internal length by internal width and internal height. Use a consistent unit for all three dimensions. If the dimensions are in meters, the result is cubic meters; if they are in centimeters, the result is cubic centimeters. Convert the final cubic unit to liters only after checking the dimensions and units.
+
+A cylinder's volume is the area of its circular base multiplied by its internal height. The base area is pi multiplied by the radius squared. Measure the radius from the center to the inside wall, not the full diameter. For a horizontal cylinder that is only partly filled, the full-cylinder formula overstates the liquid quantity; the filled cross-section must be considered. Irregular objects can be measured by liquid displacement when the object and the liquid are compatible with that method.
+
+For construction and earthworks, cubic meters and cubic yards are common. A cubic yard is 27 cubic feet. A cubic foot is 28.316846592 liters. A volume estimate for concrete, soil or aggregate should identify whether it is a geometric in-place volume, a loose stockpile volume or a compacted volume. Material may settle, swell or contain voids, so the conversion between cubic units does not account for changes in packing or density.
+
+### Cylindrical tanks and partly filled vessels
+
+For a vertical cylinder with a level base, calculate the internal volume using the inside radius and liquid depth: volume = π × radius² × filled height. The radius is half the internal diameter. Keep dimensions in one unit system before multiplying; metres produce cubic metres, and cubic metres can then be multiplied by 1,000 to obtain litres. Do not use the outside diameter when wall thickness is material to the result.
+
+A horizontal cylinder that is only partly full is more difficult. The liquid cross-section is a circular segment, not a smaller full cylinder. A level or dip measurement must be interpreted with the vessel's strapping table or a validated geometric calculation. End caps, dished heads, internal pipes, baffles, sloping foundations and deformation can make a simple cylinder formula unsuitable for inventory control. For irregular tanks, use the manufacturer's calibration chart or a qualified calibration procedure.
+
+### Measuring an irregular solid by displacement
+
+If a solid is insoluble, non-porous for the test and compatible with the liquid, its volume can be estimated from the rise in liquid level in a suitable graduated vessel. Record the initial and final readings at eye level and use the same meniscus convention. For example, a rise from 250 mL to 287 mL represents a displaced volume of 37 mL. Remove trapped bubbles and ensure the object is fully submerged without touching or obstructing the vessel scale.
+
+Displacement is unsuitable without adaptation when a sample floats, absorbs liquid, dissolves, reacts, releases gas or contains open pores that fill during immersion. A sinker, coating, alternative liquid or pycnometer method may be required, and the correction for any added sinker must be included. The liquid itself can change temperature or evaporate during the test. Select a method that does not alter the sample or the quantity being measured.
+
+
+## A reliable method for converting volume
+
+Start by identifying the exact source unit, including the measurement system and whether it is liquid or dry. Then choose a conversion factor that starts with that unit and ends with the requested unit. Multiply when the factor is written as target units per one source unit. Divide only when using the reciprocal factor. Write the units beside the numbers so that the source unit cancels and the target unit remains.
+
+Do not round the factor too early. Carry sufficient digits through the calculation, then round the final result to a precision that matches the measurement and the task. A digital calculator may display many digits, but those digits do not automatically make an approximate tank dimension or a kitchen measure more accurate. For legal trade, engineering, laboratory or safety-related work, use the applicable regulation, specification or calibrated procedure.
+
+When converting cubic feet to cubic meters, remember that the conversion is based on the foot cubed. Since one international foot is exactly 0.3048 meter, one cubic foot is 0.028316846592 cubic meters, or 28.316846592 liters. Multiplying a cubic-foot value by the linear factor 0.3048 would be wrong because that converts length, not volume.
+
+## Calibrated capacity: to contain and to deliver
+
+A vessel calibrated **to contain (TC)** is calibrated for the amount held when filled to its specified mark or brim condition. A vessel calibrated **to deliver (TD)** is calibrated for the quantity discharged under a stated procedure. A TD measure may retain a film of liquid, so delivered volume depends on drainage and handling. A marked capacity should not automatically be treated as both contained and delivered volume.
+
+A calibration certificate should identify the vessel, nominal capacity, correction, uncertainty, reference temperature and TC or TD status. For a TD measure, drainage time and technique may also matter. This distinction is important for laboratory glassware, test measures, proving tanks and liquid transfer.
+
+## Temperature and reference conditions
+
+Liquids and containers expand or contract with temperature. For a small temperature interval and a suitable liquid model, a first-order estimate is:
+
+$ V_2 ≈ V_1 × [1 + β × (T_2 − T_1)]
+
+Here β is the liquid's volumetric expansion coefficient over the relevant range. It is material-specific and may vary with temperature. This approximation is unsuitable across wide ranges, near phase transitions or when uncertainty must be small. The vessel also expands, so precise work may require a correction for its material.
+
+Converting a weighed mass of water into volume requires water temperature and the appropriate density. Gravimetric procedures may also account for balance calibration and buoyancy. Do not apply a room-temperature water factor to a hot liquid or another material without a validated method.
+
+## Volumetric calibration in laboratories and industry
+
+A laboratory may calibrate a vessel by weighing the water it contains or delivers, then converting corrected water mass to volume using density at the measured temperature. A volume-transfer method compares the vessel with a reference standard. The method depends on vessel type, capacity, uncertainty target and TC or TD status. [NISTIR 7383](https://doi.org/10.6028/NIST.IR.7383-2019) describes gravimetric and volume-transfer procedures; [NIST SP 250-72](https://doi.org/10.6028/NIST.SP.250-72) describes liquid-volume prover calibration and example uncertainty analyses.
+
+In fuel distribution and pipeline testing, standard capacity measures and proving tanks test a measuring system rather than merely estimate storage-tank contents. [OIML R 120:2010](https://www.oiml.org/en/publications/recommendations/120/2010/) specifies standard capacity measures and test methods for systems measuring liquids other than water; OIML lists that edition as current. Its scope is not universal: liquefied gases, cryogenic liquids and certain high-viscosity liquids require other applicable recommendations. Check the national adoption and system standard relevant to the fluid and equipment.
+
+A controlled calibration records reference standards, conditions, method, correction, repeatability and uncertainty. For legal trade, custody transfer, medicine, laboratory release or process control, use an appropriately calibrated measure and the required procedure.
+
+## Measurement uncertainty and practical records
+
+Volume results may be limited by graduation spacing, meniscus reading, alignment, temperature, calibration uncertainty, drainage, evaporation, bubbles and repeatability. Resolution is not accuracy: a cylinder with 1 mL graduations does not guarantee every reading is within 1 mL. Repeated readings reveal variation but do not remove systematic errors such as a tilted vessel or incorrect correction.
+
+Record the value, unit system, temperature where relevant, instrument identity, calibration status, method and corrections. Keep unrounded values through calculations and round once at the end. If volume is converted to mass or flow, record the density or elapsed-time basis. For controlled measurements, report uncertainty and reference conditions required by the method.
+
+
+Volume also connects to mass and flow. To find mass from a known volume, use the material's density at the relevant conditions: mass equals density multiplied by volume. To find flow rate, divide a volume by the time taken to move it. These calculations require compatible units, such as kilograms per cubic meter for density or liters per minute for a flow rate. The [density guide](/density-specific-gravity-guide.html) and [industrial pump guide](/industrial-flow-pump-guide.html) explain those applications in more detail.
+
+## Worked examples
+
+::: example Converting U.S. gallons to liters
+A container holds 2.5 U.S. liquid gallons. Use the U.S. gallon factor, not the larger imperial gallon factor. Multiply the quantity by 3.785411784 liters per U.S. gallon. The result is 9.46352946 liters. For a practical tank label, the value might be displayed as 9.46 L, but retain the unrounded result while checking the calculation.
+= 2.5*3.785411784 => 9.46352946
+:::
+
+::: example Converting cubic feet to liters
+A small tank has an internal volume of 3.25 cubic feet. The cubic-foot factor is 28.316846592 liters per cubic foot. Multiplying 3.25 by that factor gives 92.029751424 liters. This is a volume conversion only; it does not account for pipes, fittings, unusable space or a required freeboard above the liquid level.
+= 3.25*28.316846592 => 92.029751424
+:::
+
+::: example Calculating a rectangular tank's capacity
+A rectangular tank has internal dimensions of 1.2 m long, 0.8 m wide and 0.6 m high. Multiplying the three dimensions gives 0.576 m³. Because one cubic meter equals 1,000 liters, its theoretical internal capacity is 576 L. Actual usable capacity may be lower if the tank must not be filled to the rim or if internal equipment takes up space.
+= 1.2*0.8*0.6 => 0.576
+= 0.576*1000 => 576
+:::
+
+::: example Comparing U.S. and imperial gallons
+A specification lists 10 gallons but does not identify the system. Ten U.S. liquid gallons equal 37.85411784 liters. Ten imperial gallons equal 45.4609 liters. The difference is 7.60678216 liters, so the ambiguity is significant for a large order or tank. Confirm the source system instead of choosing a gallon definition by assumption.
+= 10*3.785411784 => 37.85411784
+= 10*4.54609 => 45.4609
+= 45.4609-37.85411784 => 7.60678216
+:::
+
+
+
+::: example A vertical cylindrical tank
+A vertical tank has an internal radius of 0.40 m and a measured liquid depth of 1.20 m. Its ideal cylindrical volume is π × 0.40² × 1.20 = 0.6032 m³, or about 603 L. This is a geometric estimate. A real tank may have a domed bottom, fittings, a sloping base, an internal pipe or a required ullage space, so use a calibration chart for inventory or custody transfer.
+= 3.141592653589793*0.4*0.4*1.2 => 0.6032
+= 3.141592653589793*0.4*0.4*1.2*1000 => 603.2
+:::
+
+::: example A partially filled upright cylinder
+An upright cylindrical vessel has an internal radius of 0.50 m and a liquid depth of 0.80 m. Using the same base-area method gives π × 0.50² × 0.80 = 0.6283 m³, or about 628 L. The liquid depth, not the total vessel height, is used. This assumes a straight cylindrical wall and a flat base; it is not suitable for a tank with a conical bottom unless that section is calculated separately.
+= 3.141592653589793*0.5*0.5*0.8 => 0.6283
+= 3.141592653589793*0.5*0.5*0.8*1000 => 628.3
+:::
+
+::: example Choosing a dry or liquid bushel
+A specification calls for 2 U.S. bushels of a dry commodity, using struck measure. At approximately 35.23907 L per U.S. struck bushel, the equivalent is about 70.478 L. Do not substitute two U.S. liquid gallons, two imperial bushels, or a heaped bushel. If the contract is priced by mass, the relevant test weight or measured density must be specified separately.
+= 2*35.23907016688 => 70.4781
+:::
+
+## Common volume-conversion mistakes
+
+The most common mistake is treating all gallons, pints, quarts or fluid ounces as identical. A second is confusing fluid ounces with ounces of mass. A third is applying a length conversion factor to a cubic measurement. Other errors include mixing internal and external tank dimensions, confusing U.S. dry measures with liquid measures, omitting the unit system from a specification, and rounding each intermediate step instead of rounding once at the end.
+
+A correct conversion factor cannot fix an incorrect measurement. If a tank's dimensions were measured to the nearest centimeter, a result with ten decimal places suggests more certainty than the measurements support. If the liquid expands with temperature or a material changes density with pressure, those effects may matter in laboratory or industrial calculations. Use the governing measurement conditions when the result must be traceable or legally defensible.
+
+## Using the Universal Converter volume tools
+
+The [volume converter](/volume-converter/) is the starting point for common liquid and cubic-volume conversions. Choose the source and target units carefully, especially when the word gallon, pint or quart appears without a system label. For container calculations, first determine the geometric volume from the internal dimensions, then convert that result into the desired capacity unit. For mixtures and materials, use density information when a mass result is required. For pumps, irrigation and pipes, use a flow-rate calculation as well as the static volume.
+
+The [cooking converter](/cooking-converter/) can help with household measures, while the [flow-rate converter](/flow-rate-converter/) handles volume per unit time. Keep the original quantity, source unit, conversion factor and rounded result together in technical records. This makes it easier for another person to reproduce the calculation and identify which gallon or pint convention was used.
+
+## Frequently asked questions
+
+### Is one liter the same as one cubic meter?
+No. One liter equals one cubic decimeter. One cubic meter is 1,000 liters. The distinction is a factor of one thousand.
+
+### Is a U.S. gallon the same as an imperial gallon?
+No. A U.S. liquid gallon is 3.785411784 liters; an imperial gallon is 4.54609 liters. Always state which gallon is intended.
+
+### Is one milliliter equal to one cubic centimeter?
+Yes. One milliliter and one cubic centimeter are equal in volume. This relationship is exact for the defined units.
+
+### Does a cup always equal 240 milliliters?
+No. NIST lists a U.S. measuring cup as eight U.S. fluid ounces and gives 237 mL as a rounded equivalent. Household cooking guidance may use 240 mL as a convenient approximation. Follow the convention specified by the recipe or measuring equipment.
+
+### Can volume be converted directly to mass?
+Not without density. Multiply volume by the material's density using compatible units and the relevant temperature and pressure conditions. The same volume of two different materials can have very different masses.

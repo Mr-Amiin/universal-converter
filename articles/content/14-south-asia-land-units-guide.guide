@@ -1,0 +1,134 @@
+---
+{"slug":"south-asia-land-units-guide","modified":"2026-12-19","category":"agriculture",
+"title":"South Asian Land Units: Bigha, Katha, Kanal, Marla and Gunta",
+"seo_title":"Bigha, Katha, Kanal, Marla and Gunta: Why Values Vary",
+"description":"How to handle bigha, katha, kanal, marla and gunta safely: why there is no universal value, how to verify the local one, and how to convert once you have it.",
+"summary":"Why these units have no single regional value, how to verify the local one, and how to convert it.",
+"keywords":"bigha katha kattha kanal marla gunta guntha biswa India Pakistan Nepal Bangladesh",
+"tools":[["/area-converter/","Area converter"],["/square-feet-to-square-meters/","Square feet to square metres"],["/hectares-to-acres/","Hectares to acres"],["/agriculture-converter/","Agriculture converter"]],
+"related":["acre-vs-hectare","east-africa-land-measurement-guide","online-calculator","engineering-tolerances-measurement-precision-guide"],
+"sources":[["uk-act","The acre as 4,840 square yards, used for the arithmetic on acre fractions"],["nist811","Square foot, square yard and hectare relationships"],["gum","Why a converted value cannot be more certain than the inputs"],["gort","Institutional publication page: its link to the Glossary of Revenue Terms and its identification of the publication with CoELAM, YASHADA and DoLR. No unit sizes or conversion factors are taken from the glossary"],["pib-gort","Government of India announcement: the glossary's release, DoLR's collaboration with CoE-LAM at YASHADA, and the objective of harmonizing terminology without replacing State-specific terminology"],["gort-regional-examples-2026","State-specific revenue-record terminology and area entries for Assam, Haryana and Karnataka, including bigha, katha, lessa, kanal, biswa and Acre/Gunta"],["bangladesh-minland-area-units","Ministry guidance listing approximate katha and bigha relationships; its acre and shotok sections contain inconsistent figures that require local verification"],["nepal-cdc-mathematics-grade9-2022","Official textbook distinguishing Terai bigha-kattha-dhur units from hilly-region ropani-aana-paisa-daam units and giving their textbook conversion relationships"],["punjab-settlement-manual-ch12","Historical Punjab settlement evidence describing variation between kachcha and Shahjahani or pakka bigha and other local land-measurement systems"],["ruda-eia-industrial-zone-2022","Project-plan annotations listing acre, kanal and marla relationships, including a 225-square-foot marla value that is arithmetically inconsistent with the stated acre and kanal relationships"]],
+  "author": "amiin-abdi"}
+---
+"How many square feet is one bigha?" has no honest answer until you add *where*, and often *according to which record*. Across India, Pakistan, Nepal and Bangladesh, traditional land units remain in use in conversation, advertisements and older documents. A converter that silently picks one value can be badly wrong for the parcel in front of you.
+
+::: note
+**What is and is not verified here.** Acre, square-yard, square-foot and hectare arithmetic uses defined units. Some jurisdiction-specific traditional land-unit relationships can now be traced to published government records and educational material, including India's state-specific revenue glossary, Nepal's Curriculum Development Centre textbook and Bangladesh's Ministry of Land guidance. These examples are not interchangeable and do not establish the definition applying to every district or parcel. The Bangladesh ministry page contains internally inconsistent acreage and shotok figures, while the Punjab Settlement Manual examples are historical. Do not rely on any regional example here alone for sale, registration, tax, inheritance, compensation or boundary decisions. The current authority and the specific parcel record must determine the applicable definition.
+:::
+
+## Who needs this information
+Families reading land papers, farmers comparing parcels, buyers, researchers, surveying students and anyone converting a local area for an input calculation.
+
+## Why one name can mean several sizes
+Traditional units grew from local measuring practice. The linear measure used on the ground (a rod, chain or pace of a particular length) could differ by area and period. Because an area unit is built from squared lengths, even a small difference in the rod becomes a larger percentage difference in area. Later administrative reforms, local market custom and official records may not all use the same version. The same word can also be spelled several ways, such as katha, kattha or cottah, and spelling alone does not tell you which size is meant.
+
+Differences can appear between countries, between states or provinces and between districts or localities. Some places also distinguish a traditional or "local" unit from a standardised one. This is why a country name may still not be enough information.
+
+## Regional examples documented by public sources
+
+The examples below are deliberately tied to a jurisdiction and a named source. They show that some local relationships can be documented, but none should be applied automatically to a different state, district, period or parcel.
+
+Table: Published regional examples and their limits
+
+| Jurisdiction | What the source records | Scope and caution |
+|---|---|---|
+| Assam, India | The DoLR/CoE-LAM/YASHADA Glossary of Revenue Terms records 1 bigha = 14,400 ft2, 1 katha = 2,880 ft2 and 1 lessa = 144 ft2. Its footnotes cite the 1900 Manual of Mensuration and Surveying for Mandals and Patwaris in Assam. | These are Assam-specific customary entries, not a bigha definition for all India. Check the parcel's current revenue record. |
+| Haryana, India | The glossary says kanal-marla is used in most areas of Haryana and bigha-biswa in some areas. It records 1 kanal = 605 square yards and 1 acre = 8 kanals. | The cited entry does not itself state a marla count per kanal or a separate marla area factor. Do not add an assumed marla definition to it. |
+| Karnataka, India | The Karnataka Record of Rights terminology includes an area field labelled Acre/Gunta. | This documents the use of the term in the record format, but the glossary entry does not provide a gunta-to-square-foot conversion factor. |
+| Terai, Nepal | The Government of Nepal Grade 9 textbook lists 1 bigha = 20 kattha = 6,772.63 m2, 1 kattha = 20 dhur = 338.63 m2 and 1 dhur = 16.93 m2. | These are the textbook's Terai-region examples. Confirm the units and area in the actual parcel record. |
+| Hilly region, Nepal | The same textbook lists 1 ropani = 16 aana = 508.72 m2, 1 aana = 4 paisa = 31.79 m2, 1 paisa = 4 daam = 7.95 m2 and 1 daam = 1.99 m2. | These are the textbook's hilly-region examples, not a conversion to use for a Terai parcel. |
+| Bangladesh | The Ministry of Land page lists 1 katha as approximately 720 ft2 and 20 katha as 1 bigha. | The same page contains conflicting acre/shotok statements, including 43,200 and 43,560 ft2 for 100 shotok, and a questionable 1,600-square-yard parenthetical beside its acre statement. Treat the listed katha relationship as the page's guidance only; independently verify the applicable local record and do not use its acreage arithmetic as an exact standard. |
+
+Historical Punjab example: paragraph 243 of the Punjab Settlement Manual describes variation between local systems. For some eastern Punjab settlements it identifies a kachcha bigha as 5/24 of an acre and the older Mughal Shahjahani or pakka bigha as exactly three times as large. It also describes local differences in the linear measures used. This is historical settlement evidence, not a current conversion schedule for modern India or Pakistan.
+
+## Conditional arithmetic: check every premise
+
+The arithmetic below is valid only when the stated local definition has been confirmed for the parcel.
+
+If a competent local record expressly defines one gunta as one fortieth of an international acre, the resulting arithmetic is 121 square yards, 1,089 square feet or approximately 101.17 m2. However, the Karnataka entry in the national revenue glossary only records the use of the label Acre/Gunta; it does not give a numeric gunta factor. Do not infer that factor from the label alone.
+
+= 4840/40 => 121
+= 43560/40 => 1,089
+= 4046.8564224/40 => 101.17
+
+A kanal described as one eighth of an international acre is 605 square yards or 5,445 square feet. If a local definition also says that this kanal contains 20 marla, the arithmetic implies 272.25 square feet per marla. This is a conditional calculation, not a universal marla value.
+
+A November 2022 RUDA Environmental Impact Assessment plan for an industrial-zone project prints all three of the following: 1 acre = 8 kanal, 1 kanal = 20 marla and 1 marla = 225 square feet. Those three statements do not reconcile: 8 x 20 x 225 = 36,000 square feet, whereas an international acre is 43,560 square feet. The plan is evidence that a 225-square-foot marla value appears in a particular project document; it does not establish a valid regional conversion or resolve the contradiction. Do not combine incompatible assumptions or treat that plan annotation as a general land-measurement rule.
+
+= 43560/(8*20) => 272.25
+= 8*20*225 => 36,000
+
+The same caution applies to any commonly repeated fraction such as 1 gunta = 1/40 acre or 1 kanal = 1/8 acre. Verify both the numerator and denominator from the record or authority responsible for the exact locality before converting.
+
+## The safe conversion method
+Treat the size of the local unit as an input you must obtain, not a built-in constant.
+
+1. Identify the country, state or province, district and locality of the parcel.
+2. Find the unit as written in the record, with its date and any subunits.
+3. Check official jurisdiction-specific material. India's Department of Land Resources (DoLR) and CoE-LAM/YASHADA Glossary of Revenue Terms is useful for understanding state Record of Rights vocabulary and includes state-specific entries; it is a national reference, not one uniform national conversion schedule. Nepal's Curriculum Development Centre Grade 9 textbook illustrates separate Terai and hilly-region land-unit systems. Bangladesh's Ministry of Land publishes local-unit guidance, but its acreage and shotok arithmetic should be cross-checked because that page contains internal inconsistencies. Use these sources as starting points, then obtain the current definition and factor from the state, provincial or local land-revenue, survey or registration authority responsible for the parcel. A glossary or textbook does not override the current law or the parcel's governing record.
+4. Express the definition in square metres.
+5. Convert, and note the source of the definition next to the answer.
+
+$ area in m² = number of local units × verified m² per unit
+$ local units = area in m² ÷ verified m² per unit
+$ hectares = area in m² ÷ 10,000
+
+::: example Converting with a verified local value (illustrative figure)
+Suppose an official record for a specific parcel states that its local bigha equals 1,600 m². This number is **invented for the example** and is not a value for any region. A holding of 3.5 such bigha is 3.5 × 1,600 = 5,600 m², which is 0.56 ha or 1.384 acres. If someone had applied a different invented definition of 2,500 m², they would report 8,750 m². The difference, 3,150 m², is more than half of the correct area.
+= 3.5*1600 => 5,600
+= 5600/10000 => 0.56
+= 5600/4046.8564224 => 1.384
+= 3.5*2500 => 8,750
+= 8750-5600 => 3,150
+:::
+
+## Mixed units in a record
+Records may combine a larger unit with subunits. Convert the whole expression to the smallest unit using the verified local ratio, or convert each part to square metres.
+
+::: example Kanal and marla with stated assumptions
+A learning exercise states **as its assumption** that 1 marla = 272.25 square feet and 1 kanal = 20 marla. For 2 kanal 7 marla, the total is 2 × 20 + 7 = 47 marla. Area is 47 × 272.25 = 12,795.75 ft², or 1,188.76 m². If the exercise assumed 225 square feet per marla, with the same 20-marla kanal, the result would be 10,575 ft², or 982.45 m². The paper entry "2 kanal 7 marla" cannot tell you which assumption is correct.
+= 2*20+7 => 47
+= 47*272.25 => 12,795.75
+= 47*272.25*0.09290304 => 1,188.76
+= 47*225 => 10,575
+= 47*225*0.09290304 => 982.45
+:::
+
+::: example Deriving a local unit from a measuring rod
+Suppose an authority's definition for a particular place says an area unit is a square with sides of a stated number of local rods, and also states the rod length. Using invented figures, 20 rods of 2.50 m give a side of 50 m and an area of 2,500 m². If the rod were instead 2.75 m, the side would be 55 m and the area 3,025 m². A 10 percent longer rod produces a 21 percent larger area. This is why a remembered rod length from a neighbouring district should never be substituted.
+= 20*2.5 => 50
+= 50**2 => 2,500
+= 20*2.75 => 55
+= 55**2 => 3,025
+= (3025/2500-1)*100 => 21
+:::
+
+## Checking a seller's or agent's conversion
+Ask for four things in writing: the area exactly as recorded, the local-unit definition used, the authority or document supporting it and the survey or measured dimensions. Multiply them yourself. If dimensions are provided, calculate the area independently. If the three figures disagree, resolve the difference with a qualified local professional before relying on any of them.
+
+## Farm inputs and yields
+For fertilizer, seed or irrigation planning, measuring the cropped field in metres is often the cleanest route. It removes the local-unit assumption from the input calculation. If past yield is remembered "per bigha", record which bigha before comparing it with a figure from another place. Per-area rates convert in the opposite direction to areas; see [application rates](/agricultural-application-rates-guide.html).
+
+## Accuracy and historical records
+A converted figure carries all the uncertainty of the original definition and survey. Printing 1,188.76 m² reproduces arithmetic and does not show that a boundary is known to a hundredth of a square metre. Older records may use definitions that have since changed. Preserve original wording and do not overwrite it with metric figures.
+
+## Common mistakes
+- Searching for "1 bigha" and applying the first result.
+- Using a state-wide value where local variation exists.
+- Assuming every kanal, marla or gunta follows an acre fraction without checking.
+- Mixing a verified bigha with an unrelated katha ratio.
+- Using a property portal's calculator as legal authority.
+- Ignoring the date and measuring basis of old records.
+
+## Frequently asked questions
+### Which bigha does the Universal Converter use?
+Check the unit label and its stated basis in any tool. If a local definition is not identified, do not use the result for a local parcel.
+
+### Can I average different values?
+No. An average of two definitions may describe neither parcel.
+
+### What if the authority's value differs from local speech?
+For legal matters, obtain professional advice about which has effect. Record both rather than silently replacing one.
+
+### Why publish commonly cited figures at all?
+They help readers recognise and check claims. Their unverified status is stated so they are not mistaken for established local fact.

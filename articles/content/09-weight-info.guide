@@ -1,0 +1,183 @@
+---
+{
+  "slug": "weight-info",
+  "modified": "2026-12-10",
+  "legacy": true,
+  "category": "general",
+  "title": "Mass and Weight Conversion for Shipping, Trade and Laboratories",
+  "seo_title": "Mass and Weight Conversion: Shipping, Trade and Laboratory Use",
+  "description": "Kilograms, pounds, ounces, tons and troy units, gross, net and tare, volumetric freight weight, container verification and laboratory weighing.",
+  "summary": "Mass versus weight, three different tons, gross and net, volumetric freight weight and weighing records.",
+  "keywords": "gross net tare volumetric weight tonne short ton long ton troy ounce balance",
+  "tools": [
+    [
+      "/weight-converter/",
+      "Weight Converter (kilograms, pounds, ounces, tons)"
+    ],
+    [
+      "/kg-to-lbs/",
+      "Kilograms to pounds"
+    ],
+    [
+      "/lbs-to-kg/",
+      "Pounds to kilograms"
+    ],
+    [
+      "/grams-to-ounces/",
+      "Grams to ounces"
+    ]
+  ],
+  "related": [
+    "density-specific-gravity-guide",
+    "force-torque-power-guide",
+    "metric-vs-imperial",
+    "online-calculator"
+  ],
+  "sources": [
+    [
+      "nist-mass",
+      "The distinction between mass and weight"
+    ],
+    [
+      "uk-act",
+      "The pound defined as 0.45359237 kg"
+    ],
+    [
+      "nist811",
+      "Pound-force and kilogram-force relationships, and section 8.3 on the meanings and use of the word weight"
+    ],
+    [
+      "imo",
+      "Verified gross mass requirement and the two permitted methods"
+    ],
+    [
+      "maersk",
+      "Volumetric weight formula with a 6,000 cm³/kg divisor and carrier variation"
+    ],
+    [
+      "nist-kilogram-history",
+      "NIST Museum, Defining the International System of Units (SI): kilogram history"
+    ],
+    [
+      "nottingham-historical-weights",
+      "University of Nottingham, Historical Weights: Avoirdupois, Troy and Apothecaries' Systems"
+    ]
+  ],
+  "author": "amiin-abdi"
+}
+---
+A freight invoice charges for more kilograms than the parcel weighs. A supplier's "ton" is not the buyer's tonne. A laboratory balance shows four decimals, yet repeated readings disagree. Mass conversion is simple multiplication, but trade and science add rules about what is being weighed and how the number will be used.
+
+## Who needs this information
+Shippers, warehouse staff, traders, laboratory students and technicians, and anyone ordering materials across unit systems.
+
+## Mass and weight
+**Mass** is the SI quantity measured in kilograms. **Weight**, in science and technology, is the force that gives a body an acceleration equal to the local acceleration of free fall in its reference frame. It is measured in newtons:
+
+$ weight (N) = mass (kg) × gravitational acceleration (m/s²)
+
+Everyday and commercial language often says "weight" when it means mass. NIST SP 811 (section 8.3) says that, because NIST is a scientific and technical organization, "weight" in this everyday sense should appear only occasionally in NIST publications, and "mass" should be used instead. It adds that whenever "weight" is used, the intended meaning should be made clear. A 10 kg bag has a mass of 10 kg anywhere. Using standard gravity, gₙ = 9.80665 m/s², its corresponding weight is about 98.07 N. Actual weight at a location depends on the local gravitational acceleration. **Pound-force** (lbf) and **kilogram-force** (kgf) are force units and should not be confused with pound mass and kilogram. See [force, torque and power](/force-torque-power-guide.html).
+= 10*9.80665 => 98.07
+
+## Units and factors
+Table: Mass units
+| Unit | Kilograms | Note |
+| 1 gram | 0.001 | Exact |
+| 1 avoirdupois ounce | 0.028349523125 | 437.5 grains; 1/16 avoirdupois lb |
+| 1 international avoirdupois pound | 0.45359237 | Exact; 7,000 grains |
+| 1 stone | 6.35029318 | 14 avoirdupois lb |
+| 1 troy ounce | 0.0311034768 | 480 grains; used for precious metals |
+| 1 short ton | 907.18474 | 2,000 avoirdupois lb |
+| 1 tonne | 1,000 | Metric tonne |
+| 1 long ton | 1,016.0469088 | 2,240 avoirdupois lb |
+
+$ kg = international avoirdupois lb × 0.45359237
+$ international avoirdupois lb = kg ÷ 0.45359237
+
+@calc Kilograms and pounds || Kilograms ; Pounds || x/0.45359237:3 || 0.5,1,5,10,20,23,25,32,50,100,1000
+
+::: example Which ton was ordered?
+A quote lists 18 tons of material. As short tons this is 18 × 0.90718474 = 16.329 t. As long tons it is 18.289 t, and as metric tonnes it is 18 t. The spread between the smallest and largest is 1.96 t, enough to change vehicle choice and invoice value. Write "short ton (2,000 lb)", "long ton (2,240 lb)" or "tonne (1,000 kg)".
+= 18*0.90718474 => 16.329
+= 18*1.0160469088 => 18.289
+= 18*(1.0160469088-0.90718474) => 1.96
+:::
+
+## How mass units developed
+The kilogram emerged from efforts to establish a standard decimal measurement system. The earliest metric kilogram was linked to the mass of one cubic decimetre of water. A platinum-iridium International Prototype of the Kilogram was adopted as the international mass standard in 1889 and remained the defining artifact until 20 May 2019. On that date, the kilogram was redefined by fixing the numerical value of the Planck constant. Its realization now relies on experiments that connect this constant to practical mass standards.
+
+Historical British weight systems served different purposes. **Avoirdupois** became the ordinary system for most goods: 16 avoirdupois ounces make a pound, and 14 pounds make a stone. **Troy weight** was used by jewellers for precious metals and gemstones. A troy ounce contains 480 grains, and 12 troy ounces made a troy pound. Use of the troy pound was abolished in the United Kingdom in 1878, but the troy ounce remains in precious-metal trade. **Apothecaries' weight** was historically used by apothecaries or pharmacists for medicines. Its pounds and ounces matched the troy system, while its smaller subdivisions differed. These systems explain why an ounce must be identified rather than assumed to have one universal mass.
+
+The word **ton** also needs qualification. A British long ton is 2,240 avoirdupois pounds; a US short ton is 2,000 avoirdupois pounds; and a metric tonne is 1,000 kg. In shipping, purchasing and contracts, write the full unit name rather than relying on the word ton alone.
+
+## Gross, tare and net
+**Gross** mass includes goods and packaging or container. **Tare** is the empty packaging or container. **Net** is the goods alone.
+
+$ net = gross − tare
+
+Make sure all three use the same unit and refer to the same packaging. A pallet, wrapping or liner can be included in one party's tare and omitted by another. A scale's "tare" button subtracts the load present when pressed; record what that was.
+
+::: example Net contents of drums
+A pallet holding four filled drums reads 925.0 kg. The empty pallet is 22.0 kg and each empty drum is 18.5 kg. Packaging totals 22 + 4 × 18.5 = 96 kg. Net contents are 925 − 96 = 829 kg, or 207.25 kg per drum on average. In pounds the net is 1,827.6 lb. An average does not show that each drum is filled equally.
+= 22+4*18.5 => 96
+= 925-96 => 829
+= 829/4 => 207.25
+= 829/0.45359237 => 1,827.6
+:::
+
+## Volumetric (dimensional) weight
+Carriers charge for space as well as mass. A common air-freight formula, described by Maersk, is:
+
+$ volumetric kg = length cm × width cm × height cm ÷ 6,000
+
+The chargeable figure is usually the higher of actual and volumetric. Divisors, rounding and minimum charges vary by carrier, service and contract; some use 5,000. Always check the current terms. The divisor is a pricing rule, not the density of your goods.
+
+::: example A light bulky carton
+A carton measures 80 × 60 × 50 cm and weighs 28 kg. Its volume is 240,000 cm³. With a divisor of 6,000, volumetric weight is 40 kg, so 40 kg would normally be compared as the higher figure. With a 5,000 divisor it is 48 kg. Reducing empty space can matter more to freight cost than removing product mass.
+= 80*60*50 => 240,000
+= 80*60*50/6000 => 40
+= 80*60*50/5000 => 48
+:::
+
+## Container shipping
+Under SOLAS requirements that entered into force on 1 July 2016, the shipper of a packed container to be loaded onto a ship to which SOLAS applies must obtain and document its **verified gross mass** before loading. The verified gross mass must be available sufficiently in advance for use in the vessel's stowage plan; it is a prerequisite for loading the packed container onto a SOLAS-covered ship. There are two methods. The first is to weigh the packed container. The second is to weigh all cargo, packages, pallets, dunnage and securing materials, then add the container tare using a certified method approved by the competent authority of the state where packing was completed. An estimated cargo total alone does not satisfy either method. Check the national authority's rules and the carrier's cut-off requirements.
+
+## Trade weighing
+Scales used to determine a price are commonly subject to legal metrology requirements. Use an approved and verified instrument where the law requires it, zero it, load it within its capacity and follow the stated net-quantity rules. Moisture can change the mass of agricultural and bulk goods between sale and delivery, so contracts may specify a moisture basis.
+
+## Laboratory mass
+**Readability** is the smallest displayed increment. **Repeatability** describes the scatter of repeated readings under the same conditions. **Accuracy** describes closeness of a measurement result to a true or reference value and is a qualitative concept, not a value that can be inferred from display resolution alone. A balance with 0.0001 g readability is not automatically accurate to 0.0001 g. For high-accuracy work, consider calibration results and measurement uncertainty. Draughts, vibration, static charge, temperature differences, evaporation and moisture pickup can all affect results. Air buoyancy matters in high-accuracy work. Check the balance with suitable reference masses under your laboratory's procedure and record balance ID, check status, units and conditions.
+
+To weigh by difference, record the container before and after transfer and subtract. Keep raw readings, and do not round either before subtraction.
+
+## Rounding
+Convert with the exact factor and round to suit the scale resolution and applicable rule. For lifting decisions, do not use a rounded-down load estimate. Use a conservative load value that accounts for the load and relevant rigging equipment, and follow the required lifting assessment and equipment capacity limits. For freight billing, use the carrier's rule.
+
+## Receiving goods across unit systems
+A receiving record should show the supplier's stated quantity and unit, the converted value, the actual scale reading and the difference. These are separate facts. A delivery of 40 bags labelled 50 lb each has a nominal net mass of 2,000 lb, or 907.18 kg. If the measured net mass is 902.0 kg, the difference is 5.18 kg, or about 0.57 percent below nominal. Whether that is acceptable depends on the applicable packaging tolerance, scale uncertainty, moisture terms and the contract, not on the conversion.
+
+Count and mass can check each other. If bag count is right but total mass is low, inspect for damage or underfill. If total mass appears right but the count is short, the average may be hiding a heavy tare or wet bags. Weighing several empty packages gives a better tare estimate than assuming one, though trade measurements must follow the prescribed procedure. When a price is stated per pound and you pay per kilogram, convert the price by dividing by 0.45359237; the [currency and price guide](/currency-measurement-info.html) explains why.
+= 40*50*0.45359237 => 907.18
+= 40*50*0.45359237-902 => 5.18
+= (40*50*0.45359237-902)/(40*50*0.45359237)*100 => 0.57
+
+## Common mistakes
+- Typing pounds into a kilogram field.
+- Using troy ounces for food or avoirdupois ounces for bullion.
+- Confusing ounce (mass) and fluid ounce (volume).
+- Multiplying net content by package count and calling the result gross shipment mass.
+- Treating a bathroom scale reading as evidence for trade.
+- Calling force "kg" in an engineering calculation.
+
+## Frequently asked questions
+### Is 1 kg exactly 2.2 lb?
+No. It is about 2.20462 lb.
+
+### Does 1 litre weigh 1 kg?
+Only approximately for water near room temperature. Other materials need their own density.
+
+### Is chargeable weight a real mass?
+Not necessarily. It may be a calculated billing quantity based on size.
+
+### Why does a sample drift on a balance?
+Possible causes include evaporation, moisture uptake, temperature difference, static or air movement. Investigate before recording a value.
