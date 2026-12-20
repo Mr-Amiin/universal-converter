@@ -8,20 +8,20 @@
  "provider_endpoint": "v2/rates (default blended rates; individual providers not queried)",
  "source_note": "Composite central-bank reference rates published about once per day. Not tick-by-tick live trading quotes.",
  "update_frequency": "6h",
- "generated_at": "2026-12-20T12:27:26Z",
- "retrieved_at": "2026-12-20T12:27:26Z",
- "data_changed_at": "2026-12-20T12:27:26Z",
+ "generated_at": "2026-12-20T21:40:44Z",
+ "retrieved_at": "2026-12-20T21:40:44Z",
+ "data_changed_at": "2026-12-20T21:40:44Z",
  "observation_date": "2026-12-20",
  "observation_date_oldest": "2026-12-18",
  "rates": {
   "USD": 1.0,
-  "EUR": 1.07092753033,
+  "EUR": 1.07088165687,
   "GBP": 1.27980342219,
   "JPY": 0.00618697024067,
   "CHF": 1.15178180645,
   "CAD": 0.692808646252,
-  "AUD": 0.644870058683,
-  "NZD": 0.535074107764,
+  "AUD": 0.644911647104,
+  "NZD": 0.535102739726,
   "CNY": 0.149267098546,
   "HKD": 0.127554274344,
   "SGD": 0.768285187462,
@@ -60,12 +60,12 @@
   "CZK": 0.04370247356,
   "HUF": 0.00292628683464,
   "RON": 0.200168141239,
-  "BGN": 0.547556551609,
-  "HRK": 0.142136509434,
+  "BGN": 0.547533096879,
+  "HRK": 0.142130420979,
   "RSD": 0.00909256228405,
   "ALL": 0.0119789171059,
   "MKD": 0.0173780063951,
-  "BAM": 0.547555166183,
+  "BAM": 0.547525186159,
   "ISK": 0.0078480615288,
   "NOK": 0.0997466435254,
   "SEK": 0.0947023505123,
@@ -90,8 +90,8 @@
   "DZD": 0.00713724930412,
   "MAD": 0.0967015114446,
   "MRU": 0.0245128079421,
-  "XOF": 0.00163259975184,
-  "XAF": 0.00163259975184,
+  "XOF": 0.00163254644595,
+  "XAF": 0.00163254644595,
   "GHS": 0.0841687077578,
   "NGN": 0.000717509381435,
   "XPF": 0.00899847026006,
@@ -120,8 +120,8 @@
   "MUR": 0.0211658129789,
   "SCR": 0.0687838330479,
   "KMF": 0.00217774777325,
-  "CVE": 0.00971250971251,
-  "STN": 0.0437120251781,
+  "CVE": 0.00971156647567,
+  "STN": 0.0437101145205,
   "GMD": 0.0136156307441,
   "GNF": 0.000111806797853,
   "SLE": 0.0432451133022,
@@ -153,11 +153,11 @@
   "CRC": 0.00226213636158,
   "PAB": 1.00118139404,
   "PGK": 0.220041367777,
-  "FJD": 0.428393951077,
+  "FJD": 0.428412304001,
   "SBD": 0.121988411101,
   "TOP": 0.405482118239,
   "VUV": 0.00815793767336,
-  "WST": 0.352199485789,
+  "WST": 0.352286338336,
   "BTN": 0.0108424590697,
   "MVR": 0.0649696591692,
   "BMD": 1.0,
@@ -288,6 +288,10 @@
     "SARB",
     "SBI",
     "TCMB"
+   ],
+   "provider_date": "2026-12-21",
+   "flags": [
+    "forward_dated_clamped"
    ]
   },
   "GBP": {
@@ -399,6 +403,10 @@
     "SARB",
     "SBI",
     "TCMB"
+   ],
+   "provider_date": "2026-12-21",
+   "flags": [
+    "forward_dated_clamped"
    ]
   },
   "JPY": {
@@ -503,6 +511,10 @@
     "SARB",
     "SBI",
     "TCMB"
+   ],
+   "provider_date": "2026-12-21",
+   "flags": [
+    "forward_dated_clamped"
    ]
   },
   "CHF": {
@@ -794,6 +806,10 @@
     "SARB",
     "SBI",
     "TCMB"
+   ],
+   "provider_date": "2026-12-21",
+   "flags": [
+    "forward_dated_clamped"
    ]
   },
   "NZD": {
@@ -860,6 +876,10 @@
     "SAMA",
     "SARB",
     "SBI"
+   ],
+   "provider_date": "2026-12-21",
+   "flags": [
+    "forward_dated_clamped"
    ]
   },
   "CNY": {
@@ -954,6 +974,10 @@
     "SARB",
     "SBI",
     "TCMB"
+   ],
+   "provider_date": "2026-12-21",
+   "flags": [
+    "forward_dated_clamped"
    ]
   },
   "HKD": {
@@ -2075,14 +2099,22 @@
    "date": "2026-12-20",
    "fixed_units_per_eur": "1.95583",
    "derived_from": "EUR",
-   "note": "BGN is no longer a circulating currency; derived from EUR at the official fixed conversion rate."
+   "note": "BGN is no longer a circulating currency; derived from EUR at the official fixed conversion rate.",
+   "provider_date": "2026-12-21",
+   "flags": [
+    "forward_dated_clamped"
+   ]
   },
   "HRK": {
    "status": "legacy_fixed_conversion",
    "date": "2026-12-20",
    "fixed_units_per_eur": "7.53450",
    "derived_from": "EUR",
-   "note": "HRK is no longer a circulating currency; derived from EUR at the official fixed conversion rate."
+   "note": "HRK is no longer a circulating currency; derived from EUR at the official fixed conversion rate.",
+   "provider_date": "2026-12-21",
+   "flags": [
+    "forward_dated_clamped"
+   ]
   },
   "RSD": {
    "status": "reference",
@@ -3813,6 +3845,10 @@
     "NBP",
     "NRBT",
     "RBF"
+   ],
+   "provider_date": "2026-12-21",
+   "flags": [
+    "forward_dated_clamped"
    ]
   },
   "SBD": {
@@ -3856,6 +3892,10 @@
     "CBS",
     "NBP",
     "NRBT"
+   ],
+   "provider_date": "2026-12-21",
+   "flags": [
+    "forward_dated_clamped"
    ]
   },
   "BTN": {
@@ -3992,8 +4032,16 @@
   "rule": "observation dates later than the run date (UTC) are capped at the run date; the provider's original date is kept in meta[code].provider_date",
   "run_date": "2026-12-20",
   "forward_dated_currencies": [
+   "AUD",
+   "CNY",
+   "EUR",
+   "FJD",
+   "GBP",
    "HNL",
-   "USD"
+   "JPY",
+   "NZD",
+   "USD",
+   "WST"
   ]
  }
 }
