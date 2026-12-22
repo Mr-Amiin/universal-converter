@@ -135,7 +135,7 @@ If the rod-side chamber instead has 5 bar gauge back-pressure while extending, t
 = 3.14159265*0.036**2/4 => 0.00101788
 = 3.14159265*(0.063**2-0.036**2)/4 => 0.00209937
 = 16e6*3.14159265*(0.063**2-0.036**2)/4 => 33,590
-= 16e6*3.14159265*0.063**2/4-0.5e6*3.14159265*(0.063**2-0.036**2)/4 => 48,826
+= (16e6*3.14159265*0.063**2/4-0.5e6*3.14159265*(0.063**2-0.036**2)/4)/1000 => 48.8
 :::
 
 ## Sizing arithmetic in reverse
@@ -187,13 +187,13 @@ Pressure losses occur through filters, regulators, valves, fittings and hose. A 
 
 ::: example Pump gauge and actuator pressure
 
-For illustration, a pump-side gauge reads 160 bar while the actuator is moving. A pressure reading at the actuator port at the same operating condition is 148 bar. The pressure difference between those measurement points is 12 bar. With negligible return-side pressure, the theoretical extension force on the 63 mm bore is about 46.1 kN at 148 bar, rather than the 49.9 kN calculated at 160 bar.
+For illustration, a pump-side gauge reads 160 bar while the actuator is moving. A pressure reading at the actuator port at the same operating condition is 148 bar (14.8 MPa). The pressure difference between those measurement points is 12 bar. With negligible return-side pressure, the theoretical extension force on the 63 mm bore is about 46.1 kN at 148 bar, rather than the 49.9 kN calculated at 160 bar.
 
 This example assumes the two readings are taken at the same time and load condition, and uses ideal cylinder force without friction or other losses. It is not a diagnostic threshold.
 
 = 160-12 => 148
-= (160-12)*1e5 => 14,800,000
-= (160-12)*1e5*3.14159265*0.063**2/4 => 46,135
+= (160-12)*1e5/1e6 => 14.8
+= (160-12)*1e5*3.14159265*0.063**2/4/1000 => 46.1
 :::
 
 With flow stopped, readings can recover and hide a restriction. Meaningful fault-finding compares readings at defined points under a defined operating condition, using approved test ports and rated gauges. For records, note the location, gauge or absolute basis, whether the machine was moving, fluid temperature, flow or load condition and gauge identity. A single converted number without those details can mislead the next technician.
