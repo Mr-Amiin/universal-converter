@@ -1,0 +1,44 @@
+<svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="1200" height="700" viewBox="0 0 1200 700" role="img" aria-labelledby="coordinate-example-title coordinate-example-desc">
+<title id="coordinate-example-title">Coordinate-derived grid azimuth example</title><desc id="coordinate-example-desc">Two projected grid points differ by 300 metres east and 300 metres north. The line is 45 degrees clockwise from grid north.</desc>
+<defs>
+ <style>
+  .bg{fill:#f7fafc} .panel{fill:#fff;stroke:#d8e2ed;stroke-width:2}
+  .ink{fill:#14283e} .muted{fill:#516579} .blue{fill:#1769aa} .green{fill:#16805d}
+  .orange{fill:#d66a1f} .purple{fill:#6b4bb6} .red{fill:#b94747}
+  .line{stroke:#1a334c;stroke-width:4;fill:none;stroke-linecap:round;stroke-linejoin:round}
+  .thin{stroke:#8294a7;stroke-width:2;fill:none}
+  .axis{stroke:#516579;stroke-width:3;fill:none}
+  .label{font:600 28px Arial,Helvetica,sans-serif;fill:#14283e}
+  .small{font:500 22px Arial,Helvetica,sans-serif;fill:#40566c}
+  .tiny{font:500 18px Arial,Helvetica,sans-serif;fill:#52677c}
+  .heading{font:700 30px Arial,Helvetica,sans-serif;fill:#12314e}
+  .formula{font:700 29px Arial,Helvetica,sans-serif;fill:#145d98}
+ </style>
+ <marker id="coordinate-example-arrowBlue" markerWidth="10" markerHeight="10" refX="8" refY="5" orient="auto"><path d="M0 0 L10 5 L0 10Z" fill="#1769aa"/></marker>
+ <marker id="coordinate-example-arrowDark" markerWidth="10" markerHeight="10" refX="8" refY="5" orient="auto"><path d="M0 0 L10 5 L0 10Z" fill="#1a334c"/></marker>
+ <marker id="coordinate-example-arrowGreen" markerWidth="10" markerHeight="10" refX="8" refY="5" orient="auto"><path d="M0 0 L10 5 L0 10Z" fill="#16805d"/></marker>
+</defs>
+<rect class="bg" x="0" y="0" width="1200" height="700" rx="28"/>
+
+
+<text x="600" y="58" text-anchor="middle" class="heading">Grid azimuth from projected coordinate differences</text>
+<rect x="55" y="100" width="770" height="500" rx="18" fill="#fff" stroke="#d7e1eb" stroke-width="2"/>
+<rect x="850" y="100" width="300" height="500" rx="18" fill="#edf4fa" stroke="#c4d7e8" stroke-width="2"/>
+<line x1="120" y1="130" x2="120" y2="560" stroke="#e2eaf2" stroke-width="2"/><line x1="175" y1="130" x2="175" y2="560" stroke="#e2eaf2" stroke-width="2"/><line x1="230" y1="130" x2="230" y2="560" stroke="#e2eaf2" stroke-width="2"/><line x1="285" y1="130" x2="285" y2="560" stroke="#e2eaf2" stroke-width="2"/><line x1="340" y1="130" x2="340" y2="560" stroke="#e2eaf2" stroke-width="2"/><line x1="395" y1="130" x2="395" y2="560" stroke="#e2eaf2" stroke-width="2"/><line x1="450" y1="130" x2="450" y2="560" stroke="#e2eaf2" stroke-width="2"/><line x1="505" y1="130" x2="505" y2="560" stroke="#e2eaf2" stroke-width="2"/><line x1="560" y1="130" x2="560" y2="560" stroke="#e2eaf2" stroke-width="2"/><line x1="615" y1="130" x2="615" y2="560" stroke="#e2eaf2" stroke-width="2"/><line x1="670" y1="130" x2="670" y2="560" stroke="#e2eaf2" stroke-width="2"/><line x1="725" y1="130" x2="725" y2="560" stroke="#e2eaf2" stroke-width="2"/><line x1="780" y1="130" x2="780" y2="560" stroke="#e2eaf2" stroke-width="2"/><line x1="90" y1="145" x2="800" y2="145" stroke="#e2eaf2" stroke-width="2"/><line x1="90" y1="195" x2="800" y2="195" stroke="#e2eaf2" stroke-width="2"/><line x1="90" y1="245" x2="800" y2="245" stroke="#e2eaf2" stroke-width="2"/><line x1="90" y1="295" x2="800" y2="295" stroke="#e2eaf2" stroke-width="2"/><line x1="90" y1="345" x2="800" y2="345" stroke="#e2eaf2" stroke-width="2"/><line x1="90" y1="395" x2="800" y2="395" stroke="#e2eaf2" stroke-width="2"/><line x1="90" y1="445" x2="800" y2="445" stroke="#e2eaf2" stroke-width="2"/><line x1="90" y1="495" x2="800" y2="495" stroke="#e2eaf2" stroke-width="2"/><line x1="90" y1="545" x2="800" y2="545" stroke="#e2eaf2" stroke-width="2"/>
+<line x1="200" y1="500" x2="200" y2="150" stroke="#1a334c" stroke-width="4" marker-end="url(#coordinate-example-arrowDark)"/><line x1="200" y1="500" x2="790" y2="500" stroke="#1a334c" stroke-width="4" marker-end="url(#coordinate-example-arrowDark)"/>
+<text x="175" y="140" class="label">N</text><text x="800" y="510" class="label">E</text>
+<line x1="350" y1="445" x2="610" y2="225" stroke="#1769aa" stroke-width="10" marker-end="url(#coordinate-example-arrowBlue)"/>
+<line x1="350" y1="445" x2="610" y2="445" stroke="#16805d" stroke-width="4" stroke-dasharray="10 8"/><line x1="610" y1="445" x2="610" y2="225" stroke="#16805d" stroke-width="4" stroke-dasharray="10 8"/>
+<circle cx="350" cy="445" r="12" fill="#d66a1f"/><circle cx="610" cy="225" r="12" fill="#1769aa"/>
+<text x="245" y="555" class="small">A · start point</text><text x="625" y="220" class="small">B · end point</text>
+<text x="480" y="480" text-anchor="middle" class="small green">ΔE = +300 m</text><text x="630" y="355" class="small green">ΔN = +300 m</text>
+<path d="M350 375 A70 70 0 0 1 400 395" fill="none" stroke="#d66a1f" stroke-width="5"/>
+<text x="420" y="355" class="label orange">45°</text>
+<text x="1000" y="160" text-anchor="middle" class="small">Point A</text><text x="1000" y="198" text-anchor="middle" class="label">500,000 E</text><text x="1000" y="232" text-anchor="middle" class="label">600,000 N</text>
+<line x1="880" y1="258" x2="1120" y2="258" stroke="#c4d7e8" stroke-width="2"/>
+<text x="1000" y="300" text-anchor="middle" class="small">Point B</text><text x="1000" y="338" text-anchor="middle" class="label">500,300 E</text><text x="1000" y="372" text-anchor="middle" class="label">600,300 N</text>
+<line x1="880" y1="397" x2="1120" y2="397" stroke="#c4d7e8" stroke-width="2"/>
+<text x="1000" y="440" text-anchor="middle" class="small">Grid azimuth</text><text x="1000" y="485" text-anchor="middle" class="formula">45°</text>
+<text x="1000" y="530" text-anchor="middle" class="small">Grid distance</text><text x="1000" y="565" text-anchor="middle" class="small">≈ 424.264 m</text>
+<text x="600" y="645" text-anchor="middle" class="tiny">Illustrative projected coordinates in metres; not a true-north or geodetic azimuth.</text>
+</svg>

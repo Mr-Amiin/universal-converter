@@ -1,0 +1,38 @@
+<svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="1200" height="700" viewBox="0 0 1200 700" role="img" aria-labelledby="magnetic-declination-title magnetic-declination-desc">
+<title id="magnetic-declination-title">East and west magnetic declination sign convention</title><desc id="magnetic-declination-desc">Two compass sketches show magnetic north east of true north as positive declination and west of true north as negative declination, following the NOAA convention.</desc>
+<defs>
+ <style>
+  .bg{fill:#f7fafc} .panel{fill:#fff;stroke:#d8e2ed;stroke-width:2}
+  .ink{fill:#14283e} .muted{fill:#516579} .blue{fill:#1769aa} .green{fill:#16805d}
+  .orange{fill:#d66a1f} .purple{fill:#6b4bb6} .red{fill:#b94747}
+  .line{stroke:#1a334c;stroke-width:4;fill:none;stroke-linecap:round;stroke-linejoin:round}
+  .thin{stroke:#8294a7;stroke-width:2;fill:none}
+  .axis{stroke:#516579;stroke-width:3;fill:none}
+  .label{font:600 28px Arial,Helvetica,sans-serif;fill:#14283e}
+  .small{font:500 22px Arial,Helvetica,sans-serif;fill:#40566c}
+  .tiny{font:500 18px Arial,Helvetica,sans-serif;fill:#52677c}
+  .heading{font:700 30px Arial,Helvetica,sans-serif;fill:#12314e}
+  .formula{font:700 29px Arial,Helvetica,sans-serif;fill:#145d98}
+ </style>
+ <marker id="magnetic-declination-arrowBlue" markerWidth="10" markerHeight="10" refX="8" refY="5" orient="auto"><path d="M0 0 L10 5 L0 10Z" fill="#1769aa"/></marker>
+ <marker id="magnetic-declination-arrowDark" markerWidth="10" markerHeight="10" refX="8" refY="5" orient="auto"><path d="M0 0 L10 5 L0 10Z" fill="#1a334c"/></marker>
+ <marker id="magnetic-declination-arrowGreen" markerWidth="10" markerHeight="10" refX="8" refY="5" orient="auto"><path d="M0 0 L10 5 L0 10Z" fill="#16805d"/></marker>
+</defs>
+<rect class="bg" x="0" y="0" width="1200" height="700" rx="28"/>
+
+<text x="600" y="58" text-anchor="middle" class="heading">Magnetic declination is a signed angle from true north</text>
+<rect x="50" y="105" width="520" height="500" rx="20" fill="#fff" stroke="#d7e1eb" stroke-width="2"/>
+<rect x="630" y="105" width="520" height="500" rx="20" fill="#fff" stroke="#d7e1eb" stroke-width="2"/>
+<text x="310" y="155" text-anchor="middle" class="label green">East declination · positive</text>
+<text x="890" y="155" text-anchor="middle" class="label orange">West declination · negative</text>
+<line x1="310" y1="500" x2="310" y2="210" stroke="#1769aa" stroke-width="8" marker-end="url(#magnetic-declination-arrowBlue)"/>
+<line x1="310" y1="500" x2="390" y2="230" stroke="#16805d" stroke-width="8" marker-end="url(#magnetic-declination-arrowGreen)"/>
+<path d="M310 385 A115 115 0 0 1 342 390" fill="none" stroke="#16805d" stroke-width="5"/>
+<text x="328" y="360" class="small green">+D</text><text x="310" y="545" text-anchor="middle" class="small">True north (blue) · Magnetic north (green)</text>
+<line x1="890" y1="500" x2="890" y2="210" stroke="#1769aa" stroke-width="8" marker-end="url(#magnetic-declination-arrowBlue)"/>
+<line x1="890" y1="500" x2="810" y2="230" stroke="#d66a1f" stroke-width="8" marker-end="url(#magnetic-declination-arrowDark)"/>
+<path d="M890 385 A115 115 0 0 0 858 390" fill="none" stroke="#d66a1f" stroke-width="5"/>
+<text x="858" y="360" class="small orange">−D</text><text x="890" y="545" text-anchor="middle" class="small">True north (blue) · Magnetic north (orange)</text>
+<text x="600" y="655" text-anchor="middle" class="tiny">NOAA sign convention: east positive, west negative. Angles exaggerated; no location value shown.</text>
+
+</svg>
