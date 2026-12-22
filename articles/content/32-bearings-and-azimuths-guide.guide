@@ -1,0 +1,400 @@
+---
+{
+  "slug": "bearings-and-azimuths-info",
+  "modified": "2026-12-22",
+  "category": "engineering",
+  "title": "Bearings and Azimuths: How to Read and Convert Direction Angles",
+  "seo_title": "Bearings and Azimuths: Read and Convert Direction Angles",
+  "description": "Learn how to convert quadrant bearings and whole-circle azimuths, calculate directions from grid coordinates, reverse survey lines, and distinguish true, magnetic and grid north.",
+  "summary": "A practical surveying guide to quadrant bearings, north-referenced azimuths, coordinate calculations, reverse directions, magnetic declination and grid convergence.",
+  "keywords": "bearings and azimuths, bearing to azimuth, azimuth to bearing, quadrant bearing, whole circle bearing, survey azimuth, grid azimuth, true north, magnetic north, grid north, magnetic declination, grid convergence, coordinate azimuth, easting northing, back bearing, back azimuth, degrees minutes seconds",
+  "tools": [
+    [
+      "/angle-converter/",
+      "Angle converter"
+    ]
+  ],
+  "related": [
+    "engineering-tolerances-measurement-precision-guide"
+  ],
+  "sources": [
+    ["usace-em1110-1-1005-2007", "Surveying definitions of quadrant bearings and azimuths, reference meridians, traverse calculations, and coordinate increments."],
+    ["usgs-north-arrows", "Definitions of true north, magnetic north and grid north, including the effect of map projection and location."],
+    ["noaa-magnetic-declination", "Magnetic declination definition, east-positive and west-negative sign convention, and magnetic-to-true bearing correction."],
+    ["noaa-world-magnetic-model-2025-2030", "The current World Magnetic Model product, valid date range and model-based geomagnetic calculators."]
+  ],
+  "author": "amiin-abdi",
+  "schema": "TechArticle"
+}
+---
+
+A direction on a survey plan may appear as **N 30° E**, **S 45° W** or **210°**. Each notation describes the horizontal orientation of a line, but the formats use different reference directions and angular ranges. Knowing which convention is being used is essential when reading boundary descriptions, setting out construction work, plotting a traverse or comparing a compass observation with a map.
+
+Two common surveying formats are **quadrant bearings** and **whole-circle azimuths**. A quadrant bearing starts from north or south and turns toward east or west through an acute angle. A north-referenced whole-circle azimuth measures clockwise from north and expresses the direction as one angle from 0° to 360°. The two formats can describe the same line, but the letters and the reference meridian must not be discarded during conversion.
+
+This guide uses the common **north-referenced whole-circle convention** for its azimuth formulas: north is 0°, east is 90°, south is 180°, and west is 270°. Surveying manuals and other disciplines also document south-referenced, assumed-meridian and other azimuth conventions. Always identify the convention in the field notes, instrument settings, drawing legend or project specification before applying a formula.
+
+@figure surveyor-hero | A field surveyor uses a total station to observe and set out the horizontal direction of a survey line. The photograph is illustrative; it does not show a measured bearing.
+
+## 1. What is a bearing?
+
+A **quadrant bearing** describes the direction of a line by stating the north or south reference and the direction toward east or west. It contains three parts: a starting meridian (N or S), an angle from 0° to 90°, and a final direction (E or W). For example, **N 30° E** means turn 30° from north toward east.
+
+The four possible quadrants are northeast (NE), southeast (SE), southwest (SW) and northwest (NW). The letters are part of the measurement, not decoration. A numerical angle of 30° alone cannot identify a quadrant bearing because 30° occurs in all four quadrants. The complete forms are N 30° E, S 30° E, S 30° W and N 30° W.
+
+A quadrant bearing is usually written with the reference letter first and the destination letter last. The angle is the smaller angle between the line and the north-south meridian. It is therefore an acute angle or, at a cardinal direction, a limiting value of 0° or 90°. Exact east, south and west directions are normally written as cardinal directions rather than forcing them into a quadrant notation.
+
+@figure compass-quadrants | The four quadrant-bearing forms use north or south as the starting meridian and turn toward east or west. Angles shown are illustrative.
+
+## 2. What is an azimuth?
+
+An **azimuth** is a horizontal direction angle measured clockwise from a stated reference meridian. In the north-referenced whole-circle system used throughout the conversion tables below, the reference is north and the angle is normalized to one complete circle. North is 0° (equivalent to 360°), east is 90°, south is 180° and west is 270°.
+
+This single-angle format is convenient for traverse computations, coordinate calculations, instrument observations and digital data. The azimuth 210°, for example, is measured clockwise from north. It lies 30° west of south, so its quadrant bearing is S 30° W.
+
+Do not assume that every document uses a north-referenced azimuth. The U.S. Army Corps of Engineers surveying manual explains that azimuths may be referenced from either the north or south point of a meridian, and describes traditional geodetic and grid conventions separately. A south-referenced azimuth is not interchangeable with a north-referenced value unless it is converted using the stated convention. If a source says only “azimuth,” look for its definition before calculating.
+
+For this guide, the standard whole-circle azimuth is clockwise from north and falls in the range 0° ≤ A < 360°. Some software displays 360° instead of 0° for north; mathematically they identify the same direction. Normalize angles consistently when comparing or storing them.
+
+## 3. Bearing and azimuth compared
+
+Both formats represent a horizontal direction. The difference is the way the angle is referenced and recorded.
+
+| Feature | Quadrant bearing | North-referenced whole-circle azimuth |
+|---|---|---|
+| Format | N/S, angle, E/W | One clockwise angle |
+| Starting reference | North or south | North |
+| Direction of measurement | Toward east or west | Clockwise around the circle |
+| Typical angular range | 0° to 90° within a quadrant | 0° to less than 360° |
+| Example for southwest | S 30° W | 210° |
+| Quadrant stated explicitly? | Yes, by the letters | No, inferred from the angle |
+
+A quadrant bearing is easy to read as a compass description. An azimuth is convenient for calculations because it gives every direction one numerical value. Neither format is inherently more accurate. Accuracy depends on the observation, instrument, reference system, adjustment, coordinate framework and recording precision.
+
+## 4. The four quadrants and cardinal boundaries
+
+The full circle is divided into four 90° sectors when viewed from above with north at the top and east to the right. The order is clockwise: NE, SE, SW and NW. The conversion equations depend on which sector contains the direction.
+
+| Quadrant | Bearing form | North-based azimuth interval |
+|---|---|---:|
+| Northeast | N β° E | 0° to 90° |
+| Southeast | S β° E | 90° to 180° |
+| Southwest | S β° W | 180° to 270° |
+| Northwest | N β° W | 270° to 360° |
+
+The exact boundary directions should be handled separately:
+
+| Direction | Azimuth | Bearing description |
+|---|---:|---|
+| North | 0° or 360° | Due north |
+| East | 90° | Due east |
+| South | 180° | Due south |
+| West | 270° | Due west |
+
+At these boundaries, the quadrant angle is 0° or 90°. A direction exactly due east is not “N 90° E” in a strict quadrant bearing; it is simply east. This boundary handling prevents duplicate or ambiguous notations in a data table.
+
+## 5. Convert a quadrant bearing to a north-based azimuth
+
+Let **β** represent the acute angle in the quadrant bearing. First read both compass letters. Then apply the formula for that quadrant. Do not select a formula from the number alone.
+
+| Quadrant | Bearing | Bearing-to-azimuth formula |
+|---|---|---|
+| NE | N β° E | A = β |
+| SE | S β° E | A = 180° − β |
+| SW | S β° W | A = 180° + β |
+| NW | N β° W | A = 360° − β |
+
+The logic is geometric. In the northeast quadrant, the bearing angle already starts at north, so it is the azimuth. In the southeast quadrant, the azimuth is the remainder between the bearing angle and the south direction at 180°. In the southwest quadrant, the angle is added after south. In the northwest quadrant, subtract the bearing angle from a full 360° turn.
+
+::: example Convert a northeast bearing to an azimuth
+Given the bearing **N 30° E**, identify the quadrant as northeast. The north-based azimuth is equal to the bearing angle.
+
+A = β = 30°
+
+**Result: 30°**. The direction is 30° clockwise from north.
+:::
+
+::: example Convert a southeast bearing to an azimuth
+Convert **S 25° E**. The first letter is south and the last is east, so use the southeast equation.
+
+A = 180° − β = 180° − 25° = 155°
+
+**Result: 155°**. The line is 25° east of south.
+:::
+
+::: example Convert southwest and northwest bearings
+For **S 40° W**, use A = 180° + β: 180° + 40° = **220°**.
+
+For **N 40° W**, use A = 360° − β: 360° − 40° = **320°**.
+
+The two bearings have the same acute angle, but they point in different quadrants. Their azimuths make that difference explicit.
+:::
+
+@figure azimuth-conversion | Bearing angles are converted by identifying the quadrant first. The four arrows show the north-referenced clockwise azimuths for equal 30° quadrant angles.
+
+## 6. Convert a north-based azimuth to a quadrant bearing
+
+To reverse the process, first normalize the azimuth to the range 0° to less than 360°. Then identify the interval and calculate the acute angle measured from the nearest north or south meridian.
+
+| Azimuth interval | Quadrant | Bearing form | Bearing angle |
+|---|---|---|---|
+| 0° < A < 90° | NE | N (A)° E | β = A |
+| 90° < A < 180° | SE | S (180° − A)° E | β = 180° − A |
+| 180° < A < 270° | SW | S (A − 180°)° W | β = A − 180° |
+| 270° < A < 360° | NW | N (360° − A)° W | β = 360° − A |
+
+At 0°, 90°, 180° and 270°, report the cardinal direction rather than a quadrant bearing. This avoids an apparent zero-angle quadrant such as N 0° E or S 0° W.
+
+::: example Convert an azimuth in the southeast quadrant
+Convert a north-based azimuth of **128°** to a quadrant bearing. Since 128° is between 90° and 180°, the line lies in the southeast quadrant.
+
+β = 180° − A = 180° − 128° = 52°
+
+**Result: S 52° E.** The direction is 52° east of south.
+:::
+
+::: example Convert an azimuth in the northwest quadrant
+Convert **312°**. This angle is between 270° and 360°, so it is in the northwest quadrant.
+
+β = 360° − A = 360° − 312° = 48°
+
+**Result: N 48° W.**
+:::
+
+## 7. Back bearings and back azimuths
+
+A line has two opposite directions. If the forward direction is measured from station A to station B, the reverse direction runs from B back to A. Surveyors may call the reverse quadrant form a **back bearing** and the reverse whole-circle form a **back azimuth**.
+
+To find the back bearing, interchange both compass letters and keep the angle. North becomes south, south becomes north, east becomes west and west becomes east. For example, the reverse of N 35° E is S 35° W. The reverse of S 12° W is N 12° E.
+
+For a north-based azimuth, add 180° when the forward azimuth is less than 180°, or subtract 180° when it is 180° or greater. A compact expression is:
+
+**Back azimuth = (A + 180°) mod 360°**
+
+The modulo operation returns the remainder after division by 360°, keeping the result within one circle. The result should be exactly opposite the forward direction.
+
+::: example Calculate a back azimuth
+A survey line has a forward azimuth of **245°** from A to B. Since 245° is greater than 180°, subtract 180°.
+
+Back azimuth = 245° − 180° = **65°**
+
+The reverse direction from B to A is 65° clockwise from north. The two directions differ by 180°.
+:::
+
+## 8. Calculate an azimuth from grid coordinates
+
+When two points have coordinates in the same projected coordinate reference system, their easting and northing differences can be used to calculate the **grid azimuth** between them. In this section, easting increases to the east and northing increases to the north. The direction is measured clockwise from grid north, the positive northing axis.
+
+For point A and point B, calculate:
+
+- ΔE = Easting at B − Easting at A
+- ΔN = Northing at B − Northing at A
+
+A quadrant-safe computation is:
+
+**Grid azimuth = (degrees(atan2(ΔE, ΔN)) + 360°) mod 360°**
+
+In this expression, `atan2(y, x)` receives ΔE as its first argument and ΔN as its second because the angle is measured from the positive northing axis, not from the usual positive easting axis. The `+ 360°` and modulo step normalize a negative result to the standard 0° to less than 360° range. In software, the angle returned by `atan2` is in radians, so it must be converted to degrees before normalization.
+
+The straight grid distance between the points is:
+
+**Grid distance = √(ΔE² + ΔN²)**
+
+The coordinate system, axis order, units, datum and projection must be the same for both points. Do not subtract latitude and longitude values as though they were planar eastings and northings. If coordinates come from different zones or reference systems, transform them first using an appropriate geodetic method.
+
+@figure coordinate-example | Two projected grid coordinates define an eastward and northward displacement. The line's grid azimuth is measured clockwise from grid north; the diagram is not a geodetic bearing.
+
+::: example Calculate a grid azimuth from two coordinates
+Point A has Easting 500,000 m and Northing 600,000 m. Point B has Easting 500,300 m and Northing 600,300 m. Both points use the same projected coordinate system.
+
+ΔE = 500,300 − 500,000 = +300 m
+
+ΔN = 600,300 − 600,000 = +300 m
+
+The two coordinate increments are equal and positive, so the line is in the northeast quadrant. Its angle clockwise from grid north is atan2(300, 300) = **45°**. The quadrant form is **N 45° E**.
+
+Grid distance = √(300² + 300²) = √180,000 = **424.264 m** (approximately).
+
+The result is a grid azimuth because the calculation uses projected easting and northing axes. It should not be labelled a true or geodetic azimuth without applying the appropriate reference and convergence treatment.
+:::
+
+For a general coordinate calculation, `atan2` is safer than using only an ordinary arctangent of ΔE divided by ΔN. A simple ratio loses quadrant information and fails when ΔN is zero. The two-argument function uses the signs of both coordinate differences to place the result in the correct quadrant and handles an east-west line without dividing by zero. Check the argument order for the specific programming language or spreadsheet because some applications define their `ATAN2` function arguments differently.
+
+## 9. Degrees, minutes, seconds and decimal degrees
+
+Survey angles may be recorded in decimal degrees or in degrees, minutes and seconds (DMS). One degree contains 60 arcminutes, one arcminute contains 60 arcseconds, and one degree therefore contains 3,600 arcseconds.
+
+**Decimal degrees = degrees + minutes / 60 + seconds / 3,600**
+
+For a signed angle, apply the sign to the complete value. For a quadrant bearing, preserve the N/S and E/W letters while converting the numerical angle. The decimal conversion changes the number format; it does not change the reference meridian or quadrant.
+
+::: example Convert DMS to decimal degrees
+Convert 123° 15′ 30″ to decimal degrees.
+
+Decimal degrees = 123 + (15 / 60) + (30 / 3,600)
+
+= 123 + 0.25 + (30 / 3600) => 123.258333
+
+**Result: 123.258333…°**, or 123.258333° when rounded to six decimal places.
+:::
+
+To convert decimal degrees back to DMS, take the whole-number part as degrees, multiply the decimal remainder by 60 to get minutes, then multiply the remaining fractional minute by 60 to get seconds. Retain sufficient precision through the intermediate steps. Rounding minutes or seconds too early can create a small angular discrepancy that becomes a meaningful lateral offset over a long survey line.
+
+Some surveying and mapping documents use gradians or gons. A full circle is 400 gon, so 1 gon is 0.9°. Do not mix gon values and degree values in the same formula. Confirm the angular unit displayed by the instrument, data file or software before interpreting the number.
+
+## 10. True north, magnetic north and grid north
+
+A direction angle is incomplete unless its reference direction is known. Three north references are commonly shown on topographic maps: true north, magnetic north and grid north. They are related, but they are not identical.
+
+**True north** (also called geographic north) follows the local meridian toward the geographic North Pole. It is associated with the geographic coordinate framework and the convergence of meridians.
+
+**Magnetic north** is the direction of the horizontal component of Earth's magnetic field at the observer's location and time. A magnetic compass aligns with the local field; it does not point to one fixed geographic point. The angular difference between true north and magnetic north is called magnetic declination, also known as magnetic variation.
+
+**Grid north** is the direction of the northing axis of a map's projected coordinate grid. A map projection represents positions on the curved Earth on a plane. Because meridians converge and a projection distorts angles and directions in a controlled way, grid north and true north generally differ away from certain reference lines or points.
+
+@figure north-references | True north follows the geographic meridian, magnetic north follows the local horizontal magnetic field, and grid north follows the projected map grid. The offsets are exaggerated and are not numerical values.
+
+A map's declination diagram may show all three arrows and the angular differences between them. The diagram is specific to the map location and date. A printed magnetic direction may become outdated as Earth's magnetic field changes. The USGS explains that grid north is tied to the map projection and that the difference between grid and true north depends on projection and location.
+
+## 11. Magnetic declination: convert magnetic direction to true direction
+
+Magnetic declination is the signed angle between true north and magnetic north. The convention used by NOAA's National Centers for Environmental Information treats declination east of true north as positive and declination west as negative. With that convention:
+
+**True azimuth = Magnetic azimuth + Declination**
+
+After addition, normalize the result to the required 0° to less than 360° range. The sign is important: east declination is added as a positive value; west declination is added as a negative value. Do not remember the rule only as “east add, west subtract” without recording which direction is being converted and how the sign is defined.
+
+@figure magnetic-declination | East declination is positive and west declination is negative in the NOAA convention. The sketch is illustrative and does not represent a particular location.
+
+::: example Apply an east magnetic declination
+A compass observation gives a magnetic azimuth of 70°. At the observation location and date, assume the declination is 8° east. East is positive, so D = +8°.
+
+True azimuth = 70° + (+8°) = **78°**.
+
+The true direction is 78° clockwise from true north. The assumed declination is an example value, not a current reading for a real location.
+:::
+
+::: example Apply a west magnetic declination
+Use the same magnetic azimuth of 70°, but assume the declination is 8° west. West is negative, so D = −8°.
+
+True azimuth = 70° + (−8°) = **62°**.
+
+The true direction is 62° clockwise from true north. Always use the declination for the actual location and observation date.
+:::
+
+Magnetic declination changes with both location and time. It should be obtained from a suitable geomagnetic model or authoritative local source for the date and coordinates of the observation. NOAA's World Magnetic Model product provides model information and calculators for defined validity periods. Do not copy a declination value from an old map, a nearby town or a previous survey without checking its location, date, model and sign convention. Local magnetic disturbances, nearby ferrous objects, electrical equipment and geological conditions may also affect a compass reading.
+
+Magnetic declination is not grid convergence. Declination relates magnetic north to true north. Grid convergence relates grid north to true north. Correcting one does not automatically correct the other.
+
+## 12. Grid convergence and map projection
+
+**Grid convergence** is the angular difference between true north and grid north at a particular position in a map projection. It exists because the map's projected grid and geographic meridians do not generally point in the same direction everywhere. Its magnitude and sign depend on the projection, location and the convention used by the mapping authority.
+
+A grid azimuth calculated from projected coordinates is measured from grid north. A true azimuth is measured from the appropriate true or geodetic meridian. To convert between them, use the grid-convergence value supplied for the coordinate reference system and location, and follow the sign definition provided by the authoritative mapping or survey specification. Some publications define convergence as the angle from grid north to true north; others describe the reverse direction. A formula copied without its sign convention can produce a correction in the wrong direction.
+
+For the same reason, do not apply a magnetic declination correction to a grid azimuth unless the complete reference chain is understood. If a direction begins as magnetic, the workflow may need a magnetic-to-true correction and a separate true-to-grid relationship. Keep each correction explicit and document the reference used at every stage.
+
+## 13. Direction and coordinate increments in a traverse
+
+Once an azimuth and horizontal distance are known, the coordinate changes for a line can be computed. For a north-referenced grid azimuth A and horizontal grid distance s:
+
+**ΔN = s × cos(A)**
+
+**ΔE = s × sin(A)**
+
+The signs of sine and cosine provide the correct direction in each quadrant when A is measured clockwise from north. Northward increments are positive; southward increments are negative. Eastward increments are positive; westward increments are negative. Add the increments to the starting northing and easting to obtain the endpoint coordinates.
+
+The distance used must match the coordinate calculation. Survey instruments may measure slope distance, while planar coordinate increments require a horizontal distance appropriate to the chosen grid or ground-distance convention. A slope distance may need reduction using vertical angle or elevation difference. Grid scale, elevation factors and other project-specific reductions may also matter in precise control or engineering surveys. The USACE surveying manual distinguishes measured distance reductions and gives coordinate-increment relationships for traverse work.
+
+## 14. Common mistakes and quality checks
+
+**Using the wrong quadrant equation.** Read both letters of a bearing before choosing a formula. Southeast and southwest use different relationships even when their acute angles are identical.
+
+**Treating a quadrant bearing as a standalone number.** The number is not enough. Keep the N/S and E/W letters with it, especially when copying field notes into a spreadsheet or database.
+
+**Confusing azimuth conventions.** A clockwise angle from north is not the same as a clockwise angle from south or an anticlockwise angle from north. Record the starting meridian and rotation direction.
+
+**Ignoring the cardinal boundaries.** Due east is 90°, due south is 180° and due west is 270°. Handle these values as cardinal directions rather than forcing them into a quadrant interval.
+
+**Using a one-argument arctangent for coordinates.** A simple ratio cannot determine the correct quadrant in every case and may fail for a northing difference of zero. Use a two-argument arctangent with the argument order suited to a north-referenced azimuth.
+
+**Mixing grid and geographic coordinates.** Easting and northing are planar coordinates in a defined projected system. Latitude and longitude are angular geographic coordinates. Their differences cannot be inserted directly into planar formulas as if they were metres.
+
+**Applying the wrong north correction.** Magnetic declination and grid convergence describe different angular relationships. State whether a value is magnetic, true, geodetic or grid-referenced before comparing it with another value.
+
+**Rounding too early.** Retain full precision through coordinate and angular calculations, then round the reported result to the precision required by the survey specification. The appropriate decimal places depend on distance, instrument performance, uncertainty and project standards.
+
+A useful quality check is to convert the final azimuth back to a quadrant bearing and verify the quadrant. For a reverse line, confirm that forward and back azimuths differ by 180°. For coordinate calculations, check that the signs of ΔE and ΔN agree with the plotted direction. For magnetic and grid corrections, write the reference north and sign convention beside every value.
+
+## 15. Where bearings and azimuths are used
+
+**Land and boundary surveying** uses directions to describe traverse legs, property boundaries, control lines and ties between survey monuments. The governing land-survey instructions determine the datum, coordinate system, reference meridian, required precision and record format.
+
+**Construction and civil engineering** use bearings or azimuths to set out road centre-lines, building grids, drainage alignments, utility corridors and site boundaries. Setting-out data should state whether the direction is grid-based, local assumed, or tied to a published control network.
+
+**Mapping and geographic information systems** use direction angles when analysing line features, measuring orientation and converting between coordinate representations. Grid convergence matters when projected grid directions are compared with true directions.
+
+**Navigation and field work** use compass bearings and magnetic corrections when a route or object is described relative to a compass. The date and location of declination matter, and a magnetic compass should be kept away from nearby sources of interference.
+
+**Engineering and machine alignment** use angular directions to communicate orientation, although local instrument conventions may define zero, rotation direction and axis differently from surveying whole-circle azimuths. The measurement definition should accompany the value.
+
+## 16. Frequently asked questions
+
+### Are bearings and azimuths the same?
+
+They both describe a horizontal direction, but the formats differ. A quadrant bearing includes N or S, an acute angle and E or W. A north-referenced whole-circle azimuth is one clockwise angle from north. A complete conversion needs the stated reference convention.
+
+### Is an azimuth measured clockwise?
+
+In the north-referenced whole-circle convention used in this guide, yes: measurement starts at north and increases clockwise. Other technical systems may use a south reference, an assumed meridian or a different angular convention. Check the governing specification.
+
+### What is the azimuth of east, south and west?
+
+For a north-referenced whole-circle azimuth, east is 90°, south is 180° and west is 270°. North is 0°, equivalent to 360°.
+
+### What is a back azimuth?
+
+It is the direction of the same line in reverse. Add 180° to the forward azimuth and normalize to a single circle, or subtract 180° when the forward value is at least 180°.
+
+### Can an azimuth be greater than 360°?
+
+A raw accumulated angle can exceed 360°, but a whole-circle azimuth is commonly normalized to less than 360°. For example, 405° is coterminal with 45° because one full revolution is 360°.
+
+### Does magnetic north point to the geographic North Pole?
+
+No. A magnetic compass responds to the local horizontal component of Earth's magnetic field. The angular difference from true north is magnetic declination, and it changes with location and time.
+
+### Are grid north and true north the same?
+
+Not generally. Grid north follows the projected coordinate grid, while true north follows the geographic meridian. The angular difference is grid convergence and depends on the projection and location.
+
+### Can I calculate an azimuth from two coordinates?
+
+Yes, if the points use the same projected coordinate reference system and the coordinate axes are understood. Calculate ΔE and ΔN, then use a two-argument arctangent in the correct argument order for a clockwise angle from grid north. The result is a grid azimuth, not automatically a true azimuth.
+
+### How do I convert degrees, minutes and seconds to decimal degrees?
+
+Add the degree value to the minutes divided by 60 and the seconds divided by 3,600. Retain the quadrant letters or the signed-angle convention separately.
+
+### Should I use a current magnetic declination value?
+
+Yes. Use a model or authoritative source appropriate to the observation coordinates and date. Do not treat an old map's magnetic declination as current without checking its epoch.
+
+## Conclusion
+
+Quadrant bearings and whole-circle azimuths are two ways to describe the same horizontal line direction. Bearings use north or south and an angle toward east or west; north-referenced azimuths use one clockwise angle around a full circle. Accurate conversion begins by identifying the quadrant and confirming the reference meridian.
+
+For surveying calculations, coordinate differences can produce a grid azimuth when both points share a suitable projected coordinate system. True north, magnetic north and grid north must remain distinct. Magnetic declination and grid convergence correct different relationships, so document each correction, its sign convention, location and date.
+
+For general angular-unit conversions, use the [Universal Converter Angle Converter](/angle-converter/). For the measurement precision and uncertainty that accompany technical observations, see the [Engineering Tolerances and Measurement Precision guide](/engineering-tolerances-measurement-precision-guide.html).
+
+## References and further reading
+
+The sources below support the definitions, coordinate formulas and north-reference distinctions used in this guide. Project specifications and national surveying authorities remain the governing references for a particular survey.
+
+1. U.S. Army Corps of Engineers, *Topographic Surveying*, Engineer Manual EM 1110-1-1005 (1 January 2007). See the sections on bearing and azimuth types, reference meridians, traverse computations and coordinate increments.
+2. U.S. Geological Survey, *What do the different north arrows on a USGS topographic map mean?* Explains true north, magnetic north, grid north and projection-related differences.
+3. NOAA National Centers for Environmental Information, *Magnetic Declination*. Defines declination, its east-positive and west-negative convention, and the correction from magnetic bearing to true bearing.
+4. NOAA National Centers for Environmental Information, *World Magnetic Model*. Describes model products, validity periods and calculators used to estimate geomagnetic components including declination.
+
+*Technical note: This guide presents common quadrant-bearing and north-referenced whole-circle grid-azimuth conventions. It is educational material, not a substitute for a licensed surveyor's instructions, the governing cadastral or engineering standard, or a project's approved coordinate reference system.*

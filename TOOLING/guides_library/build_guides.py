@@ -417,7 +417,7 @@ f'''  <main class="page-shell">
       <p class="eyebrow">Guides</p>
       <h1>Measurement Knowledge Centre</h1>
       <p>Understand the units behind the number. Each guide explains the formulas, works through practical problems, lists its sources and links to the matching converter.</p>
-      <p class="gl-meta">{len(guides)} guides in {len(CATEGORIES)} subjects · Published by <a href="/authors/editorial-team.html">Universal Converter</a></p>
+      <p class="gl-meta">{len(guides)} guides in {len(CATEGORIES)} subjects · Published by <a href="/authors/amiin-abdi.html">Amiin Abdi</a></p>
     </section>
     <section class="guides-toolbar gl-toolbar">
       <div class="guides-search"><span class="guides-search-icon" aria-hidden="true">&#128269;</span><input type="search" id="guidesSearch" placeholder="Search guides: acre, torque, cups, L/100 km" aria-label="Search guides"></div>
