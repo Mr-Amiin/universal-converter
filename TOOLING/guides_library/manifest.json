@@ -70,8 +70,8 @@
   "title": "How to Perform and Record Accurate Conversion Calculations",
   "file": "online-calculator.html",
   "category": "general",
-  "words": 1122,
-  "total": 1233,
+  "words": 1300,
+  "total": 1428,
   "examples": 3,
   "checks": 10,
   "minutes": 6,
@@ -100,11 +100,11 @@
   "title": "Currency Conversion vs Physical Unit Conversion",
   "file": "currency-measurement-info.html",
   "category": "general",
-  "words": 1242,
-  "total": 1338,
+  "words": 1360,
+  "total": 1457,
   "examples": 3,
   "checks": 10,
-  "minutes": 6,
+  "minutes": 7,
   "author": "amiin-abdi",
   "sources": [
    [
@@ -121,6 +121,11 @@
     "https://nvlpubs.nist.gov/nistpubs/Legacy/SP/nistspecialpublication811e2008.pdf",
     "NIST Special Publication 811 (2008), Guide for the Use of the International System of Units",
     "Fixed physical conversion factors used in the price examples"
+   ],
+   [
+    "https://www.nist.gov/system/files/documents/2026/12/08/appc-27-HB44-20261202.pdf",
+    "NIST Handbook 44 (2027), Appendix C: General Tables of Units of Measurement",
+    "Exact avoirdupois-pound conversion factor and unit definitions"
    ]
   ]
  },
@@ -130,8 +135,8 @@
   "title": "Length Conversion for Construction, Fabrication and Travel",
   "file": "length-info.html",
   "category": "length-area",
-  "words": 1140,
-  "total": 1230,
+  "words": 1239,
+  "total": 1331,
   "examples": 3,
   "checks": 12,
   "minutes": 6,
@@ -141,6 +146,11 @@
     "https://nvlpubs.nist.gov/nistpubs/Legacy/SP/nistspecialpublication811e2008.pdf",
     "NIST Special Publication 811 (2008), Guide for the Use of the International System of Units",
     "Inch, foot, US survey foot factors and the 5,280-foot mile"
+   ],
+   [
+    "https://doi.org/10.6028/NIST.HB.130-2027",
+    "NIST Handbook 130-2027, Section IV-B2.10 and Table IV-B.2: Softwood Lumber Sizes",
+    "Current NIST guidance on nominal and minimum dressed softwood-lumber sizes and moisture condition"
    ],
    [
     "https://www.nist.gov/pml/us-surveyfoot",
@@ -153,8 +163,8 @@
     "The yard defined as 0.9144 metre"
    ],
    [
-    "https://cdn.standards.iteh.ai/samples/80702/17080fbc3edd438f98fb84b33a40e1da/ISO-1-2022.pdf",
-    "ISO 1:2022, standard reference temperature (publisher preview sample)",
+    "https://www.iso.org/standard/80702.html",
+    "ISO 1:2022, Geometrical product specifications — Standard reference temperature for geometrical and dimensional properties (official ISO listing)",
     "The 20 °C reference temperature for dimensional specifications"
    ]
   ]
@@ -165,8 +175,8 @@
   "title": "Kilometers vs Miles: Distance and Practical Calculations",
   "file": "what-is-a-kilometer.html",
   "category": "length-area",
-  "words": 1074,
-  "total": 1181,
+  "words": 1096,
+  "total": 1205,
   "examples": 3,
   "checks": 15,
   "minutes": 5,
@@ -195,11 +205,11 @@
   "title": "Acres vs Hectares: Land Area Conversion and Field Calculations",
   "file": "acre-vs-hectare.html",
   "category": "length-area",
-  "words": 1095,
-  "total": 1176,
+  "words": 1190,
+  "total": 1271,
   "examples": 3,
   "checks": 18,
-  "minutes": 5,
+  "minutes": 6,
   "author": "amiin-abdi",
   "sources": [
    [
@@ -210,7 +220,17 @@
    [
     "https://nvlpubs.nist.gov/nistpubs/Legacy/SP/nistspecialpublication811e2008.pdf",
     "NIST Special Publication 811 (2008), Guide for the Use of the International System of Units",
-    "The hectare as 10,000 square metres and acre conversion factors"
+    "General unit-conversion and rounding references"
+   ],
+   [
+    "https://www.nist.gov/system/files/documents/2026/12/04/2027_NIST_HB133_AppendixE-20261201.pdf",
+    "NIST Handbook 133 (2027), Appendix E: General Tables of Units of Measurement",
+    "NIST Handbook 133-2027, Appendix E: international-foot and U.S. survey-foot area equivalents"
+   ],
+   [
+    "https://doi.org/10.59161/AUEZ1291",
+    "BIPM, The International System of Units (SI), 9th edition, version 4.01 (June 2026)",
+    "BIPM SI Brochure 9th edition, version 4.01 (June 2026): hectare listed as a non-SI unit"
    ],
    [
     "https://www.nist.gov/pml/us-surveyfoot",
@@ -225,11 +245,11 @@
   "title": "Pressure Units Explained: Pa, kPa, Bar, PSI and mmHg",
   "file": "pressure-units-guide.html",
   "category": "pressure-flow",
-  "words": 1136,
-  "total": 1260,
+  "words": 1402,
+  "total": 1538,
   "examples": 3,
   "checks": 13,
-  "minutes": 6,
+  "minutes": 7,
   "author": "amiin-abdi",
   "sources": [
    [
@@ -241,6 +261,16 @@
     "https://nvlpubs.nist.gov/nistpubs/Legacy/SP/nistspecialpublication811e2008.pdf",
     "NIST Special Publication 811 (2008), Guide for the Use of the International System of Units",
     "Bar, atmosphere, torr, mmHg, psi factors"
+   ],
+   [
+    "https://doi.org/10.59161/AUEZ1291",
+    "BIPM, The International System of Units (SI), 9th edition, version 4.01 (June 2026)",
+    "Current SI classification and history of the pascal and bar"
+   ],
+   [
+    "https://www.nist.gov/system/files/documents/calibrations/pmc-2.pdf",
+    "Charles R. Tilford (1992), Pressure and Vacuum Measurements, Chapter 2 in Physical Methods of Chemistry, Volume 6 (NIST-hosted copy)",
+    "Pressure measurement history, mercury manometers and instrument accuracy"
    ],
    [
     "https://nvlpubs.nist.gov/nistpubs/jres/097/jresv97n3p335_a1b.pdf",
@@ -255,11 +285,11 @@
   "title": "Mass and Weight Conversion for Shipping, Trade and Laboratories",
   "file": "weight-info.html",
   "category": "general",
-  "words": 1092,
-  "total": 1186,
+  "words": 1420,
+  "total": 1530,
   "examples": 3,
   "checks": 14,
-  "minutes": 5,
+  "minutes": 7,
   "author": "amiin-abdi",
   "sources": [
    [
@@ -286,6 +316,16 @@
     "https://www.maersk.com/logistics-explained/transportation-and-freight/2025/03/10/air-cargo-chargeable-weight",
     "Maersk, air cargo chargeable weight (carrier explanation, not a tariff)",
     "Volumetric weight formula with a 6,000 cm³/kg divisor and carrier variation"
+   ],
+   [
+    "https://www.nist.gov/nist-museum/defining-international-system-units-si",
+    "NIST Museum, Defining the International System of Units (SI): kilogram history",
+    "NIST Museum, Defining the International System of Units (SI): kilogram history"
+   ],
+   [
+    "https://www.nottingham.ac.uk/manuscriptsandspecialcollections/researchguidance/weightsandmeasures/weights.aspx",
+    "University of Nottingham, Historical Weights: Avoirdupois, Troy and Apothecaries' Systems",
+    "University of Nottingham, Historical Weights: Avoirdupois, Troy and Apothecaries' Systems"
    ]
   ]
  },
@@ -295,11 +335,11 @@
   "title": "Temperature Conversion: Celsius, Fahrenheit and Kelvin",
   "file": "temperature-info.html",
   "category": "science",
-  "words": 1043,
-  "total": 1099,
+  "words": 1389,
+  "total": 1445,
   "examples": 3,
   "checks": 17,
-  "minutes": 5,
+  "minutes": 7,
   "author": "amiin-abdi",
   "sources": [
    [
@@ -313,9 +353,34 @@
     "The kelvin as the SI base unit and its definition through the Boltzmann constant"
    ],
    [
-    "https://cdn.standards.iteh.ai/samples/80702/17080fbc3edd438f98fb84b33a40e1da/ISO-1-2022.pdf",
-    "ISO 1:2022, standard reference temperature (publisher preview sample)",
+    "https://www.iso.org/standard/80702.html",
+    "ISO 1:2022, Geometrical product specifications — Standard reference temperature for geometrical and dimensional properties (official ISO listing)",
     "20 °C reference temperature for dimensional specifications"
+   ],
+   [
+    "https://www.nist.gov/si-redefinition/kelvin/kelvin-history",
+    "NIST, Kelvin: History ? Fahrenheit, Celsius and Kelvin scale development",
+    "NIST, Kelvin: History ? Fahrenheit, Celsius and Kelvin scale development"
+   ],
+   [
+    "https://esat2024.eng.ed.ac.uk/sites/esat2024.eng.ed.ac.uk/files/attachments/Booklet%2006%2006%202024.pdf",
+    "University of Edinburgh, ESAT 2024: William Rankine and the 1859 Rankine temperature scale, page 11",
+    "University of Edinburgh, ESAT 2024: William Rankine and the 1859 Rankine temperature scale, page 11"
+   ],
+   [
+    "https://www.mpg.de/research/negative-absolute-temperature",
+    "Max Planck Society, A temperature below absolute zero: bounded energy spectra and population inversion",
+    "Max Planck Society, A temperature below absolute zero: bounded energy spectra and population inversion"
+   ],
+   [
+    "https://www.nist.gov/pml/nist-technical-note-1297/nist-tn-1297-appendix-d1-terminology",
+    "NIST Technical Note 1297, Appendix D.1: Accuracy as a qualitative concept and quantitative measurement uncertainty",
+    "NIST Technical Note 1297, Appendix D.1: Accuracy as a qualitative concept and quantitative measurement uncertainty"
+   ],
+   [
+    "https://www.cie.co.at/eilvterm/17-23-068",
+    "CIE S 017:2020, International Lighting Vocabulary, definition 17-23-068: correlated colour temperature",
+    "CIE S 017:2020, International Lighting Vocabulary, definition 17-23-068: correlated colour temperature"
    ]
   ]
  },
@@ -325,11 +390,11 @@
   "title": "Celsius vs Fahrenheit: Formulas and Real-World Applications",
   "file": "celsius-vs-fahrenheit.html",
   "category": "science",
-  "words": 1093,
-  "total": 1242,
+  "words": 1270,
+  "total": 1471,
   "examples": 3,
   "checks": 14,
-  "minutes": 6,
+  "minutes": 7,
   "author": "amiin-abdi",
   "sources": [
    [
@@ -351,6 +416,21 @@
     "https://nvlpubs.nist.gov/nistpubs/SpecialPublications/NIST.SP.330-2019.pdf",
     "NIST Special Publication 330 (2019), The International System of Units (SI)",
     "SI temperature units"
+   ],
+   [
+    "https://www.nist.gov/pml/nist-technical-note-1297/nist-tn-1297-appendix-d1-terminology",
+    "NIST Technical Note 1297, Appendix D.1: Accuracy as a qualitative concept and quantitative measurement uncertainty",
+    "NIST terminology distinguishing qualitative accuracy from quantitative measurement uncertainty"
+   ],
+   [
+    "https://www.fda.gov/food/buy-store-serve-safe-food/safe-food-handling",
+    "FDA, Safe Food Handling: safe cooking temperatures and thermometer use",
+    "FDA safe food handling guidance, including food thermometer use and safe internal temperatures"
+   ],
+   [
+    "https://www.fda.gov/food/buy-store-serve-safe-food/selecting-and-serving-fresh-and-frozen-seafood-safely",
+    "FDA, Selecting and Serving Fresh and Frozen Seafood Safely: cooking temperatures and seafood indicators",
+    "FDA seafood-specific cooking temperature guidance and indicators for discarding unopened shellfish"
    ]
   ]
  },
@@ -360,11 +440,11 @@
   "title": "Digital Storage Units: Bits, Bytes, MB, GB and Binary Units",
   "file": "digital-storage-units-guide.html",
   "category": "science",
-  "words": 1019,
-  "total": 1113,
+  "words": 1240,
+  "total": 1334,
   "examples": 3,
   "checks": 13,
-  "minutes": 5,
+  "minutes": 6,
   "author": "amiin-abdi",
   "sources": [
    [
@@ -381,6 +461,11 @@
     "https://nvlpubs.nist.gov/nistpubs/Legacy/SP/nistspecialpublication811e2008.pdf",
     "NIST Special Publication 811 (2008), Guide for the Use of the International System of Units",
     "Unit symbol and rounding practice"
+   ],
+   [
+    "https://webstore.iec.ch/en/publication/87379",
+    "IEC 80000-13:2025, Quantities and units - Part 13: Information science and technology",
+    "IEC 80000-13:2025, formal bit and byte symbols, eight-bit byte convention and information transfer-rate notation"
    ]
   ]
  },
@@ -390,11 +475,11 @@
   "title": "Land Measurement in East Africa: Acres, Hectares and Farm Plots",
   "file": "east-africa-land-measurement-guide.html",
   "category": "agriculture",
-  "words": 1098,
-  "total": 1155,
+  "words": 1319,
+  "total": 1376,
   "examples": 3,
   "checks": 21,
-  "minutes": 5,
+  "minutes": 6,
   "author": "amiin-abdi",
   "sources": [
    [
@@ -411,6 +496,26 @@
     "https://faolex.fao.org/docs/pdf/ken112133a.pdf",
     "Kenya, Land Registration Act (FAOLEX copy of the 2012 revised edition; check for later amendments)",
     "Kenyan land registration relies on registration records and survey-office cadastral maps; the text consulted does not define a trade 'plot' size"
+   ],
+   [
+    "https://www.50x2030.org/sites/default/files/resources/documents/2025-02/50x2030%20Technical%20Note%20-%20Land%20Area%20Measurement_June2024.pdf",
+    "50x2030, Technical Note on Land Area Measurement (June 2024)",
+    "Survey guidance on traditional land units, Ethiopia timad and location-specific conversion factors"
+   ],
+   [
+    "https://kenyapropertycentre.com/glossary/eighth-acre",
+    "Kenya Property Centre, Eighth Acre: Kenyan property-market convention",
+    "Kenyan market usage of eighth-acre terminology and 50-by-100-foot plots"
+   ],
+   [
+    "https://www.lands.go.ke/land-survey-searches",
+    "Kenya State Department for Lands, Land Survey Searches",
+    "Official survey searches for parcel dimensions, beacons, survey numbers and historical survey records"
+   ],
+   [
+    "https://www.lands.go.ke/rim-amendmentscadastral-plan-prep",
+    "Kenya State Department for Lands, RIM Amendments and Cadastral Plan Preparation",
+    "Official information about Registry Index Map amendments and cadastral plan preparation"
    ]
   ]
  },
@@ -420,11 +525,11 @@
   "title": "South Asian Land Units: Bigha, Katha, Kanal, Marla and Gunta",
   "file": "south-asia-land-units-guide.html",
   "category": "agriculture",
-  "words": 1195,
-  "total": 1312,
+  "words": 1448,
+  "total": 1788,
   "examples": 3,
-  "checks": 22,
-  "minutes": 6,
+  "checks": 20,
+  "minutes": 8,
   "author": "amiin-abdi",
   "sources": [
    [
@@ -451,6 +556,31 @@
     "https://www.pib.gov.in/PressReleasePage.aspx?PRID=2210204&reg=3&lang=2",
     "Press Information Bureau, Government of India: announcement dated 31 December 2025 on the Glossary of Revenue Terms release and DoLR collaboration with CoE-LAM at YASHADA",
     "Government of India announcement: the glossary's release, DoLR's collaboration with CoE-LAM at YASHADA, and the objective of harmonizing terminology without replacing State-specific terminology"
+   ],
+   [
+    "https://mahayashada.org/yashada/extra_uploads/698b21102a316.pdf",
+    "Department of Land Resources, CoE-LAM YASHADA, Glossary of Revenue Terms (2026)",
+    "State-specific revenue-record terminology and area entries for Assam, Haryana and Karnataka, including bigha, katha, lessa, kanal, biswa and Acre/Gunta"
+   ],
+   [
+    "https://minland.gov.bd/pages/static-pages/694032ae35ce18e1c0560717",
+    "Bangladesh Ministry of Land, Standard Units for Land Measurement in Bangladesh",
+    "Ministry guidance listing approximate katha and bigha relationships; its acre and shotok sections contain inconsistent figures that require local verification"
+   ],
+   [
+    "https://giwmscdnone.gov.np/media/pdf_upload/Mathematics%20Grade%209%20%28English%20Translation%29%20Part%201_lnvm4wp.pdf",
+    "Government of Nepal, Curriculum Development Centre, Mathematics Grade 9, English Translation, First Edition 2022",
+    "Official textbook distinguishing Terai bigha-kattha-dhur units from hilly-region ropani-aana-paisa-daam units and giving their textbook conversion relationships"
+   ],
+   [
+    "https://www.punjab-zameen.gov.pk/assets/documents/laws/Chapter%20XII%20of%20the%20Punjab%20Settlement%20Manual.pdf",
+    "Punjab Settlement Manual, Chapter XII, Survey, paragraph 243",
+    "Historical Punjab settlement evidence describing variation between kachcha and Shahjahani or pakka bigha and other local land-measurement systems"
+   ],
+   [
+    "https://ruda.gov.pk/system/files/EIA%20VolUME-I%20Development%20of%20Infrastructure%20in%20Industrial%20Zone%20Phase-II%20%282A%20%26%202B%29.pdf",
+    "Ravi Urban Development Authority, Environmental Impact Assessment, Volume I, Industrial Zone Phase-II (2A and 2B), November 2022",
+    "Project-plan annotations listing acre, kanal and marla relationships, including a 225-square-foot marla value that is arithmetically inconsistent with the stated acre and kanal relationships"
    ]
   ]
  },
@@ -460,11 +590,11 @@
   "title": "Agricultural Application Rates: kg/ha, kg/acre and Grams per Plot",
   "file": "agricultural-application-rates-guide.html",
   "category": "agriculture",
-  "words": 1277,
-  "total": 1417,
+  "words": 1746,
+  "total": 1886,
   "examples": 3,
-  "checks": 23,
-  "minutes": 6,
+  "checks": 24,
+  "minutes": 9,
   "author": "amiin-abdi",
   "sources": [
    [
@@ -481,6 +611,26 @@
     "https://nvlpubs.nist.gov/nistpubs/Legacy/SP/nistspecialpublication811e2008.pdf",
     "NIST Special Publication 811 (2008), Guide for the Use of the International System of Units",
     "Hectare, acre and mass factors"
+   ],
+   [
+    "https://www.fao.org/agriculture/crops/thematic-sitemap/theme/spi/plantnutrition/fertspecs/en/",
+    "FAO, Plant Production and Protection Division: Fertilizer Specifications",
+    "Fertilizer grade definitions and conventional N-P2O5-K2O percentage-by-weight labelling"
+   ],
+   [
+    "https://extension.psu.edu/how-much-phosphorus-and-potassium-are-really-in-your-fertilizer",
+    "Penn State Extension, How Much Phosphorus and Potassium Are Really in Your Fertilizer?",
+    "Approximate conversions between phosphate and elemental phosphorus, and potash and elemental potassium"
+   ],
+   [
+    "https://nrcca.cals.cornell.edu/nutrient/CA4/CA0432.php",
+    "Cornell University, Certified Crop Advisor Study Resources: Fertilizer Calculations and Liquid Fertilizer Density",
+    "Liquid fertilizer nutrient calculations using product-specific weight per unit volume"
+   ],
+   [
+    "https://daf.nt.gov.au/publications/publications-search/publications-database/primary-industry/crop/711.pdf",
+    "Northern Territory Government, Machinery Calibration: Boom-sprays, Seeders and Fertiliser Applicators, Agnote C31 (2019)",
+    "Practical planter and spreader calibration, measured travel distance, outlet sampling, effective spread width and overlap"
    ]
   ]
  },
@@ -490,11 +640,11 @@
   "title": "Irrigation Calculations: Flow Rates, Water Depth and Hectares",
   "file": "irrigation-calculations-guide.html",
   "category": "agriculture",
-  "words": 1090,
-  "total": 1239,
+  "words": 2274,
+  "total": 2480,
   "examples": 3,
-  "checks": 18,
-  "minutes": 6,
+  "checks": 6,
+  "minutes": 11,
   "author": "amiin-abdi",
   "sources": [
    [
@@ -516,6 +666,21 @@
     "https://www.fao.org/4/ah810e/ah810e04.htm",
     "FAO Irrigation and Drainage Paper 43, Water Lifting Devices: power and energy",
     "Water pumping power from flow and head, pump efficiency and kWh to MJ"
+   ],
+   [
+    "https://www.fao.org/4/X0490E/x0490e0e.htm",
+    "FAO-56 Chapter 8: Crop evapotranspiration under soil-water stress and soil-water availability",
+    "FAO-56 guidance on soil-water availability, root-zone depletion and crop-water stress"
+   ],
+   [
+    "https://www.fao.org/4/w4367e/w4367e0c.htm",
+    "FAO: Inter-relationships between irrigation scheduling methods and on-farm irrigation systems",
+    "FAO definitions of irrigation distribution uniformity and application efficiency"
+   ],
+   [
+    "https://www.fao.org/4/a1336e/a1336e.pdf",
+    "FAO Technical Handbook on Pressurized Irrigation Techniques: total dynamic head and system losses",
+    "FAO guidance on total dynamic head, emitter pressure and pipe-system losses"
    ]
   ]
  },
@@ -525,11 +690,11 @@
   "title": "Crop Spacing and Plant Population Calculations",
   "file": "crop-spacing-plant-population-guide.html",
   "category": "agriculture",
-  "words": 1116,
-  "total": 1215,
+  "words": 1817,
+  "total": 1923,
   "examples": 3,
-  "checks": 18,
-  "minutes": 6,
+  "checks": 19,
+  "minutes": 9,
   "author": "amiin-abdi",
   "sources": [
    [
@@ -541,6 +706,21 @@
     "https://nvlpubs.nist.gov/nistpubs/Legacy/SP/nistspecialpublication811e2008.pdf",
     "NIST Special Publication 811 (2008), Guide for the Use of the International System of Units",
     "Hectare, acre and length factors"
+   ],
+   [
+    "https://nvlpubs.nist.gov/nistpubs/hb/2026/NIST.HB.44-2026.pdf",
+    "NIST Handbook 44 (2026), Appendix C: General Tables of Units of Measurement",
+    "NIST Handbook 44 (2026), Appendix C: exact international-acre and hectare conversion factors"
+   ],
+   [
+    "https://www.uidaho.edu/-/media/UIdaho-Responsive/Files/cals/departments/aelc/educators/Ag-340-Applied-Greenhouse-Nursery-Management.pdf",
+    "University of Idaho: Greenhouse and Nursery Management, planting designs and triangular-hexagonal layouts",
+    "University of Idaho guidance on rectangular, square and equilateral triangular-hexagonal planting designs"
+   ],
+   [
+    "https://content.ces.ncsu.edu/how-to-conduct-plant-stand-assessments-in-corn",
+    "NC State Extension: How to Conduct Plant Stand Assessments in Corn",
+    "NC State Extension guidance on representative field stand counts at multiple locations"
    ]
   ]
  },
@@ -550,11 +730,11 @@
   "title": "Cups to Grams by Ingredient: Flour, Sugar, Rice, Butter and More",
   "file": "cups-to-grams-ingredient-guide.html",
   "category": "cooking",
-  "words": 1078,
-  "total": 1295,
+  "words": 1567,
+  "total": 1779,
   "examples": 3,
-  "checks": 10,
-  "minutes": 6,
+  "checks": 12,
+  "minutes": 8,
   "author": "amiin-abdi",
   "sources": [
    [
@@ -571,6 +751,16 @@
     "https://nvlpubs.nist.gov/nistpubs/Legacy/SP/nistspecialpublication811e2008.pdf",
     "NIST Special Publication 811 (2008), Guide for the Use of the International System of Units",
     "Volume of the US cup in millilitres"
+   ],
+   [
+    "https://nvlpubs.nist.gov/nistpubs/hb/2026/NIST.HB.44-2026.pdf",
+    "NIST Handbook 44 (2026), Appendix C: General Tables of Units of Measurement",
+    "NIST Handbook 44 (2026), Appendix C: a US measuring cup is 8 US fluid ounces, approximately 237 mL"
+   ],
+   [
+    "https://www.usgs.gov/water-science-school/science/water-density",
+    "USGS Water Science School: Water Density",
+    "USGS water-density table: approximately 0.99802 g/mL at 21 °C"
    ]
   ]
  },
@@ -580,11 +770,11 @@
   "title": "Scaling Recipes: Weight, Volume and Oven Temperature",
   "file": "recipe-scaling-guide.html",
   "category": "cooking",
-  "words": 1231,
-  "total": 1369,
+  "words": 1991,
+  "total": 2191,
   "examples": 4,
   "checks": 20,
-  "minutes": 6,
+  "minutes": 10,
   "author": "amiin-abdi",
   "sources": [
    [
@@ -606,6 +796,26 @@
     "https://nvlpubs.nist.gov/nistpubs/Legacy/SP/nistspecialpublication811e2008.pdf",
     "NIST Special Publication 811 (2008), Guide for the Use of the International System of Units",
     "US volume measures"
+   ],
+   [
+    "https://www.nist.gov/publications/nist-metric-recipes-measure-mix-learn",
+    "NIST Metric Recipes: Measure. Mix. Learn. (NIST SP 1290e2026)",
+    "NIST SP 1290 (2026): recipe scaling worksheets, proportional reasoning, weighing and cookware-capacity measurement"
+   ],
+   [
+    "https://www.kingarthurbaking.com/pro/reference/bakers-percentage",
+    "King Arthur Baking: Baker's Percentage",
+    "Baker's percentage: flour as 100 percent and scaling ingredient ratios by flour mass"
+   ],
+   [
+    "https://www.foodsafety.gov/food-safety-charts/safe-minimum-internal-temperatures",
+    "FoodSafety.gov: Safe Minimum Internal Temperatures",
+    "US food-safety recommendations for minimum internal cooking temperatures and required rest periods"
+   ],
+   [
+    "https://www.fda.gov/food/fda-food-code/food-code-2026",
+    "FDA Food Code 2026: Cooling Requirements and Methods",
+    "FDA Food Code 2026, Sections 3-501.14 and 3-501.15: commercial time-temperature cooling criteria and methods"
    ]
   ]
  },
@@ -615,17 +825,17 @@
   "title": "Construction Conversions: From Drawings to Material Quantities",
   "file": "construction-material-quantities-guide.html",
   "category": "construction",
-  "words": 1292,
-  "total": 1384,
-  "examples": 4,
-  "checks": 20,
-  "minutes": 6,
+  "words": 2116,
+  "total": 2240,
+  "examples": 5,
+  "checks": 21,
+  "minutes": 10,
   "author": "amiin-abdi",
   "sources": [
    [
     "https://www.nrmca.org/wp-content/uploads/2021/01/08pr.pdf",
-    "National Ready Mixed Concrete Association, Concrete in Practice 8: concrete yield and ordering",
-    "Concrete ordering allowance of at least 4 to 10 percent, the effect of a small thickness error, and the volume change on hardening"
+    "National Ready Mixed Concrete Association, Concrete in Practice 8: Discrepancies in Yield",
+    "Fresh concrete yield, apparent hardened-volume differences, form-volume errors and causes of perceived shortages"
    ],
    [
     "https://nvlpubs.nist.gov/nistpubs/Legacy/SP/nistspecialpublication811e2008.pdf",
@@ -636,6 +846,31 @@
     "https://www.legislation.gov.uk/ukpga/1985/72/schedule/1",
     "UK Weights and Measures Act 1985, Schedule 1 (legislation.gov.uk; check the page for later amendments)",
     "Yard definition"
+   ],
+   [
+    "https://www.nrmca.org/wp-content/uploads/2021/01/31pr.pdf",
+    "National Ready Mixed Concrete Association, Concrete in Practice 31: Ordering Ready Mixed Concrete",
+    "NRMCA Concrete in Practice 31: ordering ready-mixed concrete and the 4% to 10% planning allowance for contingencies"
+   ],
+   [
+    "https://highways.fhwa.dot.gov/federal-lands/pddm/dpg/earthwork-design",
+    "Federal Highway Administration: Earthwork Design, average end-area volumes and shrink/swell factors",
+    "FHWA guidance on average end-area earthwork volumes and project-specific shrink and swell factors"
+   ],
+   [
+    "https://www.cmha.org/resource/tek-05-12/",
+    "Concrete Masonry & Hardscapes Association, TEK 05-12: Modular Layout of Concrete Masonry",
+    "CMHA modular masonry dimensions, metric unit sizes and mortar-joint coordination"
+   ],
+   [
+    "https://www.cmha.org/resource/tek-04-02a/",
+    "Concrete Masonry & Hardscapes Association, TEK 04-02A: Estimating Concrete Masonry Materials",
+    "CMHA guidance on estimating concrete masonry units, mortar and project-specific layout allowances"
+   ],
+   [
+    "https://www.duracoat.com/faq",
+    "DuraCoat / Basco Products Kenya: Surface Preparation and Paint Coverage Guidance",
+    "DuraCoat Kenya guidance on surface preparation, texture-related coverage and product-specific paint estimates"
    ]
   ]
  },
@@ -645,11 +880,11 @@
   "title": "Engineering Tolerances and Measurement Precision",
   "file": "engineering-tolerances-measurement-precision-guide.html",
   "category": "engineering",
-  "words": 1204,
-  "total": 1373,
+  "words": 2041,
+  "total": 2218,
   "examples": 5,
-  "checks": 14,
-  "minutes": 6,
+  "checks": 16,
+  "minutes": 10,
   "author": "amiin-abdi",
   "sources": [
    [
@@ -663,14 +898,34 @@
     "Scope of the ISO code system for tolerances and fits on linear sizes (catalogue abstract only; no tolerance table values are reproduced)"
    ],
    [
-    "https://cdn.standards.iteh.ai/samples/80702/17080fbc3edd438f98fb84b33a40e1da/ISO-1-2022.pdf",
-    "ISO 1:2022, standard reference temperature (publisher preview sample)",
+    "https://www.iso.org/standard/80702.html",
+    "ISO 1:2022, Geometrical product specifications — Standard reference temperature for geometrical and dimensional properties (official ISO listing)",
     "Standard reference temperature of 20 °C for geometrical and dimensional properties"
    ],
    [
     "https://nvlpubs.nist.gov/nistpubs/Legacy/SP/nistspecialpublication811e2008.pdf",
     "NIST Special Publication 811 (2008), Guide for the Use of the International System of Units",
     "Exact inch definition and rounding of converted values"
+   ],
+   [
+    "https://www.iso.org/standard/54915.html",
+    "ISO 286-2:2010, Geometrical product specifications — ISO code system for tolerances on linear sizes — Part 2: Tables of standard tolerance classes and limit deviations for holes and shafts",
+    "ISO 286-2 tables of standard tolerance classes and limit deviations for holes and shafts; no copyrighted tolerance-table values are reproduced"
+   ],
+   [
+    "https://www.iso.org/standard/70137.html",
+    "ISO 14253-1:2017, Geometrical product specifications — Inspection by measurement of workpieces and measuring equipment — Part 1: Decision rules for verifying conformity or nonconformity with specifications",
+    "Decision rules for verifying conformity or nonconformity while taking measurement uncertainty into account"
+   ],
+   [
+    "https://www.nist.gov/pml/nist-technical-note-1297/nist-guidelines-evaluating-and-expressing-uncertainty-nist-measurement",
+    "NIST Technical Note 1297 (1994), Guidelines for Evaluating and Expressing the Uncertainty of NIST Measurement Results",
+    "NIST guidance on Type A and Type B evaluations, combined and expanded uncertainty, coverage factors and uncertainty reporting"
+   ],
+   [
+    "https://www.nist.gov/metrology/metrological-traceability",
+    "NIST Metrological Traceability: Frequently Asked Questions and NIST Policy",
+    "NIST explanation of measurement-result traceability, documented calibration chains and fitness for purpose"
    ]
   ]
  },
@@ -680,11 +935,11 @@
   "title": "Hydraulic and Pneumatic Pressure: Bar, PSI, kPa and MPa",
   "file": "hydraulic-pneumatic-pressure-guide.html",
   "category": "pressure-flow",
-  "words": 1084,
-  "total": 1218,
-  "examples": 4,
-  "checks": 21,
-  "minutes": 6,
+  "words": 2242,
+  "total": 2423,
+  "examples": 5,
+  "checks": 27,
+  "minutes": 11,
   "author": "amiin-abdi",
   "sources": [
    [
@@ -701,6 +956,36 @@
     "https://www.ecfr.gov/current/title-29/subtitle-B/chapter-XVII/part-1910/subpart-P/section-1910.242",
     "US 29 CFR 1910.242, compressed air used for cleaning (eCFR)",
     "US compressed-air cleaning rule used as an example that regulations constrain pressure use"
+   ],
+   [
+    "https://www.iso.org/standard/44781.html",
+    "ISO 4413:2010, Hydraulic fluid power — General rules and safety requirements for systems and their components",
+    "ISO 4413 general rules and safety requirements for hydraulic fluid power systems and components"
+   ],
+   [
+    "https://www.iso.org/standard/44790.html",
+    "ISO 4414:2010, Pneumatic fluid power — General rules and safety requirements for systems and their components",
+    "ISO 4414 general rules and safety requirements for pneumatic fluid power systems and components; factory compressors and associated distribution systems are outside its scope"
+   ],
+   [
+    "https://www.osha.gov/laws-regs/regulations/standardnumber/1910/1910.147",
+    "US Occupational Safety and Health Administration, 29 CFR 1910.147: The control of hazardous energy (lockout/tagout)",
+    "US OSHA requirements for controlling hazardous energy, unexpected startup and release of stored energy during covered servicing and maintenance"
+   ],
+   [
+    "https://www.osha.gov/laws-regs/regulations/standardnumber/1910/1910.169",
+    "US Occupational Safety and Health Administration, 29 CFR 1910.169: Air receivers",
+    "US OSHA air receiver requirements covering gauges, safety valves, drains and safety-valve testing"
+   ],
+   [
+    "https://www.hse.gov.uk/pubns/gs4.htm",
+    "UK Health and Safety Executive, Guidance Note GS4: Safety requirements for pressure testing, Fourth edition",
+    "UK HSE guidance on stored energy, pressure-testing hazards, written safe systems of work and segregation of test areas"
+   ],
+   [
+    "https://www.hse.gov.uk/safetybulletins/hydraulic-injection-injury.htm",
+    "UK Health and Safety Executive, Safety Bulletin: Hydraulic injection injury",
+    "UK HSE guidance on hydraulic injection injuries, leak hazards and immediate medical treatment"
    ]
   ]
  },
@@ -710,11 +995,11 @@
   "title": "Industrial Flow Rates and Pump Calculations",
   "file": "industrial-flow-pump-guide.html",
   "category": "pressure-flow",
-  "words": 1183,
-  "total": 1320,
-  "examples": 3,
-  "checks": 28,
-  "minutes": 6,
+  "words": 4616,
+  "total": 4849,
+  "examples": 4,
+  "checks": 29,
+  "minutes": 22,
   "author": "amiin-abdi",
   "sources": [
    [
@@ -736,6 +1021,36 @@
     "https://www.legislation.gov.uk/ukpga/1985/72/schedule/1",
     "UK Weights and Measures Act 1985, Schedule 1 (legislation.gov.uk; check the page for later amendments)",
     "Imperial gallon definition"
+   ],
+   [
+    "https://datatool.pumps.org/introduction-definitions-references/pump-types",
+    "Hydraulic Institute, Pump Types: rotodynamic and positive-displacement pump classifications",
+    "Hydraulic Institute classification of rotodynamic and positive-displacement pump types"
+   ],
+   [
+    "https://datatool.pumps.org/pump-fundamentals/pump-curves",
+    "Hydraulic Institute, Pump Curves: head, efficiency, input power, NPSHR, BEP and operating regions",
+    "Pump performance curves, BEP, POR, AOR, absorbed power, NPSHR and operating limits"
+   ],
+   [
+    "https://datatool.pumps.org/pump-fundamentals/sys-curves.html",
+    "Hydraulic Institute, System Curves: static head, frictional losses, component losses and system operating curves",
+    "Static head, frictional head, major and minor losses, system curves and pump-system operating points"
+   ],
+   [
+    "https://datatool.pumps.org/pump-fundamentals/pump-principles",
+    "Hydraulic Institute, Pump Principles: NPSH, cavitation and rotodynamic pump principles",
+    "Rotodynamic pump principles, NPSHA, NPSHR, NPSH3 and cavitation"
+   ],
+   [
+    "https://www.nrcs.usda.gov/sites/default/files/2026-12/tn-eng-wm-210-01-variable-speed-drive-vsd-for-irrigation-pumping.pdf",
+    "USDA Natural Resources Conservation Service, Water Management Technical Note No. 1, September 2014: Variable Speed Drive for Irrigation Pumping",
+    "USDA NRCS technical guidance on irrigation pumping, variable-speed drives, pump curves and affinity-law limitations"
+   ],
+   [
+    "https://www.vikingpump.com/blog/pressure-relief-valves",
+    "Viking Pump, Pressure Relief Valves: positive-displacement pump overpressure protection and pump-specific exceptions",
+    "Manufacturer guidance on rotary positive-displacement pump blockage, pressure protection and pump-specific exceptions"
    ]
   ]
  },
@@ -745,11 +1060,11 @@
   "title": "Density and Specific Gravity: Units and Calculations",
   "file": "density-specific-gravity-guide.html",
   "category": "engineering",
-  "words": 1227,
-  "total": 1320,
+  "words": 3272,
+  "total": 3375,
   "examples": 3,
   "checks": 17,
-  "minutes": 6,
+  "minutes": 15,
   "author": "amiin-abdi",
   "sources": [
    [
@@ -771,6 +1086,41 @@
     "https://www.nist.gov/pml/weights-and-measures/si-units-mass",
     "NIST, SI Units: Mass",
     "Mass and its units"
+   ],
+   [
+    "https://goldbook.iupac.org/terms/view/D01590",
+    "IUPAC Gold Book: density — mass of a sample or body divided by its volume",
+    "IUPAC definition of density as mass divided by volume"
+   ],
+   [
+    "https://goldbook.iupac.org/terms/view/R05262",
+    "IUPAC Gold Book: relative density — ratio to a stated reference density; specific gravity is the older synonym",
+    "IUPAC definition of relative density and its specific-gravity synonym"
+   ],
+   [
+    "https://www.nist.gov/publications/apparatus-wide-ranging-high-accuracy-fluid-p-r-t-measurements-based-compact-two-sinker",
+    "NIST: apparatus for wide-ranging, high-accuracy fluid pressure-density-temperature measurements using a two-sinker densimeter",
+    "Archimedes principle and modern high-accuracy two-sinker fluid densimetry"
+   ],
+   [
+    "https://store.astm.org/standards/d4052",
+    "ASTM D4052-22: density, relative density and API gravity of liquids by digital density meter",
+    "Digital density-meter method for density, relative density and API gravity of liquids"
+   ],
+   [
+    "https://www.iso.org/standard/85977.html",
+    "ISO 1183-1:2025: density methods for non-cellular plastics — immersion, liquid pycnometer and titration methods",
+    "Immersion, liquid-pycnometer and titration methods for non-cellular plastics"
+   ],
+   [
+    "https://doi.org/10.4060/cc7568en",
+    "FAO GLOSOLAN: standard operating procedure for soil bulk density using the cylinder method",
+    "FAO GLOSOLAN cylinder method for soil bulk-density measurement"
+   ],
+   [
+    "https://www1.grc.nasa.gov/beginners-guide-to-aeronautics/equation-of-state-ideal-gas-2/",
+    "NASA Glenn: ideal-gas equation of state and the relationship among pressure, temperature and density",
+    "Ideal-gas equation of state and pressure-temperature-density relationship"
    ]
   ]
  },
@@ -780,11 +1130,11 @@
   "title": "Force, Torque and Mechanical Power: N, N·m, W and hp",
   "file": "force-torque-power-guide.html",
   "category": "engineering",
-  "words": 1188,
-  "total": 1395,
+  "words": 3580,
+  "total": 3787,
   "examples": 5,
   "checks": 20,
-  "minutes": 6,
+  "minutes": 17,
   "author": "amiin-abdi",
   "sources": [
    [
@@ -796,6 +1146,46 @@
     "https://nvlpubs.nist.gov/nistpubs/SpecialPublications/NIST.SP.330-2019.pdf",
     "NIST Special Publication 330 (2019), The International System of Units (SI)",
     "Newton, joule and watt definitions; section 2.3.4 on torque, including that the joule is never used for expressing it"
+   ],
+   [
+    "https://openstax.org/books/university-physics-volume-1/pages/10-summary",
+    "OpenStax University Physics Volume 1, Chapter 10 summary: rotational dynamics, work and power",
+    "Rotational dynamics, work, energy and power relationships, including net torque = moment of inertia × angular acceleration and rotational power = torque × angular speed"
+   ],
+   [
+    "https://www1.grc.nasa.gov/beginners-guide-to-aeronautics/power/",
+    "NASA Glenn Research Center: What is Power?",
+    "Work and power definitions, including average power and force multiplied by velocity when force is aligned with motion"
+   ],
+   [
+    "https://www.bipm.org/utils/common/pdf/si-brochure/SI-Brochure-9.pdf#page=162",
+    "BIPM SI Brochure, ninth edition: historical adoption of the name newton for the MKS unit of force (1948)",
+    "Historical decisions of the CGPM and CIPM; the 9th CGPM (1948) adopted the name newton for the MKS unit of force"
+   ],
+   [
+    "https://nvlpubs.nist.gov/nistpubs/Legacy/circ/nbscircular34.pdf",
+    "National Bureau of Standards Circular No. 34: The Relation of the Horsepower to the Kilowatt (1912)",
+    "Historical horsepower-to-kilowatt relationship; 550 foot-pounds per second and the distinction between approximately 746 W mechanical and 736 W continental horsepower"
+   ],
+   [
+    "https://www.iso.org/standard/62549.html",
+    "ISO 6789-1:2017: hand torque tool design, conformance testing and marking requirements",
+    "Published 2017 requirements for hand torque tool design, conformance testing, marking and declaration of conformance"
+   ],
+   [
+    "https://www.iso.org/standard/62550.html",
+    "ISO 6789-2:2017: hand torque tool calibration and measurement uncertainty",
+    "Published 2017 methods for hand torque tool calibration and determination of measurement uncertainty"
+   ],
+   [
+    "https://www.nist.gov/metrology/metrological-traceability",
+    "NIST: Metrological Traceability, Frequently Asked Questions and Policy",
+    "NIST explanation of traceability as a property of a measurement result and torque as a derived quantity based on traceable force and length measurements"
+   ],
+   [
+    "https://www.nist.gov/publications/leveraging-revised-international-system-units-torque-fundamental-constants",
+    "NIST (2025): Leveraging the revised International System of Units, torque from the fundamental constants",
+    "NIST 2025 research on an electronic torque realizer based on the Kibble principle and revised SI constants"
    ]
   ]
  },
@@ -805,11 +1195,11 @@
   "title": "Electrical Units Explained: Volts, Amps, Ohms and Watts",
   "file": "electrical-units-explained-guide.html",
   "category": "energy",
-  "words": 1208,
-  "total": 1382,
+  "words": 3532,
+  "total": 3808,
   "examples": 4,
   "checks": 18,
-  "minutes": 6,
+  "minutes": 17,
   "author": "amiin-abdi",
   "sources": [
    [
@@ -821,6 +1211,46 @@
     "https://nvlpubs.nist.gov/nistpubs/Legacy/SP/nistspecialpublication811e2008.pdf",
     "NIST Special Publication 811 (2008), Guide for the Use of the International System of Units",
     "SI usage and conversion of derived units"
+   ],
+   [
+    "https://webstore.iec.ch/en/publication/60010",
+    "IEC 80000-6:2022, Quantities and units — Part 6: Electromagnetism",
+    "Names, symbols, definitions and conversion factors for electromagnetism quantities and units; IEC 80000-6:2022 edition 2"
+   ],
+   [
+    "https://openstax.org/books/college-physics/pages/20-section-summary",
+    "OpenStax College Physics, Chapter 20 summary: current, Ohm's law, resistivity, circuits and electric power",
+    "Electric current and charge, Ohm's law, resistance, resistivity, temperature effects, series and parallel circuits, and electrical power"
+   ],
+   [
+    "https://www.electrical-installation.org/enwiki/Definition_of_reactive_power",
+    "Schneider Electric Electrical Installation Guide: Definition of reactive power, apparent power and sinusoidal power relationships",
+    "Sinusoidal active, apparent and reactive power definitions; single-phase and balanced three-phase relationships and assumptions"
+   ],
+   [
+    "https://www.electrical-installation.org/enwiki/Harmonic_distortion_indicators_-_Power_factor",
+    "Schneider Electric Electrical Installation Guide: power factor and displacement power factor when harmonics distort current",
+    "Distinction between total power factor and displacement power factor when current waveforms are distorted by harmonics"
+   ],
+   [
+    "https://www.fluke.com/en-gb/learn/blog/electrical/what-is-true-rms",
+    "Fluke: What is true-RMS? Measurement of sinusoidal and non-sinusoidal AC waveforms",
+    "True-RMS measurement of sinusoidal and non-sinusoidal AC waveforms, including practical meter limitations"
+   ],
+   [
+    "https://www.nrel.gov/docs/fy19osti/73822.pdf",
+    "NREL/TP-7A40-73822 (2018), Best Practices for Operation and Maintenance of Photovoltaic and Energy Storage Systems, 3rd edition",
+    "Battery storage operation and maintenance, capacity degradation, temperature limits, charge/discharge rates and monitoring"
+   ],
+   [
+    "https://www.nist.gov/metrology/metrological-traceability",
+    "NIST: Metrological Traceability, Frequently Asked Questions and NIST Policy",
+    "Metrological traceability as a property of a measurement result supported by a documented calibration chain and uncertainty"
+   ],
+   [
+    "https://www.cdc.gov/niosh/electrical-safety/about/",
+    "CDC/NIOSH: Electrical Safety in the Workplace",
+    "Workplace electrical hazards, qualified persons, appropriate PPE and verification of de-energization"
    ]
   ]
  },
@@ -830,11 +1260,11 @@
   "title": "Energy vs Power: kW, kWh, MJ and BTU Explained",
   "file": "energy-vs-power-guide.html",
   "category": "energy",
-  "words": 1045,
-  "total": 1126,
+  "words": 3851,
+  "total": 3942,
   "examples": 5,
   "checks": 17,
-  "minutes": 5,
+  "minutes": 18,
   "author": "amiin-abdi",
   "sources": [
    [
@@ -851,6 +1281,46 @@
     "https://www.eia.gov/EnergyExplained/units-and-calculators/british-thermal-units.php",
     "US Energy Information Administration, British thermal units",
     "Meaning of the Btu, the therm and electricity-to-Btu values"
+   ],
+   [
+    "https://www.eia.gov/energyexplained/electricity/measuring-electricity.php",
+    "U.S. Energy Information Administration, Measuring Electricity",
+    "Power in watts and energy in watt-hours; reading electricity units over time"
+   ],
+   [
+    "https://www.eia.gov/tools/glossary/index.php?id=Load_factor",
+    "U.S. Energy Information Administration, Glossary: Load Factor",
+    "Load factor as average load divided by peak load over a stated interval"
+   ],
+   [
+    "https://www.eia.gov/tools/glossary/index.php?id=demand",
+    "U.S. Energy Information Administration, Glossary: Demand, Demand Charge, Demand Interval and Demand Response",
+    "Demand intervals, demand charges and demand response terminology"
+   ],
+   [
+    "https://www.eia.gov/TOOLS/FAQS/faq.php?id=20&t=5",
+    "U.S. Energy Information Administration, FAQ: Retail electricity rates, tariffs and time-based pricing data",
+    "EIA explanation of the limits of its retail tariff and time-based price data"
+   ],
+   [
+    "https://www.eia.gov/tools/glossary/index.php?id=Capacity_factor",
+    "U.S. Energy Information Administration, Glossary: Capacity Factor",
+    "Generator capacity factor compared with actual energy output"
+   ],
+   [
+    "https://www.nrel.gov/docs/fy19osti/73822.pdf",
+    "NREL, Best Practices for Operation and Maintenance of Photovoltaic and Energy Storage Systems",
+    "Battery power capacity in kW, energy capacity in kWh and storage duration"
+   ],
+   [
+    "https://betterbuildingssolutioncenter.energy.gov/sites/default/files/attachments/87812.pdf",
+    "U.S. Department of Energy and NREL, Decarbonizing Building Thermal Systems: A How-to Guide for Heat Pump Systems and Beyond",
+    "Heat-pump coefficient of performance and thermal output versus electrical input"
+   ],
+   [
+    "https://www.eia.gov/tools/glossary/index.php?id=heat_content",
+    "U.S. Energy Information Administration, Glossary: Heat Content, Higher Heating Value and Lower Heating Value",
+    "Gross and net fuel heat content; higher and lower heating value"
    ]
   ]
  },
@@ -860,11 +1330,11 @@
   "title": "Fuel Economy: US MPG, Imperial MPG and L/100 km",
   "file": "fuel-economy-mpg-l-100km-guide.html",
   "category": "energy",
-  "words": 1099,
-  "total": 1207,
+  "words": 3651,
+  "total": 3778,
   "examples": 4,
   "checks": 22,
-  "minutes": 5,
+  "minutes": 17,
   "author": "amiin-abdi",
   "sources": [
    [
@@ -876,6 +1346,46 @@
     "https://www.legislation.gov.uk/ukpga/1985/72/schedule/1",
     "UK Weights and Measures Act 1985, Schedule 1 (legislation.gov.uk; check the page for later amendments)",
     "Imperial gallon and mile definitions"
+   ],
+   [
+    "https://www.epa.gov/greenvehicles/fuel-economy-and-ev-range-testing",
+    "U.S. EPA, Fuel Economy and EV Range Testing: test cycles, label estimates and EV range",
+    "EPA test cycles and weighted procedures for official MPG and EV range estimates"
+   ],
+   [
+    "https://www.fueleconomy.gov/feg/label/learn-more-electric-label.shtml",
+    "U.S. EPA and DOE FuelEconomy.gov, Electric Vehicle Label: kWh per 100 miles and MPGe",
+    "33.7 kWh per US gallon gasoline-equivalent convention and charging-loss boundary for MPGe"
+   ],
+   [
+    "https://www.fueleconomy.gov/feg/factors.shtml",
+    "U.S. EPA and DOE FuelEconomy.gov, Many Factors Affect MPG",
+    "Driving conditions, vehicle use and maintenance factors that affect fuel economy"
+   ],
+   [
+    "https://www.fueleconomy.gov/feg/coldweather.shtml",
+    "U.S. EPA and DOE FuelEconomy.gov, Fuel Economy in Cold Weather",
+    "Cold-weather and short-trip fuel economy effects under the stated US test conditions"
+   ],
+   [
+    "https://www.eia.gov/tools/glossary/index.php?id=Heat+content",
+    "U.S. Energy Information Administration, Glossary: Heat Content, Higher Heating Value and Lower Heating Value",
+    "Fuel heat content and gross (higher) versus net (lower) heating value"
+   ],
+   [
+    "https://eur-lex.europa.eu/summary/EN/4390810",
+    "European Union, EUR-Lex summary: Worldwide harmonised Light-duty vehicles Test Procedure (WLTP) and Real Driving Emissions (RDE)",
+    "EU WLTP and Real Driving Emissions procedures within vehicle type approval"
+   ],
+   [
+    "https://climate-energy.eea.europa.eu/topics/transport/real-world-emissions/intro",
+    "European Environment Agency, Real-world emissions: on-board fuel and energy consumption monitoring",
+    "EU on-board fuel and energy consumption monitoring and official-to-real-world comparisons"
+   ],
+   [
+    "https://smart-freight-centre-media.s3.amazonaws.com/documents/GLEC_FRAMEWORK_v3.2_21_10_25_1.pdf",
+    "Smart Freight Centre, Global Logistics Emissions Council Framework for Logistics Emissions Accounting and Reporting, Version 3.2",
+    "GLEC Framework v3.2 transport activity in tonne-kilometres and fuel-intensity measurement"
    ]
   ]
  },
@@ -885,11 +1395,11 @@
   "title": "SI Prefixes and Scientific Notation: Nano to Giga and Beyond",
   "file": "si-prefixes-scientific-notation-guide.html",
   "category": "science",
-  "words": 1017,
-  "total": 1245,
+  "words": 3287,
+  "total": 3549,
   "examples": 4,
   "checks": 6,
-  "minutes": 6,
+  "minutes": 16,
   "author": "amiin-abdi",
   "sources": [
    [
@@ -911,6 +1421,46 @@
     "https://www.physics.nist.gov/cgi-bin/cuu/Info/Units/binary.html",
     "NIST Reference on Constants, Units and Uncertainty: Prefixes for binary multiples",
     "Binary prefixes such as kibi and mebi, distinct from SI prefixes"
+   ],
+   [
+    "https://www.bipm.org/en/si-brochure-9",
+    "BIPM, The International System of Units (SI), 9th edition, updated June 2026; includes the current SI prefix presentation and the 2025 binary-prefix update",
+    "Current SI definitions, decimal prefixes and the revised binary-prefix list; 9th edition updated in 2026"
+   ],
+   [
+    "https://www.bipm.org/en/cgpm-2022/resolution-3",
+    "27th CGPM Resolution 3 (2022), adoption of ronna, quetta, ronto and quecto",
+    "Adoption of ronna, quetta, ronto and quecto in 2022"
+   ],
+   [
+    "https://webstore.iec.ch/en/publication/87379",
+    "IEC 80000-13:2025, Quantities and units - Part 13: Information science and technology",
+    "Information-science units and binary prefixes, including the 2025 technical revision (existing registry record reused; exact URL match)"
+   ],
+   [
+    "https://www.iso.org/standard/76921.html",
+    "ISO 80000-1:2022, Quantities and units — Part 1: General",
+    "General rules for quantities, units, quantity symbols and unit symbols"
+   ],
+   [
+    "https://www.iso.org/standard/64973.html",
+    "ISO 80000-2:2019, Quantities and units — Part 2: Mathematics; corrected version 2021",
+    "Mathematical symbols, meanings and applications; corrected 2021 version"
+   ],
+   [
+    "https://www.nist.gov/pml/nist-technical-note-1297/nist-guidelines-evaluating-and-expressing-uncertainty-nist-measurement",
+    "NIST Technical Note 1297 (1994), Guidelines for Evaluating and Expressing the Uncertainty of NIST Measurement Results",
+    "Evaluating, combining and reporting measurement uncertainty; main NIST TN 1297 guidance page"
+   ],
+   [
+    "https://doi.org/10.59161/PPDI3267",
+    "JCGM 100:2008/Amd.1:2026, Evaluation of measurement data — Guide to the expression of uncertainty in measurement; Amendment 1 on nonlinearity in measurement models",
+    "2026 amendment addressing nonlinearity in measurement models in the GUM"
+   ],
+   [
+    "https://support.microsoft.com/en-us/excel/change-formula-recalculation-iteration-or-precision-in-excel",
+    "Microsoft Support, Excel calculation precision and its 15-significant-digit limit",
+    "Excel stores and calculates numerical values with 15 significant digits"
    ]
   ]
  },
@@ -920,11 +1470,11 @@
   "title": "Astronomical Distance Units: AU, Light-Years, Parsecs and Kilometres",
   "file": "astronomical-distance-units-guide.html",
   "category": "science",
-  "words": 1028,
-  "total": 1134,
+  "words": 3334,
+  "total": 3452,
   "examples": 5,
   "checks": 22,
-  "minutes": 5,
+  "minutes": 16,
   "author": "amiin-abdi",
   "sources": [
    [
@@ -951,6 +1501,46 @@
     "https://www.esa.int/Science_Exploration/Space_Science/Gaia/Cosmic_distances",
     "European Space Agency, Gaia: Cosmic distances",
     "Parsec relation to one arcsecond of parallax and the small angle units used by Gaia"
+   ],
+   [
+    "https://academic.oup.com/mnras/article-pdf/4/17/152/3658493/mnras4-0152.pdf",
+    "Monthly Notices of the Royal Astronomical Society, 1838, Bessel: On the parallax of 61 Cygni",
+    "Primary 1838 publication of Bessel's parallax observations of 61 Cygni and his distance estimate"
+   ],
+   [
+    "https://www.iau.org/static/resolutions/IAU2015_English.pdf",
+    "International Astronomical Union, 2015 Resolutions; parsec definition and astronomical-unit context",
+    "IAU resolution material for the exact parsec definition and astronomical distance conventions"
+   ],
+   [
+    "https://ssd.jpl.nasa.gov/astro_par.html",
+    "NASA Jet Propulsion Laboratory, Astrodynamic Parameters",
+    "Julian year, speed of light, astronomical unit and one-au light-time values used in mission calculations"
+   ],
+   [
+    "https://gea.esac.esa.int/archive/documentation/GDR4/Data_processing/chap_cu3ast/sec_cu3ast_results/sec_cu3ast_syst.html",
+    "ESA Gaia Data Release 4 Documentation, section 4.6.3: Systematic errors",
+    "Gaia DR4 parallax zero point and systematic-error dependencies on source properties and sky position"
+   ],
+   [
+    "https://gea.esac.esa.int/archive/documentation/GDR4/Data_processing/chap_cu3ast/sec_cu3ast_results/sec_cu3ast_form.html",
+    "ESA Gaia Data Release 4 Documentation, section 4.6.2: Formal uncertainties",
+    "Gaia DR4 formal astrometric uncertainty limitations and typical underestimation factors"
+   ],
+   [
+    "https://iopscience.iop.org/article/10.1086/683116",
+    "Bailer-Jones (2015), Estimating Distances from Parallaxes, Publications of the Astronomical Society of the Pacific 127, 994",
+    "Statistical distance inference from parallaxes, including non-positive measurements and prior dependence"
+   ],
+   [
+    "https://science.nasa.gov/asset/hubble/three-steps-to-measuring-the-hubble-constant/",
+    "NASA/ESA Hubble, Three Steps to Measuring the Hubble Constant",
+    "Geometric parallax calibration, Cepheid variables and Type Ia supernovae in the cosmic distance ladder"
+   ],
+   [
+    "https://science.nasa.gov/mission/hubble/science/science-behind-the-discoveries/hubble-cosmological-redshift/",
+    "NASA Hubble, Hubble Cosmological Redshift",
+    "Wavelength stretching by cosmic expansion and interpretation of cosmological redshift"
    ]
   ]
  },
@@ -960,11 +1550,11 @@
   "title": "Volume Units Explained: Liters, Gallons, Cups and Cubic Measures",
   "file": "volume-units-info.html",
   "category": "science",
-  "words": 2405,
-  "total": 2438,
-  "examples": 4,
-  "checks": 7,
-  "minutes": 11,
+  "words": 3653,
+  "total": 3754,
+  "examples": 7,
+  "checks": 12,
+  "minutes": 17,
   "author": "amiin-abdi",
   "sources": [
    [
@@ -1001,6 +1591,56 @@
     "https://www.nist.gov/pml/owm/metric-si/metric-kitchen/metric-kitchen-cooking-measurement-equivalencies",
     "NIST, Metric Kitchen: Cooking Measurement Equivalencies",
     "Approximate household cooking equivalents; useful for explaining rounded kitchen measures."
+   ],
+   [
+    "https://doi.org/10.6028/NIST.IR.7383-2019",
+    "Harris and Miller, NISTIR 7383 (2019), Selected Procedures for Volumetric Calibrations",
+    "NISTIR 7383: good measurement, laboratory and operating procedures for gravimetric and volume-transfer calibration of volumetric standards."
+   ],
+   [
+    "https://doi.org/10.6028/NIST.SP.250-72",
+    "NIST SP 250-72, Calibration Services for Liquid Volume",
+    "NIST SP 250-72: liquid-volume prover calibration methods, volume transfer, gravimetric methods and example uncertainty analyses."
+   ],
+   [
+    "https://www.oiml.org/en/publications/recommendations/120/2010/",
+    "OIML Recommendation R 120:2010, Standard Capacity Measures for Testing Measuring Systems for Liquids Other Than Water (listed as current by OIML)",
+    "OIML R 120:2010: characteristics, calibration and use of standard capacity measures for testing measuring systems for liquids other than water."
+   ]
+  ]
+ },
+ {
+  "number": 32,
+  "slug": "bearings-and-azimuths-info",
+  "title": "Bearings and Azimuths: How to Read and Convert Direction Angles",
+  "file": "bearings-and-azimuths-info.html",
+  "category": "engineering",
+  "words": 3904,
+  "total": 4087,
+  "examples": 10,
+  "checks": 1,
+  "minutes": 19,
+  "author": "amiin-abdi",
+  "sources": [
+   [
+    "https://www.publications.usace.army.mil/portals/76/publications/engineermanuals/em_1110-1-1005.pdf",
+    "U.S. Army Corps of Engineers, Engineer Manual EM 1110-1-1005, Topographic Surveying (1 January 2007)",
+    "Surveying definitions of quadrant bearings and azimuths, reference meridians, traverse calculations, and coordinate increments."
+   ],
+   [
+    "https://www.usgs.gov/faqs/what-do-different-north-arrows-a-usgs-topographic-map-mean",
+    "U.S. Geological Survey, What do the different north arrows on a USGS topographic map mean?",
+    "Definitions of true north, magnetic north and grid north, including the effect of map projection and location."
+   ],
+   [
+    "https://www.ncei.noaa.gov/products/magnetic-declination",
+    "NOAA National Centers for Environmental Information, Magnetic Declination",
+    "Magnetic declination definition, east-positive and west-negative sign convention, and magnetic-to-true bearing correction."
+   ],
+   [
+    "https://www.ncei.noaa.gov/products/world-magnetic-model",
+    "NOAA National Centers for Environmental Information, World Magnetic Model (2025–2030)",
+    "The current World Magnetic Model product, valid date range and model-based geomagnetic calculators."
    ]
   ]
  }

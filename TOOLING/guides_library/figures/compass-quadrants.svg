@@ -1,0 +1,34 @@
+<svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="1200" height="700" viewBox="0 0 1200 700" role="img" aria-labelledby="compass-quadrants-title compass-quadrants-desc">
+<title id="compass-quadrants-title">Four quadrant-bearing directions</title><desc id="compass-quadrants-desc">Compass axes show northeast, southeast, southwest and northwest quadrant bearings, each 45 degrees from its north or south meridian.</desc>
+<defs>
+ <style>
+  .bg{fill:#f7fafc} .panel{fill:#fff;stroke:#d8e2ed;stroke-width:2}
+  .ink{fill:#14283e} .muted{fill:#516579} .blue{fill:#1769aa} .green{fill:#16805d}
+  .orange{fill:#d66a1f} .purple{fill:#6b4bb6} .red{fill:#b94747}
+  .line{stroke:#1a334c;stroke-width:4;fill:none;stroke-linecap:round;stroke-linejoin:round}
+  .thin{stroke:#8294a7;stroke-width:2;fill:none}
+  .axis{stroke:#516579;stroke-width:3;fill:none}
+  .label{font:600 28px Arial,Helvetica,sans-serif;fill:#14283e}
+  .small{font:500 22px Arial,Helvetica,sans-serif;fill:#40566c}
+  .tiny{font:500 18px Arial,Helvetica,sans-serif;fill:#52677c}
+  .heading{font:700 30px Arial,Helvetica,sans-serif;fill:#12314e}
+  .formula{font:700 29px Arial,Helvetica,sans-serif;fill:#145d98}
+ </style>
+ <marker id="compass-quadrants-arrowBlue" markerWidth="10" markerHeight="10" refX="8" refY="5" orient="auto"><path d="M0 0 L10 5 L0 10Z" fill="#1769aa"/></marker>
+ <marker id="compass-quadrants-arrowDark" markerWidth="10" markerHeight="10" refX="8" refY="5" orient="auto"><path d="M0 0 L10 5 L0 10Z" fill="#1a334c"/></marker>
+ <marker id="compass-quadrants-arrowGreen" markerWidth="10" markerHeight="10" refX="8" refY="5" orient="auto"><path d="M0 0 L10 5 L0 10Z" fill="#16805d"/></marker>
+</defs>
+<rect class="bg" x="0" y="0" width="1200" height="700" rx="28"/>
+
+<text x="600" y="62" text-anchor="middle" class="heading">Quadrant bearings use N or S, an angle, then E or W</text>
+<line x1="600" y1="130" x2="600" y2="590" class="axis"/><line x1="170" y1="360" x2="1030" y2="360" class="axis"/>
+<text x="600" y="112" text-anchor="middle" class="label">N</text><text x="600" y="635" text-anchor="middle" class="label">S</text><text x="1080" y="370" text-anchor="middle" class="label">E</text><text x="120" y="370" text-anchor="middle" class="label">W</text>
+<circle cx="600" cy="360" r="8" fill="#14283e"/>
+<line x1="600" y1="360" x2="765" y2="195" stroke="#1769aa" stroke-width="9" marker-end="url(#compass-quadrants-arrowBlue)"/>
+<line x1="600" y1="360" x2="780" y2="525" stroke="#16805d" stroke-width="9" marker-end="url(#compass-quadrants-arrowGreen)"/>
+<line x1="600" y1="360" x2="430" y2="530" stroke="#d66a1f" stroke-width="9" marker-end="url(#compass-quadrants-arrowDark)"/>
+<line x1="600" y1="360" x2="430" y2="190" stroke="#6b4bb6" stroke-width="9" marker-end="url(#compass-quadrants-arrowDark)"/>
+<text x="780" y="185" class="label blue">N 45° E</text><text x="785" y="560" class="label green">S 45° E</text><text x="230" y="565" class="label orange">S 45° W</text><text x="220" y="175" class="label purple">N 45° W</text>
+<text x="600" y="680" text-anchor="middle" class="tiny">All four sample directions use the same 45° angle but occupy different quadrants.</text>
+
+</svg>

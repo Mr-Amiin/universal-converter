@@ -163,6 +163,7 @@ const GUIDE_PAGES = new Set([
   "/si-prefixes-scientific-notation-guide.html",
   "/astronomical-distance-units-guide.html",
   "/volume-units-info.html",
+  "/bearings-and-azimuths-info.html",
 ]);
 
 // A redirected response cannot be used to answer a navigation, so store a clean copy instead.

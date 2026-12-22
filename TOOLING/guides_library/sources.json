@@ -630,5 +630,21 @@
   "oiml-r120-2010": [
     "https://www.oiml.org/en/publications/recommendations/120/2010/",
     "OIML Recommendation R 120:2010, Standard Capacity Measures for Testing Measuring Systems for Liquids Other Than Water (listed as current by OIML)"
+  ],
+  "usace-em1110-1-1005-2007": [
+    "https://www.publications.usace.army.mil/portals/76/publications/engineermanuals/em_1110-1-1005.pdf",
+    "U.S. Army Corps of Engineers, Engineer Manual EM 1110-1-1005, Topographic Surveying (1 January 2007)"
+  ],
+  "usgs-north-arrows": [
+    "https://www.usgs.gov/faqs/what-do-different-north-arrows-a-usgs-topographic-map-mean",
+    "U.S. Geological Survey, What do the different north arrows on a USGS topographic map mean?"
+  ],
+  "noaa-magnetic-declination": [
+    "https://www.ncei.noaa.gov/products/magnetic-declination",
+    "NOAA National Centers for Environmental Information, Magnetic Declination"
+  ],
+  "noaa-world-magnetic-model-2025-2030": [
+    "https://www.ncei.noaa.gov/products/world-magnetic-model",
+    "NOAA National Centers for Environmental Information, World Magnetic Model (2025–2030)"
   ]
 }
