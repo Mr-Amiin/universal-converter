@@ -236,18 +236,18 @@ A specification lists 10 gallons but does not identify the system. Ten U.S. liqu
 ::: example A vertical cylindrical tank
 A vertical tank has an internal radius of 0.40 m and a measured liquid depth of 1.20 m. Its ideal cylindrical volume is π × 0.40² × 1.20 = 0.6032 m³, or about 603 L. This is a geometric estimate. A real tank may have a domed bottom, fittings, a sloping base, an internal pipe or a required ullage space, so use a calibration chart for inventory or custody transfer.
 = 3.141592653589793*0.4*0.4*1.2 => 0.6032
-= 3.141592653589793*0.4*0.4*1.2*1000 => 603.2
+= 3.141592653589793*0.4*0.4*1.2*1000 => 603
 :::
 
 ::: example A partially filled upright cylinder
 An upright cylindrical vessel has an internal radius of 0.50 m and a liquid depth of 0.80 m. Using the same base-area method gives π × 0.50² × 0.80 = 0.6283 m³, or about 628 L. The liquid depth, not the total vessel height, is used. This assumes a straight cylindrical wall and a flat base; it is not suitable for a tank with a conical bottom unless that section is calculated separately.
 = 3.141592653589793*0.5*0.5*0.8 => 0.6283
-= 3.141592653589793*0.5*0.5*0.8*1000 => 628.3
+= 3.141592653589793*0.5*0.5*0.8*1000 => 628
 :::
 
 ::: example Choosing a dry or liquid bushel
 A specification calls for 2 U.S. bushels of a dry commodity, using struck measure. At approximately 35.23907 L per U.S. struck bushel, the equivalent is about 70.478 L. Do not substitute two U.S. liquid gallons, two imperial bushels, or a heaped bushel. If the contract is priced by mass, the relevant test weight or measured density must be specified separately.
-= 2*35.23907016688 => 70.4781
+= 2*35.23907016688 => 70.478
 :::
 
 ## Common volume-conversion mistakes
