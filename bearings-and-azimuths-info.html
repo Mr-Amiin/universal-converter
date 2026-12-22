@@ -1,0 +1,463 @@
+<!doctype html>
+<html lang="en" data-theme="light">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Bearings and Azimuths: Read and Convert Direction Angles</title>
+  <meta name="description" content="Learn how to convert quadrant bearings and whole-circle azimuths, calculate directions from grid coordinates, reverse survey lines, and distinguish true, magnetic and grid north.">
+  <meta name="robots" content="index, follow">
+  <link rel="canonical" href="https://theuniversalconverter.com/bearings-and-azimuths-info.html">
+  <meta property="og:title" content="Bearings and Azimuths: Read and Convert Direction Angles">
+  <meta property="og:description" content="Learn how to convert quadrant bearings and whole-circle azimuths, calculate directions from grid coordinates, reverse survey lines, and distinguish true, magnetic and grid north.">
+  <meta property="og:type" content="article">
+  <meta property="og:url" content="https://theuniversalconverter.com/bearings-and-azimuths-info.html">
+  <meta property="og:image" content="https://theuniversalconverter.com/og-image.png?v=2">
+  <meta name="twitter:card" content="summary_large_image">
+  <meta name="twitter:title" content="Bearings and Azimuths: Read and Convert Direction Angles">
+  <meta name="twitter:description" content="Learn how to convert quadrant bearings and whole-circle azimuths, calculate directions from grid coordinates, reverse survey lines, and distinguish true, magnetic and grid north.">
+  <meta name="twitter:image" content="https://theuniversalconverter.com/og-image.png?v=2">
+  <link rel="icon" href="/favicon.svg?v=2" type="image/svg+xml">
+  <link rel="icon" href="/favicon.ico?v=2" sizes="any">
+  <link rel="icon" type="image/png" sizes="32x32" href="/favicon-32x32.png?v=2">
+  <link rel="icon" type="image/png" sizes="16x16" href="/favicon-16x16.png?v=2">
+  <link rel="apple-touch-icon" sizes="180x180" href="/apple-touch-icon.png?v=2">
+  <meta name="theme-color" content="#0f9f9a">
+  <link rel="manifest" href="/site.webmanifest?v=2">
+  <link rel="preconnect" href="https://pagead2.googlesyndication.com" crossorigin>
+  <link rel="dns-prefetch" href="https://pagead2.googlesyndication.com">
+  <link rel="preconnect" href="https://fundingchoicesmessages.google.com" crossorigin>
+  <link rel="stylesheet" href="/styles.css">
+  <link rel="stylesheet" href="/guides-library.css?v=1">
+  <script type="application/ld+json">{"@context":"https://schema.org","@type":"TechArticle","headline":"Bearings and Azimuths: How to Read and Convert Direction Angles","description":"Learn how to convert quadrant bearings and whole-circle azimuths, calculate directions from grid coordinates, reverse survey lines, and distinguish true, magnetic and grid north.","mainEntityOfPage":"https://theuniversalconverter.com/bearings-and-azimuths-info.html","url":"https://theuniversalconverter.com/bearings-and-azimuths-info.html","dateModified":"2026-12-22","inLanguage":"en","articleSection":"Engineering","wordCount":4087,"image":"https://theuniversalconverter.com/og-image.png?v=2","author":{"@type":"Person","name":"Amiin Abdi","url":"https://theuniversalconverter.com/authors/amiin-abdi.html","jobTitle":"Web Developer","address":{"@type":"PostalAddress","addressLocality":"Nairobi","addressCountry":"KE"},"worksFor":{"@type":"Organization","name":"Universal Converter","url":"https://theuniversalconverter.com/","@id":"https://theuniversalconverter.com/#organization"}},"publisher":{"@type":"Organization","name":"Universal Converter","url":"https://theuniversalconverter.com/","@id":"https://theuniversalconverter.com/#organization","logo":"https://theuniversalconverter.com/android-chrome-512x512.png?v=2"},"citation":["https://www.publications.usace.army.mil/portals/76/publications/engineermanuals/em_1110-1-1005.pdf","https://www.usgs.gov/faqs/what-do-different-north-arrows-a-usgs-topographic-map-mean","https://www.ncei.noaa.gov/products/magnetic-declination","https://www.ncei.noaa.gov/products/world-magnetic-model"]}</script>
+  <script type="application/ld+json">{"@context": "https://schema.org", "@type": "BreadcrumbList", "itemListElement": [{"@type": "ListItem", "position": 1, "name": "Home", "item": "https://theuniversalconverter.com/"}, {"@type": "ListItem", "position": 2, "name": "Guides", "item": "https://theuniversalconverter.com/guides.html"}, {"@type": "ListItem", "position": 3, "name": "Bearings and Azimuths: How to Read and Convert Direction Angles", "item": "https://theuniversalconverter.com/bearings-and-azimuths-info.html"}]}</script>
+  <script src="/adsense-config.js" defer></script>
+  <script src="/adsense.js" defer></script>
+  <meta name="google-adsense-account" content="ca-pub-2057098005458261">
+  <script type="text/plain" data-cookie-category="advertising" data-src="https://pagead2.googlesyndication.com/pagead/js/adsbygoogle.js?client=ca-pub-2057098005458261" async crossorigin="anonymous"></script>
+</head>
+<body class="guide-article">
+  <header class="site-header" id="siteHeader"></header>
+<div class="mobile-drawer-overlay" id="mobileDrawerOverlay" hidden></div><nav class="mobile-drawer" id="mobileDrawer" aria-hidden="true" aria-label="Mobile navigation"></nav>
+<section class="ad-band header-ad" data-ad-placement="header" aria-label="Header advertisement placeholder"><span>Advertisement</span><strong>Header ad slot</strong><p>Reserved responsive banner space.</p></section>
+  <main class="page-shell gl-shell">
+    <nav class="gl-crumbs" aria-label="Breadcrumb"><ol><li><a href="/">Home</a></li><li><a href="/guides.html">Guides</a></li><li aria-current="page">Bearings and Azimuths: How to Read and Convert Direction Angles</li></ol></nav>
+    <article>
+    <header class="page-hero gl-hero">
+      <p class="eyebrow">Engineering</p>
+      <h1>Bearings and Azimuths: How to Read and Convert Direction Angles</h1>
+      <p class="gl-meta">By <a href="/authors/amiin-abdi.html" rel="author">Amiin Abdi</a> · 19 min read</p>
+    </header>
+    <div class="gl-content">
+<p>A direction on a survey plan may appear as <strong>N 30° E</strong>, <strong>S 45° W</strong> or <strong>210°</strong>. Each notation describes the horizontal orientation of a line, but the formats use different reference directions and angular ranges. Knowing which convention is being used is essential when reading boundary descriptions, setting out construction work, plotting a traverse or comparing a compass observation with a map.</p>
+<p>Two common surveying formats are <strong>quadrant bearings</strong> and <strong>whole-circle azimuths</strong>. A quadrant bearing starts from north or south and turns toward east or west through an acute angle. A north-referenced whole-circle azimuth measures clockwise from north and expresses the direction as one angle from 0° to 360°. The two formats can describe the same line, but the letters and the reference meridian must not be discarded during conversion.</p>
+<p>This guide uses the common <strong>north-referenced whole-circle convention</strong> for its azimuth formulas: north is 0°, east is 90°, south is 180°, and west is 270°. Surveying manuals and other disciplines also document south-referenced, assumed-meridian and other azimuth conventions. Always identify the convention in the field notes, instrument settings, drawing legend or project specification before applying a formula.</p>
+<figure class="gl-figure"><svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="1200" height="700" viewBox="0 0 1200 700" role="img" aria-labelledby="surveyor-hero-title surveyor-hero-desc">
+<title id="surveyor-hero-title">Surveyor operating a total station</title><desc id="surveyor-hero-desc">Wide field photograph of a surveyor operating a total station. The photograph is illustrative and contains no measured bearing.</desc>
+<defs>
+ <style>
+  .bg{fill:#f7fafc} .panel{fill:#fff;stroke:#d8e2ed;stroke-width:2}
+  .ink{fill:#14283e} .muted{fill:#516579} .blue{fill:#1769aa} .green{fill:#16805d}
+  .orange{fill:#d66a1f} .purple{fill:#6b4bb6} .red{fill:#b94747}
+  .line{stroke:#1a334c;stroke-width:4;fill:none;stroke-linecap:round;stroke-linejoin:round}
+  .thin{stroke:#8294a7;stroke-width:2;fill:none}
+  .axis{stroke:#516579;stroke-width:3;fill:none}
+  .label{font:600 28px Arial,Helvetica,sans-serif;fill:#14283e}
+  .small{font:500 22px Arial,Helvetica,sans-serif;fill:#40566c}
+  .tiny{font:500 18px Arial,Helvetica,sans-serif;fill:#52677c}
+  .heading{font:700 30px Arial,Helvetica,sans-serif;fill:#12314e}
+  .formula{font:700 29px Arial,Helvetica,sans-serif;fill:#145d98}
+ </style>
+ <marker id="surveyor-hero-arrowBlue" markerWidth="10" markerHeight="10" refX="8" refY="5" orient="auto"><path d="M0 0 L10 5 L0 10Z" fill="#1769aa"/></marker>
+ <marker id="surveyor-hero-arrowDark" markerWidth="10" markerHeight="10" refX="8" refY="5" orient="auto"><path d="M0 0 L10 5 L0 10Z" fill="#1a334c"/></marker>
+ <marker id="surveyor-hero-arrowGreen" markerWidth="10" markerHeight="10" refX="8" refY="5" orient="auto"><path d="M0 0 L10 5 L0 10Z" fill="#16805d"/></marker>
+</defs>
+<rect class="bg" x="0" y="0" width="1200" height="700" rx="28"/>
+
+<rect x="18" y="18" width="1164" height="664" rx="24" fill="#fff" stroke="#d7e1eb" stroke-width="3"/>
+<image href="/images/articles/bearings-and-azimuths-surveyor.jpg" x="32" y="32" width="1136" height="636" preserveAspectRatio="xMidYMid slice"/>
+<rect x="32" y="500" width="1136" height="168" fill="#0b2944" opacity=".78"/>
+<text x="70" y="558" font-family="Arial,Helvetica,sans-serif" font-size="39" font-weight="700" fill="#fff">Survey directions start with a reference.</text>
+<text x="70" y="610" font-family="Arial,Helvetica,sans-serif" font-size="25" fill="#e8f2fb">Bearings • Whole-circle azimuths • Coordinate calculations</text>
+
+</svg><figcaption>A field surveyor uses a total station to observe and set out the horizontal direction of a survey line. The photograph is illustrative; it does not show a measured bearing.</figcaption></figure>
+
+<nav class="gl-toc" aria-labelledby="tocTitle"><p id="tocTitle"><strong>In this guide</strong></p><ol><li><a href="#1-what-is-a-bearing">1. What is a bearing?</a></li><li><a href="#2-what-is-an-azimuth">2. What is an azimuth?</a></li><li><a href="#3-bearing-and-azimuth-compared">3. Bearing and azimuth compared</a></li><li><a href="#4-the-four-quadrants-and-cardinal-boundaries">4. The four quadrants and cardinal boundaries</a></li><li><a href="#5-convert-a-quadrant-bearing-to-a-north-based-azimuth">5. Convert a quadrant bearing to a north-based azimuth</a></li><li><a href="#6-convert-a-north-based-azimuth-to-a-quadrant-bearing">6. Convert a north-based azimuth to a quadrant bearing</a></li><li><a href="#7-back-bearings-and-back-azimuths">7. Back bearings and back azimuths</a></li><li><a href="#8-calculate-an-azimuth-from-grid-coordinates">8. Calculate an azimuth from grid coordinates</a></li><li><a href="#9-degrees-minutes-seconds-and-decimal-degrees">9. Degrees, minutes, seconds and decimal degrees</a></li><li><a href="#10-true-north-magnetic-north-and-grid-north">10. True north, magnetic north and grid north</a></li><li><a href="#11-magnetic-declination-convert-magnetic-direction-to-true-direction">11. Magnetic declination: convert magnetic direction to true direction</a></li><li><a href="#12-grid-convergence-and-map-projection">12. Grid convergence and map projection</a></li><li><a href="#13-direction-and-coordinate-increments-in-a-traverse">13. Direction and coordinate increments in a traverse</a></li><li><a href="#14-common-mistakes-and-quality-checks">14. Common mistakes and quality checks</a></li><li><a href="#15-where-bearings-and-azimuths-are-used">15. Where bearings and azimuths are used</a></li><li><a href="#16-frequently-asked-questions">16. Frequently asked questions</a></li><li><a href="#conclusion">Conclusion</a></li><li><a href="#references-and-further-reading">References and further reading</a></li><li><a href="#converter-tools">Universal Converter tools</a></li><li><a href="#related-guides">Related guides</a></li><li><a href="#references">References</a></li></ol></nav>
+<section class="in-content-ad" data-ad-placement="content" aria-label="In-content advertisement placeholder"><span>Advertisement</span><strong>In-content ad slot</strong><p>Reserved placement between helpful content sections.</p></section>
+<h2 id="1-what-is-a-bearing">1. What is a bearing?</h2>
+<p>A <strong>quadrant bearing</strong> describes the direction of a line by stating the north or south reference and the direction toward east or west. It contains three parts: a starting meridian (N or S), an angle from 0° to 90°, and a final direction (E or W). For example, <strong>N 30° E</strong> means turn 30° from north toward east.</p>
+<p>The four possible quadrants are northeast (NE), southeast (SE), southwest (SW) and northwest (NW). The letters are part of the measurement, not decoration. A numerical angle of 30° alone cannot identify a quadrant bearing because 30° occurs in all four quadrants. The complete forms are N 30° E, S 30° E, S 30° W and N 30° W.</p>
+<p>A quadrant bearing is usually written with the reference letter first and the destination letter last. The angle is the smaller angle between the line and the north-south meridian. It is therefore an acute angle or, at a cardinal direction, a limiting value of 0° or 90°. Exact east, south and west directions are normally written as cardinal directions rather than forcing them into a quadrant notation.</p>
+<figure class="gl-figure"><svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="1200" height="700" viewBox="0 0 1200 700" role="img" aria-labelledby="compass-quadrants-title compass-quadrants-desc">
+<title id="compass-quadrants-title">Four quadrant-bearing directions</title><desc id="compass-quadrants-desc">Compass axes show northeast, southeast, southwest and northwest quadrant bearings, each 45 degrees from its north or south meridian.</desc>
+<defs>
+ <style>
+  .bg{fill:#f7fafc} .panel{fill:#fff;stroke:#d8e2ed;stroke-width:2}
+  .ink{fill:#14283e} .muted{fill:#516579} .blue{fill:#1769aa} .green{fill:#16805d}
+  .orange{fill:#d66a1f} .purple{fill:#6b4bb6} .red{fill:#b94747}
+  .line{stroke:#1a334c;stroke-width:4;fill:none;stroke-linecap:round;stroke-linejoin:round}
+  .thin{stroke:#8294a7;stroke-width:2;fill:none}
+  .axis{stroke:#516579;stroke-width:3;fill:none}
+  .label{font:600 28px Arial,Helvetica,sans-serif;fill:#14283e}
+  .small{font:500 22px Arial,Helvetica,sans-serif;fill:#40566c}
+  .tiny{font:500 18px Arial,Helvetica,sans-serif;fill:#52677c}
+  .heading{font:700 30px Arial,Helvetica,sans-serif;fill:#12314e}
+  .formula{font:700 29px Arial,Helvetica,sans-serif;fill:#145d98}
+ </style>
+ <marker id="compass-quadrants-arrowBlue" markerWidth="10" markerHeight="10" refX="8" refY="5" orient="auto"><path d="M0 0 L10 5 L0 10Z" fill="#1769aa"/></marker>
+ <marker id="compass-quadrants-arrowDark" markerWidth="10" markerHeight="10" refX="8" refY="5" orient="auto"><path d="M0 0 L10 5 L0 10Z" fill="#1a334c"/></marker>
+ <marker id="compass-quadrants-arrowGreen" markerWidth="10" markerHeight="10" refX="8" refY="5" orient="auto"><path d="M0 0 L10 5 L0 10Z" fill="#16805d"/></marker>
+</defs>
+<rect class="bg" x="0" y="0" width="1200" height="700" rx="28"/>
+
+<text x="600" y="62" text-anchor="middle" class="heading">Quadrant bearings use N or S, an angle, then E or W</text>
+<line x1="600" y1="130" x2="600" y2="590" class="axis"/><line x1="170" y1="360" x2="1030" y2="360" class="axis"/>
+<text x="600" y="112" text-anchor="middle" class="label">N</text><text x="600" y="635" text-anchor="middle" class="label">S</text><text x="1080" y="370" text-anchor="middle" class="label">E</text><text x="120" y="370" text-anchor="middle" class="label">W</text>
+<circle cx="600" cy="360" r="8" fill="#14283e"/>
+<line x1="600" y1="360" x2="765" y2="195" stroke="#1769aa" stroke-width="9" marker-end="url(#compass-quadrants-arrowBlue)"/>
+<line x1="600" y1="360" x2="780" y2="525" stroke="#16805d" stroke-width="9" marker-end="url(#compass-quadrants-arrowGreen)"/>
+<line x1="600" y1="360" x2="430" y2="530" stroke="#d66a1f" stroke-width="9" marker-end="url(#compass-quadrants-arrowDark)"/>
+<line x1="600" y1="360" x2="430" y2="190" stroke="#6b4bb6" stroke-width="9" marker-end="url(#compass-quadrants-arrowDark)"/>
+<text x="780" y="185" class="label blue">N 45° E</text><text x="785" y="560" class="label green">S 45° E</text><text x="230" y="565" class="label orange">S 45° W</text><text x="220" y="175" class="label purple">N 45° W</text>
+<text x="600" y="680" text-anchor="middle" class="tiny">All four sample directions use the same 45° angle but occupy different quadrants.</text>
+
+</svg><figcaption>The four quadrant-bearing forms use north or south as the starting meridian and turn toward east or west. Angles shown are illustrative.</figcaption></figure>
+<h2 id="2-what-is-an-azimuth">2. What is an azimuth?</h2>
+<p>An <strong>azimuth</strong> is a horizontal direction angle measured clockwise from a stated reference meridian. In the north-referenced whole-circle system used throughout the conversion tables below, the reference is north and the angle is normalized to one complete circle. North is 0° (equivalent to 360°), east is 90°, south is 180° and west is 270°.</p>
+<p>This single-angle format is convenient for traverse computations, coordinate calculations, instrument observations and digital data. The azimuth 210°, for example, is measured clockwise from north. It lies 30° west of south, so its quadrant bearing is S 30° W.</p>
+<p>Do not assume that every document uses a north-referenced azimuth. The U.S. Army Corps of Engineers surveying manual explains that azimuths may be referenced from either the north or south point of a meridian, and describes traditional geodetic and grid conventions separately. A south-referenced azimuth is not interchangeable with a north-referenced value unless it is converted using the stated convention. If a source says only “azimuth,” look for its definition before calculating.</p>
+<p>For this guide, the standard whole-circle azimuth is clockwise from north and falls in the range 0° ≤ A &lt; 360°. Some software displays 360° instead of 0° for north; mathematically they identify the same direction. Normalize angles consistently when comparing or storing them.</p>
+<h2 id="3-bearing-and-azimuth-compared">3. Bearing and azimuth compared</h2>
+<p>Both formats represent a horizontal direction. The difference is the way the angle is referenced and recorded.</p>
+<div class="gl-table" role="region" tabindex="0" aria-label="Reference table"><table><thead><tr><th scope="col">Feature</th><th scope="col">Quadrant bearing</th><th scope="col">North-referenced whole-circle azimuth</th></tr></thead><tbody><tr><td>---</td><td>---</td><td>---</td></tr><tr><td>Format</td><td>N/S, angle, E/W</td><td>One clockwise angle</td></tr><tr><td>Starting reference</td><td>North or south</td><td>North</td></tr><tr><td>Direction of measurement</td><td>Toward east or west</td><td>Clockwise around the circle</td></tr><tr><td>Typical angular range</td><td>0° to 90° within a quadrant</td><td>0° to less than 360°</td></tr><tr><td>Example for southwest</td><td>S 30° W</td><td>210°</td></tr><tr><td>Quadrant stated explicitly?</td><td>Yes, by the letters</td><td>No, inferred from the angle</td></tr></tbody></table></div>
+<p>A quadrant bearing is easy to read as a compass description. An azimuth is convenient for calculations because it gives every direction one numerical value. Neither format is inherently more accurate. Accuracy depends on the observation, instrument, reference system, adjustment, coordinate framework and recording precision.</p>
+<h2 id="4-the-four-quadrants-and-cardinal-boundaries">4. The four quadrants and cardinal boundaries</h2>
+<p>The full circle is divided into four 90° sectors when viewed from above with north at the top and east to the right. The order is clockwise: NE, SE, SW and NW. The conversion equations depend on which sector contains the direction.</p>
+<div class="gl-table" role="region" tabindex="0" aria-label="Reference table"><table><thead><tr><th scope="col">Quadrant</th><th scope="col">Bearing form</th><th scope="col">North-based azimuth interval</th></tr></thead><tbody><tr><td>---</td><td>---</td><td>---:</td></tr><tr><td>Northeast</td><td>N β° E</td><td>0° to 90°</td></tr><tr><td>Southeast</td><td>S β° E</td><td>90° to 180°</td></tr><tr><td>Southwest</td><td>S β° W</td><td>180° to 270°</td></tr><tr><td>Northwest</td><td>N β° W</td><td>270° to 360°</td></tr></tbody></table></div>
+<p>The exact boundary directions should be handled separately:</p>
+<div class="gl-table" role="region" tabindex="0" aria-label="Reference table"><table><thead><tr><th scope="col">Direction</th><th scope="col">Azimuth</th><th scope="col">Bearing description</th></tr></thead><tbody><tr><td>---</td><td>---:</td><td>---</td></tr><tr><td>North</td><td>0° or 360°</td><td>Due north</td></tr><tr><td>East</td><td>90°</td><td>Due east</td></tr><tr><td>South</td><td>180°</td><td>Due south</td></tr><tr><td>West</td><td>270°</td><td>Due west</td></tr></tbody></table></div>
+<p>At these boundaries, the quadrant angle is 0° or 90°. A direction exactly due east is not “N 90° E” in a strict quadrant bearing; it is simply east. This boundary handling prevents duplicate or ambiguous notations in a data table.</p>
+<h2 id="5-convert-a-quadrant-bearing-to-a-north-based-azimuth">5. Convert a quadrant bearing to a north-based azimuth</h2>
+<p>Let <strong>β</strong> represent the acute angle in the quadrant bearing. First read both compass letters. Then apply the formula for that quadrant. Do not select a formula from the number alone.</p>
+<div class="gl-table" role="region" tabindex="0" aria-label="Reference table"><table><thead><tr><th scope="col">Quadrant</th><th scope="col">Bearing</th><th scope="col">Bearing-to-azimuth formula</th></tr></thead><tbody><tr><td>---</td><td>---</td><td>---</td></tr><tr><td>NE</td><td>N β° E</td><td>A = β</td></tr><tr><td>SE</td><td>S β° E</td><td>A = 180° − β</td></tr><tr><td>SW</td><td>S β° W</td><td>A = 180° + β</td></tr><tr><td>NW</td><td>N β° W</td><td>A = 360° − β</td></tr></tbody></table></div>
+<p>The logic is geometric. In the northeast quadrant, the bearing angle already starts at north, so it is the azimuth. In the southeast quadrant, the azimuth is the remainder between the bearing angle and the south direction at 180°. In the southwest quadrant, the angle is added after south. In the northwest quadrant, subtract the bearing angle from a full 360° turn.</p>
+<section class="gl-example"><h3>Worked example 1: Convert a northeast bearing to an azimuth</h3>
+<p>Given the bearing <strong>N 30° E</strong>, identify the quadrant as northeast. The north-based azimuth is equal to the bearing angle.</p>
+<p>A = β = 30°</p>
+<p><strong>Result: 30°</strong>. The direction is 30° clockwise from north.</p>
+</section>
+<section class="gl-example"><h3>Worked example 2: Convert a southeast bearing to an azimuth</h3>
+<p>Convert <strong>S 25° E</strong>. The first letter is south and the last is east, so use the southeast equation.</p>
+<p>A = 180° − β = 180° − 25° = 155°</p>
+<p><strong>Result: 155°</strong>. The line is 25° east of south.</p>
+</section>
+<section class="gl-example"><h3>Worked example 3: Convert southwest and northwest bearings</h3>
+<p>For <strong>S 40° W</strong>, use A = 180° + β: 180° + 40° = <strong>220°</strong>.</p>
+<p>For <strong>N 40° W</strong>, use A = 360° − β: 360° − 40° = <strong>320°</strong>.</p>
+<p>The two bearings have the same acute angle, but they point in different quadrants. Their azimuths make that difference explicit.</p>
+</section>
+<figure class="gl-figure"><svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="1200" height="720" viewBox="0 0 1200 720" role="img" aria-labelledby="azimuth-conversion-title azimuth-conversion-desc">
+<title id="azimuth-conversion-title">Bearing to azimuth conversion compass</title><desc id="azimuth-conversion-desc">A circle shows north-based azimuth values increasing clockwise, with four example azimuth arrows at 30, 150, 210 and 330 degrees.</desc>
+<defs>
+ <style>
+  .bg{fill:#f7fafc} .panel{fill:#fff;stroke:#d8e2ed;stroke-width:2}
+  .ink{fill:#14283e} .muted{fill:#516579} .blue{fill:#1769aa} .green{fill:#16805d}
+  .orange{fill:#d66a1f} .purple{fill:#6b4bb6} .red{fill:#b94747}
+  .line{stroke:#1a334c;stroke-width:4;fill:none;stroke-linecap:round;stroke-linejoin:round}
+  .thin{stroke:#8294a7;stroke-width:2;fill:none}
+  .axis{stroke:#516579;stroke-width:3;fill:none}
+  .label{font:600 28px Arial,Helvetica,sans-serif;fill:#14283e}
+  .small{font:500 22px Arial,Helvetica,sans-serif;fill:#40566c}
+  .tiny{font:500 18px Arial,Helvetica,sans-serif;fill:#52677c}
+  .heading{font:700 30px Arial,Helvetica,sans-serif;fill:#12314e}
+  .formula{font:700 29px Arial,Helvetica,sans-serif;fill:#145d98}
+ </style>
+ <marker id="azimuth-conversion-arrowBlue" markerWidth="10" markerHeight="10" refX="8" refY="5" orient="auto"><path d="M0 0 L10 5 L0 10Z" fill="#1769aa"/></marker>
+ <marker id="azimuth-conversion-arrowDark" markerWidth="10" markerHeight="10" refX="8" refY="5" orient="auto"><path d="M0 0 L10 5 L0 10Z" fill="#1a334c"/></marker>
+ <marker id="azimuth-conversion-arrowGreen" markerWidth="10" markerHeight="10" refX="8" refY="5" orient="auto"><path d="M0 0 L10 5 L0 10Z" fill="#16805d"/></marker>
+</defs>
+<rect class="bg" x="0" y="0" width="1200" height="720" rx="28"/>
+
+<text x="600" y="58" text-anchor="middle" class="heading">North-referenced whole-circle azimuths increase clockwise</text>
+<circle cx="600" cy="365" r="230" fill="#fff" stroke="#bdcad7" stroke-width="4"/>
+<circle cx="600" cy="365" r="7" fill="#14283e"/>
+<line x1="600" y1="105" x2="600" y2="625" class="thin"/><line x1="340" y1="365" x2="860" y2="365" class="thin"/>
+<text x="600" y="95" text-anchor="middle" class="label">N · 0° / 360°</text><text x="890" y="375" class="label">E · 90°</text><text x="600" y="666" text-anchor="middle" class="label">S · 180°</text><text x="235" y="375" class="label">W · 270°</text>
+<path d="M600 145 A220 220 0 0 1 755 210" fill="none" stroke="#1769aa" stroke-width="10" marker-end="url(#azimuth-conversion-arrowBlue)"/>
+<line x1="600" y1="365" x2="710" y2="175" stroke="#1769aa" stroke-width="8" marker-end="url(#azimuth-conversion-arrowBlue)"/>
+<line x1="600" y1="365" x2="710" y2="555" stroke="#16805d" stroke-width="8" marker-end="url(#azimuth-conversion-arrowGreen)"/>
+<line x1="600" y1="365" x2="490" y2="555" stroke="#d66a1f" stroke-width="8" marker-end="url(#azimuth-conversion-arrowDark)"/>
+<line x1="600" y1="365" x2="490" y2="175" stroke="#6b4bb6" stroke-width="8" marker-end="url(#azimuth-conversion-arrowDark)"/>
+<text x="725" y="152" class="small blue">30° · NE</text><text x="730" y="610" class="small green">150° · SE</text><text x="250" y="610" class="small orange">210° · SW</text><text x="305" y="152" class="small purple">330° · NW</text>
+<text x="600" y="700" text-anchor="middle" class="tiny">The arrows show equal 30° quadrant angles converted to north-based azimuths.</text>
+
+</svg><figcaption>Bearing angles are converted by identifying the quadrant first. The four arrows show the north-referenced clockwise azimuths for equal 30° quadrant angles.</figcaption></figure>
+<h2 id="6-convert-a-north-based-azimuth-to-a-quadrant-bearing">6. Convert a north-based azimuth to a quadrant bearing</h2>
+<p>To reverse the process, first normalize the azimuth to the range 0° to less than 360°. Then identify the interval and calculate the acute angle measured from the nearest north or south meridian.</p>
+<div class="gl-table" role="region" tabindex="0" aria-label="Reference table"><table><thead><tr><th scope="col">Azimuth interval</th><th scope="col">Quadrant</th><th scope="col">Bearing form</th><th scope="col">Bearing angle</th></tr></thead><tbody><tr><td>---</td><td>---</td><td>---</td><td>---</td></tr><tr><td>0° &lt; A &lt; 90°</td><td>NE</td><td>N (A)° E</td><td>β = A</td></tr><tr><td>90° &lt; A &lt; 180°</td><td>SE</td><td>S (180° − A)° E</td><td>β = 180° − A</td></tr><tr><td>180° &lt; A &lt; 270°</td><td>SW</td><td>S (A − 180°)° W</td><td>β = A − 180°</td></tr><tr><td>270° &lt; A &lt; 360°</td><td>NW</td><td>N (360° − A)° W</td><td>β = 360° − A</td></tr></tbody></table></div>
+<p>At 0°, 90°, 180° and 270°, report the cardinal direction rather than a quadrant bearing. This avoids an apparent zero-angle quadrant such as N 0° E or S 0° W.</p>
+<section class="gl-example"><h3>Worked example 4: Convert an azimuth in the southeast quadrant</h3>
+<p>Convert a north-based azimuth of <strong>128°</strong> to a quadrant bearing. Since 128° is between 90° and 180°, the line lies in the southeast quadrant.</p>
+<p>β = 180° − A = 180° − 128° = 52°</p>
+<p><strong>Result: S 52° E.</strong> The direction is 52° east of south.</p>
+</section>
+<section class="gl-example"><h3>Worked example 5: Convert an azimuth in the northwest quadrant</h3>
+<p>Convert <strong>312°</strong>. This angle is between 270° and 360°, so it is in the northwest quadrant.</p>
+<p>β = 360° − A = 360° − 312° = 48°</p>
+<p><strong>Result: N 48° W.</strong></p>
+</section>
+<h2 id="7-back-bearings-and-back-azimuths">7. Back bearings and back azimuths</h2>
+<p>A line has two opposite directions. If the forward direction is measured from station A to station B, the reverse direction runs from B back to A. Surveyors may call the reverse quadrant form a <strong>back bearing</strong> and the reverse whole-circle form a <strong>back azimuth</strong>.</p>
+<p>To find the back bearing, interchange both compass letters and keep the angle. North becomes south, south becomes north, east becomes west and west becomes east. For example, the reverse of N 35° E is S 35° W. The reverse of S 12° W is N 12° E.</p>
+<p>For a north-based azimuth, add 180° when the forward azimuth is less than 180°, or subtract 180° when it is 180° or greater. A compact expression is:</p>
+<p><strong>Back azimuth = (A + 180°) mod 360°</strong></p>
+<p>The modulo operation returns the remainder after division by 360°, keeping the result within one circle. The result should be exactly opposite the forward direction.</p>
+<section class="gl-example"><h3>Worked example 6: Calculate a back azimuth</h3>
+<p>A survey line has a forward azimuth of <strong>245°</strong> from A to B. Since 245° is greater than 180°, subtract 180°.</p>
+<p>Back azimuth = 245° − 180° = <strong>65°</strong></p>
+<p>The reverse direction from B to A is 65° clockwise from north. The two directions differ by 180°.</p>
+</section>
+<h2 id="8-calculate-an-azimuth-from-grid-coordinates">8. Calculate an azimuth from grid coordinates</h2>
+<p>When two points have coordinates in the same projected coordinate reference system, their easting and northing differences can be used to calculate the <strong>grid azimuth</strong> between them. In this section, easting increases to the east and northing increases to the north. The direction is measured clockwise from grid north, the positive northing axis.</p>
+<p>For point A and point B, calculate:</p>
+<ul><li>ΔE = Easting at B − Easting at A</li><li>ΔN = Northing at B − Northing at A</li></ul>
+<p>A quadrant-safe computation is:</p>
+<p><strong>Grid azimuth = (degrees(atan2(ΔE, ΔN)) + 360°) mod 360°</strong></p>
+<p>In this expression, <code>atan2(y, x)</code> receives ΔE as its first argument and ΔN as its second because the angle is measured from the positive northing axis, not from the usual positive easting axis. The <code>+ 360°</code> and modulo step normalize a negative result to the standard 0° to less than 360° range. In software, the angle returned by <code>atan2</code> is in radians, so it must be converted to degrees before normalization.</p>
+<p>The straight grid distance between the points is:</p>
+<p><strong>Grid distance = √(ΔE² + ΔN²)</strong></p>
+<p>The coordinate system, axis order, units, datum and projection must be the same for both points. Do not subtract latitude and longitude values as though they were planar eastings and northings. If coordinates come from different zones or reference systems, transform them first using an appropriate geodetic method.</p>
+<figure class="gl-figure"><svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="1200" height="700" viewBox="0 0 1200 700" role="img" aria-labelledby="coordinate-example-title coordinate-example-desc">
+<title id="coordinate-example-title">Coordinate-derived grid azimuth example</title><desc id="coordinate-example-desc">Two projected grid points differ by 300 metres east and 300 metres north. The line is 45 degrees clockwise from grid north.</desc>
+<defs>
+ <style>
+  .bg{fill:#f7fafc} .panel{fill:#fff;stroke:#d8e2ed;stroke-width:2}
+  .ink{fill:#14283e} .muted{fill:#516579} .blue{fill:#1769aa} .green{fill:#16805d}
+  .orange{fill:#d66a1f} .purple{fill:#6b4bb6} .red{fill:#b94747}
+  .line{stroke:#1a334c;stroke-width:4;fill:none;stroke-linecap:round;stroke-linejoin:round}
+  .thin{stroke:#8294a7;stroke-width:2;fill:none}
+  .axis{stroke:#516579;stroke-width:3;fill:none}
+  .label{font:600 28px Arial,Helvetica,sans-serif;fill:#14283e}
+  .small{font:500 22px Arial,Helvetica,sans-serif;fill:#40566c}
+  .tiny{font:500 18px Arial,Helvetica,sans-serif;fill:#52677c}
+  .heading{font:700 30px Arial,Helvetica,sans-serif;fill:#12314e}
+  .formula{font:700 29px Arial,Helvetica,sans-serif;fill:#145d98}
+ </style>
+ <marker id="coordinate-example-arrowBlue" markerWidth="10" markerHeight="10" refX="8" refY="5" orient="auto"><path d="M0 0 L10 5 L0 10Z" fill="#1769aa"/></marker>
+ <marker id="coordinate-example-arrowDark" markerWidth="10" markerHeight="10" refX="8" refY="5" orient="auto"><path d="M0 0 L10 5 L0 10Z" fill="#1a334c"/></marker>
+ <marker id="coordinate-example-arrowGreen" markerWidth="10" markerHeight="10" refX="8" refY="5" orient="auto"><path d="M0 0 L10 5 L0 10Z" fill="#16805d"/></marker>
+</defs>
+<rect class="bg" x="0" y="0" width="1200" height="700" rx="28"/>
+
+
+<text x="600" y="58" text-anchor="middle" class="heading">Grid azimuth from projected coordinate differences</text>
+<rect x="55" y="100" width="770" height="500" rx="18" fill="#fff" stroke="#d7e1eb" stroke-width="2"/>
+<rect x="850" y="100" width="300" height="500" rx="18" fill="#edf4fa" stroke="#c4d7e8" stroke-width="2"/>
+<line x1="120" y1="130" x2="120" y2="560" stroke="#e2eaf2" stroke-width="2"/><line x1="175" y1="130" x2="175" y2="560" stroke="#e2eaf2" stroke-width="2"/><line x1="230" y1="130" x2="230" y2="560" stroke="#e2eaf2" stroke-width="2"/><line x1="285" y1="130" x2="285" y2="560" stroke="#e2eaf2" stroke-width="2"/><line x1="340" y1="130" x2="340" y2="560" stroke="#e2eaf2" stroke-width="2"/><line x1="395" y1="130" x2="395" y2="560" stroke="#e2eaf2" stroke-width="2"/><line x1="450" y1="130" x2="450" y2="560" stroke="#e2eaf2" stroke-width="2"/><line x1="505" y1="130" x2="505" y2="560" stroke="#e2eaf2" stroke-width="2"/><line x1="560" y1="130" x2="560" y2="560" stroke="#e2eaf2" stroke-width="2"/><line x1="615" y1="130" x2="615" y2="560" stroke="#e2eaf2" stroke-width="2"/><line x1="670" y1="130" x2="670" y2="560" stroke="#e2eaf2" stroke-width="2"/><line x1="725" y1="130" x2="725" y2="560" stroke="#e2eaf2" stroke-width="2"/><line x1="780" y1="130" x2="780" y2="560" stroke="#e2eaf2" stroke-width="2"/><line x1="90" y1="145" x2="800" y2="145" stroke="#e2eaf2" stroke-width="2"/><line x1="90" y1="195" x2="800" y2="195" stroke="#e2eaf2" stroke-width="2"/><line x1="90" y1="245" x2="800" y2="245" stroke="#e2eaf2" stroke-width="2"/><line x1="90" y1="295" x2="800" y2="295" stroke="#e2eaf2" stroke-width="2"/><line x1="90" y1="345" x2="800" y2="345" stroke="#e2eaf2" stroke-width="2"/><line x1="90" y1="395" x2="800" y2="395" stroke="#e2eaf2" stroke-width="2"/><line x1="90" y1="445" x2="800" y2="445" stroke="#e2eaf2" stroke-width="2"/><line x1="90" y1="495" x2="800" y2="495" stroke="#e2eaf2" stroke-width="2"/><line x1="90" y1="545" x2="800" y2="545" stroke="#e2eaf2" stroke-width="2"/>
+<line x1="200" y1="500" x2="200" y2="150" stroke="#1a334c" stroke-width="4" marker-end="url(#coordinate-example-arrowDark)"/><line x1="200" y1="500" x2="790" y2="500" stroke="#1a334c" stroke-width="4" marker-end="url(#coordinate-example-arrowDark)"/>
+<text x="175" y="140" class="label">N</text><text x="800" y="510" class="label">E</text>
+<line x1="350" y1="445" x2="610" y2="225" stroke="#1769aa" stroke-width="10" marker-end="url(#coordinate-example-arrowBlue)"/>
+<line x1="350" y1="445" x2="610" y2="445" stroke="#16805d" stroke-width="4" stroke-dasharray="10 8"/><line x1="610" y1="445" x2="610" y2="225" stroke="#16805d" stroke-width="4" stroke-dasharray="10 8"/>
+<circle cx="350" cy="445" r="12" fill="#d66a1f"/><circle cx="610" cy="225" r="12" fill="#1769aa"/>
+<text x="245" y="555" class="small">A · start point</text><text x="625" y="220" class="small">B · end point</text>
+<text x="480" y="480" text-anchor="middle" class="small green">ΔE = +300 m</text><text x="630" y="355" class="small green">ΔN = +300 m</text>
+<path d="M350 375 A70 70 0 0 1 400 395" fill="none" stroke="#d66a1f" stroke-width="5"/>
+<text x="420" y="355" class="label orange">45°</text>
+<text x="1000" y="160" text-anchor="middle" class="small">Point A</text><text x="1000" y="198" text-anchor="middle" class="label">500,000 E</text><text x="1000" y="232" text-anchor="middle" class="label">600,000 N</text>
+<line x1="880" y1="258" x2="1120" y2="258" stroke="#c4d7e8" stroke-width="2"/>
+<text x="1000" y="300" text-anchor="middle" class="small">Point B</text><text x="1000" y="338" text-anchor="middle" class="label">500,300 E</text><text x="1000" y="372" text-anchor="middle" class="label">600,300 N</text>
+<line x1="880" y1="397" x2="1120" y2="397" stroke="#c4d7e8" stroke-width="2"/>
+<text x="1000" y="440" text-anchor="middle" class="small">Grid azimuth</text><text x="1000" y="485" text-anchor="middle" class="formula">45°</text>
+<text x="1000" y="530" text-anchor="middle" class="small">Grid distance</text><text x="1000" y="565" text-anchor="middle" class="small">≈ 424.264 m</text>
+<text x="600" y="645" text-anchor="middle" class="tiny">Illustrative projected coordinates in metres; not a true-north or geodetic azimuth.</text>
+</svg><figcaption>Two projected grid coordinates define an eastward and northward displacement. The line&#x27;s grid azimuth is measured clockwise from grid north; the diagram is not a geodetic bearing.</figcaption></figure>
+<section class="gl-example"><h3>Worked example 7: Calculate a grid azimuth from two coordinates</h3>
+<p>Point A has Easting 500,000 m and Northing 600,000 m. Point B has Easting 500,300 m and Northing 600,300 m. Both points use the same projected coordinate system.</p>
+<p>ΔE = 500,300 − 500,000 = +300 m</p>
+<p>ΔN = 600,300 − 600,000 = +300 m</p>
+<p>The two coordinate increments are equal and positive, so the line is in the northeast quadrant. Its angle clockwise from grid north is atan2(300, 300) = <strong>45°</strong>. The quadrant form is <strong>N 45° E</strong>.</p>
+<p>Grid distance = √(300² + 300²) = √180,000 = <strong>424.264 m</strong> (approximately).</p>
+<p>The result is a grid azimuth because the calculation uses projected easting and northing axes. It should not be labelled a true or geodetic azimuth without applying the appropriate reference and convergence treatment.</p>
+</section>
+<p>For a general coordinate calculation, <code>atan2</code> is safer than using only an ordinary arctangent of ΔE divided by ΔN. A simple ratio loses quadrant information and fails when ΔN is zero. The two-argument function uses the signs of both coordinate differences to place the result in the correct quadrant and handles an east-west line without dividing by zero. Check the argument order for the specific programming language or spreadsheet because some applications define their <code>ATAN2</code> function arguments differently.</p>
+<h2 id="9-degrees-minutes-seconds-and-decimal-degrees">9. Degrees, minutes, seconds and decimal degrees</h2>
+<p>Survey angles may be recorded in decimal degrees or in degrees, minutes and seconds (DMS). One degree contains 60 arcminutes, one arcminute contains 60 arcseconds, and one degree therefore contains 3,600 arcseconds.</p>
+<p><strong>Decimal degrees = degrees + minutes / 60 + seconds / 3,600</strong></p>
+<p>For a signed angle, apply the sign to the complete value. For a quadrant bearing, preserve the N/S and E/W letters while converting the numerical angle. The decimal conversion changes the number format; it does not change the reference meridian or quadrant.</p>
+<section class="gl-example"><h3>Worked example 8: Convert DMS to decimal degrees</h3>
+<p>Convert 123° 15′ 30″ to decimal degrees.</p>
+<p>Decimal degrees = 123 + (15 / 60) + (30 / 3,600)</p>
+<p><strong>Result: 123.258333…°</strong>, or 123.258333° when rounded to six decimal places.</p>
+</section>
+<p>To convert decimal degrees back to DMS, take the whole-number part as degrees, multiply the decimal remainder by 60 to get minutes, then multiply the remaining fractional minute by 60 to get seconds. Retain sufficient precision through the intermediate steps. Rounding minutes or seconds too early can create a small angular discrepancy that becomes a meaningful lateral offset over a long survey line.</p>
+<p>Some surveying and mapping documents use gradians or gons. A full circle is 400 gon, so 1 gon is 0.9°. Do not mix gon values and degree values in the same formula. Confirm the angular unit displayed by the instrument, data file or software before interpreting the number.</p>
+<h2 id="10-true-north-magnetic-north-and-grid-north">10. True north, magnetic north and grid north</h2>
+<p>A direction angle is incomplete unless its reference direction is known. Three north references are commonly shown on topographic maps: true north, magnetic north and grid north. They are related, but they are not identical.</p>
+<p><strong>True north</strong> (also called geographic north) follows the local meridian toward the geographic North Pole. It is associated with the geographic coordinate framework and the convergence of meridians.</p>
+<p><strong>Magnetic north</strong> is the direction of the horizontal component of Earth&#x27;s magnetic field at the observer&#x27;s location and time. A magnetic compass aligns with the local field; it does not point to one fixed geographic point. The angular difference between true north and magnetic north is called magnetic declination, also known as magnetic variation.</p>
+<p><strong>Grid north</strong> is the direction of the northing axis of a map&#x27;s projected coordinate grid. A map projection represents positions on the curved Earth on a plane. Because meridians converge and a projection distorts angles and directions in a controlled way, grid north and true north generally differ away from certain reference lines or points.</p>
+<figure class="gl-figure"><svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="1200" height="700" viewBox="0 0 1200 700" role="img" aria-labelledby="north-references-title north-references-desc">
+<title id="north-references-title">True north, magnetic north and grid north</title><desc id="north-references-desc">Three panels distinguish true north along a geographic meridian, magnetic north following the local magnetic field, and grid north along a projected coordinate grid.</desc>
+<defs>
+ <style>
+  .bg{fill:#f7fafc} .panel{fill:#fff;stroke:#d8e2ed;stroke-width:2}
+  .ink{fill:#14283e} .muted{fill:#516579} .blue{fill:#1769aa} .green{fill:#16805d}
+  .orange{fill:#d66a1f} .purple{fill:#6b4bb6} .red{fill:#b94747}
+  .line{stroke:#1a334c;stroke-width:4;fill:none;stroke-linecap:round;stroke-linejoin:round}
+  .thin{stroke:#8294a7;stroke-width:2;fill:none}
+  .axis{stroke:#516579;stroke-width:3;fill:none}
+  .label{font:600 28px Arial,Helvetica,sans-serif;fill:#14283e}
+  .small{font:500 22px Arial,Helvetica,sans-serif;fill:#40566c}
+  .tiny{font:500 18px Arial,Helvetica,sans-serif;fill:#52677c}
+  .heading{font:700 30px Arial,Helvetica,sans-serif;fill:#12314e}
+  .formula{font:700 29px Arial,Helvetica,sans-serif;fill:#145d98}
+ </style>
+ <marker id="north-references-arrowBlue" markerWidth="10" markerHeight="10" refX="8" refY="5" orient="auto"><path d="M0 0 L10 5 L0 10Z" fill="#1769aa"/></marker>
+ <marker id="north-references-arrowDark" markerWidth="10" markerHeight="10" refX="8" refY="5" orient="auto"><path d="M0 0 L10 5 L0 10Z" fill="#1a334c"/></marker>
+ <marker id="north-references-arrowGreen" markerWidth="10" markerHeight="10" refX="8" refY="5" orient="auto"><path d="M0 0 L10 5 L0 10Z" fill="#16805d"/></marker>
+</defs>
+<rect class="bg" x="0" y="0" width="1200" height="700" rx="28"/>
+
+<text x="600" y="58" text-anchor="middle" class="heading">Three north references describe different directions</text>
+<rect x="45" y="100" width="350" height="500" rx="20" fill="#fff" stroke="#d7e1eb" stroke-width="2"/>
+<rect x="425" y="100" width="350" height="500" rx="20" fill="#fff" stroke="#d7e1eb" stroke-width="2"/>
+<rect x="805" y="100" width="350" height="500" rx="20" fill="#fff" stroke="#d7e1eb" stroke-width="2"/>
+<circle cx="220" cy="330" r="95" fill="#e6f2fb" stroke="#8cb6d7" stroke-width="3"/>
+<path d="M220 420 L220 245" stroke="#1769aa" stroke-width="12" marker-end="url(#north-references-arrowBlue)"/><text x="220" y="485" text-anchor="middle" class="label">True north</text><text x="220" y="525" text-anchor="middle" class="small">Geographic meridian</text>
+<circle cx="600" cy="330" r="95" fill="#f5f7fa" stroke="#9aabba" stroke-width="3"/>
+<path d="M600 420 L630 248" stroke="#d66a1f" stroke-width="12" marker-end="url(#north-references-arrowDark)"/><text x="600" y="485" text-anchor="middle" class="label">Magnetic north</text><text x="600" y="525" text-anchor="middle" class="small">Local magnetic field</text>
+<rect x="865" y="235" width="230" height="190" fill="#edf4e9" stroke="#9ebc91" stroke-width="2"/>
+<line x1="880" y1="245" x2="880" y2="415" stroke="#c4d3bd" stroke-width="2"/><line x1="915" y1="245" x2="915" y2="415" stroke="#c4d3bd" stroke-width="2"/><line x1="950" y1="245" x2="950" y2="415" stroke="#c4d3bd" stroke-width="2"/><line x1="985" y1="245" x2="985" y2="415" stroke="#c4d3bd" stroke-width="2"/><line x1="1020" y1="245" x2="1020" y2="415" stroke="#c4d3bd" stroke-width="2"/><line x1="1055" y1="245" x2="1055" y2="415" stroke="#c4d3bd" stroke-width="2"/><line x1="1090" y1="245" x2="1090" y2="415" stroke="#c4d3bd" stroke-width="2"/><line x1="875" y1="250" x2="1085" y2="250" stroke="#c4d3bd" stroke-width="2"/><line x1="875" y1="285" x2="1085" y2="285" stroke="#c4d3bd" stroke-width="2"/><line x1="875" y1="320" x2="1085" y2="320" stroke="#c4d3bd" stroke-width="2"/><line x1="875" y1="355" x2="1085" y2="355" stroke="#c4d3bd" stroke-width="2"/><line x1="875" y1="390" x2="1085" y2="390" stroke="#c4d3bd" stroke-width="2"/>
+<path d="M980 420 L950 250" stroke="#16805d" stroke-width="12" marker-end="url(#north-references-arrowGreen)"/><text x="980" y="485" text-anchor="middle" class="label">Grid north</text><text x="980" y="525" text-anchor="middle" class="small">Projected grid axis</text>
+<text x="600" y="655" text-anchor="middle" class="tiny">Illustrative directions only. Angular offsets are exaggerated and not to scale.</text>
+
+</svg><figcaption>True north follows the geographic meridian, magnetic north follows the local horizontal magnetic field, and grid north follows the projected map grid. The offsets are exaggerated and are not numerical values.</figcaption></figure>
+<p>A map&#x27;s declination diagram may show all three arrows and the angular differences between them. The diagram is specific to the map location and date. A printed magnetic direction may become outdated as Earth&#x27;s magnetic field changes. The USGS explains that grid north is tied to the map projection and that the difference between grid and true north depends on projection and location.</p>
+<h2 id="11-magnetic-declination-convert-magnetic-direction-to-true-direction">11. Magnetic declination: convert magnetic direction to true direction</h2>
+<p>Magnetic declination is the signed angle between true north and magnetic north. The convention used by NOAA&#x27;s National Centers for Environmental Information treats declination east of true north as positive and declination west as negative. With that convention:</p>
+<p><strong>True azimuth = Magnetic azimuth + Declination</strong></p>
+<p>After addition, normalize the result to the required 0° to less than 360° range. The sign is important: east declination is added as a positive value; west declination is added as a negative value. Do not remember the rule only as “east add, west subtract” without recording which direction is being converted and how the sign is defined.</p>
+<figure class="gl-figure"><svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="1200" height="700" viewBox="0 0 1200 700" role="img" aria-labelledby="magnetic-declination-title magnetic-declination-desc">
+<title id="magnetic-declination-title">East and west magnetic declination sign convention</title><desc id="magnetic-declination-desc">Two compass sketches show magnetic north east of true north as positive declination and west of true north as negative declination, following the NOAA convention.</desc>
+<defs>
+ <style>
+  .bg{fill:#f7fafc} .panel{fill:#fff;stroke:#d8e2ed;stroke-width:2}
+  .ink{fill:#14283e} .muted{fill:#516579} .blue{fill:#1769aa} .green{fill:#16805d}
+  .orange{fill:#d66a1f} .purple{fill:#6b4bb6} .red{fill:#b94747}
+  .line{stroke:#1a334c;stroke-width:4;fill:none;stroke-linecap:round;stroke-linejoin:round}
+  .thin{stroke:#8294a7;stroke-width:2;fill:none}
+  .axis{stroke:#516579;stroke-width:3;fill:none}
+  .label{font:600 28px Arial,Helvetica,sans-serif;fill:#14283e}
+  .small{font:500 22px Arial,Helvetica,sans-serif;fill:#40566c}
+  .tiny{font:500 18px Arial,Helvetica,sans-serif;fill:#52677c}
+  .heading{font:700 30px Arial,Helvetica,sans-serif;fill:#12314e}
+  .formula{font:700 29px Arial,Helvetica,sans-serif;fill:#145d98}
+ </style>
+ <marker id="magnetic-declination-arrowBlue" markerWidth="10" markerHeight="10" refX="8" refY="5" orient="auto"><path d="M0 0 L10 5 L0 10Z" fill="#1769aa"/></marker>
+ <marker id="magnetic-declination-arrowDark" markerWidth="10" markerHeight="10" refX="8" refY="5" orient="auto"><path d="M0 0 L10 5 L0 10Z" fill="#1a334c"/></marker>
+ <marker id="magnetic-declination-arrowGreen" markerWidth="10" markerHeight="10" refX="8" refY="5" orient="auto"><path d="M0 0 L10 5 L0 10Z" fill="#16805d"/></marker>
+</defs>
+<rect class="bg" x="0" y="0" width="1200" height="700" rx="28"/>
+
+<text x="600" y="58" text-anchor="middle" class="heading">Magnetic declination is a signed angle from true north</text>
+<rect x="50" y="105" width="520" height="500" rx="20" fill="#fff" stroke="#d7e1eb" stroke-width="2"/>
+<rect x="630" y="105" width="520" height="500" rx="20" fill="#fff" stroke="#d7e1eb" stroke-width="2"/>
+<text x="310" y="155" text-anchor="middle" class="label green">East declination · positive</text>
+<text x="890" y="155" text-anchor="middle" class="label orange">West declination · negative</text>
+<line x1="310" y1="500" x2="310" y2="210" stroke="#1769aa" stroke-width="8" marker-end="url(#magnetic-declination-arrowBlue)"/>
+<line x1="310" y1="500" x2="390" y2="230" stroke="#16805d" stroke-width="8" marker-end="url(#magnetic-declination-arrowGreen)"/>
+<path d="M310 385 A115 115 0 0 1 342 390" fill="none" stroke="#16805d" stroke-width="5"/>
+<text x="328" y="360" class="small green">+D</text><text x="310" y="545" text-anchor="middle" class="small">True north (blue) · Magnetic north (green)</text>
+<line x1="890" y1="500" x2="890" y2="210" stroke="#1769aa" stroke-width="8" marker-end="url(#magnetic-declination-arrowBlue)"/>
+<line x1="890" y1="500" x2="810" y2="230" stroke="#d66a1f" stroke-width="8" marker-end="url(#magnetic-declination-arrowDark)"/>
+<path d="M890 385 A115 115 0 0 0 858 390" fill="none" stroke="#d66a1f" stroke-width="5"/>
+<text x="858" y="360" class="small orange">−D</text><text x="890" y="545" text-anchor="middle" class="small">True north (blue) · Magnetic north (orange)</text>
+<text x="600" y="655" text-anchor="middle" class="tiny">NOAA sign convention: east positive, west negative. Angles exaggerated; no location value shown.</text>
+
+</svg><figcaption>East declination is positive and west declination is negative in the NOAA convention. The sketch is illustrative and does not represent a particular location.</figcaption></figure>
+<section class="gl-example"><h3>Worked example 9: Apply an east magnetic declination</h3>
+<p>A compass observation gives a magnetic azimuth of 70°. At the observation location and date, assume the declination is 8° east. East is positive, so D = +8°.</p>
+<p>True azimuth = 70° + (+8°) = <strong>78°</strong>.</p>
+<p>The true direction is 78° clockwise from true north. The assumed declination is an example value, not a current reading for a real location.</p>
+</section>
+<section class="gl-example"><h3>Worked example 10: Apply a west magnetic declination</h3>
+<p>Use the same magnetic azimuth of 70°, but assume the declination is 8° west. West is negative, so D = −8°.</p>
+<p>True azimuth = 70° + (−8°) = <strong>62°</strong>.</p>
+<p>The true direction is 62° clockwise from true north. Always use the declination for the actual location and observation date.</p>
+</section>
+<p>Magnetic declination changes with both location and time. It should be obtained from a suitable geomagnetic model or authoritative local source for the date and coordinates of the observation. NOAA&#x27;s World Magnetic Model product provides model information and calculators for defined validity periods. Do not copy a declination value from an old map, a nearby town or a previous survey without checking its location, date, model and sign convention. Local magnetic disturbances, nearby ferrous objects, electrical equipment and geological conditions may also affect a compass reading.</p>
+<p>Magnetic declination is not grid convergence. Declination relates magnetic north to true north. Grid convergence relates grid north to true north. Correcting one does not automatically correct the other.</p>
+<h2 id="12-grid-convergence-and-map-projection">12. Grid convergence and map projection</h2>
+<p><strong>Grid convergence</strong> is the angular difference between true north and grid north at a particular position in a map projection. It exists because the map&#x27;s projected grid and geographic meridians do not generally point in the same direction everywhere. Its magnitude and sign depend on the projection, location and the convention used by the mapping authority.</p>
+<p>A grid azimuth calculated from projected coordinates is measured from grid north. A true azimuth is measured from the appropriate true or geodetic meridian. To convert between them, use the grid-convergence value supplied for the coordinate reference system and location, and follow the sign definition provided by the authoritative mapping or survey specification. Some publications define convergence as the angle from grid north to true north; others describe the reverse direction. A formula copied without its sign convention can produce a correction in the wrong direction.</p>
+<p>For the same reason, do not apply a magnetic declination correction to a grid azimuth unless the complete reference chain is understood. If a direction begins as magnetic, the workflow may need a magnetic-to-true correction and a separate true-to-grid relationship. Keep each correction explicit and document the reference used at every stage.</p>
+<h2 id="13-direction-and-coordinate-increments-in-a-traverse">13. Direction and coordinate increments in a traverse</h2>
+<p>Once an azimuth and horizontal distance are known, the coordinate changes for a line can be computed. For a north-referenced grid azimuth A and horizontal grid distance s:</p>
+<p><strong>ΔN = s × cos(A)</strong></p>
+<p><strong>ΔE = s × sin(A)</strong></p>
+<p>The signs of sine and cosine provide the correct direction in each quadrant when A is measured clockwise from north. Northward increments are positive; southward increments are negative. Eastward increments are positive; westward increments are negative. Add the increments to the starting northing and easting to obtain the endpoint coordinates.</p>
+<p>The distance used must match the coordinate calculation. Survey instruments may measure slope distance, while planar coordinate increments require a horizontal distance appropriate to the chosen grid or ground-distance convention. A slope distance may need reduction using vertical angle or elevation difference. Grid scale, elevation factors and other project-specific reductions may also matter in precise control or engineering surveys. The USACE surveying manual distinguishes measured distance reductions and gives coordinate-increment relationships for traverse work.</p>
+<h2 id="14-common-mistakes-and-quality-checks">14. Common mistakes and quality checks</h2>
+<p><strong>Using the wrong quadrant equation.</strong> Read both letters of a bearing before choosing a formula. Southeast and southwest use different relationships even when their acute angles are identical.</p>
+<p><strong>Treating a quadrant bearing as a standalone number.</strong> The number is not enough. Keep the N/S and E/W letters with it, especially when copying field notes into a spreadsheet or database.</p>
+<p><strong>Confusing azimuth conventions.</strong> A clockwise angle from north is not the same as a clockwise angle from south or an anticlockwise angle from north. Record the starting meridian and rotation direction.</p>
+<p><strong>Ignoring the cardinal boundaries.</strong> Due east is 90°, due south is 180° and due west is 270°. Handle these values as cardinal directions rather than forcing them into a quadrant interval.</p>
+<p><strong>Using a one-argument arctangent for coordinates.</strong> A simple ratio cannot determine the correct quadrant in every case and may fail for a northing difference of zero. Use a two-argument arctangent with the argument order suited to a north-referenced azimuth.</p>
+<p><strong>Mixing grid and geographic coordinates.</strong> Easting and northing are planar coordinates in a defined projected system. Latitude and longitude are angular geographic coordinates. Their differences cannot be inserted directly into planar formulas as if they were metres.</p>
+<p><strong>Applying the wrong north correction.</strong> Magnetic declination and grid convergence describe different angular relationships. State whether a value is magnetic, true, geodetic or grid-referenced before comparing it with another value.</p>
+<p><strong>Rounding too early.</strong> Retain full precision through coordinate and angular calculations, then round the reported result to the precision required by the survey specification. The appropriate decimal places depend on distance, instrument performance, uncertainty and project standards.</p>
+<p>A useful quality check is to convert the final azimuth back to a quadrant bearing and verify the quadrant. For a reverse line, confirm that forward and back azimuths differ by 180°. For coordinate calculations, check that the signs of ΔE and ΔN agree with the plotted direction. For magnetic and grid corrections, write the reference north and sign convention beside every value.</p>
+<h2 id="15-where-bearings-and-azimuths-are-used">15. Where bearings and azimuths are used</h2>
+<p><strong>Land and boundary surveying</strong> uses directions to describe traverse legs, property boundaries, control lines and ties between survey monuments. The governing land-survey instructions determine the datum, coordinate system, reference meridian, required precision and record format.</p>
+<p><strong>Construction and civil engineering</strong> use bearings or azimuths to set out road centre-lines, building grids, drainage alignments, utility corridors and site boundaries. Setting-out data should state whether the direction is grid-based, local assumed, or tied to a published control network.</p>
+<p><strong>Mapping and geographic information systems</strong> use direction angles when analysing line features, measuring orientation and converting between coordinate representations. Grid convergence matters when projected grid directions are compared with true directions.</p>
+<p><strong>Navigation and field work</strong> use compass bearings and magnetic corrections when a route or object is described relative to a compass. The date and location of declination matter, and a magnetic compass should be kept away from nearby sources of interference.</p>
+<p><strong>Engineering and machine alignment</strong> use angular directions to communicate orientation, although local instrument conventions may define zero, rotation direction and axis differently from surveying whole-circle azimuths. The measurement definition should accompany the value.</p>
+<h2 id="16-frequently-asked-questions">16. Frequently asked questions</h2>
+<h3>Are bearings and azimuths the same?</h3>
+<p>They both describe a horizontal direction, but the formats differ. A quadrant bearing includes N or S, an acute angle and E or W. A north-referenced whole-circle azimuth is one clockwise angle from north. A complete conversion needs the stated reference convention.</p>
+<h3>Is an azimuth measured clockwise?</h3>
+<p>In the north-referenced whole-circle convention used in this guide, yes: measurement starts at north and increases clockwise. Other technical systems may use a south reference, an assumed meridian or a different angular convention. Check the governing specification.</p>
+<h3>What is the azimuth of east, south and west?</h3>
+<p>For a north-referenced whole-circle azimuth, east is 90°, south is 180° and west is 270°. North is 0°, equivalent to 360°.</p>
+<h3>What is a back azimuth?</h3>
+<p>It is the direction of the same line in reverse. Add 180° to the forward azimuth and normalize to a single circle, or subtract 180° when the forward value is at least 180°.</p>
+<h3>Can an azimuth be greater than 360°?</h3>
+<p>A raw accumulated angle can exceed 360°, but a whole-circle azimuth is commonly normalized to less than 360°. For example, 405° is coterminal with 45° because one full revolution is 360°.</p>
+<h3>Does magnetic north point to the geographic North Pole?</h3>
+<p>No. A magnetic compass responds to the local horizontal component of Earth&#x27;s magnetic field. The angular difference from true north is magnetic declination, and it changes with location and time.</p>
+<h3>Are grid north and true north the same?</h3>
+<p>Not generally. Grid north follows the projected coordinate grid, while true north follows the geographic meridian. The angular difference is grid convergence and depends on the projection and location.</p>
+<h3>Can I calculate an azimuth from two coordinates?</h3>
+<p>Yes, if the points use the same projected coordinate reference system and the coordinate axes are understood. Calculate ΔE and ΔN, then use a two-argument arctangent in the correct argument order for a clockwise angle from grid north. The result is a grid azimuth, not automatically a true azimuth.</p>
+<h3>How do I convert degrees, minutes and seconds to decimal degrees?</h3>
+<p>Add the degree value to the minutes divided by 60 and the seconds divided by 3,600. Retain the quadrant letters or the signed-angle convention separately.</p>
+<h3>Should I use a current magnetic declination value?</h3>
+<p>Yes. Use a model or authoritative source appropriate to the observation coordinates and date. Do not treat an old map&#x27;s magnetic declination as current without checking its epoch.</p>
+<h2 id="conclusion">Conclusion</h2>
+<p>Quadrant bearings and whole-circle azimuths are two ways to describe the same horizontal line direction. Bearings use north or south and an angle toward east or west; north-referenced azimuths use one clockwise angle around a full circle. Accurate conversion begins by identifying the quadrant and confirming the reference meridian.</p>
+<p>For surveying calculations, coordinate differences can produce a grid azimuth when both points share a suitable projected coordinate system. True north, magnetic north and grid north must remain distinct. Magnetic declination and grid convergence correct different relationships, so document each correction, its sign convention, location and date.</p>
+<p>For general angular-unit conversions, use the <a href="/angle-converter/">Universal Converter Angle Converter</a>. For the measurement precision and uncertainty that accompany technical observations, see the <a href="/engineering-tolerances-measurement-precision-guide.html">Engineering Tolerances and Measurement Precision guide</a>.</p>
+<h2 id="references-and-further-reading">References and further reading</h2>
+<p>The sources below support the definitions, coordinate formulas and north-reference distinctions used in this guide. Project specifications and national surveying authorities remain the governing references for a particular survey.</p>
+<ol><li>U.S. Army Corps of Engineers, *Topographic Surveying*, Engineer Manual EM 1110-1-1005 (1 January 2007). See the sections on bearing and azimuth types, reference meridians, traverse computations and coordinate increments.</li><li>U.S. Geological Survey, *What do the different north arrows on a USGS topographic map mean?* Explains true north, magnetic north, grid north and projection-related differences.</li><li>NOAA National Centers for Environmental Information, *Magnetic Declination*. Defines declination, its east-positive and west-negative convention, and the correction from magnetic bearing to true bearing.</li><li>NOAA National Centers for Environmental Information, *World Magnetic Model*. Describes model products, validity periods and calculators used to estimate geomagnetic components including declination.</li></ol>
+<p>*Technical note: This guide presents common quadrant-bearing and north-referenced whole-circle grid-azimuth conventions. It is educational material, not a substitute for a licensed surveyor&#x27;s instructions, the governing cadastral or engineering standard, or a project&#x27;s approved coordinate reference system.*</p>
+<h2 id="converter-tools">Universal Converter tools</h2>
+<ul class="gl-tools"><li><a href="/angle-converter/">Angle converter</a></li></ul>
+<h2 id="related-guides">Related guides</h2>
+<ul class="gl-list"><li><a href="/engineering-tolerances-measurement-precision-guide.html">Engineering Tolerances and Measurement Precision</a><span>Nominal, tolerance, accuracy, precision and uncertainty, with micrometres, thou and machining examples.</span></li></ul>
+<section class="gl-author" aria-label="About the author"><p><strong><a href="/authors/amiin-abdi.html">Amiin Abdi</a></strong></p><p>Web Developer — Nairobi, Kenya.</p><p>Amiin Abdi is a web developer based in Nairobi, Kenya, and the creator and maintainer of The Universal Converter. Amiin develops the site&#x27;s conversion tools and writes and edits its educational guides about measurement systems, unit relationships and practical calculations. The guides aim to explain the methods and assumptions behind conversions and point readers to published references they can check.</p><p>Published by <a href="/authors/editorial-team.html">Universal Converter</a>.</p></section>
+<h2 id="references">References</h2>
+<ol class="gl-list"><li><a href="https://www.publications.usace.army.mil/portals/76/publications/engineermanuals/em_1110-1-1005.pdf" rel="noopener">U.S. Army Corps of Engineers, Engineer Manual EM 1110-1-1005, Topographic Surveying (1 January 2007)</a><span>Used for: Surveying definitions of quadrant bearings and azimuths, reference meridians, traverse calculations, and coordinate increments.</span></li><li><a href="https://www.usgs.gov/faqs/what-do-different-north-arrows-a-usgs-topographic-map-mean" rel="noopener">U.S. Geological Survey, What do the different north arrows on a USGS topographic map mean?</a><span>Used for: Definitions of true north, magnetic north and grid north, including the effect of map projection and location.</span></li><li><a href="https://www.ncei.noaa.gov/products/magnetic-declination" rel="noopener">NOAA National Centers for Environmental Information, Magnetic Declination</a><span>Used for: Magnetic declination definition, east-positive and west-negative sign convention, and magnetic-to-true bearing correction.</span></li><li><a href="https://www.ncei.noaa.gov/products/world-magnetic-model" rel="noopener">NOAA National Centers for Environmental Information, World Magnetic Model (2025–2030)</a><span>Used for: The current World Magnetic Model product, valid date range and model-based geomagnetic calculators.</span></li></ol>
+<p class="gl-disclaimer">Calculated tables and examples are arithmetic from the factors and assumptions stated on this page. Example project figures are illustrative. For legal, safety-critical or contractual work, confirm values against the governing standard, authority or specification.</p>
+    </div>
+    </article>
+  </main>
+  <footer class="site-footer">
+    <div><a class="brand footer-brand" href="/"><img src="/logo.svg" alt="" width="32" height="32"><span>Universal Converter</span></a><p>Fast conversions for everyday, scientific, engineering, and business units.</p></div>
+    <nav aria-label="Footer navigation"><a href="/about.html">About</a><a href="/contact.html">Contact</a><a href="/privacy.html">Privacy Policy</a><a href="/terms.html">Terms</a><a href="/guides.html">Guides</a><a href="/sitemap.html">Sitemap</a></nav>
+  </footer>
+  <script src="/analytics-config.js" defer></script>
+  <script src="/google-analytics.js" defer></script>
+  <script src="/app.js" defer></script>
+</body>
+</html>

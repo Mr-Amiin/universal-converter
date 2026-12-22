@@ -1,0 +1,36 @@
+<svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="1200" height="700" viewBox="0 0 1200 700" role="img" aria-labelledby="north-references-title north-references-desc">
+<title id="north-references-title">True north, magnetic north and grid north</title><desc id="north-references-desc">Three panels distinguish true north along a geographic meridian, magnetic north following the local magnetic field, and grid north along a projected coordinate grid.</desc>
+<defs>
+ <style>
+  .bg{fill:#f7fafc} .panel{fill:#fff;stroke:#d8e2ed;stroke-width:2}
+  .ink{fill:#14283e} .muted{fill:#516579} .blue{fill:#1769aa} .green{fill:#16805d}
+  .orange{fill:#d66a1f} .purple{fill:#6b4bb6} .red{fill:#b94747}
+  .line{stroke:#1a334c;stroke-width:4;fill:none;stroke-linecap:round;stroke-linejoin:round}
+  .thin{stroke:#8294a7;stroke-width:2;fill:none}
+  .axis{stroke:#516579;stroke-width:3;fill:none}
+  .label{font:600 28px Arial,Helvetica,sans-serif;fill:#14283e}
+  .small{font:500 22px Arial,Helvetica,sans-serif;fill:#40566c}
+  .tiny{font:500 18px Arial,Helvetica,sans-serif;fill:#52677c}
+  .heading{font:700 30px Arial,Helvetica,sans-serif;fill:#12314e}
+  .formula{font:700 29px Arial,Helvetica,sans-serif;fill:#145d98}
+ </style>
+ <marker id="north-references-arrowBlue" markerWidth="10" markerHeight="10" refX="8" refY="5" orient="auto"><path d="M0 0 L10 5 L0 10Z" fill="#1769aa"/></marker>
+ <marker id="north-references-arrowDark" markerWidth="10" markerHeight="10" refX="8" refY="5" orient="auto"><path d="M0 0 L10 5 L0 10Z" fill="#1a334c"/></marker>
+ <marker id="north-references-arrowGreen" markerWidth="10" markerHeight="10" refX="8" refY="5" orient="auto"><path d="M0 0 L10 5 L0 10Z" fill="#16805d"/></marker>
+</defs>
+<rect class="bg" x="0" y="0" width="1200" height="700" rx="28"/>
+
+<text x="600" y="58" text-anchor="middle" class="heading">Three north references describe different directions</text>
+<rect x="45" y="100" width="350" height="500" rx="20" fill="#fff" stroke="#d7e1eb" stroke-width="2"/>
+<rect x="425" y="100" width="350" height="500" rx="20" fill="#fff" stroke="#d7e1eb" stroke-width="2"/>
+<rect x="805" y="100" width="350" height="500" rx="20" fill="#fff" stroke="#d7e1eb" stroke-width="2"/>
+<circle cx="220" cy="330" r="95" fill="#e6f2fb" stroke="#8cb6d7" stroke-width="3"/>
+<path d="M220 420 L220 245" stroke="#1769aa" stroke-width="12" marker-end="url(#north-references-arrowBlue)"/><text x="220" y="485" text-anchor="middle" class="label">True north</text><text x="220" y="525" text-anchor="middle" class="small">Geographic meridian</text>
+<circle cx="600" cy="330" r="95" fill="#f5f7fa" stroke="#9aabba" stroke-width="3"/>
+<path d="M600 420 L630 248" stroke="#d66a1f" stroke-width="12" marker-end="url(#north-references-arrowDark)"/><text x="600" y="485" text-anchor="middle" class="label">Magnetic north</text><text x="600" y="525" text-anchor="middle" class="small">Local magnetic field</text>
+<rect x="865" y="235" width="230" height="190" fill="#edf4e9" stroke="#9ebc91" stroke-width="2"/>
+<line x1="880" y1="245" x2="880" y2="415" stroke="#c4d3bd" stroke-width="2"/><line x1="915" y1="245" x2="915" y2="415" stroke="#c4d3bd" stroke-width="2"/><line x1="950" y1="245" x2="950" y2="415" stroke="#c4d3bd" stroke-width="2"/><line x1="985" y1="245" x2="985" y2="415" stroke="#c4d3bd" stroke-width="2"/><line x1="1020" y1="245" x2="1020" y2="415" stroke="#c4d3bd" stroke-width="2"/><line x1="1055" y1="245" x2="1055" y2="415" stroke="#c4d3bd" stroke-width="2"/><line x1="1090" y1="245" x2="1090" y2="415" stroke="#c4d3bd" stroke-width="2"/><line x1="875" y1="250" x2="1085" y2="250" stroke="#c4d3bd" stroke-width="2"/><line x1="875" y1="285" x2="1085" y2="285" stroke="#c4d3bd" stroke-width="2"/><line x1="875" y1="320" x2="1085" y2="320" stroke="#c4d3bd" stroke-width="2"/><line x1="875" y1="355" x2="1085" y2="355" stroke="#c4d3bd" stroke-width="2"/><line x1="875" y1="390" x2="1085" y2="390" stroke="#c4d3bd" stroke-width="2"/>
+<path d="M980 420 L950 250" stroke="#16805d" stroke-width="12" marker-end="url(#north-references-arrowGreen)"/><text x="980" y="485" text-anchor="middle" class="label">Grid north</text><text x="980" y="525" text-anchor="middle" class="small">Projected grid axis</text>
+<text x="600" y="655" text-anchor="middle" class="tiny">Illustrative directions only. Angular offsets are exaggerated and not to scale.</text>
+
+</svg>
