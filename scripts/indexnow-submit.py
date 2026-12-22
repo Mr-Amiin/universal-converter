@@ -76,6 +76,19 @@ def git(args: list[str], cwd: Path | None = None, *, capture: bool = True) -> st
     return result.stdout.strip() if capture else ""
 
 
+def ensure_commit_available(repo_root: Path, sha: str) -> None:
+    probe = subprocess.run(
+        ["git", "cat-file", "-e", f"{sha}^{{commit}}"],
+        cwd=repo_root,
+        stdout=subprocess.DEVNULL,
+        stderr=subprocess.DEVNULL,
+    )
+    if probe.returncode == 0:
+        return
+    git(["fetch", "origin", sha], cwd=repo_root)
+    git(["cat-file", "-e", f"{sha}^{{commit}}"], cwd=repo_root)
+
+
 def parse_github_time(value: str) -> datetime:
     if not value:
         raise RuntimeError("A deployment/status record has no created_at timestamp.")
@@ -516,18 +529,19 @@ def scan_and_enqueue(
         }
         return 0, 0, []
 
-    git(["cat-file", "-e", f"{previous_sha}^{{commit}}"], cwd=repo_root)
-    git(["cat-file", "-e", f"{deployed_sha}^{{commit}}"], cwd=repo_root)
-    ancestry = subprocess.run(
-        ["git", "merge-base", "--is-ancestor", previous_sha, deployed_sha],
+    ensure_commit_available(repo_root, previous_sha)
+    ensure_commit_available(repo_root, deployed_sha)
+    common_history = subprocess.run(
+        ["git", "merge-base", previous_sha, deployed_sha],
         cwd=repo_root,
         stdout=subprocess.DEVNULL,
         stderr=subprocess.DEVNULL,
     )
-    if ancestry.returncode != 0:
+    if common_history.returncode != 0:
         raise RuntimeError(
-            "The saved queue checkpoint is not an ancestor of the latest successful "
-            "Pages deployment. Queue checkpoint was preserved; refusing to skip commits."
+            "The saved queue checkpoint and latest successful Pages deployment "
+            "have no common Git history. Queue checkpoint was preserved; refusing "
+            "to guess changed pages."
         )
 
     changed_paths_list, deleted_paths_list = changed_paths(previous_sha, deployed_sha)
@@ -589,11 +603,10 @@ def main() -> None:
     # Bootstrap from the verified activation deployment. This captures changes
     # from that checkpoint onward but does not backfill the existing whole site.
     baseline = INITIAL_BASELINE_SHA
-    git(["cat-file", "-e", f"{baseline}^{{commit}}"], cwd=repo_root)
-
     state_worktree, is_new_state = create_queue_worktree(repo_root, queue_branch)
     try:
         if is_new_state:
+            ensure_commit_available(repo_root, baseline)
             state = default_state()
             if state["last_scanned_deployment"]["sha"] != baseline:
                 raise RuntimeError("Configured initial checkpoint does not match queue bootstrap.")
