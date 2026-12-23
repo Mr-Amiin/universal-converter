@@ -1076,6 +1076,11 @@ renderCategoryDropdownMenus();
 initCategoriesNav();
 initLanguageSelector();
 setupResponsiveMobileNav();
+// Header-only pages (widget/embed.html) stop after the shared navigation.
+if (document.body && document.body.classList.contains("uc-chrome-only")) {
+document.body.classList.remove("is-loading");
+return;
+}
 initSeoConverterPage();
 renderOverview();
 initConverterApp();
@@ -1094,6 +1099,7 @@ if (document.body) document.body.classList.remove("is-loading");
 // loaded (including images/subresources), matching the standard
 // "register after load" pattern. Registration logic itself is unchanged.
 window.addEventListener("load", () => {
+if (document.body && document.body.classList.contains("uc-chrome-only")) return;
 registerServiceWorker();
 });
 function runWhenIdle(callback) {
@@ -1111,12 +1117,14 @@ const CURRENCY_RATES_REMOTE_URL = "https://raw.githubusercontent.com/Mr-Amiin/un
 const CURRENCY_RATES_REMOTE_TIMEOUT_MS = 6000;
 let suppressHistoryRecord = false;
 runWhenIdle(() => {
+if (document.body && document.body.classList.contains("uc-chrome-only")) return;
 loadCachedCurrencyRates();
 });
 // Page-view tracking deferred to idle time. dataLayer/gtag/sendBeacon
 // logic inside trackEvent() is unchanged; this only delays when the
 // single page_view event fires, not whether or how it fires.
 runWhenIdle(() => {
+if (document.body && document.body.classList.contains("uc-chrome-only")) return;
 trackEvent("page_view", { title: document.title });
 });
 // Validated exchange-rate dataset published by the scheduled "Update exchange rates" workflow to the
@@ -2124,7 +2132,6 @@ const input = el.querySelector("input, select");
 if (input && input.id === "precisionControl") setFirstTextNode(el, t("converter.decimalControl"));
 if (input && input.id === "notationMode") setFirstTextNode(el, t("converter.notation"));
 });
-document.querySelectorAll(".calc-api").forEach((el) => { setFirstTextNode(el, t("calculators.currencyApiLabel")); });
 document.querySelectorAll(".calc-birthdate").forEach((el) => { setFirstTextNode(el, t("calculators.birthDateLabel")); });
 document.querySelectorAll("#notationMode option").forEach((opt) => {
 const map = { auto: "converter.notationAuto", decimal: "converter.notationDecimal", scientific: "converter.notationScientific", engineering: "converter.notationEngineering" };
@@ -4708,25 +4715,19 @@ byId("currencyResult").textContent = `${formatNumber(amount)} ${from} = ${format
 renderCurrencyFreshness(byId("currencyResult"), from, to);
 }
 async function refreshCurrencyRates() {
-const endpoint = byId("currencyApi").value.trim();
-const result = byId("currencyResult");
-const lang = getStoredLanguageCode();
-if (!endpoint) {
-result.textContent = getTranslation("calculators.currencyNeedEndpointPrompt", lang);
-return;
-}
+const button = byId("currencyRefresh");
+const currencyCategory = categoryMap.get("currency");
+const codes = currencyCategory ? currencyCategory.units.map((unit) => unit.id) : [];
+button.disabled = true;
 try {
-const base = byId("currencyFrom").value;
-const response = await fetch(endpoint.replace("{base}", encodeURIComponent(base)));
-const data = await response.json();
-if (!data || !data.rates) throw new Error("Missing rates");
-Object.keys(data.rates).forEach((code) => {
-if (currencyFallbackRates[code]) currencyFallbackRates[code] = currencyFallbackRates[base] / Number(data.rates[code]);
-});
-updateCurrency();
-trackEvent("currency_refresh", { base });
+const payload = await fetchRatesJson(CURRENCY_RATES_REMOTE_URL, CURRENCY_RATES_REMOTE_TIMEOUT_MS, "no-cache");
+if (!isCompleteRemoteRatesPayload(payload, codes)) throw new Error("incomplete rates dataset");
+applyCurrencyRatesPayload(payload, "live");
+trackEvent("currency_refresh", { base: byId("currencyFrom").value });
 } catch (error) {
-result.textContent = getTranslation("calculators.currencyLiveRatesFailedPrompt", lang);
+byId("currencyResult").textContent = getTranslation("calculators.currencyLiveRatesFailedPrompt", getStoredLanguageCode());
+} finally {
+button.disabled = false;
 }
 }
 function updatePercentage() {
