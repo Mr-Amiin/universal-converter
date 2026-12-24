@@ -1,4 +1,5 @@
 #!/usr/bin/env python3
+raise SystemExit("Disabled: this script adds an AdSense tag that bypasses consent. See adsense.js.")
 """Apply full AdSense markup to all conversion page placeholders."""
 from pathlib import Path
 import re
