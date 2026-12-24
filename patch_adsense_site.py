@@ -1,3 +1,4 @@
+raise SystemExit("Disabled: this script adds an AdSense tag that bypasses consent. See adsense.js.")
 from pathlib import Path
 import re
 

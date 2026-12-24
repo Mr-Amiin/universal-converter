@@ -18,3 +18,5 @@ publisherId: ADSENSE_ID,
 enabled: ADSENSE_ENABLED,
 slots: ADSENSE_SLOTS
 };
+// Set src/verified only after the CMP is published and tested on the live site.
+window.UC_CMP = { verified: false, src: "" };

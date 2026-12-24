@@ -5152,15 +5152,27 @@ const workerUrl = new URL("service-worker.js", appUrl).href;
 navigator.serviceWorker.register(workerUrl).catch(() => {});
 }
 }
+// Only these fields may leave the page. Never add values, results, search text, names or URLs.
+function analyticsData(payload) {
+const allowed = ["category", "category_name", "from_unit", "to_unit", "unit", "direction", "calculator", "control", "standard", "count", "title"];
+const result = {};
+allowed.forEach((key) => {
+const value = payload[key];
+if (value === undefined || value === null) return;
+// Custom unit ids embed the name the visitor typed.
+result[key] = String(value).indexOf("custom_") === 0 ? "custom" : value;
+});
+return result;
+}
 function trackEvent(name, payload) {
-const data = payload || {};
+const data = analyticsData(payload || {});
 window.dataLayer = window.dataLayer || [];
 window.dataLayer.push({ event: name, payload: data, timestamp: new Date().toISOString() });
 if (typeof window.gtag === "function" && window.UC_GA_READY) {
 if (name === "page_view") {
 window.gtag("event", "page_view", {
 page_title: document.title,
-page_location: window.location.href,
+page_location: window.location.origin + window.location.pathname,
 page_path: window.location.pathname
 });
 } else {
