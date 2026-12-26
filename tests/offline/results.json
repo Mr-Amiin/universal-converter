@@ -1,0 +1,3098 @@
+[
+ {
+  "scenario": "1. Fresh install and cache population",
+  "check": "service worker active and controlling the page after first reload",
+  "ok": true,
+  "detail": ""
+ },
+ {
+  "scenario": "1. Fresh install and cache population",
+  "check": "only the v27 cache exists",
+  "ok": true,
+  "detail": "['universal-converter-v27']"
+ },
+ {
+  "scenario": "1. Fresh install and cache population",
+  "check": "cached: /",
+  "ok": true,
+  "detail": ""
+ },
+ {
+  "scenario": "1. Fresh install and cache population",
+  "check": "cached: /index.html",
+  "ok": true,
+  "detail": ""
+ },
+ {
+  "scenario": "1. Fresh install and cache population",
+  "check": "cached: /styles.css",
+  "ok": true,
+  "detail": ""
+ },
+ {
+  "scenario": "1. Fresh install and cache population",
+  "check": "cached: /app.js",
+  "ok": true,
+  "detail": ""
+ },
+ {
+  "scenario": "1. Fresh install and cache population",
+  "check": "cached: /search-engine.js",
+  "ok": true,
+  "detail": ""
+ },
+ {
+  "scenario": "1. Fresh install and cache population",
+  "check": "cached: /offline.html",
+  "ok": true,
+  "detail": ""
+ },
+ {
+  "scenario": "1. Fresh install and cache population",
+  "check": "cached: /rates.json",
+  "ok": true,
+  "detail": ""
+ },
+ {
+  "scenario": "1. Fresh install and cache population",
+  "check": "cached: /logo.svg",
+  "ok": true,
+  "detail": ""
+ },
+ {
+  "scenario": "1. Fresh install and cache population",
+  "check": "cached: /logo.svg?v=2",
+  "ok": true,
+  "detail": ""
+ },
+ {
+  "scenario": "1. Fresh install and cache population",
+  "check": "cached: /logo-dark.svg?v=2",
+  "ok": true,
+  "detail": ""
+ },
+ {
+  "scenario": "1. Fresh install and cache population",
+  "check": "cached: /search-index/manifest.json",
+  "ok": true,
+  "detail": ""
+ },
+ {
+  "scenario": "1. Fresh install and cache population",
+  "check": "all 30 exact search-index URLs from the manifest are cached (incl. ?v= query)",
+  "ok": true,
+  "detail": "[]"
+ },
+ {
+  "scenario": "1. Fresh install and cache population",
+  "check": "no unexpected search-index entries",
+  "ok": true,
+  "detail": "[]"
+ },
+ {
+  "scenario": "1. Fresh install and cache population",
+  "check": "cached /rates.json is the valid snapshot (base USD, positive rates)",
+  "ok": true,
+  "detail": ""
+ },
+ {
+  "scenario": "1. Fresh install and cache population",
+  "check": "cached rates.json equals the deployed file",
+  "ok": true,
+  "detail": ""
+ },
+ {
+  "scenario": "1. Fresh install and cache population",
+  "check": "cached '/' is the real homepage with the converter",
+  "ok": true,
+  "detail": ""
+ },
+ {
+  "scenario": "1. Fresh install and cache population",
+  "check": "no page errors during install",
+  "ok": true,
+  "detail": "[]"
+ },
+ {
+  "scenario": "2. Online baseline, outage, offline refresh, uncached URL, restore",
+  "check": "online: Length 1 meter->foot = 3.28083989501",
+  "ok": true,
+  "detail": "expected 3.280839895"
+ },
+ {
+  "scenario": "2. Online baseline, outage, offline refresh, uncached URL, restore",
+  "check": "online: Length 1 mile->kilometer = 1.609344",
+  "ok": true,
+  "detail": "expected 1.609344"
+ },
+ {
+  "scenario": "2. Online baseline, outage, offline refresh, uncached URL, restore",
+  "check": "online: Mass 1 kilogram->pound = 2.20462262185",
+  "ok": true,
+  "detail": "expected 2.204622622"
+ },
+ {
+  "scenario": "2. Online baseline, outage, offline refresh, uncached URL, restore",
+  "check": "online: Temperature 100 celsius->fahrenheit = 212",
+  "ok": true,
+  "detail": "expected 212"
+ },
+ {
+  "scenario": "2. Online baseline, outage, offline refresh, uncached URL, restore",
+  "check": "online: Temperature 0 celsius->kelvin = 273.15",
+  "ok": true,
+  "detail": "expected 273.15"
+ },
+ {
+  "scenario": "2. Online baseline, outage, offline refresh, uncached URL, restore",
+  "check": "online: Temperature -40 fahrenheit->celsius = -40",
+  "ok": true,
+  "detail": "expected -40"
+ },
+ {
+  "scenario": "2. Online baseline, outage, offline refresh, uncached URL, restore",
+  "check": "online: Volume 1 liter->gallon_us = 0.264172052358",
+  "ok": true,
+  "detail": "expected 0.2641720524"
+ },
+ {
+  "scenario": "2. Online baseline, outage, offline refresh, uncached URL, restore",
+  "check": "online: Pressure 1 bar->psi = 14.503773773",
+  "ok": true,
+  "detail": "expected 14.50377377"
+ },
+ {
+  "scenario": "2. Online baseline, outage, offline refresh, uncached URL, restore",
+  "check": "online: Pressure 1 bar->pascal = 100,000",
+  "ok": true,
+  "detail": "expected 100000"
+ },
+ {
+  "scenario": "2. Online baseline, outage, offline refresh, uncached URL, restore",
+  "check": "online: Time 2 hour->minute = 120",
+  "ok": true,
+  "detail": "expected 120"
+ },
+ {
+  "scenario": "2. Online baseline, outage, offline refresh, uncached URL, restore",
+  "check": "online: Time 1 day->hour = 24",
+  "ok": true,
+  "detail": "expected 24"
+ },
+ {
+  "scenario": "2. Online baseline, outage, offline refresh, uncached URL, restore",
+  "check": "online: Area 1 hectare->acre = 2.47105381467",
+  "ok": true,
+  "detail": "expected 2.471053815"
+ },
+ {
+  "scenario": "2. Online baseline, outage, offline refresh, uncached URL, restore",
+  "check": "online: Agriculture 10 hectare->acre = 24.7105381467",
+  "ok": true,
+  "detail": "expected 24.71053815"
+ },
+ {
+  "scenario": "2. Online baseline, outage, offline refresh, uncached URL, restore",
+  "check": "online: Digital 1 megabyte->kilobyte = 1,000",
+  "ok": true,
+  "detail": "1,000"
+ },
+ {
+  "scenario": "2. Online baseline, outage, offline refresh, uncached URL, restore",
+  "check": "online: 27 categories exercised",
+  "ok": true,
+  "detail": "27"
+ },
+ {
+  "scenario": "2. Online baseline, outage, offline refresh, uncached URL, restore",
+  "check": "online: 7 'X to Y' searches return real conversion results",
+  "ok": true,
+  "detail": "['meters to feet', 'kg to lbs', 'celsius to fahrenheit', 'gb to mb', 'acres to hectares', 'usd to eur', 'psi to bar']"
+ },
+ {
+  "scenario": "2. Online baseline, outage, offline refresh, uncached URL, restore",
+  "check": "online: no-match search says so (not an error or a spinner)",
+  "ok": true,
+  "detail": "No matching conversion found"
+ },
+ {
+  "scenario": "2. Online baseline, outage, offline refresh, uncached URL, restore",
+  "check": "online: indicator empty",
+  "ok": true,
+  "detail": ""
+ },
+ {
+  "scenario": "2. Online baseline, outage, offline refresh, uncached URL, restore",
+  "check": "outage: indicator shows offline text",
+  "ok": true,
+  "detail": "Offline mode: conversions still work"
+ },
+ {
+  "scenario": "2. Online baseline, outage, offline refresh, uncached URL, restore",
+  "check": "outage: indicator is a polite live region",
+  "ok": true,
+  "detail": ""
+ },
+ {
+  "scenario": "2. Online baseline, outage, offline refresh, uncached URL, restore",
+  "check": "outage: indicator is not focusable / not in tab order",
+  "ok": true,
+  "detail": ""
+ },
+ {
+  "scenario": "2. Online baseline, outage, offline refresh, uncached URL, restore",
+  "check": "outage: page not reloaded and typed value kept",
+  "ok": true,
+  "detail": ""
+ },
+ {
+  "scenario": "2. Online baseline, outage, offline refresh, uncached URL, restore",
+  "check": "outage (page already open): identical results to online for every category, swap, search, context and calculator",
+  "ok": true,
+  "detail": "[]"
+ },
+ {
+  "scenario": "2. Online baseline, outage, offline refresh, uncached URL, restore",
+  "check": "outage: network requests that failed were only expected ones",
+  "ok": true,
+  "detail": "[]"
+ },
+ {
+  "scenario": "2. Online baseline, outage, offline refresh, uncached URL, restore",
+  "check": "offline: Length 1 meter->foot = 3.28083989501",
+  "ok": true,
+  "detail": "expected 3.280839895"
+ },
+ {
+  "scenario": "2. Online baseline, outage, offline refresh, uncached URL, restore",
+  "check": "offline: Length 1 mile->kilometer = 1.609344",
+  "ok": true,
+  "detail": "expected 1.609344"
+ },
+ {
+  "scenario": "2. Online baseline, outage, offline refresh, uncached URL, restore",
+  "check": "offline: Mass 1 kilogram->pound = 2.20462262185",
+  "ok": true,
+  "detail": "expected 2.204622622"
+ },
+ {
+  "scenario": "2. Online baseline, outage, offline refresh, uncached URL, restore",
+  "check": "offline: Temperature 100 celsius->fahrenheit = 212",
+  "ok": true,
+  "detail": "expected 212"
+ },
+ {
+  "scenario": "2. Online baseline, outage, offline refresh, uncached URL, restore",
+  "check": "offline: Temperature 0 celsius->kelvin = 273.15",
+  "ok": true,
+  "detail": "expected 273.15"
+ },
+ {
+  "scenario": "2. Online baseline, outage, offline refresh, uncached URL, restore",
+  "check": "offline: Temperature -40 fahrenheit->celsius = -40",
+  "ok": true,
+  "detail": "expected -40"
+ },
+ {
+  "scenario": "2. Online baseline, outage, offline refresh, uncached URL, restore",
+  "check": "offline: Volume 1 liter->gallon_us = 0.264172052358",
+  "ok": true,
+  "detail": "expected 0.2641720524"
+ },
+ {
+  "scenario": "2. Online baseline, outage, offline refresh, uncached URL, restore",
+  "check": "offline: Pressure 1 bar->psi = 14.503773773",
+  "ok": true,
+  "detail": "expected 14.50377377"
+ },
+ {
+  "scenario": "2. Online baseline, outage, offline refresh, uncached URL, restore",
+  "check": "offline: Pressure 1 bar->pascal = 100,000",
+  "ok": true,
+  "detail": "expected 100000"
+ },
+ {
+  "scenario": "2. Online baseline, outage, offline refresh, uncached URL, restore",
+  "check": "offline: Time 2 hour->minute = 120",
+  "ok": true,
+  "detail": "expected 120"
+ },
+ {
+  "scenario": "2. Online baseline, outage, offline refresh, uncached URL, restore",
+  "check": "offline: Time 1 day->hour = 24",
+  "ok": true,
+  "detail": "expected 24"
+ },
+ {
+  "scenario": "2. Online baseline, outage, offline refresh, uncached URL, restore",
+  "check": "offline: Area 1 hectare->acre = 2.47105381467",
+  "ok": true,
+  "detail": "expected 2.471053815"
+ },
+ {
+  "scenario": "2. Online baseline, outage, offline refresh, uncached URL, restore",
+  "check": "offline: Agriculture 10 hectare->acre = 24.7105381467",
+  "ok": true,
+  "detail": "expected 24.71053815"
+ },
+ {
+  "scenario": "2. Online baseline, outage, offline refresh, uncached URL, restore",
+  "check": "offline: Digital 1 megabyte->kilobyte = 1,000",
+  "ok": true,
+  "detail": "1,000"
+ },
+ {
+  "scenario": "2. Online baseline, outage, offline refresh, uncached URL, restore",
+  "check": "offline refresh: cached homepage served (HTTP 200)",
+  "ok": true,
+  "detail": "200"
+ },
+ {
+  "scenario": "2. Online baseline, outage, offline refresh, uncached URL, restore",
+  "check": "offline refresh: served by the service worker",
+  "ok": true,
+  "detail": ""
+ },
+ {
+  "scenario": "2. Online baseline, outage, offline refresh, uncached URL, restore",
+  "check": "offline refresh: converter initialised (27 categories, 45 length units)",
+  "ok": true,
+  "detail": ""
+ },
+ {
+  "scenario": "2. Online baseline, outage, offline refresh, uncached URL, restore",
+  "check": "offline refresh: default result text (1 m in ft)",
+  "ok": true,
+  "detail": "1 Meter = 3.28083989501 Foot"
+ },
+ {
+  "scenario": "2. Online baseline, outage, offline refresh, uncached URL, restore",
+  "check": "offline refresh: indicator visible on load",
+  "ok": true,
+  "detail": ""
+ },
+ {
+  "scenario": "2. Online baseline, outage, offline refresh, uncached URL, restore",
+  "check": "offline refresh: identical results to online baseline",
+  "ok": true,
+  "detail": "[]"
+ },
+ {
+  "scenario": "2. Online baseline, outage, offline refresh, uncached URL, restore",
+  "check": "offline refresh: no uncaught page errors",
+  "ok": true,
+  "detail": "[]"
+ },
+ {
+  "scenario": "2. Online baseline, outage, offline refresh, uncached URL, restore",
+  "check": "offline refresh: no failed same-origin requests",
+  "ok": true,
+  "detail": "[]"
+ },
+ {
+  "scenario": "2. Online baseline, outage, offline refresh, uncached URL, restore",
+  "check": "uncached /this/page/was-never-cached/: lands on cached homepage '/' with working converter",
+  "ok": true,
+  "detail": "http://localhost:8765/"
+ },
+ {
+  "scenario": "2. Online baseline, outage, offline refresh, uncached URL, restore",
+  "check": "uncached /length-converter/meters-to-us-survey-feet/: lands on cached homepage '/' with working converter",
+  "ok": true,
+  "detail": "http://localhost:8765/"
+ },
+ {
+  "scenario": "2. Online baseline, outage, offline refresh, uncached URL, restore",
+  "check": "uncached /some-random-page.html: lands on cached homepage '/' with working converter",
+  "ok": true,
+  "detail": "http://localhost:8765/"
+ },
+ {
+  "scenario": "2. Online baseline, outage, offline refresh, uncached URL, restore",
+  "check": "uncached /volume/liter-to-gallon/: lands on cached homepage '/' with working converter",
+  "ok": true,
+  "detail": "http://localhost:8765/"
+ },
+ {
+  "scenario": "2. Online baseline, outage, offline refresh, uncached URL, restore",
+  "check": "offline '/?utm_source=test': homepage served in place (query kept)",
+  "ok": true,
+  "detail": "http://localhost:8765/?utm_source=test"
+ },
+ {
+  "scenario": "2. Online baseline, outage, offline refresh, uncached URL, restore",
+  "check": "offline '/index.html': homepage",
+  "ok": true,
+  "detail": ""
+ },
+ {
+  "scenario": "2. Online baseline, outage, offline refresh, uncached URL, restore",
+  "check": "cached SEO page /kg-to-lbs/ still served as itself offline",
+  "ok": true,
+  "detail": "http://localhost:8765/kg-to-lbs/"
+ },
+ {
+  "scenario": "2. Online baseline, outage, offline refresh, uncached URL, restore",
+  "check": "slash-less /kg-to-lbs redirects to cached /kg-to-lbs/ (as the host does online)",
+  "ok": true,
+  "detail": "http://localhost:8765/kg-to-lbs/"
+ },
+ {
+  "scenario": "2. Online baseline, outage, offline refresh, uncached URL, restore",
+  "check": "offline: clicking a search result for an uncached page lands on a working homepage",
+  "ok": true,
+  "detail": "http://localhost:8765/"
+ },
+ {
+  "scenario": "2. Online baseline, outage, offline refresh, uncached URL, restore",
+  "check": "restore: indicator says back online",
+  "ok": true,
+  "detail": "Back online"
+ },
+ {
+  "scenario": "2. Online baseline, outage, offline refresh, uncached URL, restore",
+  "check": "restore: page NOT reloaded",
+  "ok": true,
+  "detail": ""
+ },
+ {
+  "scenario": "2. Online baseline, outage, offline refresh, uncached URL, restore",
+  "check": "restore: entered values and category kept",
+  "ok": true,
+  "detail": ""
+ },
+ {
+  "scenario": "2. Online baseline, outage, offline refresh, uncached URL, restore",
+  "check": "restore: indicator clears itself after a few seconds",
+  "ok": true,
+  "detail": ""
+ },
+ {
+  "scenario": "2. Online baseline, outage, offline refresh, uncached URL, restore",
+  "check": "restore: converter keeps working online (230 W @ 230 V = 1 A)",
+  "ok": true,
+  "detail": "1"
+ },
+ {
+  "scenario": "2. Online baseline, outage, offline refresh, uncached URL, restore",
+  "check": "restore: online results still identical to the original baseline",
+  "ok": true,
+  "detail": "[]"
+ },
+ {
+  "scenario": "2. Online baseline, outage, offline refresh, uncached URL, restore",
+  "check": "online: genuine 404 is preserved (status 404, URL unchanged, not redirected to homepage)",
+  "ok": true,
+  "detail": "(404, 'http://localhost:8765/definitely-missing-page/')"
+ },
+ {
+  "scenario": "2. Online baseline, outage, offline refresh, uncached URL, restore",
+  "check": "online 404 page not stored in the cache",
+  "ok": true,
+  "detail": ""
+ },
+ {
+  "scenario": "2. Online baseline, outage, offline refresh, uncached URL, restore",
+  "check": "same URL while offline: falls back to the homepage",
+  "ok": true,
+  "detail": "('http://localhost:8765/', 200)"
+ },
+ {
+  "scenario": "3. Currency: live rates, snapshot fallback, built-in fallback",
+  "check": "online with live feed: source = live",
+  "ok": true,
+  "detail": "live"
+ },
+ {
+  "scenario": "3. Currency: live rates, snapshot fallback, built-in fallback",
+  "check": "online with live feed: converter uses the live EUR rate",
+  "ok": true,
+  "detail": "81.004455245"
+ },
+ {
+  "scenario": "3. Currency: live rates, snapshot fallback, built-in fallback",
+  "check": "offline refresh: falls back to the cached /rates.json snapshot (source = offline)",
+  "ok": true,
+  "detail": "{'source': 'offline', 'generatedAt': '2026-07-23T00:00:00Z', 'provider': 'seed-offline-reference', 'providerName': None, 'retrievedAt': None, 'observationDate': None, 'meta': None, 'rates': {'USD': 1, 'EUR': 1.087, 'GBP': 1.27, 'JPY': 0.0064, 'CHF': 1.11, 'CAD': 0.73, 'AUD': 0.66, 'NZD': 0.6, 'CNY': 0.138, 'HKD': 0.128, 'SGD': 0.745, 'KRW': 0.00072, 'INR': 0.012, 'IDR': 6.2e-05, 'MYR': 0.213, 'THB"
+ },
+ {
+  "scenario": "3. Currency: live rates, snapshot fallback, built-in fallback",
+  "check": "offline: snapshot timestamp exposed",
+  "ok": true,
+  "detail": "{'source': 'offline', 'generatedAt': '2026-07-23T00:00:00Z', 'provider': 'seed-offline-reference', 'providerName': None, 'retrievedAt': None, 'observationDate': None, 'meta': None, 'rates': {'USD': 1, 'EUR': 1.087, 'GBP': 1.27, 'JPY': 0.0064, 'CHF': 1.11, 'CAD': 0.73, 'AUD': 0.66, 'NZD': 0.6, 'CNY': 0.138, 'HKD': 0.128, 'SGD': 0.745, 'KRW': 0.00072, 'INR': 0.012, 'IDR': 6.2e-05, 'MYR': 0.213, 'THB"
+ },
+ {
+  "scenario": "3. Currency: live rates, snapshot fallback, built-in fallback",
+  "check": "offline: Currency category converts with the cached snapshot rates",
+  "ok": true,
+  "detail": "('91.9963201472', 91.99632014719411, 108.7)"
+ },
+ {
+  "scenario": "3. Currency: live rates, snapshot fallback, built-in fallback",
+  "check": "offline: snapshot result differs from the live-feed result (proves fallback rates are used)",
+  "ok": true,
+  "detail": "('91.9963201472', 81.004455245)"
+ },
+ {
+  "scenario": "3. Currency: live rates, snapshot fallback, built-in fallback",
+  "check": "offline: currency calculator card gives a result with offline-rates note",
+  "ok": true,
+  "detail": "100 USD = 91.9963201472 EUR"
+ },
+ {
+  "scenario": "3. Currency: live rates, snapshot fallback, built-in fallback",
+  "check": "offline: no offline/fallback rate status message is shown (old wording removed)",
+  "ok": true,
+  "detail": "SD\nBBD\nBZD\nXCD\nHTG\nDOP\nCUP\nHNL\nGTQ\nNIO\nCRC\nPAB\nPGK\nFJD\nSBD\nTOP\nVUV\nWST\nBTN\nMVR\nBMD\nKYD\nANG\nAWG\nSHP\nFKP\nGIP\nZWG\nKPW\nXCG\nRefresh rates\n100 USD = 91.9963201472 EUR Results update instantly as you type.  "
+ },
+ {
+  "scenario": "3. Currency: live rates, snapshot fallback, built-in fallback",
+  "check": "offline: no uncaught errors",
+  "ok": true,
+  "detail": "[]"
+ },
+ {
+  "scenario": "3. Currency: live rates, snapshot fallback, built-in fallback",
+  "check": "snapshot absent: built-in fallback rates are used (source = builtin)",
+  "ok": true,
+  "detail": "{'source': 'builtin'}"
+ },
+ {
+  "scenario": "3. Currency: live rates, snapshot fallback, built-in fallback",
+  "check": "snapshot absent: currency calculator still produces a result",
+  "ok": true,
+  "detail": "100 USD = 91.9963201472 EUR"
+ },
+ {
+  "scenario": "3. Currency: live rates, snapshot fallback, built-in fallback",
+  "check": "snapshot absent: Currency category still converts",
+  "ok": true,
+  "detail": "91.9963201472"
+ },
+ {
+  "scenario": "3. Currency: live rates, snapshot fallback, built-in fallback",
+  "check": "back online + refresh: live rates used again",
+  "ok": true,
+  "detail": "{'source': 'live', 'generatedAt': '2026-11-19T00:00:00Z', 'provider': 'test-live', 'providerName': 'Test Live', 'retrievedAt': '2026-11-19T00:00:00Z', 'observationDate': '2026-11-19', 'meta': {'USD': {'date': '2026-11-19', 'source': 'test'}, 'EUR': {'date': '2026-11-19', 'source': 'test'}, 'GBP': {'date': '2026-11-19', 'source': 'test'}, 'JPY': {'date': '2026-11-19', 'source': 'test'}, 'CHF': {'da"
+ },
+ {
+  "scenario": "3. Currency: live rates, snapshot fallback, built-in fallback",
+  "check": "live feed unreachable, site online: /rates.json network response used (existing behaviour)",
+  "ok": true,
+  "detail": "{'source': 'offline', 'generatedAt': '2026-07-23T00:00:00Z', 'provider': 'seed-offline-reference', 'providerName': None, 'retrievedAt': None, 'observationDate': None, 'meta': None, 'rates': {'USD': 1, 'EUR': 1.087, 'GBP': 1.27, 'JPY': 0.0064, 'CHF': 1.11, 'CAD': 0.73, 'AUD': 0.66, 'NZD': 0.6, 'CNY': 0.138, 'HKD': 0.128, 'SGD': 0.745, 'KRW': 0.00072, 'INR': 0.012, 'IDR': 6.2e-05, 'MYR': 0.213, 'THB"
+ },
+ {
+  "scenario": "3. Currency: live rates, snapshot fallback, built-in fallback",
+  "check": "network-first preserved: a newer deployed /rates.json is used while online (not the cached copy)",
+  "ok": true,
+  "detail": "{'source': 'offline', 'generatedAt': '2026-11-20T00:00:00Z', 'provider': 'seed-offline-reference', 'providerName': None, 'retrievedAt': None, 'observationDate': None, 'meta': None, 'rates': {'USD': 1, 'EUR': 9.87654, 'GBP': 1.27, 'JPY': 0.0064, 'CHF': 1.11, 'CAD': 0.73, 'AUD': 0.66, 'NZD': 0.6, 'CNY': 0.138, 'HKD': 0.128, 'SGD': 0.745, 'KRW': 0.00072, 'INR': 0.012, 'IDR': 6.2e-05, 'MYR': 0.213, 'T"
+ },
+ {
+  "scenario": "3. Currency: live rates, snapshot fallback, built-in fallback",
+  "check": "then offline: the latest successfully fetched snapshot is served from cache",
+  "ok": true,
+  "detail": "{'source': 'offline', 'generatedAt': '2026-11-20T00:00:00Z', 'provider': 'seed-offline-reference', 'providerName': None, 'retrievedAt': None, 'observationDate': None, 'meta': None, 'rates': {'USD': 1, 'EUR': 9.87654, 'GBP': 1.27, 'JPY': 0.0064, 'CHF': 1.11, 'CAD': 0.73, 'AUD': 0.66, 'NZD': 0.6, 'CNY': 0.138, 'HKD': 0.128, 'SGD': 0.745, 'KRW': 0.00072, 'INR': 0.012, 'IDR': 6.2e-05, 'MYR': 0.213, 'T"
+ },
+ {
+  "scenario": "4. Language, theme and accessibility offline",
+  "check": "German selected online; /i18n-seo/de.json stored by the worker's runtime caching",
+  "ok": true,
+  "detail": "['/i18n-seo/de.json']"
+ },
+ {
+  "scenario": "4. Language, theme and accessibility offline",
+  "check": "theme toggles online",
+  "ok": true,
+  "detail": "('light', 'dark')"
+ },
+ {
+  "scenario": "4. Language, theme and accessibility offline",
+  "check": "offline refresh keeps German UI",
+  "ok": true,
+  "detail": "Beliebige Einheiten sofort umrechnen"
+ },
+ {
+  "scenario": "4. Language, theme and accessibility offline",
+  "check": "offline refresh keeps chosen theme",
+  "ok": true,
+  "detail": ""
+ },
+ {
+  "scenario": "4. Language, theme and accessibility offline",
+  "check": "theme can still be toggled offline",
+  "ok": true,
+  "detail": ""
+ },
+ {
+  "scenario": "4. Language, theme and accessibility offline",
+  "check": "switching back to English works offline",
+  "ok": true,
+  "detail": "Convert Any Unit Instantly"
+ },
+ {
+  "scenario": "4. Language, theme and accessibility offline",
+  "check": "offline, a never-fetched language falls back gracefully (converter still works)",
+  "ok": true,
+  "detail": ""
+ },
+ {
+  "scenario": "4. Language, theme and accessibility offline",
+  "check": "offline indicator is shown in the selected language (Japanese), not English",
+  "ok": true,
+  "detail": "\u30aa\u30d5\u30e9\u30a4\u30f3\u30e2\u30fc\u30c9\uff1a\u5909\u63db\u306f\u5f15\u304d\u7d9a\u304d\u4f7f\u3048\u307e\u3059"
+ },
+ {
+  "scenario": "4. Language, theme and accessibility offline",
+  "check": "indicator adds nothing to the tab order",
+  "ok": true,
+  "detail": "0"
+ },
+ {
+  "scenario": "4. Language, theme and accessibility offline",
+  "check": "indicator does not intercept clicks",
+  "ok": true,
+  "detail": ""
+ },
+ {
+  "scenario": "4. Language, theme and accessibility offline",
+  "check": "no uncaught page errors",
+  "ok": true,
+  "detail": "[]"
+ },
+ {
+  "scenario": "5. Last resort: cached homepage unavailable -> offline.html",
+  "check": "/: offline.html shown",
+  "ok": true,
+  "detail": "You're offline right now"
+ },
+ {
+  "scenario": "5. Last resort: cached homepage unavailable -> offline.html",
+  "check": "/: no second converter (no converter inputs/selects on the page)",
+  "ok": true,
+  "detail": ""
+ },
+ {
+  "scenario": "5. Last resort: cached homepage unavailable -> offline.html",
+  "check": "/: explains the situation and offers a Retry button",
+  "ok": true,
+  "detail": ""
+ },
+ {
+  "scenario": "5. Last resort: cached homepage unavailable -> offline.html",
+  "check": "/: styled (root-absolute stylesheet resolves even at a deep URL)",
+  "ok": true,
+  "detail": ""
+ },
+ {
+  "scenario": "5. Last resort: cached homepage unavailable -> offline.html",
+  "check": "/never/cached/path/: offline.html shown",
+  "ok": true,
+  "detail": "You're offline right now"
+ },
+ {
+  "scenario": "5. Last resort: cached homepage unavailable -> offline.html",
+  "check": "/never/cached/path/: no second converter (no converter inputs/selects on the page)",
+  "ok": true,
+  "detail": ""
+ },
+ {
+  "scenario": "5. Last resort: cached homepage unavailable -> offline.html",
+  "check": "/never/cached/path/: explains the situation and offers a Retry button",
+  "ok": true,
+  "detail": ""
+ },
+ {
+  "scenario": "5. Last resort: cached homepage unavailable -> offline.html",
+  "check": "/never/cached/path/: styled (root-absolute stylesheet resolves even at a deep URL)",
+  "ok": true,
+  "detail": ""
+ },
+ {
+  "scenario": "5. Last resort: cached homepage unavailable -> offline.html",
+  "check": "Retry while still offline stays on offline.html (no crash)",
+  "ok": true,
+  "detail": ""
+ },
+ {
+  "scenario": "5. Last resort: cached homepage unavailable -> offline.html",
+  "check": "connection returns: offline page reloads itself into the real homepage",
+  "ok": true,
+  "detail": "http://localhost:8765/"
+ },
+ {
+  "scenario": "6. Failed sub-resources never receive homepage HTML",
+  "check": "offline fetch(/no-such-style.css) fails as a network error (no HTML substituted)",
+  "ok": true,
+  "detail": "{'ok': False, 'err': 'TypeError: Failed to fetch'}"
+ },
+ {
+  "scenario": "6. Failed sub-resources never receive homepage HTML",
+  "check": "offline fetch(/no-such-script.js) fails as a network error (no HTML substituted)",
+  "ok": true,
+  "detail": "{'ok': False, 'err': 'TypeError: Failed to fetch'}"
+ },
+ {
+  "scenario": "6. Failed sub-resources never receive homepage HTML",
+  "check": "offline fetch(/no-such-data.json) fails as a network error (no HTML substituted)",
+  "ok": true,
+  "detail": "{'ok': False, 'err': 'TypeError: Failed to fetch'}"
+ },
+ {
+  "scenario": "6. Failed sub-resources never receive homepage HTML",
+  "check": "offline fetch(/no-such-image.png) fails as a network error (no HTML substituted)",
+  "ok": true,
+  "detail": "{'ok': False, 'err': 'TypeError: Failed to fetch'}"
+ },
+ {
+  "scenario": "6. Failed sub-resources never receive homepage HTML",
+  "check": "offline fetch(/i18n-seo/zz.json) fails as a network error (no HTML substituted)",
+  "ok": true,
+  "detail": "{'ok': False, 'err': 'TypeError: Failed to fetch'}"
+ },
+ {
+  "scenario": "6. Failed sub-resources never receive homepage HTML",
+  "check": "offline fetch(/search-index/pairs/nope.json?v=x) fails as a network error (no HTML substituted)",
+  "ok": true,
+  "detail": "{'ok': False, 'err': 'TypeError: Failed to fetch'}"
+ },
+ {
+  "scenario": "6. Failed sub-resources never receive homepage HTML",
+  "check": "offline fetch(/rates-missing.json) fails as a network error (no HTML substituted)",
+  "ok": true,
+  "detail": "{'ok': False, 'err': 'TypeError: Failed to fetch'}"
+ },
+ {
+  "scenario": "6. Failed sub-resources never receive homepage HTML",
+  "check": "offline <script src> to an uncached file errors (not executed as HTML)",
+  "ok": true,
+  "detail": "error"
+ },
+ {
+  "scenario": "6. Failed sub-resources never receive homepage HTML",
+  "check": "offline <link rel=stylesheet> to an uncached file errors",
+  "ok": true,
+  "detail": "error"
+ },
+ {
+  "scenario": "6. Failed sub-resources never receive homepage HTML",
+  "check": "cached CSS still served with a CSS body",
+  "ok": true,
+  "detail": "[True, 'text/css', ':root{color-scheme:light;--bg:']"
+ },
+ {
+  "scenario": "6. Failed sub-resources never receive homepage HTML",
+  "check": "cached search-index manifest served as JSON",
+  "ok": true,
+  "detail": "[True, 1]"
+ },
+ {
+  "scenario": "6. Failed sub-resources never receive homepage HTML",
+  "check": "online: a missing sub-resource keeps its real 404 (not cached, not rewritten)",
+  "ok": true,
+  "detail": "[404, 'text/html; charset=utf-8']"
+ },
+ {
+  "scenario": "7. Host that 308-redirects /index.html and *.html (redirected responses must not be cached as-is)",
+  "check": "installs on a redirecting host",
+  "ok": true,
+  "detail": "['universal-converter-v27']"
+ },
+ {
+  "scenario": "7. Host that 308-redirects /index.html and *.html (redirected responses must not be cached as-is)",
+  "check": "'/' and '/index.html' both cached",
+  "ok": true,
+  "detail": ""
+ },
+ {
+  "scenario": "7. Host that 308-redirects /index.html and *.html (redirected responses must not be cached as-is)",
+  "check": "no cached entry is a redirected response",
+  "ok": true,
+  "detail": "{'/': False, '/index.html': False, '/about.html': False, '/offline.html': False, '/guides.html': False}"
+ },
+ {
+  "scenario": "7. Host that 308-redirects /index.html and *.html (redirected responses must not be cached as-is)",
+  "check": "offline navigation to a cached .html page works (would error if a redirected response had been cached)",
+  "ok": true,
+  "detail": "(200, 'About Universal Converter - Free Online Unit Converter')"
+ },
+ {
+  "scenario": "7. Host that 308-redirects /index.html and *.html (redirected responses must not be cached as-is)",
+  "check": "offline /index.html serves the homepage converter",
+  "ok": true,
+  "detail": ""
+ },
+ {
+  "scenario": "7. Host that 308-redirects /index.html and *.html (redirected responses must not be cached as-is)",
+  "check": "offline '/' converter works",
+  "ok": true,
+  "detail": ""
+ },
+ {
+  "scenario": "8. Install resilience: optional failures must not block installation",
+  "check": "[optional page returns 404 (/sitemap.html)] service worker still installs and activates",
+  "ok": true,
+  "detail": "['universal-converter-v27']"
+ },
+ {
+  "scenario": "8. Install resilience: optional failures must not block installation",
+  "check": "[optional page returns 404 (/sitemap.html)] homepage + core assets cached",
+  "ok": true,
+  "detail": ""
+ },
+ {
+  "scenario": "8. Install resilience: optional failures must not block installation",
+  "check": "[optional page returns 404 (/sitemap.html)] homepage converter works offline",
+  "ok": true,
+  "detail": ""
+ },
+ {
+  "scenario": "8. Install resilience: optional failures must not block installation",
+  "check": "[optional page returns 500 (/guides.html)] service worker still installs and activates",
+  "ok": true,
+  "detail": "['universal-converter-v27']"
+ },
+ {
+  "scenario": "8. Install resilience: optional failures must not block installation",
+  "check": "[optional page returns 500 (/guides.html)] homepage + core assets cached",
+  "ok": true,
+  "detail": ""
+ },
+ {
+  "scenario": "8. Install resilience: optional failures must not block installation",
+  "check": "[optional page returns 500 (/guides.html)] homepage converter works offline",
+  "ok": true,
+  "detail": ""
+ },
+ {
+  "scenario": "8. Install resilience: optional failures must not block installation",
+  "check": "[analytics script missing (/google-analytics.js)] service worker still installs and activates",
+  "ok": true,
+  "detail": "['universal-converter-v27']"
+ },
+ {
+  "scenario": "8. Install resilience: optional failures must not block installation",
+  "check": "[analytics script missing (/google-analytics.js)] homepage + core assets cached",
+  "ok": true,
+  "detail": ""
+ },
+ {
+  "scenario": "8. Install resilience: optional failures must not block installation",
+  "check": "[analytics script missing (/google-analytics.js)] homepage converter works offline",
+  "ok": true,
+  "detail": ""
+ },
+ {
+  "scenario": "8. Install resilience: optional failures must not block installation",
+  "check": "[/rates.json is not JSON] service worker still installs and activates",
+  "ok": true,
+  "detail": "['universal-converter-v27']"
+ },
+ {
+  "scenario": "8. Install resilience: optional failures must not block installation",
+  "check": "[/rates.json is not JSON] homepage + core assets cached",
+  "ok": true,
+  "detail": ""
+ },
+ {
+  "scenario": "8. Install resilience: optional failures must not block installation",
+  "check": "[/rates.json is not JSON] invalid/missing snapshot is NOT cached",
+  "ok": true,
+  "detail": "[]"
+ },
+ {
+  "scenario": "8. Install resilience: optional failures must not block installation",
+  "check": "[/rates.json is not JSON] homepage converter works offline",
+  "ok": true,
+  "detail": ""
+ },
+ {
+  "scenario": "8. Install resilience: optional failures must not block installation",
+  "check": "[/rates.json has no rates] service worker still installs and activates",
+  "ok": true,
+  "detail": "['universal-converter-v27']"
+ },
+ {
+  "scenario": "8. Install resilience: optional failures must not block installation",
+  "check": "[/rates.json has no rates] homepage + core assets cached",
+  "ok": true,
+  "detail": ""
+ },
+ {
+  "scenario": "8. Install resilience: optional failures must not block installation",
+  "check": "[/rates.json has no rates] invalid/missing snapshot is NOT cached",
+  "ok": true,
+  "detail": "[]"
+ },
+ {
+  "scenario": "8. Install resilience: optional failures must not block installation",
+  "check": "[/rates.json has no rates] homepage converter works offline",
+  "ok": true,
+  "detail": ""
+ },
+ {
+  "scenario": "8. Install resilience: optional failures must not block installation",
+  "check": "[/rates.json has non-positive rate] service worker still installs and activates",
+  "ok": true,
+  "detail": "['universal-converter-v27']"
+ },
+ {
+  "scenario": "8. Install resilience: optional failures must not block installation",
+  "check": "[/rates.json has non-positive rate] homepage + core assets cached",
+  "ok": true,
+  "detail": ""
+ },
+ {
+  "scenario": "8. Install resilience: optional failures must not block installation",
+  "check": "[/rates.json has non-positive rate] invalid/missing snapshot is NOT cached",
+  "ok": true,
+  "detail": "[]"
+ },
+ {
+  "scenario": "8. Install resilience: optional failures must not block installation",
+  "check": "[/rates.json has non-positive rate] homepage converter works offline",
+  "ok": true,
+  "detail": ""
+ },
+ {
+  "scenario": "8. Install resilience: optional failures must not block installation",
+  "check": "[/rates.json missing] service worker still installs and activates",
+  "ok": true,
+  "detail": "['universal-converter-v27']"
+ },
+ {
+  "scenario": "8. Install resilience: optional failures must not block installation",
+  "check": "[/rates.json missing] homepage + core assets cached",
+  "ok": true,
+  "detail": ""
+ },
+ {
+  "scenario": "8. Install resilience: optional failures must not block installation",
+  "check": "[/rates.json missing] invalid/missing snapshot is NOT cached",
+  "ok": true,
+  "detail": "[]"
+ },
+ {
+  "scenario": "8. Install resilience: optional failures must not block installation",
+  "check": "[/rates.json missing] homepage converter works offline",
+  "ok": true,
+  "detail": ""
+ },
+ {
+  "scenario": "8. Install resilience: optional failures must not block installation",
+  "check": "[search-index manifest missing] service worker still installs and activates",
+  "ok": true,
+  "detail": "['universal-converter-v27']"
+ },
+ {
+  "scenario": "8. Install resilience: optional failures must not block installation",
+  "check": "[search-index manifest missing] homepage + core assets cached",
+  "ok": true,
+  "detail": ""
+ },
+ {
+  "scenario": "8. Install resilience: optional failures must not block installation",
+  "check": "[search-index manifest missing] homepage converter works offline",
+  "ok": true,
+  "detail": ""
+ },
+ {
+  "scenario": "8. Install resilience: optional failures must not block installation",
+  "check": "[one search-index shard missing] service worker still installs and activates",
+  "ok": true,
+  "detail": "['universal-converter-v27']"
+ },
+ {
+  "scenario": "8. Install resilience: optional failures must not block installation",
+  "check": "[one search-index shard missing] homepage + core assets cached",
+  "ok": true,
+  "detail": ""
+ },
+ {
+  "scenario": "8. Install resilience: optional failures must not block installation",
+  "check": "[one search-index shard missing] homepage converter works offline",
+  "ok": true,
+  "detail": ""
+ },
+ {
+  "scenario": "8. Install resilience: optional failures must not block installation",
+  "check": "a missing CORE asset aborts installation (no active worker, no partial cache serving)",
+  "ok": true,
+  "detail": "(False, ['universal-converter-v27'])"
+ },
+ {
+  "scenario": "8. Install resilience: optional failures must not block installation",
+  "check": "no v27 cache left claiming to be complete",
+  "ok": true,
+  "detail": "['universal-converter-v27']"
+ },
+ {
+  "scenario": "9. Upgrade from the deployed service-worker v19 to v23",
+  "check": "fixture really is v19",
+  "ok": true,
+  "detail": ""
+ },
+ {
+  "scenario": "9. Upgrade from the deployed service-worker v19 to v23",
+  "check": "v19 installed: cache universal-converter-v19",
+  "ok": true,
+  "detail": "['universal-converter-v19']"
+ },
+ {
+  "scenario": "9. Upgrade from the deployed service-worker v19 to v23",
+  "check": "[v19 evidence] /rates.json was NOT precached",
+  "ok": true,
+  "detail": ""
+ },
+ {
+  "scenario": "9. Upgrade from the deployed service-worker v19 to v23",
+  "check": "[v19 evidence] search-index units/pages NOT precached",
+  "ok": true,
+  "detail": ""
+ },
+ {
+  "scenario": "9. Upgrade from the deployed service-worker v19 to v23",
+  "check": "[v19 evidence] no offline indicator element",
+  "ok": true,
+  "detail": ""
+ },
+ {
+  "scenario": "9. Upgrade from the deployed service-worker v19 to v23",
+  "check": "[v19 evidence] uncached URL offline showed offline.html with no converter",
+  "ok": true,
+  "detail": "http://localhost:8765/never/cached/"
+ },
+ {
+  "scenario": "9. Upgrade from the deployed service-worker v19 to v23",
+  "check": "update: v23 activated and the v19 cache was removed",
+  "ok": true,
+  "detail": "['universal-converter-v23']"
+ },
+ {
+  "scenario": "9. Upgrade from the deployed service-worker v19 to v23",
+  "check": "update: open page not reloaded, inputs untouched",
+  "ok": true,
+  "detail": ""
+ },
+ {
+  "scenario": "9. Upgrade from the deployed service-worker v19 to v23",
+  "check": "update: v23 cache is complete (rates + search index + shell)",
+  "ok": true,
+  "detail": "86"
+ },
+ {
+  "scenario": "9. Upgrade from the deployed service-worker v19 to v23",
+  "check": "update: converter keeps working in the old page during the switch (2 A @ 208 V = 416 W)",
+  "ok": true,
+  "detail": "416"
+ },
+ {
+  "scenario": "9. Upgrade from the deployed service-worker v19 to v23",
+  "check": "after upgrade + offline refresh: v23 app.js active (indicator present and shows offline)",
+  "ok": true,
+  "detail": ""
+ },
+ {
+  "scenario": "9. Upgrade from the deployed service-worker v19 to v23",
+  "check": "after upgrade + offline refresh: converter works",
+  "ok": true,
+  "detail": ""
+ },
+ {
+  "scenario": "9. Upgrade from the deployed service-worker v19 to v23",
+  "check": "after upgrade: uncached URL offline now lands on the cached homepage converter",
+  "ok": true,
+  "detail": "http://localhost:8765/"
+ },
+ {
+  "scenario": "9. Upgrade from the deployed service-worker v19 to v23",
+  "check": "after upgrade: global search works offline on a cold engine (search index precached)",
+  "ok": true,
+  "detail": "PSI to Bars Popular Popular \u2022 psi \u2192 bar @ psi-to-bar/ || PSI to Bars Engineering Engineering \u2022 psi \u2192 bar @ engineering-c"
+ },
+ {
+  "scenario": "9. Upgrade from the deployed service-worker v19 to v23",
+  "check": "failed v23 install (core asset 503): v19 and its cache stay active, nothing half-installed",
+  "ok": true,
+  "detail": "['universal-converter-v19']"
+ },
+ {
+  "scenario": "9. Upgrade from the deployed service-worker v19 to v23",
+  "check": "v19 still serves the homepage offline after the failed upgrade",
+  "ok": true,
+  "detail": ""
+ },
+ {
+  "scenario": "10. Offline and connection-restored indicator in all 14 languages",
+  "check": "expectation table covers exactly the 14 supported languages",
+  "ok": true,
+  "detail": "['en', 'es', 'fr', 'de', 'pt', 'it', 'ar', 'zh', 'ja', 'ko', 'hi', 'tr', 'id', 'so']"
+ },
+ {
+  "scenario": "10. Offline and connection-restored indicator in all 14 languages",
+  "check": "14 distinct offline texts and 14 distinct restored texts",
+  "ok": true,
+  "detail": ""
+ },
+ {
+  "scenario": "10. Offline and connection-restored indicator in all 14 languages",
+  "check": "every non-English text differs from English",
+  "ok": true,
+  "detail": ""
+ },
+ {
+  "scenario": "10. Offline and connection-restored indicator in all 14 languages",
+  "check": "the app's own language menu lists the same 14 languages",
+  "ok": true,
+  "detail": "['en', 'es', 'fr', 'de', 'pt', 'it', 'ar', 'zh', 'ja', 'ko', 'hi', 'tr', 'id', 'so']"
+ },
+ {
+  "scenario": "10. Offline and connection-restored indicator in all 14 languages",
+  "check": "[en] online: indicator is empty",
+  "ok": true,
+  "detail": ""
+ },
+ {
+  "scenario": "10. Offline and connection-restored indicator in all 14 languages",
+  "check": "[en] outage (page open): offline message in en",
+  "ok": true,
+  "detail": "Offline mode: conversions still work"
+ },
+ {
+  "scenario": "10. Offline and connection-restored indicator in all 14 languages",
+  "check": "[en] <html lang> / dir follow the language",
+  "ok": true,
+  "detail": ""
+ },
+ {
+  "scenario": "10. Offline and connection-restored indicator in all 14 languages",
+  "check": "[en] badge: shared data-i18n path, role=status, aria-live=polite, not focusable, ignores pointer events",
+  "ok": true,
+  "detail": "['messages.offlineIndicator', 'status', 'polite', -1, 'none']"
+ },
+ {
+  "scenario": "10. Offline and connection-restored indicator in all 14 languages",
+  "check": "[en] offline refresh: selected language kept and offline message still in en",
+  "ok": true,
+  "detail": "('Offline mode: conversions still work', 'en')"
+ },
+ {
+  "scenario": "10. Offline and connection-restored indicator in all 14 languages",
+  "check": "[en] converter works offline in this language",
+  "ok": true,
+  "detail": ""
+ },
+ {
+  "scenario": "10. Offline and connection-restored indicator in all 14 languages",
+  "check": "[en] connection restored: restored message in en",
+  "ok": true,
+  "detail": "Back online"
+ },
+ {
+  "scenario": "10. Offline and connection-restored indicator in all 14 languages",
+  "check": "[en] restored: page not reloaded and language unchanged",
+  "ok": true,
+  "detail": ""
+ },
+ {
+  "scenario": "10. Offline and connection-restored indicator in all 14 languages",
+  "check": "[en] restored message clears itself",
+  "ok": true,
+  "detail": ""
+ },
+ {
+  "scenario": "10. Offline and connection-restored indicator in all 14 languages",
+  "check": "[es] online: indicator is empty",
+  "ok": true,
+  "detail": ""
+ },
+ {
+  "scenario": "10. Offline and connection-restored indicator in all 14 languages",
+  "check": "[es] outage (page open): offline message in es",
+  "ok": true,
+  "detail": "Sin conexi\u00f3n: las conversiones siguen funcionando"
+ },
+ {
+  "scenario": "10. Offline and connection-restored indicator in all 14 languages",
+  "check": "[es] <html lang> / dir follow the language",
+  "ok": true,
+  "detail": ""
+ },
+ {
+  "scenario": "10. Offline and connection-restored indicator in all 14 languages",
+  "check": "[es] badge: shared data-i18n path, role=status, aria-live=polite, not focusable, ignores pointer events",
+  "ok": true,
+  "detail": "['messages.offlineIndicator', 'status', 'polite', -1, 'none']"
+ },
+ {
+  "scenario": "10. Offline and connection-restored indicator in all 14 languages",
+  "check": "[es] offline refresh: selected language kept and offline message still in es",
+  "ok": true,
+  "detail": "('Sin conexi\u00f3n: las conversiones siguen funcionando', 'es')"
+ },
+ {
+  "scenario": "10. Offline and connection-restored indicator in all 14 languages",
+  "check": "[es] converter works offline in this language",
+  "ok": true,
+  "detail": ""
+ },
+ {
+  "scenario": "10. Offline and connection-restored indicator in all 14 languages",
+  "check": "[es] connection restored: restored message in es",
+  "ok": true,
+  "detail": "Conexi\u00f3n restablecida"
+ },
+ {
+  "scenario": "10. Offline and connection-restored indicator in all 14 languages",
+  "check": "[es] restored: page not reloaded and language unchanged",
+  "ok": true,
+  "detail": ""
+ },
+ {
+  "scenario": "10. Offline and connection-restored indicator in all 14 languages",
+  "check": "[es] restored message clears itself",
+  "ok": true,
+  "detail": ""
+ },
+ {
+  "scenario": "10. Offline and connection-restored indicator in all 14 languages",
+  "check": "[fr] online: indicator is empty",
+  "ok": true,
+  "detail": ""
+ },
+ {
+  "scenario": "10. Offline and connection-restored indicator in all 14 languages",
+  "check": "[fr] outage (page open): offline message in fr",
+  "ok": true,
+  "detail": "Hors ligne : les conversions fonctionnent toujours"
+ },
+ {
+  "scenario": "10. Offline and connection-restored indicator in all 14 languages",
+  "check": "[fr] <html lang> / dir follow the language",
+  "ok": true,
+  "detail": ""
+ },
+ {
+  "scenario": "10. Offline and connection-restored indicator in all 14 languages",
+  "check": "[fr] badge: shared data-i18n path, role=status, aria-live=polite, not focusable, ignores pointer events",
+  "ok": true,
+  "detail": "['messages.offlineIndicator', 'status', 'polite', -1, 'none']"
+ },
+ {
+  "scenario": "10. Offline and connection-restored indicator in all 14 languages",
+  "check": "[fr] offline refresh: selected language kept and offline message still in fr",
+  "ok": true,
+  "detail": "('Hors ligne : les conversions fonctionnent toujours', 'fr')"
+ },
+ {
+  "scenario": "10. Offline and connection-restored indicator in all 14 languages",
+  "check": "[fr] converter works offline in this language",
+  "ok": true,
+  "detail": ""
+ },
+ {
+  "scenario": "10. Offline and connection-restored indicator in all 14 languages",
+  "check": "[fr] connection restored: restored message in fr",
+  "ok": true,
+  "detail": "De nouveau en ligne"
+ },
+ {
+  "scenario": "10. Offline and connection-restored indicator in all 14 languages",
+  "check": "[fr] restored: page not reloaded and language unchanged",
+  "ok": true,
+  "detail": ""
+ },
+ {
+  "scenario": "10. Offline and connection-restored indicator in all 14 languages",
+  "check": "[fr] restored message clears itself",
+  "ok": true,
+  "detail": ""
+ },
+ {
+  "scenario": "10. Offline and connection-restored indicator in all 14 languages",
+  "check": "[de] online: indicator is empty",
+  "ok": true,
+  "detail": ""
+ },
+ {
+  "scenario": "10. Offline and connection-restored indicator in all 14 languages",
+  "check": "[de] outage (page open): offline message in de",
+  "ok": true,
+  "detail": "Offline: Umrechnungen funktionieren weiterhin"
+ },
+ {
+  "scenario": "10. Offline and connection-restored indicator in all 14 languages",
+  "check": "[de] <html lang> / dir follow the language",
+  "ok": true,
+  "detail": ""
+ },
+ {
+  "scenario": "10. Offline and connection-restored indicator in all 14 languages",
+  "check": "[de] badge: shared data-i18n path, role=status, aria-live=polite, not focusable, ignores pointer events",
+  "ok": true,
+  "detail": "['messages.offlineIndicator', 'status', 'polite', -1, 'none']"
+ },
+ {
+  "scenario": "10. Offline and connection-restored indicator in all 14 languages",
+  "check": "[de] offline refresh: selected language kept and offline message still in de",
+  "ok": true,
+  "detail": "('Offline: Umrechnungen funktionieren weiterhin', 'de')"
+ },
+ {
+  "scenario": "10. Offline and connection-restored indicator in all 14 languages",
+  "check": "[de] converter works offline in this language",
+  "ok": true,
+  "detail": ""
+ },
+ {
+  "scenario": "10. Offline and connection-restored indicator in all 14 languages",
+  "check": "[de] connection restored: restored message in de",
+  "ok": true,
+  "detail": "Wieder online"
+ },
+ {
+  "scenario": "10. Offline and connection-restored indicator in all 14 languages",
+  "check": "[de] restored: page not reloaded and language unchanged",
+  "ok": true,
+  "detail": ""
+ },
+ {
+  "scenario": "10. Offline and connection-restored indicator in all 14 languages",
+  "check": "[de] restored message clears itself",
+  "ok": true,
+  "detail": ""
+ },
+ {
+  "scenario": "10. Offline and connection-restored indicator in all 14 languages",
+  "check": "[pt] online: indicator is empty",
+  "ok": true,
+  "detail": ""
+ },
+ {
+  "scenario": "10. Offline and connection-restored indicator in all 14 languages",
+  "check": "[pt] outage (page open): offline message in pt",
+  "ok": true,
+  "detail": "Sem conex\u00e3o: as convers\u00f5es continuam funcionando"
+ },
+ {
+  "scenario": "10. Offline and connection-restored indicator in all 14 languages",
+  "check": "[pt] <html lang> / dir follow the language",
+  "ok": true,
+  "detail": ""
+ },
+ {
+  "scenario": "10. Offline and connection-restored indicator in all 14 languages",
+  "check": "[pt] badge: shared data-i18n path, role=status, aria-live=polite, not focusable, ignores pointer events",
+  "ok": true,
+  "detail": "['messages.offlineIndicator', 'status', 'polite', -1, 'none']"
+ },
+ {
+  "scenario": "10. Offline and connection-restored indicator in all 14 languages",
+  "check": "[pt] offline refresh: selected language kept and offline message still in pt",
+  "ok": true,
+  "detail": "('Sem conex\u00e3o: as convers\u00f5es continuam funcionando', 'pt')"
+ },
+ {
+  "scenario": "10. Offline and connection-restored indicator in all 14 languages",
+  "check": "[pt] converter works offline in this language",
+  "ok": true,
+  "detail": ""
+ },
+ {
+  "scenario": "10. Offline and connection-restored indicator in all 14 languages",
+  "check": "[pt] connection restored: restored message in pt",
+  "ok": true,
+  "detail": "De volta online"
+ },
+ {
+  "scenario": "10. Offline and connection-restored indicator in all 14 languages",
+  "check": "[pt] restored: page not reloaded and language unchanged",
+  "ok": true,
+  "detail": ""
+ },
+ {
+  "scenario": "10. Offline and connection-restored indicator in all 14 languages",
+  "check": "[pt] restored message clears itself",
+  "ok": true,
+  "detail": ""
+ },
+ {
+  "scenario": "10. Offline and connection-restored indicator in all 14 languages",
+  "check": "[it] online: indicator is empty",
+  "ok": true,
+  "detail": ""
+ },
+ {
+  "scenario": "10. Offline and connection-restored indicator in all 14 languages",
+  "check": "[it] outage (page open): offline message in it",
+  "ok": true,
+  "detail": "Offline: le conversioni funzionano ancora"
+ },
+ {
+  "scenario": "10. Offline and connection-restored indicator in all 14 languages",
+  "check": "[it] <html lang> / dir follow the language",
+  "ok": true,
+  "detail": ""
+ },
+ {
+  "scenario": "10. Offline and connection-restored indicator in all 14 languages",
+  "check": "[it] badge: shared data-i18n path, role=status, aria-live=polite, not focusable, ignores pointer events",
+  "ok": true,
+  "detail": "['messages.offlineIndicator', 'status', 'polite', -1, 'none']"
+ },
+ {
+  "scenario": "10. Offline and connection-restored indicator in all 14 languages",
+  "check": "[it] offline refresh: selected language kept and offline message still in it",
+  "ok": true,
+  "detail": "('Offline: le conversioni funzionano ancora', 'it')"
+ },
+ {
+  "scenario": "10. Offline and connection-restored indicator in all 14 languages",
+  "check": "[it] converter works offline in this language",
+  "ok": true,
+  "detail": ""
+ },
+ {
+  "scenario": "10. Offline and connection-restored indicator in all 14 languages",
+  "check": "[it] connection restored: restored message in it",
+  "ok": true,
+  "detail": "Di nuovo online"
+ },
+ {
+  "scenario": "10. Offline and connection-restored indicator in all 14 languages",
+  "check": "[it] restored: page not reloaded and language unchanged",
+  "ok": true,
+  "detail": ""
+ },
+ {
+  "scenario": "10. Offline and connection-restored indicator in all 14 languages",
+  "check": "[it] restored message clears itself",
+  "ok": true,
+  "detail": ""
+ },
+ {
+  "scenario": "10. Offline and connection-restored indicator in all 14 languages",
+  "check": "[ar] online: indicator is empty",
+  "ok": true,
+  "detail": ""
+ },
+ {
+  "scenario": "10. Offline and connection-restored indicator in all 14 languages",
+  "check": "[ar] outage (page open): offline message in ar",
+  "ok": true,
+  "detail": "\u063a\u064a\u0631 \u0645\u062a\u0635\u0644: \u0627\u0644\u062a\u062d\u0648\u064a\u0644\u0627\u062a \u0644\u0627 \u062a\u0632\u0627\u0644 \u062a\u0639\u0645\u0644"
+ },
+ {
+  "scenario": "10. Offline and connection-restored indicator in all 14 languages",
+  "check": "[ar] <html lang> / dir follow the language",
+  "ok": true,
+  "detail": ""
+ },
+ {
+  "scenario": "10. Offline and connection-restored indicator in all 14 languages",
+  "check": "[ar] badge: shared data-i18n path, role=status, aria-live=polite, not focusable, ignores pointer events",
+  "ok": true,
+  "detail": "['messages.offlineIndicator', 'status', 'polite', -1, 'none']"
+ },
+ {
+  "scenario": "10. Offline and connection-restored indicator in all 14 languages",
+  "check": "[ar] offline refresh: selected language kept and offline message still in ar",
+  "ok": true,
+  "detail": "('\u063a\u064a\u0631 \u0645\u062a\u0635\u0644: \u0627\u0644\u062a\u062d\u0648\u064a\u0644\u0627\u062a \u0644\u0627 \u062a\u0632\u0627\u0644 \u062a\u0639\u0645\u0644', 'ar')"
+ },
+ {
+  "scenario": "10. Offline and connection-restored indicator in all 14 languages",
+  "check": "[ar] converter works offline in this language",
+  "ok": true,
+  "detail": ""
+ },
+ {
+  "scenario": "10. Offline and connection-restored indicator in all 14 languages",
+  "check": "[ar] connection restored: restored message in ar",
+  "ok": true,
+  "detail": "\u0639\u0627\u062f \u0627\u0644\u0627\u062a\u0635\u0627\u0644 \u0628\u0627\u0644\u0625\u0646\u062a\u0631\u0646\u062a"
+ },
+ {
+  "scenario": "10. Offline and connection-restored indicator in all 14 languages",
+  "check": "[ar] restored: page not reloaded and language unchanged",
+  "ok": true,
+  "detail": ""
+ },
+ {
+  "scenario": "10. Offline and connection-restored indicator in all 14 languages",
+  "check": "[ar] restored message clears itself",
+  "ok": true,
+  "detail": ""
+ },
+ {
+  "scenario": "10. Offline and connection-restored indicator in all 14 languages",
+  "check": "[zh] online: indicator is empty",
+  "ok": true,
+  "detail": ""
+ },
+ {
+  "scenario": "10. Offline and connection-restored indicator in all 14 languages",
+  "check": "[zh] outage (page open): offline message in zh",
+  "ok": true,
+  "detail": "\u79bb\u7ebf\u6a21\u5f0f\uff1a\u6362\u7b97\u529f\u80fd\u4ecd\u53ef\u4f7f\u7528"
+ },
+ {
+  "scenario": "10. Offline and connection-restored indicator in all 14 languages",
+  "check": "[zh] <html lang> / dir follow the language",
+  "ok": true,
+  "detail": ""
+ },
+ {
+  "scenario": "10. Offline and connection-restored indicator in all 14 languages",
+  "check": "[zh] badge: shared data-i18n path, role=status, aria-live=polite, not focusable, ignores pointer events",
+  "ok": true,
+  "detail": "['messages.offlineIndicator', 'status', 'polite', -1, 'none']"
+ },
+ {
+  "scenario": "10. Offline and connection-restored indicator in all 14 languages",
+  "check": "[zh] offline refresh: selected language kept and offline message still in zh",
+  "ok": true,
+  "detail": "('\u79bb\u7ebf\u6a21\u5f0f\uff1a\u6362\u7b97\u529f\u80fd\u4ecd\u53ef\u4f7f\u7528', 'zh')"
+ },
+ {
+  "scenario": "10. Offline and connection-restored indicator in all 14 languages",
+  "check": "[zh] converter works offline in this language",
+  "ok": true,
+  "detail": ""
+ },
+ {
+  "scenario": "10. Offline and connection-restored indicator in all 14 languages",
+  "check": "[zh] connection restored: restored message in zh",
+  "ok": true,
+  "detail": "\u5df2\u6062\u590d\u5728\u7ebf"
+ },
+ {
+  "scenario": "10. Offline and connection-restored indicator in all 14 languages",
+  "check": "[zh] restored: page not reloaded and language unchanged",
+  "ok": true,
+  "detail": ""
+ },
+ {
+  "scenario": "10. Offline and connection-restored indicator in all 14 languages",
+  "check": "[zh] restored message clears itself",
+  "ok": true,
+  "detail": ""
+ },
+ {
+  "scenario": "10. Offline and connection-restored indicator in all 14 languages",
+  "check": "[ja] online: indicator is empty",
+  "ok": true,
+  "detail": ""
+ },
+ {
+  "scenario": "10. Offline and connection-restored indicator in all 14 languages",
+  "check": "[ja] outage (page open): offline message in ja",
+  "ok": true,
+  "detail": "\u30aa\u30d5\u30e9\u30a4\u30f3\u30e2\u30fc\u30c9\uff1a\u5909\u63db\u306f\u5f15\u304d\u7d9a\u304d\u4f7f\u3048\u307e\u3059"
+ },
+ {
+  "scenario": "10. Offline and connection-restored indicator in all 14 languages",
+  "check": "[ja] <html lang> / dir follow the language",
+  "ok": true,
+  "detail": ""
+ },
+ {
+  "scenario": "10. Offline and connection-restored indicator in all 14 languages",
+  "check": "[ja] badge: shared data-i18n path, role=status, aria-live=polite, not focusable, ignores pointer events",
+  "ok": true,
+  "detail": "['messages.offlineIndicator', 'status', 'polite', -1, 'none']"
+ },
+ {
+  "scenario": "10. Offline and connection-restored indicator in all 14 languages",
+  "check": "[ja] offline refresh: selected language kept and offline message still in ja",
+  "ok": true,
+  "detail": "('\u30aa\u30d5\u30e9\u30a4\u30f3\u30e2\u30fc\u30c9\uff1a\u5909\u63db\u306f\u5f15\u304d\u7d9a\u304d\u4f7f\u3048\u307e\u3059', 'ja')"
+ },
+ {
+  "scenario": "10. Offline and connection-restored indicator in all 14 languages",
+  "check": "[ja] converter works offline in this language",
+  "ok": true,
+  "detail": ""
+ },
+ {
+  "scenario": "10. Offline and connection-restored indicator in all 14 languages",
+  "check": "[ja] connection restored: restored message in ja",
+  "ok": true,
+  "detail": "\u30aa\u30f3\u30e9\u30a4\u30f3\u306b\u623b\u308a\u307e\u3057\u305f"
+ },
+ {
+  "scenario": "10. Offline and connection-restored indicator in all 14 languages",
+  "check": "[ja] restored: page not reloaded and language unchanged",
+  "ok": true,
+  "detail": ""
+ },
+ {
+  "scenario": "10. Offline and connection-restored indicator in all 14 languages",
+  "check": "[ja] restored message clears itself",
+  "ok": true,
+  "detail": ""
+ },
+ {
+  "scenario": "10. Offline and connection-restored indicator in all 14 languages",
+  "check": "[ko] online: indicator is empty",
+  "ok": true,
+  "detail": ""
+ },
+ {
+  "scenario": "10. Offline and connection-restored indicator in all 14 languages",
+  "check": "[ko] outage (page open): offline message in ko",
+  "ok": true,
+  "detail": "\uc624\ud504\ub77c\uc778 \ubaa8\ub4dc: \ubcc0\ud658 \uae30\ub2a5\uc744 \uacc4\uc18d \uc0ac\uc6a9\ud560 \uc218 \uc788\uc2b5\ub2c8\ub2e4"
+ },
+ {
+  "scenario": "10. Offline and connection-restored indicator in all 14 languages",
+  "check": "[ko] <html lang> / dir follow the language",
+  "ok": true,
+  "detail": ""
+ },
+ {
+  "scenario": "10. Offline and connection-restored indicator in all 14 languages",
+  "check": "[ko] badge: shared data-i18n path, role=status, aria-live=polite, not focusable, ignores pointer events",
+  "ok": true,
+  "detail": "['messages.offlineIndicator', 'status', 'polite', -1, 'none']"
+ },
+ {
+  "scenario": "10. Offline and connection-restored indicator in all 14 languages",
+  "check": "[ko] offline refresh: selected language kept and offline message still in ko",
+  "ok": true,
+  "detail": "('\uc624\ud504\ub77c\uc778 \ubaa8\ub4dc: \ubcc0\ud658 \uae30\ub2a5\uc744 \uacc4\uc18d \uc0ac\uc6a9\ud560 \uc218 \uc788\uc2b5\ub2c8\ub2e4', 'ko')"
+ },
+ {
+  "scenario": "10. Offline and connection-restored indicator in all 14 languages",
+  "check": "[ko] converter works offline in this language",
+  "ok": true,
+  "detail": ""
+ },
+ {
+  "scenario": "10. Offline and connection-restored indicator in all 14 languages",
+  "check": "[ko] connection restored: restored message in ko",
+  "ok": true,
+  "detail": "\ub2e4\uc2dc \uc628\ub77c\uc778 \uc0c1\ud0dc\uc785\ub2c8\ub2e4"
+ },
+ {
+  "scenario": "10. Offline and connection-restored indicator in all 14 languages",
+  "check": "[ko] restored: page not reloaded and language unchanged",
+  "ok": true,
+  "detail": ""
+ },
+ {
+  "scenario": "10. Offline and connection-restored indicator in all 14 languages",
+  "check": "[ko] restored message clears itself",
+  "ok": true,
+  "detail": ""
+ },
+ {
+  "scenario": "10. Offline and connection-restored indicator in all 14 languages",
+  "check": "[hi] online: indicator is empty",
+  "ok": true,
+  "detail": ""
+ },
+ {
+  "scenario": "10. Offline and connection-restored indicator in all 14 languages",
+  "check": "[hi] outage (page open): offline message in hi",
+  "ok": true,
+  "detail": "\u0911\u092b\u093c\u0932\u093e\u0907\u0928 \u092e\u094b\u0921: \u0930\u0942\u092a\u093e\u0902\u0924\u0930\u0923 \u0905\u092d\u0940 \u092d\u0940 \u0915\u093e\u092e \u0915\u0930\u0924\u0947 \u0939\u0948\u0902"
+ },
+ {
+  "scenario": "10. Offline and connection-restored indicator in all 14 languages",
+  "check": "[hi] <html lang> / dir follow the language",
+  "ok": true,
+  "detail": ""
+ },
+ {
+  "scenario": "10. Offline and connection-restored indicator in all 14 languages",
+  "check": "[hi] badge: shared data-i18n path, role=status, aria-live=polite, not focusable, ignores pointer events",
+  "ok": true,
+  "detail": "['messages.offlineIndicator', 'status', 'polite', -1, 'none']"
+ },
+ {
+  "scenario": "10. Offline and connection-restored indicator in all 14 languages",
+  "check": "[hi] offline refresh: selected language kept and offline message still in hi",
+  "ok": true,
+  "detail": "('\u0911\u092b\u093c\u0932\u093e\u0907\u0928 \u092e\u094b\u0921: \u0930\u0942\u092a\u093e\u0902\u0924\u0930\u0923 \u0905\u092d\u0940 \u092d\u0940 \u0915\u093e\u092e \u0915\u0930\u0924\u0947 \u0939\u0948\u0902', 'hi')"
+ },
+ {
+  "scenario": "10. Offline and connection-restored indicator in all 14 languages",
+  "check": "[hi] converter works offline in this language",
+  "ok": true,
+  "detail": ""
+ },
+ {
+  "scenario": "10. Offline and connection-restored indicator in all 14 languages",
+  "check": "[hi] connection restored: restored message in hi",
+  "ok": true,
+  "detail": "\u092b\u093f\u0930 \u0938\u0947 \u0911\u0928\u0932\u093e\u0907\u0928"
+ },
+ {
+  "scenario": "10. Offline and connection-restored indicator in all 14 languages",
+  "check": "[hi] restored: page not reloaded and language unchanged",
+  "ok": true,
+  "detail": ""
+ },
+ {
+  "scenario": "10. Offline and connection-restored indicator in all 14 languages",
+  "check": "[hi] restored message clears itself",
+  "ok": true,
+  "detail": ""
+ },
+ {
+  "scenario": "10. Offline and connection-restored indicator in all 14 languages",
+  "check": "[tr] online: indicator is empty",
+  "ok": true,
+  "detail": ""
+ },
+ {
+  "scenario": "10. Offline and connection-restored indicator in all 14 languages",
+  "check": "[tr] outage (page open): offline message in tr",
+  "ok": true,
+  "detail": "\u00c7evrimd\u0131\u015f\u0131 mod: d\u00f6n\u00fc\u015f\u00fcmler \u00e7al\u0131\u015fmaya devam ediyor"
+ },
+ {
+  "scenario": "10. Offline and connection-restored indicator in all 14 languages",
+  "check": "[tr] <html lang> / dir follow the language",
+  "ok": true,
+  "detail": ""
+ },
+ {
+  "scenario": "10. Offline and connection-restored indicator in all 14 languages",
+  "check": "[tr] badge: shared data-i18n path, role=status, aria-live=polite, not focusable, ignores pointer events",
+  "ok": true,
+  "detail": "['messages.offlineIndicator', 'status', 'polite', -1, 'none']"
+ },
+ {
+  "scenario": "10. Offline and connection-restored indicator in all 14 languages",
+  "check": "[tr] offline refresh: selected language kept and offline message still in tr",
+  "ok": true,
+  "detail": "('\u00c7evrimd\u0131\u015f\u0131 mod: d\u00f6n\u00fc\u015f\u00fcmler \u00e7al\u0131\u015fmaya devam ediyor', 'tr')"
+ },
+ {
+  "scenario": "10. Offline and connection-restored indicator in all 14 languages",
+  "check": "[tr] converter works offline in this language",
+  "ok": true,
+  "detail": ""
+ },
+ {
+  "scenario": "10. Offline and connection-restored indicator in all 14 languages",
+  "check": "[tr] connection restored: restored message in tr",
+  "ok": true,
+  "detail": "Yeniden \u00e7evrimi\u00e7i"
+ },
+ {
+  "scenario": "10. Offline and connection-restored indicator in all 14 languages",
+  "check": "[tr] restored: page not reloaded and language unchanged",
+  "ok": true,
+  "detail": ""
+ },
+ {
+  "scenario": "10. Offline and connection-restored indicator in all 14 languages",
+  "check": "[tr] restored message clears itself",
+  "ok": true,
+  "detail": ""
+ },
+ {
+  "scenario": "10. Offline and connection-restored indicator in all 14 languages",
+  "check": "[id] online: indicator is empty",
+  "ok": true,
+  "detail": ""
+ },
+ {
+  "scenario": "10. Offline and connection-restored indicator in all 14 languages",
+  "check": "[id] outage (page open): offline message in id",
+  "ok": true,
+  "detail": "Mode offline: konversi tetap berfungsi"
+ },
+ {
+  "scenario": "10. Offline and connection-restored indicator in all 14 languages",
+  "check": "[id] <html lang> / dir follow the language",
+  "ok": true,
+  "detail": ""
+ },
+ {
+  "scenario": "10. Offline and connection-restored indicator in all 14 languages",
+  "check": "[id] badge: shared data-i18n path, role=status, aria-live=polite, not focusable, ignores pointer events",
+  "ok": true,
+  "detail": "['messages.offlineIndicator', 'status', 'polite', -1, 'none']"
+ },
+ {
+  "scenario": "10. Offline and connection-restored indicator in all 14 languages",
+  "check": "[id] offline refresh: selected language kept and offline message still in id",
+  "ok": true,
+  "detail": "('Mode offline: konversi tetap berfungsi', 'id')"
+ },
+ {
+  "scenario": "10. Offline and connection-restored indicator in all 14 languages",
+  "check": "[id] converter works offline in this language",
+  "ok": true,
+  "detail": ""
+ },
+ {
+  "scenario": "10. Offline and connection-restored indicator in all 14 languages",
+  "check": "[id] connection restored: restored message in id",
+  "ok": true,
+  "detail": "Kembali online"
+ },
+ {
+  "scenario": "10. Offline and connection-restored indicator in all 14 languages",
+  "check": "[id] restored: page not reloaded and language unchanged",
+  "ok": true,
+  "detail": ""
+ },
+ {
+  "scenario": "10. Offline and connection-restored indicator in all 14 languages",
+  "check": "[id] restored message clears itself",
+  "ok": true,
+  "detail": ""
+ },
+ {
+  "scenario": "10. Offline and connection-restored indicator in all 14 languages",
+  "check": "[so] online: indicator is empty",
+  "ok": true,
+  "detail": ""
+ },
+ {
+  "scenario": "10. Offline and connection-restored indicator in all 14 languages",
+  "check": "[so] outage (page open): offline message in so",
+  "ok": true,
+  "detail": "Internet la'aan: beddelaadaha wali way shaqeeyaan"
+ },
+ {
+  "scenario": "10. Offline and connection-restored indicator in all 14 languages",
+  "check": "[so] <html lang> / dir follow the language",
+  "ok": true,
+  "detail": ""
+ },
+ {
+  "scenario": "10. Offline and connection-restored indicator in all 14 languages",
+  "check": "[so] badge: shared data-i18n path, role=status, aria-live=polite, not focusable, ignores pointer events",
+  "ok": true,
+  "detail": "['messages.offlineIndicator', 'status', 'polite', -1, 'none']"
+ },
+ {
+  "scenario": "10. Offline and connection-restored indicator in all 14 languages",
+  "check": "[so] offline refresh: selected language kept and offline message still in so",
+  "ok": true,
+  "detail": "(\"Internet la'aan: beddelaadaha wali way shaqeeyaan\", 'so')"
+ },
+ {
+  "scenario": "10. Offline and connection-restored indicator in all 14 languages",
+  "check": "[so] converter works offline in this language",
+  "ok": true,
+  "detail": ""
+ },
+ {
+  "scenario": "10. Offline and connection-restored indicator in all 14 languages",
+  "check": "[so] connection restored: restored message in so",
+  "ok": true,
+  "detail": "Xiriirka internetka waa soo noqday"
+ },
+ {
+  "scenario": "10. Offline and connection-restored indicator in all 14 languages",
+  "check": "[so] restored: page not reloaded and language unchanged",
+  "ok": true,
+  "detail": ""
+ },
+ {
+  "scenario": "10. Offline and connection-restored indicator in all 14 languages",
+  "check": "[so] restored message clears itself",
+  "ok": true,
+  "detail": ""
+ },
+ {
+  "scenario": "10. Offline and connection-restored indicator in all 14 languages",
+  "check": "[en] language switched WHILE offline: badge re-translated immediately",
+  "ok": true,
+  "detail": "Offline mode: conversions still work"
+ },
+ {
+  "scenario": "10. Offline and connection-restored indicator in all 14 languages",
+  "check": "[en] badge fits a 390px screen and is anchored to the inline-start edge (right in Arabic RTL, left otherwise)",
+  "ok": true,
+  "detail": "{'left': 16, 'rightGap': 127.765625, 'fits': True, 'dir': 'ltr'}"
+ },
+ {
+  "scenario": "10. Offline and connection-restored indicator in all 14 languages",
+  "check": "[es] language switched WHILE offline: badge re-translated immediately",
+  "ok": true,
+  "detail": "Sin conexi\u00f3n: las conversiones siguen funcionando"
+ },
+ {
+  "scenario": "10. Offline and connection-restored indicator in all 14 languages",
+  "check": "[es] badge fits a 390px screen and is anchored to the inline-start edge (right in Arabic RTL, left otherwise)",
+  "ok": true,
+  "detail": "{'left': 16, 'rightGap': 36.140625, 'fits': True, 'dir': 'ltr'}"
+ },
+ {
+  "scenario": "10. Offline and connection-restored indicator in all 14 languages",
+  "check": "[fr] language switched WHILE offline: badge re-translated immediately",
+  "ok": true,
+  "detail": "Hors ligne : les conversions fonctionnent toujours"
+ },
+ {
+  "scenario": "10. Offline and connection-restored indicator in all 14 languages",
+  "check": "[fr] badge fits a 390px screen and is anchored to the inline-start edge (right in Arabic RTL, left otherwise)",
+  "ok": true,
+  "detail": "{'left': 16, 'rightGap': 42.390625, 'fits': True, 'dir': 'ltr'}"
+ },
+ {
+  "scenario": "10. Offline and connection-restored indicator in all 14 languages",
+  "check": "[de] language switched WHILE offline: badge re-translated immediately",
+  "ok": true,
+  "detail": "Offline: Umrechnungen funktionieren weiterhin"
+ },
+ {
+  "scenario": "10. Offline and connection-restored indicator in all 14 languages",
+  "check": "[de] badge fits a 390px screen and is anchored to the inline-start edge (right in Arabic RTL, left otherwise)",
+  "ok": true,
+  "detail": "{'left': 16, 'rightGap': 56.28125, 'fits': True, 'dir': 'ltr'}"
+ },
+ {
+  "scenario": "10. Offline and connection-restored indicator in all 14 languages",
+  "check": "[pt] language switched WHILE offline: badge re-translated immediately",
+  "ok": true,
+  "detail": "Sem conex\u00e3o: as convers\u00f5es continuam funcionando"
+ },
+ {
+  "scenario": "10. Offline and connection-restored indicator in all 14 languages",
+  "check": "[pt] badge fits a 390px screen and is anchored to the inline-start edge (right in Arabic RTL, left otherwise)",
+  "ok": true,
+  "detail": "{'left': 16, 'rightGap': 22.5625, 'fits': True, 'dir': 'ltr'}"
+ },
+ {
+  "scenario": "10. Offline and connection-restored indicator in all 14 languages",
+  "check": "[it] language switched WHILE offline: badge re-translated immediately",
+  "ok": true,
+  "detail": "Offline: le conversioni funzionano ancora"
+ },
+ {
+  "scenario": "10. Offline and connection-restored indicator in all 14 languages",
+  "check": "[it] badge fits a 390px screen and is anchored to the inline-start edge (right in Arabic RTL, left otherwise)",
+  "ok": true,
+  "detail": "{'left': 16, 'rightGap': 95.53125, 'fits': True, 'dir': 'ltr'}"
+ },
+ {
+  "scenario": "10. Offline and connection-restored indicator in all 14 languages",
+  "check": "[ar] language switched WHILE offline: badge re-translated immediately",
+  "ok": true,
+  "detail": "\u063a\u064a\u0631 \u0645\u062a\u0635\u0644: \u0627\u0644\u062a\u062d\u0648\u064a\u0644\u0627\u062a \u0644\u0627 \u062a\u0632\u0627\u0644 \u062a\u0639\u0645\u0644"
+ },
+ {
+  "scenario": "10. Offline and connection-restored indicator in all 14 languages",
+  "check": "[ar] badge fits a 390px screen and is anchored to the inline-start edge (right in Arabic RTL, left otherwise)",
+  "ok": true,
+  "detail": "{'left': 160.625, 'rightGap': 16, 'fits': True, 'dir': 'rtl'}"
+ },
+ {
+  "scenario": "10. Offline and connection-restored indicator in all 14 languages",
+  "check": "[zh] language switched WHILE offline: badge re-translated immediately",
+  "ok": true,
+  "detail": "\u79bb\u7ebf\u6a21\u5f0f\uff1a\u6362\u7b97\u529f\u80fd\u4ecd\u53ef\u4f7f\u7528"
+ },
+ {
+  "scenario": "10. Offline and connection-restored indicator in all 14 languages",
+  "check": "[zh] badge fits a 390px screen and is anchored to the inline-start edge (right in Arabic RTL, left otherwise)",
+  "ok": true,
+  "detail": "{'left': 16, 'rightGap': 171.59375, 'fits': True, 'dir': 'ltr'}"
+ },
+ {
+  "scenario": "10. Offline and connection-restored indicator in all 14 languages",
+  "check": "[ja] language switched WHILE offline: badge re-translated immediately",
+  "ok": true,
+  "detail": "\u30aa\u30d5\u30e9\u30a4\u30f3\u30e2\u30fc\u30c9\uff1a\u5909\u63db\u306f\u5f15\u304d\u7d9a\u304d\u4f7f\u3048\u307e\u3059"
+ },
+ {
+  "scenario": "10. Offline and connection-restored indicator in all 14 languages",
+  "check": "[ja] badge fits a 390px screen and is anchored to the inline-start edge (right in Arabic RTL, left otherwise)",
+  "ok": true,
+  "detail": "{'left': 16, 'rightGap': 76.40625, 'fits': True, 'dir': 'ltr'}"
+ },
+ {
+  "scenario": "10. Offline and connection-restored indicator in all 14 languages",
+  "check": "[ko] language switched WHILE offline: badge re-translated immediately",
+  "ok": true,
+  "detail": "\uc624\ud504\ub77c\uc778 \ubaa8\ub4dc: \ubcc0\ud658 \uae30\ub2a5\uc744 \uacc4\uc18d \uc0ac\uc6a9\ud560 \uc218 \uc788\uc2b5\ub2c8\ub2e4"
+ },
+ {
+  "scenario": "10. Offline and connection-restored indicator in all 14 languages",
+  "check": "[ko] badge fits a 390px screen and is anchored to the inline-start edge (right in Arabic RTL, left otherwise)",
+  "ok": true,
+  "detail": "{'left': 16, 'rightGap': 33.34375, 'fits': True, 'dir': 'ltr'}"
+ },
+ {
+  "scenario": "10. Offline and connection-restored indicator in all 14 languages",
+  "check": "[hi] language switched WHILE offline: badge re-translated immediately",
+  "ok": true,
+  "detail": "\u0911\u092b\u093c\u0932\u093e\u0907\u0928 \u092e\u094b\u0921: \u0930\u0942\u092a\u093e\u0902\u0924\u0930\u0923 \u0905\u092d\u0940 \u092d\u0940 \u0915\u093e\u092e \u0915\u0930\u0924\u0947 \u0939\u0948\u0902"
+ },
+ {
+  "scenario": "10. Offline and connection-restored indicator in all 14 languages",
+  "check": "[hi] badge fits a 390px screen and is anchored to the inline-start edge (right in Arabic RTL, left otherwise)",
+  "ok": true,
+  "detail": "{'left': 16, 'rightGap': 74.90625, 'fits': True, 'dir': 'ltr'}"
+ },
+ {
+  "scenario": "10. Offline and connection-restored indicator in all 14 languages",
+  "check": "[tr] language switched WHILE offline: badge re-translated immediately",
+  "ok": true,
+  "detail": "\u00c7evrimd\u0131\u015f\u0131 mod: d\u00f6n\u00fc\u015f\u00fcmler \u00e7al\u0131\u015fmaya devam ediyor"
+ },
+ {
+  "scenario": "10. Offline and connection-restored indicator in all 14 languages",
+  "check": "[tr] badge fits a 390px screen and is anchored to the inline-start edge (right in Arabic RTL, left otherwise)",
+  "ok": true,
+  "detail": "{'left': 16, 'rightGap': 20.046875, 'fits': True, 'dir': 'ltr'}"
+ },
+ {
+  "scenario": "10. Offline and connection-restored indicator in all 14 languages",
+  "check": "[id] language switched WHILE offline: badge re-translated immediately",
+  "ok": true,
+  "detail": "Mode offline: konversi tetap berfungsi"
+ },
+ {
+  "scenario": "10. Offline and connection-restored indicator in all 14 languages",
+  "check": "[id] badge fits a 390px screen and is anchored to the inline-start edge (right in Arabic RTL, left otherwise)",
+  "ok": true,
+  "detail": "{'left': 16, 'rightGap': 111.8125, 'fits': True, 'dir': 'ltr'}"
+ },
+ {
+  "scenario": "10. Offline and connection-restored indicator in all 14 languages",
+  "check": "[so] language switched WHILE offline: badge re-translated immediately",
+  "ok": true,
+  "detail": "Internet la'aan: beddelaadaha wali way shaqeeyaan"
+ },
+ {
+  "scenario": "10. Offline and connection-restored indicator in all 14 languages",
+  "check": "[so] badge fits a 390px screen and is anchored to the inline-start edge (right in Arabic RTL, left otherwise)",
+  "ok": true,
+  "detail": "{'left': 16, 'rightGap': 32.609375, 'fits': True, 'dir': 'ltr'}"
+ },
+ {
+  "scenario": "10. Offline and connection-restored indicator in all 14 languages",
+  "check": "language switched while 'back online' is showing: German restored message",
+  "ok": true,
+  "detail": "Wieder online"
+ },
+ {
+  "scenario": "10. Offline and connection-restored indicator in all 14 languages",
+  "check": "no uncaught page errors across all 14 languages",
+  "ok": true,
+  "detail": "[]"
+ },
+ {
+  "scenario": "11. Fresh install of historical v23 (with a control run of broken v22)",
+  "check": "historical worker fixture is named universal-converter-v23",
+  "ok": true,
+  "detail": ""
+ },
+ {
+  "scenario": "11. Fresh install of historical v23 (with a control run of broken v22)",
+  "check": "pinned v20 CORE_ASSETS is the expected 11-entry list",
+  "ok": true,
+  "detail": "['/', '/styles.css', '/app.js', '/search-engine.js', '/offline.html', '/logo.svg?v=2', '/logo-dark.svg?v=2', '/logo-icon.svg?v=2', '/logo-icon-dark.svg?v=2', '/favicon.svg?v=2', '/site.webmanifest?v=2']"
+ },
+ {
+  "scenario": "11. Fresh install of historical v23 (with a control run of broken v22)",
+  "check": "historical v23 CORE_ASSETS equals the v20 list, in order",
+  "ok": true,
+  "detail": "['/', '/styles.css', '/app.js', '/search-engine.js', '/offline.html', '/logo.svg?v=2', '/logo-dark.svg?v=2', '/logo-icon.svg?v=2', '/logo-icon-dark.svg?v=2', '/favicon.svg?v=2', '/site.webmanifest?v=2']"
+ },
+ {
+  "scenario": "11. Fresh install of historical v23 (with a control run of broken v22)",
+  "check": "[control: broken v22] pinned source uses undeclared CORE_ASSETS in install",
+  "ok": true,
+  "detail": "{'declaration_count': 0, 'install_references_CORE_ASSETS': True}"
+ },
+ {
+  "scenario": "11. Fresh install of historical v23 (with a control run of broken v22)",
+  "check": "[control: broken v22] failed install leaves no active worker, controller or cache",
+  "ok": true,
+  "detail": "{'settled': True, 'registration': {'active': None, 'installing': False, 'waiting': False}, 'controller': False, 'caches': []}"
+ },
+ {
+  "scenario": "11. Fresh install of historical v23 (with a control run of broken v22)",
+  "check": "fresh v23 worker is activated, nothing left installing or waiting",
+  "ok": true,
+  "detail": "{'active': 'activated', 'installing': False, 'waiting': False}"
+ },
+ {
+  "scenario": "11. Fresh install of historical v23 (with a control run of broken v22)",
+  "check": "fresh v23 worker controls the page",
+  "ok": true,
+  "detail": ""
+ },
+ {
+  "scenario": "11. Fresh install of historical v23 (with a control run of broken v22)",
+  "check": "fresh install: only the v23 cache exists",
+  "ok": true,
+  "detail": "['universal-converter-v23']"
+ },
+ {
+  "scenario": "11. Fresh install of historical v23 (with a control run of broken v22)",
+  "check": "fresh v23 cache holds required asset / with source bytes",
+  "ok": true,
+  "detail": "('1612d97f57c2daea8a5c63c5120c016b9226c947f68f7e90d5e4ca8f45a85790', '1612d97f57c2daea8a5c63c5120c016b9226c947f68f7e90d5e4ca8f45a85790')"
+ },
+ {
+  "scenario": "11. Fresh install of historical v23 (with a control run of broken v22)",
+  "check": "fresh v23 cache holds required asset /styles.css with source bytes",
+  "ok": true,
+  "detail": "('b878c603c347eb3e99f7b62ce05bcb51bb272dc0bb0993c3a3766b22ad0b9ad3', 'b878c603c347eb3e99f7b62ce05bcb51bb272dc0bb0993c3a3766b22ad0b9ad3')"
+ },
+ {
+  "scenario": "11. Fresh install of historical v23 (with a control run of broken v22)",
+  "check": "fresh v23 cache holds required asset /app.js with source bytes",
+  "ok": true,
+  "detail": "('ea1052d17d6ca7aa1d5fc260f4ee38c6860828ff108cbe4fc52399c1c3f5f271', 'ea1052d17d6ca7aa1d5fc260f4ee38c6860828ff108cbe4fc52399c1c3f5f271')"
+ },
+ {
+  "scenario": "11. Fresh install of historical v23 (with a control run of broken v22)",
+  "check": "fresh v23 cache holds required asset /search-engine.js with source bytes",
+  "ok": true,
+  "detail": "('974272a5382a5dc141462ad9843a53dfab40bb5e9cd6a7bec65fb8d8ac5845d3', '974272a5382a5dc141462ad9843a53dfab40bb5e9cd6a7bec65fb8d8ac5845d3')"
+ },
+ {
+  "scenario": "11. Fresh install of historical v23 (with a control run of broken v22)",
+  "check": "fresh v23 cache holds required asset /offline.html with source bytes",
+  "ok": true,
+  "detail": "('aff42fd1800cdf8a7ea90ccf6061148aecf21f8ceff9c237cf826034223524cf', 'aff42fd1800cdf8a7ea90ccf6061148aecf21f8ceff9c237cf826034223524cf')"
+ },
+ {
+  "scenario": "11. Fresh install of historical v23 (with a control run of broken v22)",
+  "check": "fresh v23 cache holds required asset /logo.svg?v=2 with source bytes",
+  "ok": true,
+  "detail": "('e2d51ebe89745f0094d5ff8e107b459c00dc5c65f42c4af270d791888ffd1639', 'e2d51ebe89745f0094d5ff8e107b459c00dc5c65f42c4af270d791888ffd1639')"
+ },
+ {
+  "scenario": "11. Fresh install of historical v23 (with a control run of broken v22)",
+  "check": "fresh v23 cache holds required asset /logo-dark.svg?v=2 with source bytes",
+  "ok": true,
+  "detail": "('4733a3ce6b80e0428765d798ea01442acb0dd1b0bf5e4895d68ab424d3a29782', '4733a3ce6b80e0428765d798ea01442acb0dd1b0bf5e4895d68ab424d3a29782')"
+ },
+ {
+  "scenario": "11. Fresh install of historical v23 (with a control run of broken v22)",
+  "check": "fresh v23 cache holds required asset /logo-icon.svg?v=2 with source bytes",
+  "ok": true,
+  "detail": "('099ec0fbcb8671d44f5b03fd1834969ba993e206b28fec90476c2ec7c16f2706', '099ec0fbcb8671d44f5b03fd1834969ba993e206b28fec90476c2ec7c16f2706')"
+ },
+ {
+  "scenario": "11. Fresh install of historical v23 (with a control run of broken v22)",
+  "check": "fresh v23 cache holds required asset /logo-icon-dark.svg?v=2 with source bytes",
+  "ok": true,
+  "detail": "('20570cad2f1533a35b2ff1e1365abe0927fc3b69715ce6581e4c167b1b2c7a61', '20570cad2f1533a35b2ff1e1365abe0927fc3b69715ce6581e4c167b1b2c7a61')"
+ },
+ {
+  "scenario": "11. Fresh install of historical v23 (with a control run of broken v22)",
+  "check": "fresh v23 cache holds required asset /favicon.svg?v=2 with source bytes",
+  "ok": true,
+  "detail": "('a0270b6b976ad5fb0a21ac68882bc50876539576e864f405e8ba6bbc19db1fb8', 'a0270b6b976ad5fb0a21ac68882bc50876539576e864f405e8ba6bbc19db1fb8')"
+ },
+ {
+  "scenario": "11. Fresh install of historical v23 (with a control run of broken v22)",
+  "check": "fresh v23 cache holds required asset /site.webmanifest?v=2 with source bytes",
+  "ok": true,
+  "detail": "('2ed7e628c2e15a9e007783b0af830598bd73f65d54f61d19f900713d430af0f1', '2ed7e628c2e15a9e007783b0af830598bd73f65d54f61d19f900713d430af0f1')"
+ },
+ {
+  "scenario": "11. Fresh install of historical v23 (with a control run of broken v22)",
+  "check": "fresh v23 install: no 'CORE_ASSETS is not defined'",
+  "ok": true,
+  "detail": "[]"
+ },
+ {
+  "scenario": "11. Fresh install of historical v23 (with a control run of broken v22)",
+  "check": "fresh v23 install: no service-worker errors and no page errors",
+  "ok": true,
+  "detail": "([], [])"
+ },
+ {
+  "scenario": "11. Fresh install of historical v23 (with a control run of broken v22)",
+  "check": "fresh v23: offline reload is served by the worker and converts",
+  "ok": true,
+  "detail": ""
+ },
+ {
+  "scenario": "12. Upgrade from the historical v20 worker to v23",
+  "check": "v20 installed, activated and controlling",
+  "ok": true,
+  "detail": "['universal-converter-v20']"
+ },
+ {
+  "scenario": "12. Upgrade from the historical v20 worker to v23",
+  "check": "fixture: v20 cached app.js differs from the current app.js",
+  "ok": true,
+  "detail": ""
+ },
+ {
+  "scenario": "12. Upgrade from the historical v20 worker to v23",
+  "check": "upgrade: the new worker reaches 'activated'",
+  "ok": true,
+  "detail": "activated"
+ },
+ {
+  "scenario": "12. Upgrade from the historical v20 worker to v23",
+  "check": "upgrade: only the v23 cache remains (v20 cache removed)",
+  "ok": true,
+  "detail": "['universal-converter-v23']"
+ },
+ {
+  "scenario": "12. Upgrade from the historical v20 worker to v23",
+  "check": "upgrade: v23 takes control of the open page without reloading it",
+  "ok": true,
+  "detail": ""
+ },
+ {
+  "scenario": "12. Upgrade from the historical v20 worker to v23",
+  "check": "upgrade: nothing left installing or waiting",
+  "ok": true,
+  "detail": "{'active': 'activated', 'installing': False, 'waiting': False}"
+ },
+ {
+  "scenario": "12. Upgrade from the historical v20 worker to v23",
+  "check": "upgrade: all 11 required assets are in the v23 cache with current bytes",
+  "ok": true,
+  "detail": "[]"
+ },
+ {
+  "scenario": "12. Upgrade from the historical v20 worker to v23",
+  "check": "upgrade: no 'CORE_ASSETS is not defined'",
+  "ok": true,
+  "detail": "[]"
+ },
+ {
+  "scenario": "12. Upgrade from the historical v20 worker to v23",
+  "check": "upgrade: no service-worker errors",
+  "ok": true,
+  "detail": "[]"
+ },
+ {
+  "scenario": "12. Upgrade from the historical v20 worker to v23",
+  "check": "after upgrade: offline reload is served by the worker and converts",
+  "ok": true,
+  "detail": ""
+ },
+ {
+  "scenario": "13. Failed v23 install (each required asset unavailable in turn) leaves v20 intact",
+  "check": "[503 /] v20 is working before the upgrade attempt",
+  "ok": true,
+  "detail": "['universal-converter-v20']"
+ },
+ {
+  "scenario": "13. Failed v23 install (each required asset unavailable in turn) leaves v20 intact",
+  "check": "[503 /] the v23 install ran and ended 'redundant'",
+  "ok": true,
+  "detail": "redundant"
+ },
+ {
+  "scenario": "13. Failed v23 install (each required asset unavailable in turn) leaves v20 intact",
+  "check": "[503 /] the unavailable asset was really requested",
+  "ok": true,
+  "detail": "['/service-worker.js', '/', '/styles.css', '/app.js', '/search-engine.js', '/offline.html', '/logo.svg?v=2', '/logo-dark.svg?v=2', '/logo-icon.svg?v=2', '/logo-icon-dark.svg?v=2', '/favicon.svg?v=2', '/site.webmanifest?v=2']"
+ },
+ {
+  "scenario": "13. Failed v23 install (each required asset unavailable in turn) leaves v20 intact",
+  "check": "[503 /] it failed for the intended reason",
+  "ok": true,
+  "detail": "[\"Failed to update a ServiceWorker for scope ('http://localhost:8765/') with script ('http://localhost:8765/service-worker.js'): ServiceWorker failed to install: ServiceWorker failed to handle event (event.waitUntil Promise rejected)\", 'Uncaught (in promise) Error: precache failed: / (503)']"
+ },
+ {
+  "scenario": "13. Failed v23 install (each required asset unavailable in turn) leaves v20 intact",
+  "check": "[503 /] no 'CORE_ASSETS is not defined'",
+  "ok": true,
+  "detail": "[\"Failed to update a ServiceWorker for scope ('http://localhost:8765/') with script ('http://localhost:8765/service-worker.js'): ServiceWorker failed to install: ServiceWorker failed to handle event (event.waitUntil Promise rejected)\", 'Uncaught (in promise) Error: precache failed: / (503)']"
+ },
+ {
+  "scenario": "13. Failed v23 install (each required asset unavailable in turn) leaves v20 intact",
+  "check": "[503 /] only the v20 cache exists",
+  "ok": true,
+  "detail": "['universal-converter-v20']"
+ },
+ {
+  "scenario": "13. Failed v23 install (each required asset unavailable in turn) leaves v20 intact",
+  "check": "[503 /] v20 cache is unchanged (same 86 URLs, same bytes)",
+  "ok": true,
+  "detail": "(86, 86)"
+ },
+ {
+  "scenario": "13. Failed v23 install (each required asset unavailable in turn) leaves v20 intact",
+  "check": "[503 /] the same v20 worker is still active and in control",
+  "ok": true,
+  "detail": "{'active': 'activated', 'installing': False, 'waiting': False}"
+ },
+ {
+  "scenario": "13. Failed v23 install (each required asset unavailable in turn) leaves v20 intact",
+  "check": "[503 /] v20 still serves a working converter offline",
+  "ok": true,
+  "detail": ""
+ },
+ {
+  "scenario": "13. Failed v23 install (each required asset unavailable in turn) leaves v20 intact",
+  "check": "[503 /styles.css] v20 is working before the upgrade attempt",
+  "ok": true,
+  "detail": "['universal-converter-v20']"
+ },
+ {
+  "scenario": "13. Failed v23 install (each required asset unavailable in turn) leaves v20 intact",
+  "check": "[503 /styles.css] the v23 install ran and ended 'redundant'",
+  "ok": true,
+  "detail": "redundant"
+ },
+ {
+  "scenario": "13. Failed v23 install (each required asset unavailable in turn) leaves v20 intact",
+  "check": "[503 /styles.css] the unavailable asset was really requested",
+  "ok": true,
+  "detail": "['/service-worker.js', '/', '/styles.css', '/app.js', '/search-engine.js', '/offline.html', '/logo.svg?v=2', '/logo-dark.svg?v=2', '/logo-icon.svg?v=2', '/logo-icon-dark.svg?v=2', '/favicon.svg?v=2', '/site.webmanifest?v=2']"
+ },
+ {
+  "scenario": "13. Failed v23 install (each required asset unavailable in turn) leaves v20 intact",
+  "check": "[503 /styles.css] it failed for the intended reason",
+  "ok": true,
+  "detail": "[\"Failed to update a ServiceWorker for scope ('http://localhost:8765/') with script ('http://localhost:8765/service-worker.js'): ServiceWorker failed to install: ServiceWorker failed to handle event (event.waitUntil Promise rejected)\", 'Uncaught (in promise) Error: precache failed: /styles.css (503)']"
+ },
+ {
+  "scenario": "13. Failed v23 install (each required asset unavailable in turn) leaves v20 intact",
+  "check": "[503 /styles.css] no 'CORE_ASSETS is not defined'",
+  "ok": true,
+  "detail": "[\"Failed to update a ServiceWorker for scope ('http://localhost:8765/') with script ('http://localhost:8765/service-worker.js'): ServiceWorker failed to install: ServiceWorker failed to handle event (event.waitUntil Promise rejected)\", 'Uncaught (in promise) Error: precache failed: /styles.css (503)']"
+ },
+ {
+  "scenario": "13. Failed v23 install (each required asset unavailable in turn) leaves v20 intact",
+  "check": "[503 /styles.css] only the v20 cache exists",
+  "ok": true,
+  "detail": "['universal-converter-v20']"
+ },
+ {
+  "scenario": "13. Failed v23 install (each required asset unavailable in turn) leaves v20 intact",
+  "check": "[503 /styles.css] v20 cache is unchanged (same 86 URLs, same bytes)",
+  "ok": true,
+  "detail": "(86, 86)"
+ },
+ {
+  "scenario": "13. Failed v23 install (each required asset unavailable in turn) leaves v20 intact",
+  "check": "[503 /styles.css] the same v20 worker is still active and in control",
+  "ok": true,
+  "detail": "{'active': 'activated', 'installing': False, 'waiting': False}"
+ },
+ {
+  "scenario": "13. Failed v23 install (each required asset unavailable in turn) leaves v20 intact",
+  "check": "[503 /styles.css] v20 still serves a working converter offline",
+  "ok": true,
+  "detail": ""
+ },
+ {
+  "scenario": "13. Failed v23 install (each required asset unavailable in turn) leaves v20 intact",
+  "check": "[503 /app.js] v20 is working before the upgrade attempt",
+  "ok": true,
+  "detail": "['universal-converter-v20']"
+ },
+ {
+  "scenario": "13. Failed v23 install (each required asset unavailable in turn) leaves v20 intact",
+  "check": "[503 /app.js] the v23 install ran and ended 'redundant'",
+  "ok": true,
+  "detail": "redundant"
+ },
+ {
+  "scenario": "13. Failed v23 install (each required asset unavailable in turn) leaves v20 intact",
+  "check": "[503 /app.js] the unavailable asset was really requested",
+  "ok": true,
+  "detail": "['/service-worker.js', '/', '/styles.css', '/app.js', '/search-engine.js', '/offline.html', '/logo.svg?v=2', '/logo-dark.svg?v=2', '/logo-icon.svg?v=2', '/logo-icon-dark.svg?v=2', '/favicon.svg?v=2', '/site.webmanifest?v=2']"
+ },
+ {
+  "scenario": "13. Failed v23 install (each required asset unavailable in turn) leaves v20 intact",
+  "check": "[503 /app.js] it failed for the intended reason",
+  "ok": true,
+  "detail": "[\"Failed to update a ServiceWorker for scope ('http://localhost:8765/') with script ('http://localhost:8765/service-worker.js'): ServiceWorker failed to install: ServiceWorker failed to handle event (event.waitUntil Promise rejected)\", 'Uncaught (in promise) Error: precache failed: /app.js (503)']"
+ },
+ {
+  "scenario": "13. Failed v23 install (each required asset unavailable in turn) leaves v20 intact",
+  "check": "[503 /app.js] no 'CORE_ASSETS is not defined'",
+  "ok": true,
+  "detail": "[\"Failed to update a ServiceWorker for scope ('http://localhost:8765/') with script ('http://localhost:8765/service-worker.js'): ServiceWorker failed to install: ServiceWorker failed to handle event (event.waitUntil Promise rejected)\", 'Uncaught (in promise) Error: precache failed: /app.js (503)']"
+ },
+ {
+  "scenario": "13. Failed v23 install (each required asset unavailable in turn) leaves v20 intact",
+  "check": "[503 /app.js] only the v20 cache exists",
+  "ok": true,
+  "detail": "['universal-converter-v20']"
+ },
+ {
+  "scenario": "13. Failed v23 install (each required asset unavailable in turn) leaves v20 intact",
+  "check": "[503 /app.js] v20 cache is unchanged (same 86 URLs, same bytes)",
+  "ok": true,
+  "detail": "(86, 86)"
+ },
+ {
+  "scenario": "13. Failed v23 install (each required asset unavailable in turn) leaves v20 intact",
+  "check": "[503 /app.js] the same v20 worker is still active and in control",
+  "ok": true,
+  "detail": "{'active': 'activated', 'installing': False, 'waiting': False}"
+ },
+ {
+  "scenario": "13. Failed v23 install (each required asset unavailable in turn) leaves v20 intact",
+  "check": "[503 /app.js] v20 still serves a working converter offline",
+  "ok": true,
+  "detail": ""
+ },
+ {
+  "scenario": "13. Failed v23 install (each required asset unavailable in turn) leaves v20 intact",
+  "check": "[503 /search-engine.js] v20 is working before the upgrade attempt",
+  "ok": true,
+  "detail": "['universal-converter-v20']"
+ },
+ {
+  "scenario": "13. Failed v23 install (each required asset unavailable in turn) leaves v20 intact",
+  "check": "[503 /search-engine.js] the v23 install ran and ended 'redundant'",
+  "ok": true,
+  "detail": "redundant"
+ },
+ {
+  "scenario": "13. Failed v23 install (each required asset unavailable in turn) leaves v20 intact",
+  "check": "[503 /search-engine.js] the unavailable asset was really requested",
+  "ok": true,
+  "detail": "['/service-worker.js', '/', '/styles.css', '/app.js', '/search-engine.js', '/offline.html', '/logo.svg?v=2', '/logo-dark.svg?v=2', '/logo-icon.svg?v=2', '/logo-icon-dark.svg?v=2', '/favicon.svg?v=2', '/site.webmanifest?v=2']"
+ },
+ {
+  "scenario": "13. Failed v23 install (each required asset unavailable in turn) leaves v20 intact",
+  "check": "[503 /search-engine.js] it failed for the intended reason",
+  "ok": true,
+  "detail": "[\"Failed to update a ServiceWorker for scope ('http://localhost:8765/') with script ('http://localhost:8765/service-worker.js'): ServiceWorker failed to install: ServiceWorker failed to handle event (event.waitUntil Promise rejected)\", 'Uncaught (in promise) Error: precache failed: /search-engine.js (503)']"
+ },
+ {
+  "scenario": "13. Failed v23 install (each required asset unavailable in turn) leaves v20 intact",
+  "check": "[503 /search-engine.js] no 'CORE_ASSETS is not defined'",
+  "ok": true,
+  "detail": "[\"Failed to update a ServiceWorker for scope ('http://localhost:8765/') with script ('http://localhost:8765/service-worker.js'): ServiceWorker failed to install: ServiceWorker failed to handle event (event.waitUntil Promise rejected)\", 'Uncaught (in promise) Error: precache failed: /search-engine.js (503)']"
+ },
+ {
+  "scenario": "13. Failed v23 install (each required asset unavailable in turn) leaves v20 intact",
+  "check": "[503 /search-engine.js] only the v20 cache exists",
+  "ok": true,
+  "detail": "['universal-converter-v20']"
+ },
+ {
+  "scenario": "13. Failed v23 install (each required asset unavailable in turn) leaves v20 intact",
+  "check": "[503 /search-engine.js] v20 cache is unchanged (same 86 URLs, same bytes)",
+  "ok": true,
+  "detail": "(86, 86)"
+ },
+ {
+  "scenario": "13. Failed v23 install (each required asset unavailable in turn) leaves v20 intact",
+  "check": "[503 /search-engine.js] the same v20 worker is still active and in control",
+  "ok": true,
+  "detail": "{'active': 'activated', 'installing': False, 'waiting': False}"
+ },
+ {
+  "scenario": "13. Failed v23 install (each required asset unavailable in turn) leaves v20 intact",
+  "check": "[503 /search-engine.js] v20 still serves a working converter offline",
+  "ok": true,
+  "detail": ""
+ },
+ {
+  "scenario": "13. Failed v23 install (each required asset unavailable in turn) leaves v20 intact",
+  "check": "[503 /offline.html] v20 is working before the upgrade attempt",
+  "ok": true,
+  "detail": "['universal-converter-v20']"
+ },
+ {
+  "scenario": "13. Failed v23 install (each required asset unavailable in turn) leaves v20 intact",
+  "check": "[503 /offline.html] the v23 install ran and ended 'redundant'",
+  "ok": true,
+  "detail": "redundant"
+ },
+ {
+  "scenario": "13. Failed v23 install (each required asset unavailable in turn) leaves v20 intact",
+  "check": "[503 /offline.html] the unavailable asset was really requested",
+  "ok": true,
+  "detail": "['/service-worker.js', '/', '/styles.css', '/app.js', '/search-engine.js', '/offline.html', '/logo.svg?v=2', '/logo-dark.svg?v=2', '/logo-icon.svg?v=2', '/logo-icon-dark.svg?v=2', '/favicon.svg?v=2', '/site.webmanifest?v=2']"
+ },
+ {
+  "scenario": "13. Failed v23 install (each required asset unavailable in turn) leaves v20 intact",
+  "check": "[503 /offline.html] it failed for the intended reason",
+  "ok": true,
+  "detail": "[\"Failed to update a ServiceWorker for scope ('http://localhost:8765/') with script ('http://localhost:8765/service-worker.js'): ServiceWorker failed to install: ServiceWorker failed to handle event (event.waitUntil Promise rejected)\", 'Uncaught (in promise) Error: precache failed: /offline.html (503)']"
+ },
+ {
+  "scenario": "13. Failed v23 install (each required asset unavailable in turn) leaves v20 intact",
+  "check": "[503 /offline.html] no 'CORE_ASSETS is not defined'",
+  "ok": true,
+  "detail": "[\"Failed to update a ServiceWorker for scope ('http://localhost:8765/') with script ('http://localhost:8765/service-worker.js'): ServiceWorker failed to install: ServiceWorker failed to handle event (event.waitUntil Promise rejected)\", 'Uncaught (in promise) Error: precache failed: /offline.html (503)']"
+ },
+ {
+  "scenario": "13. Failed v23 install (each required asset unavailable in turn) leaves v20 intact",
+  "check": "[503 /offline.html] only the v20 cache exists",
+  "ok": true,
+  "detail": "['universal-converter-v20']"
+ },
+ {
+  "scenario": "13. Failed v23 install (each required asset unavailable in turn) leaves v20 intact",
+  "check": "[503 /offline.html] v20 cache is unchanged (same 86 URLs, same bytes)",
+  "ok": true,
+  "detail": "(86, 86)"
+ },
+ {
+  "scenario": "13. Failed v23 install (each required asset unavailable in turn) leaves v20 intact",
+  "check": "[503 /offline.html] the same v20 worker is still active and in control",
+  "ok": true,
+  "detail": "{'active': 'activated', 'installing': False, 'waiting': False}"
+ },
+ {
+  "scenario": "13. Failed v23 install (each required asset unavailable in turn) leaves v20 intact",
+  "check": "[503 /offline.html] v20 still serves a working converter offline",
+  "ok": true,
+  "detail": ""
+ },
+ {
+  "scenario": "13. Failed v23 install (each required asset unavailable in turn) leaves v20 intact",
+  "check": "[503 /logo.svg?v=2] v20 is working before the upgrade attempt",
+  "ok": true,
+  "detail": "['universal-converter-v20']"
+ },
+ {
+  "scenario": "13. Failed v23 install (each required asset unavailable in turn) leaves v20 intact",
+  "check": "[503 /logo.svg?v=2] the v23 install ran and ended 'redundant'",
+  "ok": true,
+  "detail": "redundant"
+ },
+ {
+  "scenario": "13. Failed v23 install (each required asset unavailable in turn) leaves v20 intact",
+  "check": "[503 /logo.svg?v=2] the unavailable asset was really requested",
+  "ok": true,
+  "detail": "['/service-worker.js', '/', '/styles.css', '/app.js', '/search-engine.js', '/offline.html', '/logo.svg?v=2', '/logo-dark.svg?v=2', '/logo-icon.svg?v=2', '/logo-icon-dark.svg?v=2', '/favicon.svg?v=2', '/site.webmanifest?v=2']"
+ },
+ {
+  "scenario": "13. Failed v23 install (each required asset unavailable in turn) leaves v20 intact",
+  "check": "[503 /logo.svg?v=2] it failed for the intended reason",
+  "ok": true,
+  "detail": "[\"Failed to update a ServiceWorker for scope ('http://localhost:8765/') with script ('http://localhost:8765/service-worker.js'): ServiceWorker failed to install: ServiceWorker failed to handle event (event.waitUntil Promise rejected)\", 'Uncaught (in promise) Error: precache failed: /logo.svg?v=2 (503)']"
+ },
+ {
+  "scenario": "13. Failed v23 install (each required asset unavailable in turn) leaves v20 intact",
+  "check": "[503 /logo.svg?v=2] no 'CORE_ASSETS is not defined'",
+  "ok": true,
+  "detail": "[\"Failed to update a ServiceWorker for scope ('http://localhost:8765/') with script ('http://localhost:8765/service-worker.js'): ServiceWorker failed to install: ServiceWorker failed to handle event (event.waitUntil Promise rejected)\", 'Uncaught (in promise) Error: precache failed: /logo.svg?v=2 (503)']"
+ },
+ {
+  "scenario": "13. Failed v23 install (each required asset unavailable in turn) leaves v20 intact",
+  "check": "[503 /logo.svg?v=2] only the v20 cache exists",
+  "ok": true,
+  "detail": "['universal-converter-v20']"
+ },
+ {
+  "scenario": "13. Failed v23 install (each required asset unavailable in turn) leaves v20 intact",
+  "check": "[503 /logo.svg?v=2] v20 cache is unchanged (same 86 URLs, same bytes)",
+  "ok": true,
+  "detail": "(86, 86)"
+ },
+ {
+  "scenario": "13. Failed v23 install (each required asset unavailable in turn) leaves v20 intact",
+  "check": "[503 /logo.svg?v=2] the same v20 worker is still active and in control",
+  "ok": true,
+  "detail": "{'active': 'activated', 'installing': False, 'waiting': False}"
+ },
+ {
+  "scenario": "13. Failed v23 install (each required asset unavailable in turn) leaves v20 intact",
+  "check": "[503 /logo.svg?v=2] v20 still serves a working converter offline",
+  "ok": true,
+  "detail": ""
+ },
+ {
+  "scenario": "13. Failed v23 install (each required asset unavailable in turn) leaves v20 intact",
+  "check": "[503 /logo-dark.svg?v=2] v20 is working before the upgrade attempt",
+  "ok": true,
+  "detail": "['universal-converter-v20']"
+ },
+ {
+  "scenario": "13. Failed v23 install (each required asset unavailable in turn) leaves v20 intact",
+  "check": "[503 /logo-dark.svg?v=2] the v23 install ran and ended 'redundant'",
+  "ok": true,
+  "detail": "redundant"
+ },
+ {
+  "scenario": "13. Failed v23 install (each required asset unavailable in turn) leaves v20 intact",
+  "check": "[503 /logo-dark.svg?v=2] the unavailable asset was really requested",
+  "ok": true,
+  "detail": "['/service-worker.js', '/', '/styles.css', '/app.js', '/search-engine.js', '/offline.html', '/logo.svg?v=2', '/logo-dark.svg?v=2', '/logo-icon.svg?v=2', '/logo-icon-dark.svg?v=2', '/favicon.svg?v=2', '/site.webmanifest?v=2']"
+ },
+ {
+  "scenario": "13. Failed v23 install (each required asset unavailable in turn) leaves v20 intact",
+  "check": "[503 /logo-dark.svg?v=2] it failed for the intended reason",
+  "ok": true,
+  "detail": "[\"Failed to update a ServiceWorker for scope ('http://localhost:8765/') with script ('http://localhost:8765/service-worker.js'): ServiceWorker failed to install: ServiceWorker failed to handle event (event.waitUntil Promise rejected)\", 'Uncaught (in promise) Error: precache failed: /logo-dark.svg?v=2 (503)']"
+ },
+ {
+  "scenario": "13. Failed v23 install (each required asset unavailable in turn) leaves v20 intact",
+  "check": "[503 /logo-dark.svg?v=2] no 'CORE_ASSETS is not defined'",
+  "ok": true,
+  "detail": "[\"Failed to update a ServiceWorker for scope ('http://localhost:8765/') with script ('http://localhost:8765/service-worker.js'): ServiceWorker failed to install: ServiceWorker failed to handle event (event.waitUntil Promise rejected)\", 'Uncaught (in promise) Error: precache failed: /logo-dark.svg?v=2 (503)']"
+ },
+ {
+  "scenario": "13. Failed v23 install (each required asset unavailable in turn) leaves v20 intact",
+  "check": "[503 /logo-dark.svg?v=2] only the v20 cache exists",
+  "ok": true,
+  "detail": "['universal-converter-v20']"
+ },
+ {
+  "scenario": "13. Failed v23 install (each required asset unavailable in turn) leaves v20 intact",
+  "check": "[503 /logo-dark.svg?v=2] v20 cache is unchanged (same 86 URLs, same bytes)",
+  "ok": true,
+  "detail": "(86, 86)"
+ },
+ {
+  "scenario": "13. Failed v23 install (each required asset unavailable in turn) leaves v20 intact",
+  "check": "[503 /logo-dark.svg?v=2] the same v20 worker is still active and in control",
+  "ok": true,
+  "detail": "{'active': 'activated', 'installing': False, 'waiting': False}"
+ },
+ {
+  "scenario": "13. Failed v23 install (each required asset unavailable in turn) leaves v20 intact",
+  "check": "[503 /logo-dark.svg?v=2] v20 still serves a working converter offline",
+  "ok": true,
+  "detail": ""
+ },
+ {
+  "scenario": "13. Failed v23 install (each required asset unavailable in turn) leaves v20 intact",
+  "check": "[503 /logo-icon.svg?v=2] v20 is working before the upgrade attempt",
+  "ok": true,
+  "detail": "['universal-converter-v20']"
+ },
+ {
+  "scenario": "13. Failed v23 install (each required asset unavailable in turn) leaves v20 intact",
+  "check": "[503 /logo-icon.svg?v=2] the v23 install ran and ended 'redundant'",
+  "ok": true,
+  "detail": "redundant"
+ },
+ {
+  "scenario": "13. Failed v23 install (each required asset unavailable in turn) leaves v20 intact",
+  "check": "[503 /logo-icon.svg?v=2] the unavailable asset was really requested",
+  "ok": true,
+  "detail": "['/service-worker.js', '/', '/styles.css', '/app.js', '/search-engine.js', '/offline.html', '/logo.svg?v=2', '/logo-dark.svg?v=2', '/logo-icon.svg?v=2', '/logo-icon-dark.svg?v=2', '/favicon.svg?v=2', '/site.webmanifest?v=2']"
+ },
+ {
+  "scenario": "13. Failed v23 install (each required asset unavailable in turn) leaves v20 intact",
+  "check": "[503 /logo-icon.svg?v=2] it failed for the intended reason",
+  "ok": true,
+  "detail": "[\"Failed to update a ServiceWorker for scope ('http://localhost:8765/') with script ('http://localhost:8765/service-worker.js'): ServiceWorker failed to install: ServiceWorker failed to handle event (event.waitUntil Promise rejected)\", 'Uncaught (in promise) Error: precache failed: /logo-icon.svg?v=2 (503)']"
+ },
+ {
+  "scenario": "13. Failed v23 install (each required asset unavailable in turn) leaves v20 intact",
+  "check": "[503 /logo-icon.svg?v=2] no 'CORE_ASSETS is not defined'",
+  "ok": true,
+  "detail": "[\"Failed to update a ServiceWorker for scope ('http://localhost:8765/') with script ('http://localhost:8765/service-worker.js'): ServiceWorker failed to install: ServiceWorker failed to handle event (event.waitUntil Promise rejected)\", 'Uncaught (in promise) Error: precache failed: /logo-icon.svg?v=2 (503)']"
+ },
+ {
+  "scenario": "13. Failed v23 install (each required asset unavailable in turn) leaves v20 intact",
+  "check": "[503 /logo-icon.svg?v=2] only the v20 cache exists",
+  "ok": true,
+  "detail": "['universal-converter-v20']"
+ },
+ {
+  "scenario": "13. Failed v23 install (each required asset unavailable in turn) leaves v20 intact",
+  "check": "[503 /logo-icon.svg?v=2] v20 cache is unchanged (same 86 URLs, same bytes)",
+  "ok": true,
+  "detail": "(86, 86)"
+ },
+ {
+  "scenario": "13. Failed v23 install (each required asset unavailable in turn) leaves v20 intact",
+  "check": "[503 /logo-icon.svg?v=2] the same v20 worker is still active and in control",
+  "ok": true,
+  "detail": "{'active': 'activated', 'installing': False, 'waiting': False}"
+ },
+ {
+  "scenario": "13. Failed v23 install (each required asset unavailable in turn) leaves v20 intact",
+  "check": "[503 /logo-icon.svg?v=2] v20 still serves a working converter offline",
+  "ok": true,
+  "detail": ""
+ },
+ {
+  "scenario": "13. Failed v23 install (each required asset unavailable in turn) leaves v20 intact",
+  "check": "[503 /logo-icon-dark.svg?v=2] v20 is working before the upgrade attempt",
+  "ok": true,
+  "detail": "['universal-converter-v20']"
+ },
+ {
+  "scenario": "13. Failed v23 install (each required asset unavailable in turn) leaves v20 intact",
+  "check": "[503 /logo-icon-dark.svg?v=2] the v23 install ran and ended 'redundant'",
+  "ok": true,
+  "detail": "redundant"
+ },
+ {
+  "scenario": "13. Failed v23 install (each required asset unavailable in turn) leaves v20 intact",
+  "check": "[503 /logo-icon-dark.svg?v=2] the unavailable asset was really requested",
+  "ok": true,
+  "detail": "['/service-worker.js', '/', '/styles.css', '/app.js', '/search-engine.js', '/offline.html', '/logo.svg?v=2', '/logo-dark.svg?v=2', '/logo-icon.svg?v=2', '/logo-icon-dark.svg?v=2', '/favicon.svg?v=2', '/site.webmanifest?v=2']"
+ },
+ {
+  "scenario": "13. Failed v23 install (each required asset unavailable in turn) leaves v20 intact",
+  "check": "[503 /logo-icon-dark.svg?v=2] it failed for the intended reason",
+  "ok": true,
+  "detail": "[\"Failed to update a ServiceWorker for scope ('http://localhost:8765/') with script ('http://localhost:8765/service-worker.js'): ServiceWorker failed to install: ServiceWorker failed to handle event (event.waitUntil Promise rejected)\", 'Uncaught (in promise) Error: precache failed: /logo-icon-dark.svg?v=2 (503)']"
+ },
+ {
+  "scenario": "13. Failed v23 install (each required asset unavailable in turn) leaves v20 intact",
+  "check": "[503 /logo-icon-dark.svg?v=2] no 'CORE_ASSETS is not defined'",
+  "ok": true,
+  "detail": "[\"Failed to update a ServiceWorker for scope ('http://localhost:8765/') with script ('http://localhost:8765/service-worker.js'): ServiceWorker failed to install: ServiceWorker failed to handle event (event.waitUntil Promise rejected)\", 'Uncaught (in promise) Error: precache failed: /logo-icon-dark.svg?v=2 (503)']"
+ },
+ {
+  "scenario": "13. Failed v23 install (each required asset unavailable in turn) leaves v20 intact",
+  "check": "[503 /logo-icon-dark.svg?v=2] only the v20 cache exists",
+  "ok": true,
+  "detail": "['universal-converter-v20']"
+ },
+ {
+  "scenario": "13. Failed v23 install (each required asset unavailable in turn) leaves v20 intact",
+  "check": "[503 /logo-icon-dark.svg?v=2] v20 cache is unchanged (same 86 URLs, same bytes)",
+  "ok": true,
+  "detail": "(86, 86)"
+ },
+ {
+  "scenario": "13. Failed v23 install (each required asset unavailable in turn) leaves v20 intact",
+  "check": "[503 /logo-icon-dark.svg?v=2] the same v20 worker is still active and in control",
+  "ok": true,
+  "detail": "{'active': 'activated', 'installing': False, 'waiting': False}"
+ },
+ {
+  "scenario": "13. Failed v23 install (each required asset unavailable in turn) leaves v20 intact",
+  "check": "[503 /logo-icon-dark.svg?v=2] v20 still serves a working converter offline",
+  "ok": true,
+  "detail": ""
+ },
+ {
+  "scenario": "13. Failed v23 install (each required asset unavailable in turn) leaves v20 intact",
+  "check": "[503 /favicon.svg?v=2] v20 is working before the upgrade attempt",
+  "ok": true,
+  "detail": "['universal-converter-v20']"
+ },
+ {
+  "scenario": "13. Failed v23 install (each required asset unavailable in turn) leaves v20 intact",
+  "check": "[503 /favicon.svg?v=2] the v23 install ran and ended 'redundant'",
+  "ok": true,
+  "detail": "redundant"
+ },
+ {
+  "scenario": "13. Failed v23 install (each required asset unavailable in turn) leaves v20 intact",
+  "check": "[503 /favicon.svg?v=2] the unavailable asset was really requested",
+  "ok": true,
+  "detail": "['/service-worker.js', '/', '/styles.css', '/app.js', '/search-engine.js', '/offline.html', '/logo.svg?v=2', '/logo-dark.svg?v=2', '/logo-icon.svg?v=2', '/logo-icon-dark.svg?v=2', '/favicon.svg?v=2', '/site.webmanifest?v=2']"
+ },
+ {
+  "scenario": "13. Failed v23 install (each required asset unavailable in turn) leaves v20 intact",
+  "check": "[503 /favicon.svg?v=2] it failed for the intended reason",
+  "ok": true,
+  "detail": "[\"Failed to update a ServiceWorker for scope ('http://localhost:8765/') with script ('http://localhost:8765/service-worker.js'): ServiceWorker failed to install: ServiceWorker failed to handle event (event.waitUntil Promise rejected)\", 'Uncaught (in promise) Error: precache failed: /favicon.svg?v=2 (503)']"
+ },
+ {
+  "scenario": "13. Failed v23 install (each required asset unavailable in turn) leaves v20 intact",
+  "check": "[503 /favicon.svg?v=2] no 'CORE_ASSETS is not defined'",
+  "ok": true,
+  "detail": "[\"Failed to update a ServiceWorker for scope ('http://localhost:8765/') with script ('http://localhost:8765/service-worker.js'): ServiceWorker failed to install: ServiceWorker failed to handle event (event.waitUntil Promise rejected)\", 'Uncaught (in promise) Error: precache failed: /favicon.svg?v=2 (503)']"
+ },
+ {
+  "scenario": "13. Failed v23 install (each required asset unavailable in turn) leaves v20 intact",
+  "check": "[503 /favicon.svg?v=2] only the v20 cache exists",
+  "ok": true,
+  "detail": "['universal-converter-v20']"
+ },
+ {
+  "scenario": "13. Failed v23 install (each required asset unavailable in turn) leaves v20 intact",
+  "check": "[503 /favicon.svg?v=2] v20 cache is unchanged (same 86 URLs, same bytes)",
+  "ok": true,
+  "detail": "(86, 86)"
+ },
+ {
+  "scenario": "13. Failed v23 install (each required asset unavailable in turn) leaves v20 intact",
+  "check": "[503 /favicon.svg?v=2] the same v20 worker is still active and in control",
+  "ok": true,
+  "detail": "{'active': 'activated', 'installing': False, 'waiting': False}"
+ },
+ {
+  "scenario": "13. Failed v23 install (each required asset unavailable in turn) leaves v20 intact",
+  "check": "[503 /favicon.svg?v=2] v20 still serves a working converter offline",
+  "ok": true,
+  "detail": ""
+ },
+ {
+  "scenario": "13. Failed v23 install (each required asset unavailable in turn) leaves v20 intact",
+  "check": "[503 /site.webmanifest?v=2] v20 is working before the upgrade attempt",
+  "ok": true,
+  "detail": "['universal-converter-v20']"
+ },
+ {
+  "scenario": "13. Failed v23 install (each required asset unavailable in turn) leaves v20 intact",
+  "check": "[503 /site.webmanifest?v=2] the v23 install ran and ended 'redundant'",
+  "ok": true,
+  "detail": "redundant"
+ },
+ {
+  "scenario": "13. Failed v23 install (each required asset unavailable in turn) leaves v20 intact",
+  "check": "[503 /site.webmanifest?v=2] the unavailable asset was really requested",
+  "ok": true,
+  "detail": "['/service-worker.js', '/', '/styles.css', '/app.js', '/search-engine.js', '/offline.html', '/logo.svg?v=2', '/logo-dark.svg?v=2', '/logo-icon.svg?v=2', '/logo-icon-dark.svg?v=2', '/favicon.svg?v=2', '/site.webmanifest?v=2']"
+ },
+ {
+  "scenario": "13. Failed v23 install (each required asset unavailable in turn) leaves v20 intact",
+  "check": "[503 /site.webmanifest?v=2] it failed for the intended reason",
+  "ok": true,
+  "detail": "[\"Failed to update a ServiceWorker for scope ('http://localhost:8765/') with script ('http://localhost:8765/service-worker.js'): ServiceWorker failed to install: ServiceWorker failed to handle event (event.waitUntil Promise rejected)\", 'Uncaught (in promise) Error: precache failed: /site.webmanifest?v=2 (503)']"
+ },
+ {
+  "scenario": "13. Failed v23 install (each required asset unavailable in turn) leaves v20 intact",
+  "check": "[503 /site.webmanifest?v=2] no 'CORE_ASSETS is not defined'",
+  "ok": true,
+  "detail": "[\"Failed to update a ServiceWorker for scope ('http://localhost:8765/') with script ('http://localhost:8765/service-worker.js'): ServiceWorker failed to install: ServiceWorker failed to handle event (event.waitUntil Promise rejected)\", 'Uncaught (in promise) Error: precache failed: /site.webmanifest?v=2 (503)']"
+ },
+ {
+  "scenario": "13. Failed v23 install (each required asset unavailable in turn) leaves v20 intact",
+  "check": "[503 /site.webmanifest?v=2] only the v20 cache exists",
+  "ok": true,
+  "detail": "['universal-converter-v20']"
+ },
+ {
+  "scenario": "13. Failed v23 install (each required asset unavailable in turn) leaves v20 intact",
+  "check": "[503 /site.webmanifest?v=2] v20 cache is unchanged (same 86 URLs, same bytes)",
+  "ok": true,
+  "detail": "(86, 86)"
+ },
+ {
+  "scenario": "13. Failed v23 install (each required asset unavailable in turn) leaves v20 intact",
+  "check": "[503 /site.webmanifest?v=2] the same v20 worker is still active and in control",
+  "ok": true,
+  "detail": "{'active': 'activated', 'installing': False, 'waiting': False}"
+ },
+ {
+  "scenario": "13. Failed v23 install (each required asset unavailable in turn) leaves v20 intact",
+  "check": "[503 /site.webmanifest?v=2] v20 still serves a working converter offline",
+  "ok": true,
+  "detail": ""
+ },
+ {
+  "scenario": "14. Fresh install of v27 and guide/author network-first caching",
+  "check": "current worker is named universal-converter-v27",
+  "ok": true,
+  "detail": ""
+ },
+ {
+  "scenario": "14. Fresh install of v27 and guide/author network-first caching",
+  "check": "v27 preserves the exact 11-entry core asset list",
+  "ok": true,
+  "detail": "['/', '/styles.css', '/app.js', '/search-engine.js', '/offline.html', '/logo.svg?v=2', '/logo-dark.svg?v=2', '/logo-icon.svg?v=2', '/logo-icon-dark.svg?v=2', '/favicon.svg?v=2', '/site.webmanifest?v=2']"
+ },
+ {
+  "scenario": "14. Fresh install of v27 and guide/author network-first caching",
+  "check": "v27 registers all 33 unique guide navigation paths",
+  "ok": true,
+  "detail": "{'missing': [], 'extra': []}"
+ },
+ {
+  "scenario": "14. Fresh install of v27 and guide/author network-first caching",
+  "check": "all registered guide pages exist in the generated site",
+  "ok": true,
+  "detail": "[]"
+ },
+ {
+  "scenario": "14. Fresh install of v27 and guide/author network-first caching",
+  "check": "v27 has the /authors/ network-first route",
+  "ok": true,
+  "detail": ""
+ },
+ {
+  "scenario": "14. Fresh install of v27 and guide/author network-first caching",
+  "check": "fresh v27 worker is activated and controls the page",
+  "ok": true,
+  "detail": "(True, {'active': 'activated', 'installing': False, 'waiting': False})"
+ },
+ {
+  "scenario": "14. Fresh install of v27 and guide/author network-first caching",
+  "check": "fresh install: only the v27 cache exists",
+  "ok": true,
+  "detail": "['universal-converter-v27']"
+ },
+ {
+  "scenario": "14. Fresh install of v27 and guide/author network-first caching",
+  "check": "fresh v27 cache contains all 11 required core assets",
+  "ok": true,
+  "detail": "[]"
+ },
+ {
+  "scenario": "14. Fresh install of v27 and guide/author network-first caching",
+  "check": "fresh v27 cache holds the current consent scripts",
+  "ok": true,
+  "detail": "[]"
+ },
+ {
+  "scenario": "14. Fresh install of v27 and guide/author network-first caching",
+  "check": "v27 precaches the guide stylesheet",
+  "ok": true,
+  "detail": "['/', '/404.html', '/about.html', '/acre-to-hectare/', '/acre-vs-hectare.html', '/acres-to-hectares/', '/adsense-config.js', '/adsense.js', '/analytics-config.js', '/app.js', '/celsius-to-fahrenheit/', '/celsius-vs-fahrenheit.html', '/contact.html', '/digital-storage-units-guide.html', '/fahrenheit-to-celsius/', '/favicon.svg?v=2', '/feet-to-meters/', '/gallons-to-liters/', '/gb-to-mb/', '/google-"
+ },
+ {
+  "scenario": "14. Fresh install of v27 and guide/author network-first caching",
+  "check": "v27 precaches the guide JavaScript",
+  "ok": true,
+  "detail": "['/', '/404.html', '/about.html', '/acre-to-hectare/', '/acre-vs-hectare.html', '/acres-to-hectares/', '/adsense-config.js', '/adsense.js', '/analytics-config.js', '/app.js', '/celsius-to-fahrenheit/', '/celsius-vs-fahrenheit.html', '/contact.html', '/digital-storage-units-guide.html', '/fahrenheit-to-celsius/', '/favicon.svg?v=2', '/feet-to-meters/', '/gallons-to-liters/', '/gb-to-mb/', '/google-"
+ },
+ {
+  "scenario": "14. Fresh install of v27 and guide/author network-first caching",
+  "check": "first guide visit is served from the network",
+  "ok": true,
+  "detail": "GUIDE_V27_NETWORK_ORIGINAL"
+ },
+ {
+  "scenario": "14. Fresh install of v27 and guide/author network-first caching",
+  "check": "first guide response is stored in the v27 cache",
+  "ok": true,
+  "detail": "/astronomical-distance-units-guide.html"
+ },
+ {
+  "scenario": "14. Fresh install of v27 and guide/author network-first caching",
+  "check": "online guide navigation returns the newer network response",
+  "ok": true,
+  "detail": "GUIDE_V27_NETWORK_UPDATED"
+ },
+ {
+  "scenario": "14. Fresh install of v27 and guide/author network-first caching",
+  "check": "newer guide response replaces the cached copy",
+  "ok": true,
+  "detail": "/astronomical-distance-units-guide.html"
+ },
+ {
+  "scenario": "14. Fresh install of v27 and guide/author network-first caching",
+  "check": "author page is served from the network",
+  "ok": true,
+  "detail": "AUTHOR_V27_NETWORK_RESPONSE"
+ },
+ {
+  "scenario": "14. Fresh install of v27 and guide/author network-first caching",
+  "check": "author response is stored in the v27 cache",
+  "ok": true,
+  "detail": "/authors/editorial-team.html"
+ },
+ {
+  "scenario": "14. Fresh install of v27 and guide/author network-first caching",
+  "check": "offline guide navigation serves the most recently cached version",
+  "ok": true,
+  "detail": "GUIDE_V27_NETWORK_UPDATED"
+ },
+ {
+  "scenario": "14. Fresh install of v27 and guide/author network-first caching",
+  "check": "offline author navigation serves its cached page",
+  "ok": true,
+  "detail": "AUTHOR_V27_NETWORK_RESPONSE"
+ },
+ {
+  "scenario": "14. Fresh install of v27 and guide/author network-first caching",
+  "check": "v27 homepage converter still works offline",
+  "ok": true,
+  "detail": ""
+ },
+ {
+  "scenario": "14. Fresh install of v27 and guide/author network-first caching",
+  "check": "fresh v27 install has no service-worker errors or page errors",
+  "ok": true,
+  "detail": "([], [])"
+ },
+ {
+  "scenario": "15. Upgrade from the v26 worker and its files to v27",
+  "check": "fixture is the pinned v26 worker",
+  "ok": true,
+  "detail": ""
+ },
+ {
+  "scenario": "15. Upgrade from the v26 worker and its files to v27",
+  "check": "upgrade candidate is the v27 worker",
+  "ok": true,
+  "detail": ""
+ },
+ {
+  "scenario": "15. Upgrade from the v26 worker and its files to v27",
+  "check": "v27 keeps the bearings guide entry",
+  "ok": true,
+  "detail": ""
+ },
+ {
+  "scenario": "15. Upgrade from the v26 worker and its files to v27",
+  "check": "fixture: v26 app.js and adsense.js really differ from the current files",
+  "ok": true,
+  "detail": ""
+ },
+ {
+  "scenario": "15. Upgrade from the v26 worker and its files to v27",
+  "check": "v26 is installed and controlling",
+  "ok": true,
+  "detail": "['universal-converter-v26']"
+ },
+ {
+  "scenario": "15. Upgrade from the v26 worker and its files to v27",
+  "check": "v26-to-v27 update reaches activated",
+  "ok": true,
+  "detail": "activated"
+ },
+ {
+  "scenario": "15. Upgrade from the v26 worker and its files to v27",
+  "check": "v26 cache removed, only v27 remains",
+  "ok": true,
+  "detail": "['universal-converter-v27']"
+ },
+ {
+  "scenario": "15. Upgrade from the v26 worker and its files to v27",
+  "check": "first open page is taken over without a reload",
+  "ok": true,
+  "detail": ""
+ },
+ {
+  "scenario": "15. Upgrade from the v26 worker and its files to v27",
+  "check": "second open page is taken over without a reload",
+  "ok": true,
+  "detail": ""
+ },
+ {
+  "scenario": "15. Upgrade from the v26 worker and its files to v27",
+  "check": "v27 is active with nothing installing or waiting",
+  "ok": true,
+  "detail": "{'active': 'activated', 'installing': False, 'waiting': False}"
+ },
+ {
+  "scenario": "15. Upgrade from the v26 worker and its files to v27",
+  "check": "upgrade: every core asset is cached with current bytes",
+  "ok": true,
+  "detail": "[]"
+ },
+ {
+  "scenario": "15. Upgrade from the v26 worker and its files to v27",
+  "check": "upgrade: every app shell asset is cached with current bytes",
+  "ok": true,
+  "detail": "[]"
+ },
+ {
+  "scenario": "15. Upgrade from the v26 worker and its files to v27",
+  "check": "upgrade: guide stylesheet and script are precached",
+  "ok": true,
+  "detail": "['/', '/404.html', '/about.html', '/acre-to-hectare/', '/acre-vs-hectare.html', '/acres-to-hectares/', '/adsense-config.js', '/adsense.js', '/analytics-config.js', '/app.js', '/celsius-to-fahrenheit/', '/celsius-vs-fahrenheit.html', '/contact.html', '/digital-storage-units-guide.html', '/fahrenheit-to-celsius/', '/favicon.svg?v=2', '/feet-to-meters/', '/gallons-to-liters/', '/gb-to-mb/', '/google-"
+ },
+ {
+  "scenario": "15. Upgrade from the v26 worker and its files to v27",
+  "check": "offline after upgrade: /astronomical-distance-units-guide.html opens from the worker",
+  "ok": true,
+  "detail": ""
+ },
+ {
+  "scenario": "15. Upgrade from the v26 worker and its files to v27",
+  "check": "offline after upgrade: /bearings-and-azimuths-info.html opens from the worker",
+  "ok": true,
+  "detail": ""
+ },
+ {
+  "scenario": "15. Upgrade from the v26 worker and its files to v27",
+  "check": "offline after upgrade: homepage converter works",
+  "ok": true,
+  "detail": ""
+ },
+ {
+  "scenario": "15. Upgrade from the v26 worker and its files to v27",
+  "check": "v26-to-v27 upgrade has no service-worker errors",
+  "ok": true,
+  "detail": "[]"
+ }
+]
