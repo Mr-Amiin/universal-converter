@@ -164,12 +164,21 @@ function buildSettingsButton() {
   button.type = "button";
   button.id = "ucPrivacySettings";
   button.textContent = "Privacy Settings";
+  button.setAttribute("data-i18n", "nav.privacySettings");
   button.style.cssText = "position:fixed;left:8px;bottom:8px;z-index:9998;padding:6px 10px;font-size:12px;border:1px solid #7fe0d6;border-radius:6px;background:#10262b;color:#f2f7f6;cursor:pointer";
   button.addEventListener("click", buildBanner);
   document.body.appendChild(button);
 }
 
 window.UC_openCookiePreferences = buildBanner;
+document.addEventListener("click", function (event) {
+  var link = event.target && event.target.closest
+    ? event.target.closest("[data-uc-open-privacy-settings]")
+    : null;
+  if (!link) return;
+  event.preventDefault();
+  buildBanner();
+});
 document.querySelectorAll("[data-ad-placement]").forEach(function (slot) {
   slot.classList.add("adsense-placeholder");
 });
@@ -183,6 +192,7 @@ function init() {
   var choice = read();
   if (choice === "accepted") grant();
   else if (choice !== "declined") buildBanner();
+  if (window.location.hash === "#privacy-settings") buildBanner();
 }
 if (document.body) init();
 else document.addEventListener("DOMContentLoaded", init);
