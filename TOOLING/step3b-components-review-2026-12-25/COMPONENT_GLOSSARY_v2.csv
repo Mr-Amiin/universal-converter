@@ -1,0 +1,611 @@
+﻿component_en,uses_in_names,source,status,confidence,es,fr,de,pt,it,ar,zh,ja,ko,hi,tr,id,so
+meter,1989,CLDR_UNIT,DRAFT_CLDR_NEEDS_REVIEW,,metro,mètre,Meter,metro,metro,متر,米,メートル,미터,मीटर,metre,meter,mitir
+liter,1895,CLDR_UNIT,DRAFT_CLDR_NEEDS_REVIEW,,litro,litre,Liter,litro,litro,لتر,升,リットル,리터,लीटर,litre,liter,litar
+gram,1774,CLDR_UNIT,DRAFT_CLDR_NEEDS_REVIEW,,gramo,gramme,Gramm,grama,grammo,غرام,克,グラム,그램,ग्राम,gram,gram,garaam
+second,1769,CLDR_UNIT,DRAFT_CLDR_NEEDS_REVIEW,,segundo,seconde,Sekunde,segundo,secondo,ثانية,秒钟,秒,초,सेकंड,saniye,detik,ilbiriqsi
+foot,96,CLDR_UNIT,DRAFT_CLDR_NEEDS_REVIEW,,pie,pied,Fuß,pé,piede,قدم,英尺,フィート,피트,फ़ुट,fit,kaki,Fuudh
+minute,86,CLDR_UNIT,DRAFT_CLDR_NEEDS_REVIEW,,minuto,minute,Minute,minuto,minuto,دقيقة,分钟,分,분,मिनट,dakika,menit,daqiiqad
+hour,83,CLDR_UNIT,DRAFT_CLDR_NEEDS_REVIEW,,hora,heure,Stunde,hora,ora,ساعة,小时,時間,시간,घंटा,saat,jam,saacad
+fluid ounce,81,CLDR_UNIT,DRAFT_CLDR_NEEDS_REVIEW,,onza líquida,once liquide,Flüssigunze,onça fluida,oncia liquida,أونصة سائلة,液盎司,液量オンス,액량 온스,फ़्लूइड आउंस,sıvı ons,fluid ounce,owniska dareeraha
+gallon,81,CLDR_UNIT,DRAFT_CLDR_NEEDS_REVIEW,,galón,gallon,Gallone,galão,gallone,غالون,加仑,ガロン,갤런,गैलन,galon,galon,galaan
+pint,81,BATCH3B_DRAFT,DRAFT_MACHINE_NEEDS_NATIVE_REVIEW,M,pinta,pinte,Pint,pinta,pinta,باينت,品脱,パイント,파인트,पाइंट,pint,pint,bint
+quart,81,BATCH3B_DRAFT,DRAFT_MACHINE_NEEDS_NATIVE_REVIEW,M,cuarto de galón,quart de gallon,Quart,quarto de galão,quarto di gallone,كوارت,夸脱,クォート,쿼트,क्वार्ट,kuart,kuart,kuwaart
+yard,81,CLDR_UNIT,DRAFT_CLDR_NEEDS_REVIEW,,yarda,yard,Yard,jarda,iarda,ياردة,码,ヤード,야드,यार्ड,yarda,yard,yaardi
+day,80,CLDR_UNIT,DRAFT_CLDR_NEEDS_REVIEW,,día,jour,Tag,dia,giorno,يوم,天,日,일,दिन,gün,hari,maalin
+inch,79,CLDR_UNIT,DRAFT_CLDR_NEEDS_REVIEW,,pulgada,pouce,Zoll,polegada,pollice,بوصة,英寸,インチ,인치,इंच,inç,inci,Injis
+pound,78,CLDR_UNIT,DRAFT_CLDR_NEEDS_REVIEW,,libra,livre,Pfund,libra,libbra,رطل,磅,ポンド,파운드,पौंड,libre,pound,bownd
+bushel,76,BATCH3B_DRAFT,DRAFT_MACHINE_NEEDS_NATIVE_REVIEW,M,bushel,boisseau,Bushel,bushel,staio,بوشل,蒲式耳,ブッシェル,부셸,बुशल,kile,bushel,bushel
+cup,76,CURRENCY_CODE_KEEP,KEEP_CODE,,CUP,CUP,CUP,CUP,CUP,CUP,CUP,CUP,CUP,CUP,CUP,CUP,CUP
+imperial gallon,76,BATCH3B_DRAFT,DRAFT_MACHINE_NEEDS_NATIVE_REVIEW,M,galón imperial,gallon impérial,Imperial Gallone,galão imperial,gallone imperiale,غالون إمبراطوري,英制加仑,英ガロン,영국 갤런,इंपीरियल गैलन,İngiliz galonu,galon imperial,galoonka imperial-ka
+metric ton,76,BATCH3B_DRAFT,DRAFT_MACHINE_NEEDS_NATIVE_REVIEW,H,tonelada métrica,tonne métrique,metrische Tonne,tonelada métrica,tonnellata metrica,طن متري,公吨,メートルトン,미터톤,मीट्रिक टन,metrik ton,ton metrik,tan metrik ah
+ounce,76,CLDR_UNIT,DRAFT_CLDR_NEEDS_REVIEW,,onza,once,Unze,onça,oncia,أونصة,盎司,オンス,온스,औंस,ons,ounce,ownis
+short ton,76,BATCH3B_DRAFT,DRAFT_MACHINE_NEEDS_NATIVE_REVIEW,M,tonelada corta,tonne courte,Short Ton (US-Tonne),tonelada curta,tonnellata corta,طن قصير,短吨,ショートトン,쇼트톤,शॉर्ट टन,kısa ton,ton pendek,tan gaaban
+imperial fluid ounce,75,BATCH3B_DRAFT,DRAFT_MACHINE_NEEDS_NATIVE_REVIEW,M,onza líquida imperial,once liquide impériale,Imperial Flüssigunze,onça líquida imperial,oncia fluida imperiale,أونصة سائلة إمبراطورية,英制液量盎司,英液量オンス,영국 액량 온스,इंपीरियल फ्लूइड औंस,İngiliz sıvı onsu,ons cairan imperial,owniska dareeraha imperial-ka
+imperial pint,75,BATCH3B_DRAFT,DRAFT_MACHINE_NEEDS_NATIVE_REVIEW,M,pinta imperial,pinte impériale,Imperial Pint,pinta imperial,pinta imperiale,باينت إمبراطوري,英制品脱,英パイント,영국 파인트,इंपीरियल पाइंट,İngiliz pinti,pint imperial,bint imperial-ka
+imperial quart,75,BATCH3B_DRAFT,DRAFT_MACHINE_NEEDS_NATIVE_REVIEW,M,cuarto de galón imperial,quart impérial,Imperial Quart,quarto de galão imperial,quarto di gallone imperiale,كوارت إمبراطوري,英制夸脱,英クォート,영국 쿼트,इंपीरियल क्वार्ट,İngiliz kuartı,kuart imperial,kuwaart imperial-ka
+metric cup,75,BATCH3B_DRAFT,DRAFT_MACHINE_NEEDS_NATIVE_REVIEW,M,taza métrica,tasse métrique,metrische Tasse,xícara métrica,tazza metrica,كوب متري,公制杯,メートルカップ,미터법 컵,मीट्रिक कप,metrik fincan,cangkir metrik,koob metrik ah
+metric tablespoon,75,BATCH3B_DRAFT,DRAFT_MACHINE_NEEDS_NATIVE_REVIEW,M,cucharada métrica,cuillère à soupe métrique,metrischer Esslöffel,colher de sopa métrica,cucchiaio metrico,ملعقة كبيرة متريّة,公制汤匙,メートル大さじ,미터법 큰술,मीट्रिक बड़ा चम्मच,metrik yemek kaşığı,sendok makan metrik,qaaddo weyn oo metrik ah
+metric teaspoon,75,BATCH3B_DRAFT,DRAFT_MACHINE_NEEDS_NATIVE_REVIEW,M,cucharadita métrica,cuillère à café métrique,metrischer Teelöffel,colher de chá métrica,cucchiaino metrico,ملعقة صغيرة متريّة,公制茶匙,メートル小さじ,미터법 작은술,मीट्रिक छोटा चम्मच,metrik çay kaşığı,sendok teh metrik,qaaddo yar oo metrik ah
+oil barrel,75,BATCH3B_DRAFT,DRAFT_MACHINE_NEEDS_NATIVE_REVIEW,M,barril de petróleo,baril de pétrole,Ölfass (Barrel),barril de petróleo,barile di petrolio,برميل نفط,石油桶,オイルバレル,원유 배럴,तेल बैरल,petrol varili,barel minyak,foosto saliid
+tablespoon,75,BATCH3B_DRAFT,DRAFT_MACHINE_NEEDS_NATIVE_REVIEW,M,cucharada,cuillère à soupe,Esslöffel,colher de sopa,cucchiaio,ملعقة كبيرة,汤匙,大さじ,큰술,बड़ा चम्मच,yemek kaşığı,sendok makan,qaaddo weyn
+teaspoon,75,BATCH3B_DRAFT,DRAFT_MACHINE_NEEDS_NATIVE_REVIEW,M,cucharadita,cuillère à café,Teelöffel,colher de chá,cucchiaino,ملعقة صغيرة,茶匙,小さじ,작은술,छोटा चम्मच,çay kaşığı,sendok teh,qaaddo yar
+atomic mass unit,70,BATCH3B_DRAFT,DRAFT_MACHINE_NEEDS_NATIVE_REVIEW,L,unidad de masa atómica,unité de masse atomique,atomare Masseneinheit,unidade de massa atômica,unità di massa atomica,وحدة الكتلة الذرية,原子质量单位,原子質量単位,원자 질량 단위,परमाणु द्रव्यमान इकाई,atomik kütle birimi,satuan massa atom,cutubka cufka atomiga
+carat,70,BATCH3B_DRAFT,DRAFT_MACHINE_NEEDS_NATIVE_REVIEW,H,quilate,carat,Karat,quilate,carato,قيراط,克拉,カラット,캐럿,कैरेट,karat,karat,karaat
+century,70,BATCH3B_DRAFT,DRAFT_MACHINE_NEEDS_NATIVE_REVIEW,H,siglo,siècle,Jahrhundert,século,secolo,قرن,世纪,世紀,세기,शताब्दी,yüzyıl,abad,qarni
+decade,70,BATCH3B_DRAFT,DRAFT_MACHINE_NEEDS_NATIVE_REVIEW,H,década,décennie,Jahrzehnt,década,decennio,عقد,十年,10年,10년,दशक,on yıl,dekade,toban sano
+dram,70,BATCH3B_DRAFT,DRAFT_MACHINE_NEEDS_NATIVE_REVIEW,M,dracma,drachme,Dram,dracma,dramma,درام,打兰,ドラム,드램,ड्राम,dram,dram,dram
+fortnight,70,BATCH3B_DRAFT,DRAFT_MACHINE_NEEDS_NATIVE_REVIEW,M,dos semanas,deux semaines,zwei Wochen,duas semanas,due settimane,أسبوعان,两周,2週間,2주,पखवाड़ा,iki hafta,dua minggu,laba toddobaad
+grain,70,BATCH3B_DRAFT,DRAFT_MACHINE_NEEDS_NATIVE_REVIEW,M,grano,grain,Grain,grão,grano,غرين,格令,グレーン,그레인,ग्रेन,grain,grain,gareyn
+imperial hundredweight,70,BATCH3B_DRAFT,DRAFT_MACHINE_NEEDS_NATIVE_REVIEW,L,quintal imperial,quintal impérial,Imperial Hundredweight,quintal imperial,hundredweight imperiale,هندردويت إمبراطوري,英制英担,英国ハンドレッドウェイト,영국 헌드레드웨이트,इंपीरियल हंड्रेडवेट,İngiliz hundredweight,hundredweight imperial,hundredweight imperial-ka
+long ton,70,BATCH3B_DRAFT,DRAFT_MACHINE_NEEDS_NATIVE_REVIEW,M,tonelada larga,tonne longue,Long Ton (britische Tonne),tonelada longa,tonnellata lunga,طن طويل,长吨,ロングトン,롱톤,लॉन्ग टन,uzun ton,ton panjang,tan dheer
+month,70,CLDR_UNIT,DRAFT_CLDR_NEEDS_REVIEW,,mes,mois,Monat,mês,mese,شهر,个月,か月,개월,महीना,ay,bulan,bil
+slug,70,BATCH3B_DRAFT,DRAFT_MACHINE_NEEDS_NATIVE_REVIEW,M,slug,slug,Slug,slug,slug,سلغ,斯勒格,スラグ,슬러그,स्लग,slug,slug,slag
+solar mass,70,BATCH3B_DRAFT,DRAFT_MACHINE_NEEDS_NATIVE_REVIEW,H,masa solar,masse solaire,Sonnenmasse,massa solar,massa solare,كتلة شمسية,太阳质量,太陽質量,태양 질량,सौर द्रव्यमान,güneş kütlesi,massa matahari,cufka qorraxda
+stone,70,CLDR_UNIT,DRAFT_CLDR_NEEDS_REVIEW,,stone,stone,Stone,stone,stone,ستون,英石,ストーン,스톤,14 पौंड का बट्टा,stone,stone,dhagax
+troy ounce,70,BATCH3B_DRAFT,DRAFT_MACHINE_NEEDS_NATIVE_REVIEW,H,onza troy,once troy,Feinunze (Troyunze),onça troy,oncia troy,أونصة تروي,金衡盎司,トロイオンス,트로이 온스,ट्रॉय औंस,troy ons,ons troy,owniska troy
+us hundredweight,70,BATCH3B_DRAFT,DRAFT_MACHINE_NEEDS_NATIVE_REVIEW,L,quintal estadounidense,quintal américain,US-Hundredweight,quintal americano,hundredweight statunitense,هندردويت أمريكي,美制英担,米国ハンドレッドウェイト,미국 헌드레드웨이트,यूएस हंड्रेडवेट,ABD hundredweight,hundredweight AS,hundredweight Mareykan ah
+week,70,CLDR_UNIT,DRAFT_CLDR_NEEDS_REVIEW,,semana,semaine,Woche,semana,settimana,أسبوع,周,週間,주,सप्ताह,hafta,minggu,toddobaad
+year,70,CLDR_UNIT,DRAFT_CLDR_NEEDS_REVIEW,,año,an,Jahr,ano,anno,سنة,年,年,년,वर्ष,yıl,tahun,Sannad
+mole,33,BATCH3B_DRAFT,DRAFT_MACHINE_NEEDS_NATIVE_REVIEW,H,mol,mole,Mol,mol,mole,مول,摩尔,モル,몰,मोल,mol,mol,mool
+joule,29,BATCH3B_DRAFT,DRAFT_MACHINE_NEEDS_NATIVE_REVIEW,H,julio,joule,Joule,joule,joule,جول,焦耳,ジュール,줄,जूल,jul,joule,joul
+watt,28,BATCH3B_DRAFT,DRAFT_MACHINE_NEEDS_NATIVE_REVIEW,H,vatio,watt,Watt,watt,watt,واط,瓦特,ワット,와트,वाट,vat,watt,Watt
+newton,27,BATCH3B_DRAFT,DRAFT_MACHINE_NEEDS_NATIVE_REVIEW,H,newton,newton,Newton,newton,newton,نيوتن,牛顿,ニュートン,뉴턴,न्यूटन,newton,newton,Newton
+sievert,27,BATCH3B_DRAFT,DRAFT_MACHINE_NEEDS_NATIVE_REVIEW,H,sievert,sievert,Sievert,sievert,sievert,سيفرت,希沃特,シーベルト,시버트,सीवर्ट,sievert,sievert,siifert
+ampere,26,BATCH3B_DRAFT,DRAFT_MACHINE_NEEDS_NATIVE_REVIEW,H,amperio,ampère,Ampere,ampère,ampere,أمبير,安培,アンペア,암페어,एम्पियर,amper,ampere,Ampere
+coulomb,26,BATCH3B_DRAFT,DRAFT_MACHINE_NEEDS_NATIVE_REVIEW,H,culombio,coulomb,Coulomb,coulomb,coulomb,كولوم,库仑,クーロン,쿨롬,कूलॉम,coulomb,coulomb,Coulomb
+farad,25,BATCH3B_DRAFT,DRAFT_MACHINE_NEEDS_NATIVE_REVIEW,H,faradio,farad,Farad,farad,farad,فاراد,法拉,ファラド,패럿,फैरड,farad,farad,farad
+gray,25,BATCH3B_DRAFT,DRAFT_MACHINE_NEEDS_NATIVE_REVIEW,H,gray,gray,Gray,gray,gray,غراي,戈瑞,グレイ,그레이,ग्रे,gray,gray,garey
+henry,25,BATCH3B_DRAFT,DRAFT_MACHINE_NEEDS_NATIVE_REVIEW,H,henrio,henry,Henry,henry,henry,هنري,亨利,ヘンリー,헨리,हेनरी,henry,henry,henri
+hertz,25,BATCH3B_DRAFT,DRAFT_MACHINE_NEEDS_NATIVE_REVIEW,H,hercio,hertz,Hertz,hertz,hertz,هرتز,赫兹,ヘルツ,헤르츠,हर्ट्ज़,hertz,hertz,hartis
+newton meter,25,BATCH3B_DRAFT,DRAFT_MACHINE_NEEDS_NATIVE_REVIEW,H,newton metro,newton-mètre,Newtonmeter,newton-metro,newton metro,نيوتن متر,牛顿米,ニュートンメートル,뉴턴미터,न्यूटन मीटर,newton metre,newton meter,Newton-mitir
+ohm,25,BATCH3B_DRAFT,DRAFT_MACHINE_NEEDS_NATIVE_REVIEW,H,ohmio,ohm,Ohm,ohm,ohm,أوم,欧姆,オーム,옴,ओम,ohm,ohm,oom
+pascal,25,BATCH3B_DRAFT,DRAFT_MACHINE_NEEDS_NATIVE_REVIEW,H,pascal,pascal,Pascal,pascal,pascal,باسكال,帕斯卡,パスカル,파스칼,पास्कल,paskal,pascal,Pascal
+siemens,25,BATCH3B_DRAFT,DRAFT_MACHINE_NEEDS_NATIVE_REVIEW,H,siemens,siemens,Siemens,siemens,siemens,سيمنز,西门子,ジーメンス,지멘스,सीमेंस,siemens,siemens,siimens
+volt,25,BATCH3B_DRAFT,DRAFT_MACHINE_NEEDS_NATIVE_REVIEW,H,voltio,volt,Volt,volt,volt,فولت,伏特,ボルト,볼트,वोल्ट,volt,volt,foolt
+mile,21,CLDR_UNIT,DRAFT_CLDR_NEEDS_REVIEW,,milla,mile,Meile,milha,miglio,ميل,英里,マイル,마일,मील,mil,mil,meyl
+acre,18,CLDR_UNIT,DRAFT_CLDR_NEEDS_REVIEW,,acre,acre anglo-saxonne,Acre,acre,acro,فدان,英亩,エーカー,에이커,एकड़,akre,ekar,aakre
+hectare,18,CLDR_UNIT,DRAFT_CLDR_NEEDS_REVIEW,,hectárea,hectare,Hektar,hectare,ettaro,هكتار,公顷,ヘクタール,헥타르,हेक्टेयर,hektar,hektare,hektar
+bit,7,CLDR_UNIT,DRAFT_CLDR_NEEDS_REVIEW,,bit,bit,Bit,bit,bit,بت,比特,ビット,비트,बिट,bit,bit,bit
+btu,6,KEEP_SYMBOL,KEEP_SYMBOL,,BTU,BTU,BTU,BTU,BTU,BTU,BTU,BTU,BTU,BTU,BTU,BTU,BTU
+bushel wheat,6,COVERED_BY_PHASE2_FULL_NAME,COVERED_BY_PHASE2_FULL_NAME,,,,,,,,,,,,,,
+calorie,5,BATCH3B_DRAFT,DRAFT_MACHINE_NEEDS_NATIVE_REVIEW,H,caloría,calorie,Kalorie,caloria,caloria,سعرة حرارية,卡路里,カロリー,칼로리,कैलोरी,kalori,kalori,Kaloori
+nautical mile,5,BATCH3B_DRAFT,DRAFT_MACHINE_NEEDS_NATIVE_REVIEW,H,milla náutica,mille marin,Seemeile,milha náutica,miglio nautico,ميل بحري,海里,海里,해리,समुद्री मील,deniz mili,mil laut,mayl badeed
+parts,5,COVERED_BY_PHASE2_FULL_NAME,COVERED_BY_PHASE2_FULL_NAME,,,,,,,,,,,,,,
+becquerel,4,BATCH3B_DRAFT,DRAFT_MACHINE_NEEDS_NATIVE_REVIEW,H,becquerel,becquerel,Becquerel,becquerel,becquerel,بيكريل,贝可勒尔,ベクレル,베크렐,बेक्रेल,becquerel,becquerel,bekerel
+degree,4,CLDR_UNIT,DRAFT_CLDR_NEEDS_REVIEW,,grado,degré,Grad,grau,grado,درجة,度,度,도,अंश,derece,derajat,digrii
+radian,4,BATCH3B_DRAFT,DRAFT_MACHINE_NEEDS_NATIVE_REVIEW,H,radián,radian,Radiant,radiano,radiante,راديان,弧度,ラジアン,라디안,रेडियन,radyan,radian,raadiyaan
+curie,3,BATCH3B_DRAFT,DRAFT_MACHINE_NEEDS_NATIVE_REVIEW,H,curie,curie,Curie,curie,curie,كوري,居里,キュリー,퀴리,क्यूरी,curie,curie,kuuri
+gram-force,3,PHASE2_PARTIAL,LOCKED_FOR_RESOLVED_LANGS_OTHERS_PENDING_PHASE2,,,,Pond,Grama-força,Grammo-forza,غرام قوة,克力,重量グラム,그램힘,ग्राम-बल,Gram-kuvvet,Gram-force,Garaam-xoog
+liters,3,PLURAL_VARIANT_OF:liter,PLURAL_VARIANT_OF:liter,,,,,,,,,,,,,,
+meter to the 4th,3,PHASE2_PARTIAL,LOCKED_FOR_RESOLVED_LANGS_OTHERS_PENDING_PHASE2,,,,Meter hoch vier,Metro à quarta potência,Metro alla quarta,متر أس 4,米四次方,メートル四乗,미터 네제곱,मीटर चतुर्थ घात,Metre dördüncü kuvvet,Meter pangkat empat,Mitir darajada afraad
+miles,3,PLURAL_VARIANT_OF:mile,PLURAL_VARIANT_OF:mile,,,,,,,,,,,,,,
+parsec,3,BATCH3B_DRAFT,DRAFT_MACHINE_NEEDS_NATIVE_REVIEW,H,pársec,parsec,Parsec,parsec,parsec,فرسخ فلكي,秒差距,パーセク,파섹,पारसेक,parsek,parsek,barsek
+pound-force,3,BATCH3B_DRAFT,DRAFT_MACHINE_NEEDS_NATIVE_REVIEW,M,libra fuerza,livre-force,Pfund-Kraft,libra-força,libbra-forza,رطل قوة,磅力,ポンド重,파운드힘,पाउंड-बल,pound-kuvvet,pon-gaya,rodol-xoog
+rem,3,BATCH3B_DRAFT,DRAFT_MACHINE_NEEDS_NATIVE_REVIEW,H,rem,rem,Rem,rem,rem,ريم,雷姆,レム,렘,रेम,rem,rem,rem
+seed,3,COVERED_BY_PHASE2_FULL_NAME,COVERED_BY_PHASE2_FULL_NAME,,,,,,,,,,,,,,
+100 miles,2,COMPOSED_NUMBER_PLUS_UNIT,COMPOSED_NUMBER_PLUS_UNIT,,,,,,,,,,,,,,
+acre-foot,2,PHASE2_PARTIAL,LOCKED_FOR_RESOLVED_LANGS_OTHERS_PENDING_PHASE2,,,,Acre-Fuß,Acre-pé,Acro-piede,فدان قدم,英亩英尺,エーカーフィート,에이커피트,एकड़-फ़ुट,Akre fit,Acre kaki,Eeker-fuudh
+ampere-hour,2,PHASE2_PARTIAL,LOCKED_FOR_RESOLVED_LANGS_OTHERS_PENDING_PHASE2,,,,Amperestunde,Ampère-hora,Amperora,أمبير ساعة,安培时,アンペア時,암페어시,एम्पियर-घंटा,Amper saat,Ampere-jam,Ampere-saacad
+bar,2,BATCH3B_DRAFT,DRAFT_MACHINE_NEEDS_NATIVE_REVIEW,H,bar,bar,Bar,bar,bar,بار,巴,バール,바,बार,bar,bar,baar
+disintegration,2,COVERED_BY_PHASE2_FULL_NAME,COVERED_BY_PHASE2_FULL_NAME,,,,,,,,,,,,,,
+foot-pound,2,BATCH3B_DRAFT,DRAFT_MACHINE_NEEDS_NATIVE_REVIEW,M,pie-libra,pied-livre,Fuß-Pfund,pé-libra,piede-libbra,قدم رطل,英尺磅,フィートポンド,피트파운드,फ़ुट-पाउंड,fit-pound,foot-pound,fuudh-rodol
+gram-force centimeter,2,PHASE2_PARTIAL,LOCKED_FOR_RESOLVED_LANGS_OTHERS_PENDING_PHASE2,,,,Pondzentimeter,Grama-força centímetro,Grammo-forza centimetro,غرام قوة سنتيمتر,克力厘米,グラム重センチメートル,그램힘 센티미터,ग्राम-बल सेंटीमीटर,Gram-kuvvet santimetre,Gram-gaya sentimeter,Sentimitir garaam-xoog
+pascal-second,2,PHASE2_PARTIAL,LOCKED_FOR_RESOLVED_LANGS_OTHERS_PENDING_PHASE2,,,,Pascalsekunde,Pascal-segundo,Pascal-secondo,باسكال ثانية,帕斯卡秒,パスカル秒,파스칼초,पास्कल-सेकंड,Paskal saniye,Pascal detik,Pascal-ilbiriqsi
+poise,2,PHASE2_PARTIAL,LOCKED_FOR_RESOLVED_LANGS_OTHERS_PENDING_PHASE2,,,,Poise,Poise,Poise,بواز,泊,ポアズ,푸아즈,प्वाज़,Poise,Poise,Poise
+pound-foot,2,BATCH3B_DRAFT,DRAFT_MACHINE_NEEDS_NATIVE_REVIEW,M,libra-pie,livre-pied,Pfund-Fuß,libra-pé,libbra-piede,رطل قدم,磅英尺,ポンドフィート,파운드피트,पाउंड-फ़ुट,pound-fit,pound-foot,rodol-fuudh
+quintal,2,PHASE2_PARTIAL,LOCKED_FOR_RESOLVED_LANGS_OTHERS_PENDING_PHASE2,,,,Doppelzentner,Quintal,Quintale,قنطار,公担,キンタル,퀸탈,क्विंटल,Kental,Kuintal,Quintal
+revolutions,2,PLURAL_VARIANT_OF:revolution,PLURAL_VARIANT_OF:revolution,,,,,,,,,,,,,,
+roentgen,2,PHASE2_PARTIAL,LOCKED_FOR_RESOLVED_LANGS_OTHERS_PENDING_PHASE2,,,,Röntgen,Roentgen,Röntgen,رونتجن,伦琴,レントゲン,뢴트겐,रॉन्टजन,Röntgen,Roentgen,Roentgen
+stokes,2,PHASE2_PARTIAL,LOCKED_FOR_RESOLVED_LANGS_OTHERS_PENDING_PHASE2,,,,Stokes,Stokes,Stokes,ستوكس,斯托克斯,ストークス,스토크스,स्टोक्स,Stokes,Stokes,Stokes
+tesla,2,PHASE2_PARTIAL,LOCKED_FOR_RESOLVED_LANGS_OTHERS_PENDING_PHASE2,,,,Tesla,Tesla,Tesla,تسلا,特斯拉,テスラ,테슬라,टेस्ला,Tesla,Tesla,Tesla
+watt-hour,2,BATCH3B_DRAFT,DRAFT_MACHINE_NEEDS_NATIVE_REVIEW,H,vatio-hora,wattheure,Wattstunde,watt-hora,wattora,واط ساعة,瓦时,ワット時,와트시,वाट-घंटा,watt saat,watt-jam,waat-saac
+"1,000 square feet",1,COVERED_BY_PHASE2_FULL_NAME,COVERED_BY_PHASE2_FULL_NAME,,,,,,,,,,,,,,
+100 kilometers,1,COMPOSED_NUMBER_PLUS_UNIT,COMPOSED_NUMBER_PLUS_UNIT,,,,,,,,,,,,,,
+16-bit word,1,BATCH3B_DRAFT,DRAFT_MACHINE_NEEDS_NATIVE_REVIEW,M,palabra de 16 bits,mot de 16 bits,16-Bit-Wort,palavra de 16 bits,parola a 16 bit,كلمة من 16 بت,16位字,16ビットワード,16비트 워드,16-बिट शब्द,16 bitlik sözcük,kata 16-bit,eray 16-bit ah
+32-bit double word,1,PHASE2_PARTIAL,LOCKED_FOR_RESOLVED_LANGS_OTHERS_PENDING_PHASE2,,,,32-Bit-Doppelwort,Palavra dupla de 32 bits,Doppia parola a 32 bit,كلمة مزدوجة 32 بت,32位双字,32ビットダブルワード,32비트 더블 워드,32-बिट डबल शब्द,32 bit çift kelime,Word ganda 32 bit,Eray laba-laaban (32-bit)
+64-bit quad word,1,PHASE2_PARTIAL,LOCKED_FOR_RESOLVED_LANGS_OTHERS_PENDING_PHASE2,,,,64-Bit-Quadwort,Palavra quádrupla de 64 bits,Parola quadrupla a 64 bit,كلمة رباعية 64 بت,64位四字,64ビットクアッドワード,64비트 쿼드 워드,64-बिट क्वाड शब्द,64 bit dörtlü kelime,Quad word 64 bit,Eray afar-laaban (64-bit)
+acre-inch,1,PHASE2_PARTIAL,LOCKED_FOR_RESOLVED_LANGS_OTHERS_PENDING_PHASE2,,,,Acre-Zoll,Acre-polegada,Acro-pollice,فدان بوصة,英亩英寸,エーカーインチ,에이커인치,एकड़-इंच,Akre inç,Acre inci,Eeker-inji
+aed,1,CURRENCY_CODE_KEEP,KEEP_CODE,,AED,AED,AED,AED,AED,AED,AED,AED,AED,AED,AED,AED,AED
+afghan afghani,1,CLDR_CURRENCY,DRAFT_CLDR_NEEDS_REVIEW,,afgani afgano,afghani afghan,Afghanischer Afghani,Afegane afegão,afghani,أفغاني,阿富汗尼,アフガニスタン アフガニー,아프가니스탄 아프가니,अफ़गान अफ़गानी,Afganistan afganisi,Afgani Afganistan,Afgan Afgani
+afn,1,CURRENCY_CODE_KEEP,KEEP_CODE,,AFN,AFN,AFN,AFN,AFN,AFN,AFN,AFN,AFN,AFN,AFN,AFN,AFN
+agriculture,1,REUSE_EXISTING_DICT,REUSED,H,Agricultura,Agriculture,Landwirtschaft,Agricultura,Agricoltura,الزراعة,农业,農業,농업,कृषि,Tarım,Pertanian,Beeraha
+albanian lek,1,CLDR_CURRENCY,DRAFT_CLDR_NEEDS_REVIEW,,lek albanés,lek albanais,Albanischer Lek,Lek albanês,lek albanese,ليك ألباني,阿尔巴尼亚列克,アルバニア レク,알바니아 레크,अल्बानियाई लेक,Arnavutluk leki,Lek Albania,Lekta Albaniya
+algerian dinar,1,CLDR_CURRENCY,DRAFT_CLDR_NEEDS_REVIEW,,dinar argelino,dinar algérien,Algerischer Dinar,Dinar argelino,dinaro algerino,دينار جزائري,阿尔及利亚第纳尔,アルジェリア ディナール,알제리 디나르,अल्जीरियाई दिनार,Cezayir dinarı,Dinar Aljazair,Dinaarka Aljeriya
+all,1,CURRENCY_CODE_KEEP,KEEP_CODE,,ALL,ALL,ALL,ALL,ALL,ALL,ALL,ALL,ALL,ALL,ALL,ALL,ALL
+amd,1,CURRENCY_CODE_KEEP,KEEP_CODE,,AMD,AMD,AMD,AMD,AMD,AMD,AMD,AMD,AMD,AMD,AMD,AMD,AMD
+ang,1,CURRENCY_CODE_KEEP,KEEP_CODE,,ANG,ANG,ANG,ANG,ANG,ANG,ANG,ANG,ANG,ANG,ANG,ANG,ANG
+angle,1,REUSE_TIER_A,REUSED,H,Ángulo,Angle,Winkel,Ângulo,Angolo,الزاوية,角度,角度,각도,कोण,Açı,Sudut,Xagal
+angolan kwanza,1,CLDR_CURRENCY,DRAFT_CLDR_NEEDS_REVIEW,,kuanza angoleño,kwanza angolais,Angolanischer Kwanza,Kwanza angolano,kwanza angolano,كوانزا أنغولي,安哥拉宽扎,アンゴラ クワンザ,앙골라 콴자,अंगोला क्वांज़ा,Angola kvanzası,Kwanza Angola,Kawansada Angola
+angstrom,1,BATCH3B_DRAFT,DRAFT_MACHINE_NEEDS_NATIVE_REVIEW,H,ångström,ångström,Ångström,ångström,ångström,أنغستروم,埃,オングストローム,옹스트롬,आंग्स्ट्रॉम,angstrom,angstrom,angstroom
+aoa,1,CURRENCY_CODE_KEEP,KEEP_CODE,,AOA,AOA,AOA,AOA,AOA,AOA,AOA,AOA,AOA,AOA,AOA,AOA,AOA
+arcminute,1,BATCH3B_DRAFT,DRAFT_MACHINE_NEEDS_NATIVE_REVIEW,M,minuto de arco,minute d'arc,Bogenminute,minuto de arco,primo d'arco,دقيقة قوسية,角分,角分,각분,चाप मिनट,yay dakikası,menit busur,daqiiqad qaanso
+arcsecond,1,BATCH3B_DRAFT,DRAFT_MACHINE_NEEDS_NATIVE_REVIEW,M,segundo de arco,seconde d'arc,Bogensekunde,segundo de arco,secondo d'arco,ثانية قوسية,角秒,角秒,각초,चाप सेकंड,yay saniyesi,detik busur,ilbiriqsi qaanso
+are,1,BATCH3B_DRAFT,DRAFT_MACHINE_NEEDS_NATIVE_REVIEW,M,área,are,Ar,are,ara,آر,公亩,アール,아르,आर,ar,are,aar
+area,1,REUSE_TIER_A,REUSED,H,Área,Surface,Fläche,Área,Area,المساحة,面积,面積,넓이,क्षेत्रफल,Alan,Luas,Aagga
+argentine peso,1,CLDR_CURRENCY,DRAFT_CLDR_NEEDS_REVIEW,,peso argentino,peso argentin,Argentinischer Peso,Peso argentino,peso argentino,بيزو أرجنتيني,阿根廷比索,アルゼンチン ペソ,아르헨티나 페소,अर्जेंटीनी पेसो,Arjantin pesosu,Peso Argentina,Beesada Arjentiin
+armenian dram,1,CLDR_CURRENCY,DRAFT_CLDR_NEEDS_REVIEW,,dram armenio,dram arménien,Armenischer Dram,Dram armênio,dram armeno,درام أرميني,亚美尼亚德拉姆,アルメニア ドラム,아르메니아 드람,आर्मेनियाई द्राम,Ermenistan dramı,Dram Armenia,Daraamka Armeniya
+ars,1,CURRENCY_CODE_KEEP,KEEP_CODE,,ARS,ARS,ARS,ARS,ARS,ARS,ARS,ARS,ARS,ARS,ARS,ARS,ARS
+aruban florin,1,CLDR_CURRENCY,DRAFT_CLDR_NEEDS_REVIEW,,florín arubeño,florin arubais,Aruba-Florin,Florim arubano,fiorino di Aruba,فلورن أروبي,阿鲁巴弗罗林,アルバ フロリン,아루바 플로린,अरूबाई फ़्लोरिन,Aruba florini,Florin Aruba,Foloorinta Aruban
+astronomical unit,1,BATCH3B_DRAFT,DRAFT_MACHINE_NEEDS_NATIVE_REVIEW,H,unidad astronómica,unité astronomique,Astronomische Einheit,unidade astronômica,unità astronomica,وحدة فلكية,天文单位,天文単位,천문단위,खगोलीय इकाई,astronomik birim,satuan astronomi,cutubka xiddigiska
+astronomy,1,REUSE_TIER_A,REUSED,H,Astronomía,Astronomie,Astronomie,Astronomia,Astronomia,علم الفلك,天文,天文,천문,खगोल विज्ञान,Astronomi,Astronomi,Cilmiga xiddigaha
+atmosphere,1,BATCH3B_DRAFT,DRAFT_MACHINE_NEEDS_NATIVE_REVIEW,M,atmósfera,atmosphère,Atmosphäre,atmosfera,atmosfera,ضغط جوي,标准大气压,気圧,기압,वायुमंडल,atmosfer,atmosfer,atmosfeer
+aud,1,CURRENCY_CODE_KEEP,KEEP_CODE,,AUD,AUD,AUD,AUD,AUD,AUD,AUD,AUD,AUD,AUD,AUD,AUD,AUD
+australian dollar,1,CLDR_CURRENCY,DRAFT_CLDR_NEEDS_REVIEW,,dólar australiano,dollar australien,Australischer Dollar,Dólar australiano,dollaro australiano,دولار أسترالي,澳大利亚元,オーストラリア ドル,호주 달러,ऑस्ट्रेलियाई डॉलर,Avustralya doları,Dolar Australia,Doolarka Astaraaliya
+auto,1,BATCH3B_DRAFT,DRAFT_MACHINE_NEEDS_NATIVE_REVIEW,H,automático,auto,Automatisch,automático,automatico,تلقائي,自动,自動,자동,स्वचालित,otomatik,otomatis,toos ah
+awg,1,CURRENCY_CODE_KEEP,KEEP_CODE,,AWG,AWG,AWG,AWG,AWG,AWG,AWG,AWG,AWG,AWG,AWG,AWG,AWG
+azerbaijani manat,1,CLDR_CURRENCY,DRAFT_CLDR_NEEDS_REVIEW,,manat azerbaiyano,manat azéri,Aserbaidschan-Manat,Manat azeri,manat azero,مانات أذربيجان,阿塞拜疆马纳特,アゼルバイジャン マナト,아제르바이잔 마나트,अज़रबैजानी मैनेट,Azerbaycan manatı,Manat Azerbaijan,Manaata Asarbeyjan
+azn,1,CURRENCY_CODE_KEEP,KEEP_CODE,,AZN,AZN,AZN,AZN,AZN,AZN,AZN,AZN,AZN,AZN,AZN,AZN,AZN
+bahamian dollar,1,CLDR_CURRENCY,DRAFT_CLDR_NEEDS_REVIEW,,dólar bahameño,dollar bahaméen,Bahamas-Dollar,Dólar bahamense,dollaro delle Bahamas,دولار باهامي,巴哈马元,バハマ ドル,바하마 달러,बहामाई डॉलर,Bahama doları,Dolar Bahama,Doolarka Bahamaas
+bahraini dinar,1,CLDR_CURRENCY,DRAFT_CLDR_NEEDS_REVIEW,,dinar bareiní,dinar bahreïni,Bahrain-Dinar,Dinar bareinita,dinaro del Bahrein,دينار بحريني,巴林第纳尔,バーレーン ディナール,바레인 디나르,बहरीनी दिनार,Bahreyn dinarı,Dinar Bahrain,Dinaarka Baxreyn
+bam,1,CURRENCY_CODE_KEEP,KEEP_CODE,,BAM,BAM,BAM,BAM,BAM,BAM,BAM,BAM,BAM,BAM,BAM,BAM,BAM
+bangladeshi taka,1,CLDR_CURRENCY,DRAFT_CLDR_NEEDS_REVIEW,,taka bangladesí,taka bangladeshi,Bangladesch-Taka,Taka bengali,taka bangladese,تاكا بنغلاديشي,孟加拉塔卡,バングラデシュ タカ,방글라데시 타카,बांग्लादेशी टका,Bangladeş takası,Taka Bangladesh,Taka Bangledesh
+barbadian dollar,1,CLDR_CURRENCY,DRAFT_CLDR_NEEDS_REVIEW,,dólar barbadense,dollar barbadien,Barbados-Dollar,Dólar barbadense,dollaro di Barbados,دولار بربادوسي,巴巴多斯元,バルバドス ドル,바베이도스 달러,बार्बेडियन डॉलर,Barbados doları,Dolar Barbados,Doolarka Barbaadiyaan
+barn,1,BATCH3B_DRAFT,DRAFT_MACHINE_NEEDS_NATIVE_REVIEW,H,barn,barn,Barn,barn,barn,بارن,靶恩,バーン,반,बार्न,barn,barn,baarn
+barrel of oil equivalent,1,PHASE2_PARTIAL,LOCKED_FOR_RESOLVED_LANGS_OTHERS_PENDING_PHASE2,,,,Barrel Öläquivalent,Barril de óleo equivalente,Barile equivalente di petrolio,برميل مكافئ نفط,桶油当量,石油換算バレル,석유환산배럴,तेल समतुल्य बैरल,Petrol eşdeğeri varil,Barel setara minyak,Barmiil saliid u dhigma
+bbd,1,CURRENCY_CODE_KEEP,KEEP_CODE,,BBD,BBD,BBD,BBD,BBD,BBD,BBD,BBD,BBD,BBD,BBD,BBD,BBD
+bdt,1,CURRENCY_CODE_KEEP,KEEP_CODE,,BDT,BDT,BDT,BDT,BDT,BDT,BDT,BDT,BDT,BDT,BDT,BDT,BDT
+beats,1,BATCH3B_DRAFT,DRAFT_MACHINE_NEEDS_NATIVE_REVIEW,M,latidos,battements,Schläge,batimentos,battiti,نبضات,心跳次数,拍,박동,धड़कन,atım,denyut,garaacis
+belarusian ruble,1,CLDR_CURRENCY,DRAFT_CLDR_NEEDS_REVIEW,,rublo bielorruso,rouble biélorusse,Weißrussischer Rubel,Rublo bielorrusso,rublo bielorusso,روبل بيلاروسي,白俄罗斯卢布,ベラルーシ ルーブル,벨라루스 루블,बेलारूसी रूबल,Belarus rublesi,Rubel Belarusia,Rubalka Belarus
+belize dollar,1,CLDR_CURRENCY,DRAFT_CLDR_NEEDS_REVIEW,,dólar beliceño,dollar bélizéen,Belize-Dollar,Dólar belizenho,dollaro del Belize,دولار بليزي,伯利兹元,ベリーズ ドル,벨리즈 달러,बेलीज़ डॉलर,Belize doları,Dolar Belize,Doolarka Beelisa
+bermudian dollar,1,CLDR_CURRENCY,DRAFT_CLDR_NEEDS_REVIEW,,dólar bermudeño,dollar bermudien,Bermuda-Dollar,Dólar bermudense,dollaro delle Bermuda,دولار برمودي,百慕大元,バミューダ ドル,버뮤다 달러,बरमूडा डॉलर,Bermuda doları,Dolar Bermuda,Doolarka Barmuuda
+bgn,1,CURRENCY_CODE_KEEP,KEEP_CODE,,BGN,BGN,BGN,BGN,BGN,BGN,BGN,BGN,BGN,BGN,BGN,BGN,BGN
+bhd,1,CURRENCY_CODE_KEEP,KEEP_CODE,,BHD,BHD,BHD,BHD,BHD,BHD,BHD,BHD,BHD,BHD,BHD,BHD,BHD
+bhutanese ngultrum,1,CLDR_CURRENCY,DRAFT_CLDR_NEEDS_REVIEW,,gultrum butanés,ngultrum bouthanais,Bhutan-Ngultrum,Ngultrum butanês,ngultrum bhutanese,نولتوم بوتاني,不丹努尔特鲁姆,ブータン ニュルタム,부탄 눌투눔,भूटानी नंगलट्रम,Butan ngultrumu,Ngultrum Bhutan,Nugultaramta Butan
+bif,1,CURRENCY_CODE_KEEP,KEEP_CODE,,BIF,BIF,BIF,BIF,BIF,BIF,BIF,BIF,BIF,BIF,BIF,BIF,BIF
+billion,1,COVERED_BY_PHASE2_FULL_NAME,COVERED_BY_PHASE2_FULL_NAME,,,,,,,,,,,,,,
+billion water,1,COVERED_BY_PHASE2_FULL_NAME,COVERED_BY_PHASE2_FULL_NAME,,,,,,,,,,,,,,
+bmd,1,CURRENCY_CODE_KEEP,KEEP_CODE,,BMD,BMD,BMD,BMD,BMD,BMD,BMD,BMD,BMD,BMD,BMD,BMD,BMD
+bnd,1,CURRENCY_CODE_KEEP,KEEP_CODE,,BND,BND,BND,BND,BND,BND,BND,BND,BND,BND,BND,BND,BND
+bob,1,CURRENCY_CODE_KEEP,KEEP_CODE,,BOB,BOB,BOB,BOB,BOB,BOB,BOB,BOB,BOB,BOB,BOB,BOB,BOB
+bohr radius,1,PHASE2_PARTIAL,LOCKED_FOR_RESOLVED_LANGS_OTHERS_PENDING_PHASE2,,,,Bohrscher Radius,Raio de Bohr,Raggio di Bohr,نصف قطر بور,玻尔半径,ボーア半径,보어 반지름,बोर त्रिज्या,Bohr yarıçapı,Jari-jari Bohr,Raadiyaha Bohr
+boiler horsepower,1,PHASE2_PARTIAL,LOCKED_FOR_RESOLVED_LANGS_OTHERS_PENDING_PHASE2,,,,Kesselpferdestärke,Cavalo de caldeira,Cavallo caldaia,حصان مرجل,锅炉马力,ボイラー馬力,보일러 마력,बॉयलर अश्वशक्ति,Kazan beygir gücü,Tenaga kuda boiler,Awoodda faraska kuleyliyaha
+bolivian boliviano,1,CLDR_CURRENCY,DRAFT_CLDR_NEEDS_REVIEW,,boliviano,boliviano bolivien,Bolivianischer Boliviano,Boliviano da Bolívia,boliviano,بوليفيانو بوليفي,玻利维亚诺,ボリビア ボリビアーノ,볼리비아 볼리비아노,बोलिवियाई बोलिवियानो,Bolivya bolivyanosu,Boliviano,Bolifiyanada Bolifiya
+bosnia-herzegovina mark,1,CLDR_CURRENCY,DRAFT_CLDR_NEEDS_REVIEW,,marco convertible de Bosnia y Herzegovina,mark convertible bosniaque,Konvertible Mark Bosnien und Herzegowina,Marco conversível da Bósnia e Herzegovina,marco convertibile della Bosnia-Herzegovina,مارك البوسنة والهرسك قابل للتحويل,波斯尼亚-黑塞哥维那可兑换马克,ボスニア・ヘルツェゴビナ 兌換マルク (BAM),보스니아-헤르체고비나 태환 마르크,बोस्निया हर्ज़ेगोविना परिवर्तनीय मार्क,Konvertibl Bosna Hersek markı,Mark Konvertibel Bosnia-Herzegovina,Konfatibal Maakta Bosnia-Hersogofina
+botswana pula,1,CLDR_CURRENCY,DRAFT_CLDR_NEEDS_REVIEW,,pula botsuano,pula botswanais,Botswanischer Pula,Pula botsuanesa,pula del Botswana,بولا بتسواني,博茨瓦纳普拉,ボツワナ プラ,보츠와나 풀라,बोत्सवानियाई पुला,Botsvana pulası,Pula Botswana,Buulada Botswana
+brazilian real,1,CLDR_CURRENCY,DRAFT_CLDR_NEEDS_REVIEW,,real brasileño,réal brésilien,Brasilianischer Real,Real brasileiro,real brasiliano,ريال برازيلي,巴西雷亚尔,ブラジル レアル,브라질 레알,ब्राज़ीली रियाल,Brezilya reali,Real Brasil,Realka Barasil
+brl,1,CURRENCY_CODE_KEEP,KEEP_CODE,,BRL,BRL,BRL,BRL,BRL,BRL,BRL,BRL,BRL,BRL,BRL,BRL,BRL
+brunei dollar,1,CLDR_CURRENCY,DRAFT_CLDR_NEEDS_REVIEW,,dólar bruneano,dollar brunéien,Brunei-Dollar,Dólar bruneano,dollaro del Brunei,دولار بروناي,文莱元,ブルネイ ドル,부루나이 달러,ब्रूनेई डॉलर,Brunei doları,Dolar Brunei,Doolarka Buruney
+bsd,1,CURRENCY_CODE_KEEP,KEEP_CODE,,BSD,BSD,BSD,BSD,BSD,BSD,BSD,BSD,BSD,BSD,BSD,BSD,BSD
+btn,1,CURRENCY_CODE_KEEP,KEEP_CODE,,BTN,BTN,BTN,BTN,BTN,BTN,BTN,BTN,BTN,BTN,BTN,BTN,BTN
+bulgarian lev,1,CLDR_CURRENCY,DRAFT_CLDR_NEEDS_REVIEW,,leva búlgara,lev bulgare,Bulgarischer Lew,Lev búlgaro,lev bulgaro,ليف بلغاري,保加利亚列弗,ブルガリア 新レフ,불가리아 레프,बुल्गारियाई लेव,Bulgar levası,Lev Bulgaria,Lefta Bulgariya
+burundian franc,1,CLDR_CURRENCY,DRAFT_CLDR_NEEDS_REVIEW,,franco burundés,franc burundais,Burundi-Franc,Franco burundiano,franco del Burundi,فرنك بروندي,布隆迪法郎,ブルンジ フラン,부룬디 프랑,बुरूंडी फ़्रैंक,Burundi frangı,Franc Burundi,Faranka Burundi
+bushel (crop standard),1,PHASE2_PARTIAL,LOCKED_FOR_RESOLVED_LANGS_OTHERS_PENDING_PHASE2,,,,Bushel (Standard für Feldfrüchte),Bushel (padrão de culturas),Staio (standard colturale),بوشل (معيار المحاصيل),蒲式耳(作物标准),ブッシェル(作物標準),부셸 (작물 표준),बुशल (फसल मानक),Kile (ürün standardı),Bushel (standar tanaman),Bushel (halbeegga dalagga)
+bwp,1,CURRENCY_CODE_KEEP,KEEP_CODE,,BWP,BWP,BWP,BWP,BWP,BWP,BWP,BWP,BWP,BWP,BWP,BWP,BWP
+byn,1,CURRENCY_CODE_KEEP,KEEP_CODE,,BYN,BYN,BYN,BYN,BYN,BYN,BYN,BYN,BYN,BYN,BYN,BYN,BYN
+byte,1,CLDR_UNIT,DRAFT_CLDR_NEEDS_REVIEW,,byte,octet,Byte,byte,byte,بايت,字节,バイト,바이트,बाइट,bayt,byte,beyt
+bzd,1,CURRENCY_CODE_KEEP,KEEP_CODE,,BZD,BZD,BZD,BZD,BZD,BZD,BZD,BZD,BZD,BZD,BZD,BZD,BZD
+cad,1,CURRENCY_CODE_KEEP,KEEP_CODE,,CAD,CAD,CAD,CAD,CAD,CAD,CAD,CAD,CAD,CAD,CAD,CAD,CAD
+calorie (it),1,PHASE2_PARTIAL,LOCKED_FOR_RESOLVED_LANGS_OTHERS_PENDING_PHASE2,,,,Kalorie (IT),Caloria (IT),Caloria (IT),سعرة حرارية (IT),卡路里(IT),カロリー(IT),칼로리 (IT),कैलोरी (IT),Kalori (IT),Kalori (IT),Kaloori (IT)
+calorie (thermochemical),1,PHASE2_PARTIAL,LOCKED_FOR_RESOLVED_LANGS_OTHERS_PENDING_PHASE2,,,,Kalorie (thermochemisch),Caloria (termoquímica),Caloria (termochimica),سعرة حرارية (كيميائية حرارية),卡路里(热化学),カロリー(熱化学),칼로리 (열화학),कैलोरी (ऊष्मरासायनिक),Kalori (termokimyasal),Kalori (termokimia),Kaloori (kulayl-kiimikaad)
+cambodian riel,1,CLDR_CURRENCY,DRAFT_CLDR_NEEDS_REVIEW,,riel camboyano,riel cambodgien,Kambodschanischer Riel,Riel cambojano,riel cambogiano,رييال كمبودي,柬埔寨瑞尔,カンボジア リエル,캄보디아 리엘,कंबोडियाई रियाल,Kamboçya rieli,Riel Kamboja,Riyf kambodiya
+canadian dollar,1,CLDR_CURRENCY,DRAFT_CLDR_NEEDS_REVIEW,,dólar canadiense,dollar canadien,Kanadischer Dollar,Dólar canadense,dollaro canadese,دولار كندي,加拿大元,カナダ ドル,캐나다 달러,कनाडाई डॉलर,Kanada doları,Dolar Kanada,Doolarka Kanada
+candela,1,BATCH3B_DRAFT,DRAFT_MACHINE_NEEDS_NATIVE_REVIEW,H,candela,candela,Candela,candela,candela,كانديلا,坎德拉,カンデラ,칸델라,कैंडेला,kandela,kandela,kandela
+cape verdean escudo,1,CLDR_CURRENCY,DRAFT_CLDR_NEEDS_REVIEW,,escudo de Cabo Verde,escudo capverdien,Cabo-Verde-Escudo,Escudo cabo-verdiano,escudo capoverdiano,اسكودو الرأس الأخضر,佛得角埃斯库多,カーボベルデ エスクード,카보베르데 에스쿠도,केप वर्ड एस्कूडो,Cape Verde esküdosu,Escudo Tanjung Verde,Eskudo Keyb Farde
+caribbean guilder,1,CLDR_CURRENCY,DRAFT_CLDR_NEEDS_REVIEW,,florín caribeño,florin caribéen,Karibischer Gulden,Florim do Caribe,fiorino caraibico,غيلدر كاريبي,加勒比盾,カリブ ギルダー,카리브 길더,कैरीबियन गिल्डर,Karayip guldeni,Guilder Karibia,Caribbean guilder
+cayman islands dollar,1,CLDR_CURRENCY,DRAFT_CLDR_NEEDS_REVIEW,,dólar de las Islas Caimán,dollar des îles Caïmans,Kaiman-Dollar,Dólar das Ilhas Cayman,dollaro delle Isole Cayman,دولار جزر كيمن,开曼元,ケイマン諸島 ドル,케이맨 제도 달러,कैमेन द्वीपसमूह डॉलर,Cayman Adaları doları,Dolar Kepulauan Cayman,Doolarka Kayman Aylaanis
+cdf,1,CURRENCY_CODE_KEEP,KEEP_CODE,,CDF,CDF,CDF,CDF,CDF,CDF,CDF,CDF,CDF,CDF,CDF,CDF,CDF
+celsius,1,BATCH3B_DRAFT,DRAFT_MACHINE_NEEDS_NATIVE_REVIEW,H,Celsius,Celsius,Celsius,Celsius,Celsius,سلزيوس,摄氏度,セルシウス,섭씨,सेल्सियस,Celsius,Celsius,Celsius
+central african cfa franc,1,CLDR_CURRENCY,DRAFT_CLDR_NEEDS_REVIEW,,franco CFA de África Central,franc CFA (BEAC),CFA-Franc (BEAC),Franco CFA de BEAC,franco CFA BEAC,فرنك وسط أفريقي,中非法郎,中央アフリカ CFA フラン,중앙아프리카 CFA 프랑,केंद्रीय अफ़्रीकी CFA फ़्रैंक,Orta Afrika CFA frangı,Franc CFA Afrika Tengah,Faranka CFA ee Bartamaha Afrika
+cfp franc,1,CLDR_CURRENCY,DRAFT_CLDR_NEEDS_REVIEW,,franco CFP,franc CFP,CFP-Franc,Franco CFP,franco CFP,فرنك سي إف بي,太平洋法郎,CFP フラン,CFP 프랑,[CFP] फ़्रैंक,CFP frangı,Franc CFP,Faranka CFP
+chain,1,BATCH3B_DRAFT,DRAFT_MACHINE_NEEDS_NATIVE_REVIEW,L,cadena,chaîne,Kette,corrente,catena,سلسلة,链,チェーン,체인,चेन,zincir,rantai,silsilad
+chemistry,1,REUSE_TIER_A,REUSED,H,Química,Chimie,Chemie,Química,Chimica,الكيمياء,化学,化学,화학,रसायन विज्ञान,Kimya,Kimia,Kimistariga
+chf,1,CURRENCY_CODE_KEEP,KEEP_CODE,,CHF,CHF,CHF,CHF,CHF,CHF,CHF,CHF,CHF,CHF,CHF,CHF,CHF
+chilean peso,1,CLDR_CURRENCY,DRAFT_CLDR_NEEDS_REVIEW,,peso chileno,peso chilien,Chilenischer Peso,Peso chileno,peso cileno,بيزو تشيلي,智利比索,チリ ペソ,칠레 페소,चिली पेसो,Şili pesosu,Peso Cile,Beesada Jili
+chinese yuan,1,CLDR_CURRENCY,DRAFT_CLDR_NEEDS_REVIEW,,yuan renminbi,yuan renminbi chinois,Renminbi Yuan,Yuan chinês,yuan cinese,يوان صيني,人民币,中国人民元,중국 위안화,चीनी युआन,Çin yuanı,Yuan Tiongkok,Yuwanta Shiinaha
+circle,1,BATCH3B_DRAFT,DRAFT_MACHINE_NEEDS_NATIVE_REVIEW,M,círculo,cercle,Kreis,círculo,cerchio,دائرة,圆,円,원,वृत्त,daire,lingkaran,goobo
+clp,1,CURRENCY_CODE_KEEP,KEEP_CODE,,CLP,CLP,CLP,CLP,CLP,CLP,CLP,CLP,CLP,CLP,CLP,CLP,CLP
+cny,1,CURRENCY_CODE_KEEP,KEEP_CODE,,CNY,CNY,CNY,CNY,CNY,CNY,CNY,CNY,CNY,CNY,CNY,CNY,CNY
+colombian peso,1,CLDR_CURRENCY,DRAFT_CLDR_NEEDS_REVIEW,,peso colombiano,peso colombien,Kolumbianischer Peso,Peso colombiano,peso colombiano,بيزو كولومبي,哥伦比亚比索,コロンビア ペソ,콜롬비아 페소,कोलंबियाई पेसो,Kolombiya pesosu,Peso Kolombia,Beesada Kolombiya
+comorian franc,1,CLDR_CURRENCY,DRAFT_CLDR_NEEDS_REVIEW,,franco comorense,franc comorien,Komoren-Franc,Franco comoriano,franco comoriano,فرنك جزر القمر,科摩罗法郎,コモロ フラン,코모르 프랑,कोमोरियन फ़्रैंक,Komorlar frangı,Franc Komoro,Faranka Komoros
+congolese franc,1,CLDR_CURRENCY,DRAFT_CLDR_NEEDS_REVIEW,,franco congoleño,franc congolais,Kongo-Franc,Franco congolês,franco congolese,فرنك كونغولي,刚果法郎,コンゴ フラン,콩고 프랑,कोंगोली फ़्रैंक,Kongo frangı,Franc Kongo,Faranka Kongo
+cooking,1,REUSE_TIER_A,REUSED,H,Cocina,Cuisine,Kochen,Culinária,Cucina,الطبخ,烹饪,料理,요리,खाना पकाना,Yemek pişirme,Memasak,Karinta
+cop,1,CURRENCY_CODE_KEEP,KEEP_CODE,,COP,COP,COP,COP,COP,COP,COP,COP,COP,COP,COP,COP,COP
+costa rican colon,1,CLDR_CURRENCY,DRAFT_CLDR_NEEDS_REVIEW,,colón costarricense,colón costaricain,Costa-Rica-Colón,Colón costarriquenho,colón costaricano,كولن كوستاريكي,哥斯达黎加科朗,コスタリカ コロン,코스타리카 콜론,कोस्टा रिका कोलोन,Kosta Rika kolonu,Colon Kosta Rika,Kolonka Kosta Riika
+coulomb-meter,1,PHASE2_PARTIAL,LOCKED_FOR_RESOLVED_LANGS_OTHERS_PENDING_PHASE2,,,,Coulombmeter,Coulomb-metro,Coulomb-metro,كولوم متر,库仑米,クーロンメートル,쿨롬미터,कूलॉम-मीटर,Coulomb metre,Coulomb meter,Coulomb-mitir
+crc,1,CURRENCY_CODE_KEEP,KEEP_CODE,,CRC,CRC,CRC,CRC,CRC,CRC,CRC,CRC,CRC,CRC,CRC,CRC,CRC
+croatian kuna,1,CLDR_CURRENCY,DRAFT_CLDR_NEEDS_REVIEW,,kuna croata,kuna croate,Kroatischer Kuna,Kuna croata,kuna croata,كونا كرواتي,克罗地亚库纳,クロアチア クーナ,크로아티아 쿠나,क्रोएशियाई कुना,Hırvatistan kunası,Kuna Kroasia,Kunada Korooshiya
+cuban peso,1,CLDR_CURRENCY,DRAFT_CLDR_NEEDS_REVIEW,,peso cubano,peso cubain,Kubanischer Peso,Peso cubano,peso cubano,بيزو كوبي,古巴比索,キューバ ペソ,쿠바 페소,क्यूबाई पेसो,Küba pesosu,Peso Kuba,Beesada Kuuba
+cubit,1,BATCH3B_DRAFT,DRAFT_MACHINE_NEEDS_NATIVE_REVIEW,L,codo,coudée,Elle,côvado,cubito,ذراع,腕尺,キュビット,큐빗,हाथ,arşın,hasta,kubit
+currency,1,REUSE_EXISTING_DICT,REUSED,H,Moneda,Devise,Währung,Moeda,Valuta,العملة,货币,通貨,통화,मुद्रा,Para Birimi,Mata Uang,Lacagta
+cve,1,CURRENCY_CODE_KEEP,KEEP_CODE,,CVE,CVE,CVE,CVE,CVE,CVE,CVE,CVE,CVE,CVE,CVE,CVE,CVE
+cycle,1,BATCH3B_DRAFT,DRAFT_MACHINE_NEEDS_NATIVE_REVIEW,L,ciclo,cycle,Zyklus,ciclo,ciclo,دورة,周,サイクル,사이클,चक्र,çevrim,siklus,wareeg
+czech koruna,1,CLDR_CURRENCY,DRAFT_CLDR_NEEDS_REVIEW,,corona checa,couronne tchèque,Tschechische Krone,Coroa tcheca,corona ceca,كرونة تشيكية,捷克克朗,チェコ コルナ,체코 코루나,चेक गणराज्य कोरुना,Çek korunası,Koruna Ceko,Korunada Jeek
+czk,1,CURRENCY_CODE_KEEP,KEEP_CODE,,CZK,CZK,CZK,CZK,CZK,CZK,CZK,CZK,CZK,CZK,CZK,CZK,CZK
+dalton,1,PHASE2_PARTIAL,LOCKED_FOR_RESOLVED_LANGS_OTHERS_PENDING_PHASE2,,,,Dalton,Dalton,Dalton,دالتون,道尔顿,ダルトン,달턴,डाल्टन,Dalton,Dalton,Dalton
+danish krone,1,CLDR_CURRENCY,DRAFT_CLDR_NEEDS_REVIEW,,corona danesa,couronne danoise,Dänische Krone,Coroa dinamarquesa,corona danese,كرونة دنماركية,丹麦克朗,デンマーク クローネ,덴마크 크로네,डैनिश क्रोन,Danimarka kronu,Krone Denmark,Koronka Danishka
+dash,1,BATCH3B_DRAFT,DRAFT_MACHINE_NEEDS_NATIVE_REVIEW,L,chorrito,trait,Spritzer,toque,spruzzo,رشة,少许,少々,약간,छींट,damla,percikan,xoogaa yar
+dbm,1,PHASE2_PARTIAL,LOCKED_FOR_RESOLVED_LANGS_OTHERS_PENDING_PHASE2,,,,dBm,dBm,dBm,dBm,dBm,dBm,dBm,dBm,dBm,dBm,dBm
+debye,1,PHASE2_PARTIAL,LOCKED_FOR_RESOLVED_LANGS_OTHERS_PENDING_PHASE2,,,,Debye,Debye,Debye,ديباي,德拜,デバイ,디바이,डेबाई,Debye,Debye,Debye
+decimal,1,BATCH3B_DRAFT,DRAFT_MACHINE_NEEDS_NATIVE_REVIEW,M,decimal,décimal,dezimal,decimal,decimale,عشري,十进制,小数,십진,दशमलव,ondalık,desimal,tobanle
+delisle,1,BATCH3B_DRAFT,DRAFT_MACHINE_NEEDS_NATIVE_REVIEW,M,Delisle,Delisle,Delisle,Delisle,Delisle,ديليل,德莱尔度,ドリール,들릴,डेलिस्ल,Delisle,Delisle,Delisle
+density,1,REUSE_TIER_A,REUSED,H,Densidad,Densité,Dichte,Densidade,Densità,الكثافة,密度,密度,밀도,घनत्व,Yoğunluk,Massa jenis,Cufnaanta
+dessertspoon,1,PHASE2_PARTIAL,LOCKED_FOR_RESOLVED_LANGS_OTHERS_PENDING_PHASE2,,,,Dessertlöffel,Colher de sobremesa,Cucchiaio da dessert,ملعقة حلوى,甜点匙,デザートスプーン,디저트 스푼,मिठाई चम्मच,Tatlı kaşığı,Sendok pencuci mulut,Qaaddada macmacaanka
+digital storage,1,REUSE_EXISTING_DICT,REUSED,H,Almacenamiento digital,Stockage numérique,Digitaler Speicher,Armazenamento digital,Archiviazione digitale,التخزين الرقمي,数字存储,デジタルストレージ,디지털 저장 용량,डिजिटल स्टोरेज,Dijital Depolama,Penyimpanan Digital,Kaydinta Dhijitaalka ah
+djf,1,CURRENCY_CODE_KEEP,KEEP_CODE,,DJF,DJF,DJF,DJF,DJF,DJF,DJF,DJF,DJF,DJF,DJF,DJF,DJF
+djiboutian franc,1,CLDR_CURRENCY,DRAFT_CLDR_NEEDS_REVIEW,,franco yibutiano,franc djiboutien,Dschibuti-Franc,Franco djiboutiano,franco di Gibuti,فرنك جيبوتي,吉布提法郎,ジブチ フラン,지부티 프랑,जिबूती फ़्रैंक,Cibuti frangı,Franc Jibuti,Faran Jabuuti
+dkk,1,CURRENCY_CODE_KEEP,KEEP_CODE,,DKK,DKK,DKK,DKK,DKK,DKK,DKK,DKK,DKK,DKK,DKK,DKK,DKK
+dominican peso,1,CLDR_CURRENCY,DRAFT_CLDR_NEEDS_REVIEW,,peso dominicano,peso dominicain,Dominikanischer Peso,Peso dominicano,peso dominicano,بيزو الدومنيكان,多米尼加比索,ドミニカ ペソ,도미니카 페소,डोमिनिकन पेसो,Dominik pesosu,Peso Dominika,Beesada Dominiika
+dop,1,CURRENCY_CODE_KEEP,KEEP_CODE,,DOP,DOP,DOP,DOP,DOP,DOP,DOP,DOP,DOP,DOP,DOP,DOP,DOP
+dunam,1,PHASE2_PARTIAL,LOCKED_FOR_RESOLVED_LANGS_OTHERS_PENDING_PHASE2,,,,Dunam,Dunam,Dunam,دونم,杜纳姆,ドゥナム,두남,दूनम,Dönüm (dunam),Dunam,Dunam
+dyne,1,BATCH3B_DRAFT,DRAFT_MACHINE_NEEDS_NATIVE_REVIEW,H,dina,dyne,Dyn,dina,dina,داين,达因,ダイン,다인,डाइन,dayn,dyne,Dyne
+dyne centimeter,1,PHASE2_PARTIAL,LOCKED_FOR_RESOLVED_LANGS_OTHERS_PENDING_PHASE2,,,,Dynzentimeter,Dina-centímetro,Dina-centimetro,داين سنتيمتر,达因厘米,ダインセンチメートル,다인센티미터,डाइन-सेंटीमीटर,Dayn santimetre,Dyne sentimeter,Dyne-sentimitir
+dzd,1,CURRENCY_CODE_KEEP,KEEP_CODE,,DZD,DZD,DZD,DZD,DZD,DZD,DZD,DZD,DZD,DZD,DZD,DZD,DZD
+earth mass,1,BATCH3B_DRAFT,DRAFT_MACHINE_NEEDS_NATIVE_REVIEW,H,masa terrestre,masse terrestre,Erdmasse,massa da Terra,massa terrestre,كتلة الأرض,地球质量,地球質量,지구 질량,पृथ्वी द्रव्यमान,dünya kütlesi,massa bumi,cufka dhulka
+earth radius,1,PHASE2_PARTIAL,LOCKED_FOR_RESOLVED_LANGS_OTHERS_PENDING_PHASE2,,,,Erdradius,Raio terrestre,Raggio terrestre,نصف قطر الأرض,地球半径,地球半径,지구 반지름,पृथ्वी त्रिज्या,Dünya yarıçapı,Jari-jari Bumi,Raadiyaska Dhulka
+east caribbean dollar,1,CLDR_CURRENCY,DRAFT_CLDR_NEEDS_REVIEW,,dólar del Caribe Oriental,dollar des Caraïbes orientales,Ostkaribischer Dollar,Dólar do Caribe Oriental,dollaro dei Caraibi orientali,دولار شرق الكاريبي,东加勒比元,東カリブ ドル,동카리브 달러,पूर्वी कैरिबियाई डॉलर,Doğu Karayip doları,Dolar Karibia Timur,Doolarka Iist Kaaribyan
+eb,1,KEEP_SYMBOL,KEEP_SYMBOL,,EB,EB,EB,EB,EB,EB,EB,EB,EB,EB,EB,EB,EB
+egp,1,CURRENCY_CODE_KEEP,KEEP_CODE,,EGP,EGP,EGP,EGP,EGP,EGP,EGP,EGP,EGP,EGP,EGP,EGP,EGP
+egyptian pound,1,CLDR_CURRENCY,DRAFT_CLDR_NEEDS_REVIEW,,libra egipcia,livre égyptienne,Ägyptisches Pfund,Libra egípcia,sterlina egiziana,جنيه مصري,埃及镑,エジプト ポンド,이집트 파운드,मिस्र पाउंड,Mısır lirası,Pound Mesir,Bowndka Masar
+eib,1,KEEP_SYMBOL,KEEP_SYMBOL,,EIB,EIB,EIB,EIB,EIB,EIB,EIB,EIB,EIB,EIB,EIB,EIB,EIB
+electricity,1,REUSE_TIER_A,REUSED,H,Electricidad,Électricité,Elektrizität,Eletricidade,Elettricità,الكهرباء,电学,電気,전기,बिजली,Elektrik,Kelistrikan,Korontada
+electronvolt,1,BATCH3B_DRAFT,DRAFT_MACHINE_NEEDS_NATIVE_REVIEW,H,electronvoltio,électronvolt,Elektronenvolt,elétron-volt,elettronvolt,إلكترون فولت,电子伏特,電子ボルト,전자볼트,इलेक्ट्रॉनवोल्ट,elektronvolt,elektronvolt,elektaroon-foolt
+energy,1,REUSE_TIER_A,REUSED,H,Energía,Énergie,Energie,Energia,Energia,الطاقة,能量,エネルギー,에너지,ऊर्जा,Enerji,Energi,Tamarta
+engineering,1,REUSE_EXISTING_DICT,REUSED,H,Ingeniería,Ingénierie,Technisch,Engenharia,Ingegneristica,هندسي,工程计数法,工学表記,공학 표기,इंजीनियरिंग,Mühendislik,Rekayasa,Injineernimo
+erg,1,BATCH3B_DRAFT,DRAFT_MACHINE_NEEDS_NATIVE_REVIEW,H,ergio,erg,Erg,erg,erg,إرغ,尔格,エルグ,에르그,अर्ग,erg,erg,erg
+eritrean nakfa,1,CLDR_CURRENCY,DRAFT_CLDR_NEEDS_REVIEW,,nakfa eritreo,nafka érythréen,Eritreischer Nakfa,Nakfa da Eritreia,nakfa eritreo,ناكفا أريتري,厄立特里亚纳克法,エリトリア ナクファ,에리트레아 낙파,इरीट्रियन नाक्फ़ा,Eritre nakfası,Nakfa Eritrea,Nakfada Eritriya
+ern,1,CURRENCY_CODE_KEEP,KEEP_CODE,,ERN,ERN,ERN,ERN,ERN,ERN,ERN,ERN,ERN,ERN,ERN,ERN,ERN
+eswatini lilangeni,1,CLDR_CURRENCY,DRAFT_CLDR_NEEDS_REVIEW,,lilangeni esuatiní,lilangeni swazi,Swasiländischer Lilangeni,Lilangeni suazi,lilangeni,ليلانجيني سوازيلندي,斯威士兰里兰吉尼,スワジランド リランゲニ,스와질란드 릴랑게니,स्वाज़ी लिलांजेनी,Svaziland lilangenisi,Lilangeni Swaziland,Lilangeenida iswaasi
+etb,1,CURRENCY_CODE_KEEP,KEEP_CODE,,ETB,ETB,ETB,ETB,ETB,ETB,ETB,ETB,ETB,ETB,ETB,ETB,ETB
+ethiopian birr,1,CLDR_CURRENCY,DRAFT_CLDR_NEEDS_REVIEW,,bir etíope,birr éthiopien,Äthiopischer Birr,Birr etíope,birr etiope,بير أثيوبي,埃塞俄比亚比尔,エチオピア ブル,에티오피아 비르,इथियोपियन बिर,Etiyopya birri,Birr Etiopia,Birta Itoobbiya
+eur,1,CURRENCY_CODE_KEEP,KEEP_CODE,,EUR,EUR,EUR,EUR,EUR,EUR,EUR,EUR,EUR,EUR,EUR,EUR,EUR
+euro,1,CLDR_CURRENCY,DRAFT_CLDR_NEEDS_REVIEW,,euro,euro,Euro,Euro,euro,يورو,欧元,ユーロ,유로,यूरो,Euro,Euro,Yuuroo
+fahrenheit,1,BATCH3B_DRAFT,DRAFT_MACHINE_NEEDS_NATIVE_REVIEW,H,Fahrenheit,Fahrenheit,Fahrenheit,Fahrenheit,Fahrenheit,فهرنهايت,华氏度,ファーレンハイト,화씨,फ़ारेनहाइट,Fahrenheit,Fahrenheit,Fahrenheit
+falkland islands pound,1,CLDR_CURRENCY,DRAFT_CLDR_NEEDS_REVIEW,,libra malvinense,livre des îles Malouines,Falkland-Pfund,Libra malvinense,sterlina delle Falkland,جنيه جزر فوكلاند,福克兰群岛镑,フォークランド（マルビナス）諸島 ポンド,포클랜드제도 파운드,फ़ॉकलैंड द्वीपसमूह पाउंड,Falkland Adaları lirası,Pound Kepulauan Falkland,Bowndka Faalklaan Aylaanis
+fathom,1,BATCH3B_DRAFT,DRAFT_MACHINE_NEEDS_NATIVE_REVIEW,M,braza,brasse,Faden,braça,fathom,قامة,英寻,ファゾム,패덤,फैदम,kulaç,depa,fadom
+fijian dollar,1,CLDR_CURRENCY,DRAFT_CLDR_NEEDS_REVIEW,,dólar fiyiano,dollar fidjien,Fidschi-Dollar,Dólar fijiano,dollaro delle Figi,دولار فيجي,斐济元,フィジー ドル,피지 달러,फ़िजी डॉलर,Fiji doları,Dolar Fiji,Doolarka Fiji
+fjd,1,CURRENCY_CODE_KEEP,KEEP_CODE,,FJD,FJD,FJD,FJD,FJD,FJD,FJD,FJD,FJD,FJD,FJD,FJD,FJD
+fkp,1,CURRENCY_CODE_KEEP,KEEP_CODE,,FKP,FKP,FKP,FKP,FKP,FKP,FKP,FKP,FKP,FKP,FKP,FKP,FKP
+flow rate,1,REUSE_EXISTING_DICT,REUSED,H,Caudal,Débit,Durchfluss,Vazão,Portata,معدل التدفق,流量,流量,유량,प्रवाह दर,Akış Hızı,Laju Aliran,Xawaaraha Qulqulka
+foot-candle,1,PHASE2_PARTIAL,LOCKED_FOR_RESOLVED_LANGS_OTHERS_PENDING_PHASE2,,,,Foot-Candle,Pé-vela,Piede-candela,قدم-شمعة,英尺烛光,フートキャンドル,풋캔들,फ़ुट-कैंडल,Fit-mum,Kaki-lilin,Fuudh-shumac
+foot-lambert,1,PHASE2_PARTIAL,LOCKED_FOR_RESOLVED_LANGS_OTHERS_PENDING_PHASE2,,,,Foot-Lambert,Pé-lambert,Piede-lambert,قدم-لامبرت,英尺朗伯,フートランバート,풋램버트,फ़ुट-लैम्बर्ट,Fit-lambert,Kaki-lambert,Fuudh-lambert
+force,1,REUSE_TIER_A,REUSED,H,Fuerza,Force,Kraft,Força,Forza,القوة,力,力,힘,बल,Kuvvet,Gaya,Xoog
+frame,1,BATCH3B_DRAFT,DRAFT_MACHINE_NEEDS_NATIVE_REVIEW,M,fotograma,image,Bild,quadro,fotogramma,إطار,帧,フレーム,프레임,फ़्रेम,kare,bingkai,fireem
+frequency,1,REUSE_TIER_A,REUSED,H,Frecuencia,Fréquence,Frequenz,Frequência,Frequenza,التردد,频率,周波数,주파수,आवृत्ति,Frekans,Frekuensi,Soo noqnoqoshada
+ft/s,1,KEEP_SYMBOL,KEEP_SYMBOL,,ft/s,ft/s,ft/s,ft/s,ft/s,ft/s,ft/s,ft/s,ft/s,ft/s,ft/s,ft/s,ft/s
+fuel economy,1,REUSE_TIER_A,REUSED,H,Consumo de combustible,Consommation de carburant,Kraftstoffverbrauch,Consumo de combustível,Consumo di carburante,استهلاك الوقود,燃油经济性,燃費,연비,ईंधन दक्षता,Yakıt tüketimi,Konsumsi bahan bakar,Isticmaalka shidaalka
+furlong,1,BATCH3B_DRAFT,DRAFT_MACHINE_NEEDS_NATIVE_REVIEW,M,furlong,furlong,Furlong,furlong,furlong,فرلنغ,弗隆,ファーロング,펄롱,फर्लांग,furlong,furlong,furlong
+gambian dalasi,1,CLDR_CURRENCY,DRAFT_CLDR_NEEDS_REVIEW,,dalasi gambiano,dalasi gambien,Gambia-Dalasi,Dalasi gambiano,dalasi gambiano,دلاسي غامبي,冈比亚达拉西,ガンビア ダラシ,감비아 달라시,गैंबियन डलासी,Gambiya dalasisi,Dalasi Gambia,Dalasida Gambiya
+gauss,1,PHASE2_PARTIAL,LOCKED_FOR_RESOLVED_LANGS_OTHERS_PENDING_PHASE2,,,,Gauss,Gauss,Gauss,غاوس,高斯,ガウス,가우스,गॉस,Gauss,Gauss,Gauss
+gb,1,KEEP_SYMBOL,KEEP_SYMBOL,,GB,GB,GB,GB,GB,GB,GB,GB,GB,GB,GB,GB,GB
+gbp,1,CURRENCY_CODE_KEEP,KEEP_CODE,,GBP,GBP,GBP,GBP,GBP,GBP,GBP,GBP,GBP,GBP,GBP,GBP,GBP
+gel,1,CURRENCY_CODE_KEEP,KEEP_CODE,,GEL,GEL,GEL,GEL,GEL,GEL,GEL,GEL,GEL,GEL,GEL,GEL,GEL
+georgian lari,1,CLDR_CURRENCY,DRAFT_CLDR_NEEDS_REVIEW,,lari georgiano,lari géorgien,Georgischer Lari,Lari georgiano,lari georgiano,لارى جورجي,格鲁吉亚拉里,ジョージア ラリ,조지아 라리,जॉर्जियन लारी,Gürcistan larisi,Lari Georgia,Laariga Joorjiya
+ghanaian cedi,1,CLDR_CURRENCY,DRAFT_CLDR_NEEDS_REVIEW,,cedi ghanés,cédi ghanéen,Ghanaischer Cedi,Cedi ganês,cedi ghanese,سيدي غانا,加纳塞地,ガーナ セディ,가나 세디,घानियन सेडी,Gana sedisi,Cedi Ghana,Sedida Gana
+ghs,1,CURRENCY_CODE_KEEP,KEEP_CODE,,GHS,GHS,GHS,GHS,GHS,GHS,GHS,GHS,GHS,GHS,GHS,GHS,GHS
+gib,1,KEEP_SYMBOL,KEEP_SYMBOL,,GIB,GIB,GIB,GIB,GIB,GIB,GIB,GIB,GIB,GIB,GIB,GIB,GIB
+gibraltar pound,1,CLDR_CURRENCY,DRAFT_CLDR_NEEDS_REVIEW,,libra gibraltareña,livre de Gibraltar,Gibraltar-Pfund,Libra de Gibraltar,sterlina di Gibilterra,جنيه جبل طارق,直布罗陀镑,ジブラルタル ポンド,지브롤터 파운드,जिब्राल्टर पाउंड,Cebelitarık lirası,Pound Gibraltar,Bowndka Gibraltar
+gip,1,CURRENCY_CODE_KEEP,KEEP_CODE,,GIP,GIP,GIP,GIP,GIP,GIP,GIP,GIP,GIP,GIP,GIP,GIP,GIP
+gmd,1,CURRENCY_CODE_KEEP,KEEP_CODE,,GMD,GMD,GMD,GMD,GMD,GMD,GMD,GMD,GMD,GMD,GMD,GMD,GMD
+gnf,1,CURRENCY_CODE_KEEP,KEEP_CODE,,GNF,GNF,GNF,GNF,GNF,GNF,GNF,GNF,GNF,GNF,GNF,GNF,GNF
+gradian,1,BATCH3B_DRAFT,DRAFT_MACHINE_NEEDS_NATIVE_REVIEW,M,gradián,grade,Gon,grado,gon,غراد,百分度,グラード,그레이드,ग्रेडियन,gradyan,grad,garadiyaan
+gtq,1,CURRENCY_CODE_KEEP,KEEP_CODE,,GTQ,GTQ,GTQ,GTQ,GTQ,GTQ,GTQ,GTQ,GTQ,GTQ,GTQ,GTQ,GTQ
+guatemalan quetzal,1,CLDR_CURRENCY,DRAFT_CLDR_NEEDS_REVIEW,,quetzal guatemalteco,quetzal guatémaltèque,Guatemaltekischer Quetzal,Quetzal guatemalteco,quetzal guatemalteco,كوتزال غواتيمالا,危地马拉格查尔,グアテマラ ケツァル,과테말라 케트살,ग्वाटेमाला क्वेटज़ल,Guatemala quetzalı,Quetzal Guatemala,Kuwestalka Guwatemala
+guinean franc,1,CLDR_CURRENCY,DRAFT_CLDR_NEEDS_REVIEW,,franco guineano,franc guinéen,Guinea-Franc,Franco guineano,franco della Guinea,فرنك غينيا,几内亚法郎,ギニア フラン,기니 프랑,गिनीयन फ़्रैंक,Gine frangı,Franc Guinea,Faranka Gini
+guyanese dollar,1,CLDR_CURRENCY,DRAFT_CLDR_NEEDS_REVIEW,,dólar guyanés,dollar du Guyana,Guyana-Dollar,Dólar guianense,dollaro della Guyana,دولار غيانا,圭亚那元,ガイアナ ドル,가이아나 달러,गयानीज़ डॉलर,Guyana doları,Dolar Guyana,Doolarka Guyanes
+gyd,1,CURRENCY_CODE_KEEP,KEEP_CODE,,GYD,GYD,GYD,GYD,GYD,GYD,GYD,GYD,GYD,GYD,GYD,GYD,GYD
+haitian gourde,1,CLDR_CURRENCY,DRAFT_CLDR_NEEDS_REVIEW,,gurde haitiano,gourde haïtienne,Haitianische Gourde,Gourde haitiano,gourde haitiano,جوردى هايتي,海地古德,ハイチ グールド,아이티 구르드,हैतियाई गर्ड,Haiti gurdu,Gourde Haiti,Goordada Hiyati
+hand,1,BATCH3B_DRAFT,DRAFT_MACHINE_NEEDS_NATIVE_REVIEW,L,palmo,paume,Handbreit,palmo,mano,شبر,掌,ハンド,핸드,हैंड,el,hand,gacan
+hartree,1,PHASE2_PARTIAL,LOCKED_FOR_RESOLVED_LANGS_OTHERS_PENDING_PHASE2,,,,Hartree,Hartree,Hartree,هارتري,哈特里,ハートリー,하트리,हार्ट्री,Hartree,Hartree,Hartree
+hkd,1,CURRENCY_CODE_KEEP,KEEP_CODE,,HKD,HKD,HKD,HKD,HKD,HKD,HKD,HKD,HKD,HKD,HKD,HKD,HKD
+hnl,1,CURRENCY_CODE_KEEP,KEEP_CODE,,HNL,HNL,HNL,HNL,HNL,HNL,HNL,HNL,HNL,HNL,HNL,HNL,HNL
+honduran lempira,1,CLDR_CURRENCY,DRAFT_CLDR_NEEDS_REVIEW,,lempira hondureño,lempira hondurien,Honduras-Lempira,Lempira hondurenha,lempira honduregna,ليمبيرا هنداروس,洪都拉斯伦皮拉,ホンジュラス レンピラ,온두라스 렘피라,होंडुरन लेम्पिरा,Honduras lempirası,Lempira Honduras,Lembirada Honduras
+hong kong dollar,1,CLDR_CURRENCY,DRAFT_CLDR_NEEDS_REVIEW,,dólar hongkonés,dollar de Hong Kong,Hongkong-Dollar,Dólar de Hong Kong,dollaro di Hong Kong,دولار هونغ كونغ,港元,香港ドル,홍콩 달러,हाँगकाँग डॉलर,Hong Kong doları,Dolar Hong Kong,Doolarka Hoon Koon
+horsepower,1,BATCH3B_DRAFT,DRAFT_MACHINE_NEEDS_NATIVE_REVIEW,M,caballo de fuerza,cheval-vapeur (britannique),Pferdestärke (mechanisch),cavalo-vapor,cavallo vapore,حصان,马力,馬力,마력,अश्वशक्ति,beygir gücü,tenaga kuda,xoogga faraska
+hour-foot-°f (btu/(h·ft·°f)),1,COVERED_BY_PHASE2_FULL_NAME,COVERED_BY_PHASE2_FULL_NAME,,,,,,,,,,,,,,
+hour-meter-°c (kcal/(h·m·°c)),1,COVERED_BY_PHASE2_FULL_NAME,COVERED_BY_PHASE2_FULL_NAME,,,,,,,,,,,,,,
+hour-sq ft (btu/(h·ft²)),1,COVERED_BY_PHASE2_FULL_NAME,COVERED_BY_PHASE2_FULL_NAME,,,,,,,,,,,,,,
+hour-sq ft-°f (btu/(h·ft²·°f)),1,COVERED_BY_PHASE2_FULL_NAME,COVERED_BY_PHASE2_FULL_NAME,,,,,,,,,,,,,,
+hrk,1,CURRENCY_CODE_KEEP,KEEP_CODE,,HRK,HRK,HRK,HRK,HRK,HRK,HRK,HRK,HRK,HRK,HRK,HRK,HRK
+htg,1,CURRENCY_CODE_KEEP,KEEP_CODE,,HTG,HTG,HTG,HTG,HTG,HTG,HTG,HTG,HTG,HTG,HTG,HTG,HTG
+huf,1,CURRENCY_CODE_KEEP,KEEP_CODE,,HUF,HUF,HUF,HUF,HUF,HUF,HUF,HUF,HUF,HUF,HUF,HUF,HUF
+hungarian forint,1,CLDR_CURRENCY,DRAFT_CLDR_NEEDS_REVIEW,,forinto húngaro,forint hongrois,Ungarischer Forint,Florim húngaro,fiorino ungherese,فورينت هنغاري,匈牙利福林,ハンガリー フォリント,헝가리 포린트,हंगेरियन फ़ोरिंट,Macar forinti,Forint Hungaria,Forintiska Hangari
+icelandic krona,1,CLDR_CURRENCY,DRAFT_CLDR_NEEDS_REVIEW,,corona islandesa,couronne islandaise,Isländische Krone,Coroa islandesa,corona islandese,كرونة أيسلندية,冰岛克朗,アイスランド クローナ,아이슬란드 크로나,आइसलैंडिक क्रोना,İzlanda kronu,Krona Islandia,Koronada Eysland
+idr,1,CURRENCY_CODE_KEEP,KEEP_CODE,,IDR,IDR,IDR,IDR,IDR,IDR,IDR,IDR,IDR,IDR,IDR,IDR,IDR
+ils,1,CURRENCY_CODE_KEEP,KEEP_CODE,,ILS,ILS,ILS,ILS,ILS,ILS,ILS,ILS,ILS,ILS,ILS,ILS,ILS
+inch of water,1,PHASE2_PARTIAL,LOCKED_FOR_RESOLVED_LANGS_OTHERS_PENDING_PHASE2,,,,Zoll Wassersäule,Polegada de água,Pollice d'acqua,بوصة ماء,英寸水柱,インチ水柱,인치 수주,इंच जल स्तंभ,İnç su sütunu,Inci air,Inji-biyo
+inch to the 4th,1,PHASE2_PARTIAL,LOCKED_FOR_RESOLVED_LANGS_OTHERS_PENDING_PHASE2,,,,Zoll hoch vier,Polegada à quarta potência,Pollice alla quarta,بوصة أس 4,英寸四次方,インチ四乗,인치 네제곱,इंच चतुर्थ घात,İnç dördüncü kuvvet,Inci pangkat empat,Inji darajada afraad
+indian rupee,1,CLDR_CURRENCY,DRAFT_CLDR_NEEDS_REVIEW,,rupia india,roupie indienne,Indische Rupie,Rupia indiana,rupia indiana,روبية هندي,印度卢比,インド ルピー,인도 루피,भारतीय रुपया,Hindistan rupisi,Rupee India,Rubiga Hindiya
+indonesian rupiah,1,CLDR_CURRENCY,DRAFT_CLDR_NEEDS_REVIEW,,rupia indonesia,roupie indonésienne,Indonesische Rupiah,Rupia indonésia,rupia indonesiana,روبية إندونيسية,印度尼西亚卢比,インドネシア ルピア,인도네시아 루피아,इंडोनेशियाई रुपिया,Endonezya rupisi,Rupiah Indonesia,Rubiah Indonesiya
+inhg,1,KEEP_SYMBOL,KEEP_SYMBOL,,inhg,inhg,inhg,inhg,inhg,inhg,inhg,inhg,inhg,inhg,inhg,inhg,inhg
+inr,1,CURRENCY_CODE_KEEP,KEEP_CODE,,INR,INR,INR,INR,INR,INR,INR,INR,INR,INR,INR,INR,INR
+iqd,1,CURRENCY_CODE_KEEP,KEEP_CODE,,IQD,IQD,IQD,IQD,IQD,IQD,IQD,IQD,IQD,IQD,IQD,IQD,IQD
+iranian rial,1,CLDR_CURRENCY,DRAFT_CLDR_NEEDS_REVIEW,,rial iraní,riyal iranien,Iranischer Rial,Rial iraniano,rial iraniano,ريال إيراني,伊朗里亚尔,イラン リアル,이란 리얄,ईरानी रियाल,İran riyali,Rial Iran,Riyaalka Iran
+iraqi dinar,1,CLDR_CURRENCY,DRAFT_CLDR_NEEDS_REVIEW,,dinar iraquí,dinar irakien,Irakischer Dinar,Dinar iraquiano,dinaro iracheno,دينار عراقي,伊拉克第纳尔,イラク ディナール,이라크 디나르,इराकी दिनार,Irak dinarı,Dinar Irak,Dinaarka Ciraaq
+irr,1,CURRENCY_CODE_KEEP,KEEP_CODE,,IRR,IRR,IRR,IRR,IRR,IRR,IRR,IRR,IRR,IRR,IRR,IRR,IRR
+isk,1,CURRENCY_CODE_KEEP,KEEP_CODE,,ISK,ISK,ISK,ISK,ISK,ISK,ISK,ISK,ISK,ISK,ISK,ISK,ISK
+israeli new shekel,1,CLDR_CURRENCY,DRAFT_CLDR_NEEDS_REVIEW,,nuevo séquel israelí,nouveau shekel israélien,Israelischer Neuer Schekel,Novo shekel israelense,nuovo siclo israeliano,شيكل إسرائيلي جديد,以色列新谢克尔,イスラエル新シェケル,이스라엘 신권 세켈,इज़राइली न्यू शेकेल,Yeni İsrail şekeli,Shekel Baru Israel,Niyuu Shekelka Israaiil
+jamaican dollar,1,CLDR_CURRENCY,DRAFT_CLDR_NEEDS_REVIEW,,dólar jamaicano,dollar jamaïcain,Jamaika-Dollar,Dólar jamaicano,dollaro giamaicano,دولار جامايكي,牙买加元,ジャマイカ ドル,자메이카 달러,जमैकन डॉलर,Jamaika doları,Dolar Jamaika,Doolarka Jamayka
+japanese yen,1,CLDR_CURRENCY,DRAFT_CLDR_NEEDS_REVIEW,,yen japonés,yen japonais,Japanischer Yen,Iene japonês,yen giapponese,ين ياباني,日元,日本円,일본 엔화,जापानी येन,Japon yeni,Yen Jepang,Yenta Jabaan
+jmd,1,CURRENCY_CODE_KEEP,KEEP_CODE,,JMD,JMD,JMD,JMD,JMD,JMD,JMD,JMD,JMD,JMD,JMD,JMD,JMD
+jod,1,CURRENCY_CODE_KEEP,KEEP_CODE,,JOD,JOD,JOD,JOD,JOD,JOD,JOD,JOD,JOD,JOD,JOD,JOD,JOD
+jordanian dinar,1,CLDR_CURRENCY,DRAFT_CLDR_NEEDS_REVIEW,,dinar jordano,dinar jordanien,Jordanischer Dinar,Dinar jordaniano,dinaro giordano,دينار أردني,约旦第纳尔,ヨルダン ディナール,요르단 디나르,जॉर्डनियन दिनार,Ürdün dinarı,Dinar Yordania,Dinaarka Urdun
+jpy,1,CURRENCY_CODE_KEEP,KEEP_CODE,,JPY,JPY,JPY,JPY,JPY,JPY,JPY,JPY,JPY,JPY,JPY,JPY,JPY
+julian year,1,PHASE2_PARTIAL,LOCKED_FOR_RESOLVED_LANGS_OTHERS_PENDING_PHASE2,,,,Julianisches Jahr,Ano juliano,Anno giuliano,سنة يوليانية,儒略年,ユリウス年,율리우스년,जूलियन वर्ष,Jülyen yılı,Tahun Julian,Sannadka Julian
+jupiter mass,1,BATCH3B_DRAFT,DRAFT_MACHINE_NEEDS_NATIVE_REVIEW,H,masa de Júpiter,masse de Jupiter,Jupitermasse,massa de Júpiter,massa di Giove,كتلة المشتري,木星质量,木星質量,목성 질량,बृहस्पति द्रव्यमान,Jüpiter kütlesi,massa Jupiter,cufka Jubitar
+kazakhstani tenge,1,CLDR_CURRENCY,DRAFT_CLDR_NEEDS_REVIEW,,tengue kazajo,tenge kazakh,Kasachischer Tenge,Tenge cazaque,tenge kazako,تينغ كازاخستاني,哈萨克斯坦坚戈,カザフスタン テンゲ,카자흐스탄 텡게,कज़ाखिस्तानी टेंज़,Kazakistan tengesi,Tenge Kazakhstan,Tengeda Kasakhstan
+kb,1,KEEP_SYMBOL,KEEP_SYMBOL,,KB,KB,KB,KB,KB,KB,KB,KB,KB,KB,KB,KB,KB
+kelvin,1,PHASE2_PARTIAL,LOCKED_FOR_RESOLVED_LANGS_OTHERS_PENDING_PHASE2,,,,Kelvin,Kelvin,Kelvin,كلفن,开尔文,ケルビン,켈빈,केल्विन,Kelvin,Kelvin,Kelvin
+kenyan shilling,1,CLDR_CURRENCY,DRAFT_CLDR_NEEDS_REVIEW,,chelín keniano,shilling kényan,Kenia-Schilling,Xelim queniano,scellino keniota,شلن كينيي,肯尼亚先令,ケニア シリング,케냐 실링,केन्याई शिलिंग,Kenya şilini,Shilling Kenya,Shilingka Kenya
+kes,1,CURRENCY_CODE_KEEP,KEEP_CODE,,KES,KES,KES,KES,KES,KES,KES,KES,KES,KES,KES,KES,KES
+kgs,1,CURRENCY_CODE_KEEP,KEEP_CODE,,KGS,KGS,KGS,KGS,KGS,KGS,KGS,KGS,KGS,KGS,KGS,KGS,KGS
+khr,1,CURRENCY_CODE_KEEP,KEEP_CODE,,KHR,KHR,KHR,KHR,KHR,KHR,KHR,KHR,KHR,KHR,KHR,KHR,KHR
+kib,1,KEEP_SYMBOL,KEEP_SYMBOL,,KIB,KIB,KIB,KIB,KIB,KIB,KIB,KIB,KIB,KIB,KIB,KIB,KIB
+kilogram-force meter,1,BATCH3B_DRAFT,DRAFT_MACHINE_NEEDS_NATIVE_REVIEW,M,kilogramo-fuerza metro,kilogramme-force mètre,Kilopondmeter,quilograma-força metro,chilogrammo-forza metro,كيلوغرام قوة متر,千克力米,キログラム重メートル,킬로그램힘 미터,किलोग्राम-बल मीटर,kilogram-kuvvet metre,kilogram-gaya meter,kiilogaraam-xoog mitir
+kilogram-kelvin (j/(kg·k)),1,COVERED_BY_PHASE2_FULL_NAME,COVERED_BY_PHASE2_FULL_NAME,,,,,,,,,,,,,,
+kilogram-kelvin (kj/(kg·k)),1,COVERED_BY_PHASE2_FULL_NAME,COVERED_BY_PHASE2_FULL_NAME,,,,,,,,,,,,,,
+kilogram-meter squared,1,PHASE2_PARTIAL,LOCKED_FOR_RESOLVED_LANGS_OTHERS_PENDING_PHASE2,,,,Kilogrammquadratmeter,Quilograma-metro quadrado,Chilogrammo-metro quadrato,كيلوغرام متر مربع,千克平方米,キログラム平方メートル,킬로그램제곱미터,किलोग्राम-वर्ग मीटर,Kilogram metrekare,Kilogram meter persegi,Kiilogaraam-mitir laba jibbaaran
+kilometers,1,PLURAL_VARIANT_OF:kilometer,PLURAL_VARIANT_OF:kilometer,,,,,,,,,,,,,,
+kip,1,BATCH3B_DRAFT,DRAFT_MACHINE_NEEDS_NATIVE_REVIEW,M,kip,kip,Kip,kip,kip,كيب,千磅力,キップ,킵,किप,kip,kip,kip
+kip-foot,1,PHASE2_PARTIAL,LOCKED_FOR_RESOLVED_LANGS_OTHERS_PENDING_PHASE2,,,,Kip-Fuß,Kip-pé,Kip-piede,كيب قدم,千磅力英尺,キップフィート,킵피트,किप-फ़ुट,Kip-fit,Kip-foot,Kip-fuudh
+km/h,1,KEEP_SYMBOL,KEEP_SYMBOL,,km/h,km/h,km/h,km/h,km/h,km/h,km/h,km/h,km/h,km/h,km/h,km/h,km/h
+kmf,1,CURRENCY_CODE_KEEP,KEEP_CODE,,KMF,KMF,KMF,KMF,KMF,KMF,KMF,KMF,KMF,KMF,KMF,KMF,KMF
+knots,1,PLURAL_VARIANT_OF:knot,PLURAL_VARIANT_OF:knot,,,,,,,,,,,,,,
+kpw,1,CURRENCY_CODE_KEEP,KEEP_CODE,,KPW,KPW,KPW,KPW,KPW,KPW,KPW,KPW,KPW,KPW,KPW,KPW,KPW
+krw,1,CURRENCY_CODE_KEEP,KEEP_CODE,,KRW,KRW,KRW,KRW,KRW,KRW,KRW,KRW,KRW,KRW,KRW,KRW,KRW
+ksi,1,KEEP_SYMBOL,KEEP_SYMBOL,,KSI,KSI,KSI,KSI,KSI,KSI,KSI,KSI,KSI,KSI,KSI,KSI,KSI
+ksi square root inch,1,PHASE2_PARTIAL,LOCKED_FOR_RESOLVED_LANGS_OTHERS_PENDING_PHASE2,,,,Kip pro Quadratzoll-Quadratwurzel-Zoll,Kip por polegada quadrada-raiz quadrada de polegada,Kip per pollice quadrato-radice quadrata di pollice,كيب لكل بوصة مربعة الجذر التربيعي لـبوصة,千磅力每平方英寸平方根英寸,キップ毎平方インチ平方根インチ,제곱인치당 킵 제곱근 인치,किप प्रति वर्ग इंच-वर्गमूल इंच,İnç kare başına kip karekök inç,Kip per inci persegi-akar kuadrat inci,KSI xididka laba-jibbaaran ee inji
+kuwaiti dinar,1,CLDR_CURRENCY,DRAFT_CLDR_NEEDS_REVIEW,,dinar kuwaití,dinar koweïtien,Kuwait-Dinar,Dinar kuwaitiano,dinaro kuwaitiano,دينار كويتي,科威特第纳尔,クウェート ディナール,쿠웨이트 디나르,कुवैती दिनार,Kuveyt dinarı,Dinar Kuwait,Dinaarka Kuweyt
+kwd,1,CURRENCY_CODE_KEEP,KEEP_CODE,,KWD,KWD,KWD,KWD,KWD,KWD,KWD,KWD,KWD,KWD,KWD,KWD,KWD
+kwh,1,KEEP_SYMBOL,KEEP_SYMBOL,,KWH,KWH,KWH,KWH,KWH,KWH,KWH,KWH,KWH,KWH,KWH,KWH,KWH
+kyd,1,CURRENCY_CODE_KEEP,KEEP_CODE,,KYD,KYD,KYD,KYD,KYD,KYD,KYD,KYD,KYD,KYD,KYD,KYD,KYD
+kyrgyzstani som,1,CLDR_CURRENCY,DRAFT_CLDR_NEEDS_REVIEW,,som kirguís,som kirghize,Kirgisischer Som,Som quirguiz,som kirghiso,سوم قيرغستاني,吉尔吉斯斯坦索姆,キルギス ソム,키르기스스탄 솜,किर्गिस्तानी सोम,Kırgızistan somu,Som Kirgizstan,Somta Kiyrgiystan
+kzt,1,CURRENCY_CODE_KEEP,KEEP_CODE,,KZT,KZT,KZT,KZT,KZT,KZT,KZT,KZT,KZT,KZT,KZT,KZT,KZT
+lak,1,CURRENCY_CODE_KEEP,KEEP_CODE,,LAK,LAK,LAK,LAK,LAK,LAK,LAK,LAK,LAK,LAK,LAK,LAK,LAK
+lao kip,1,CLDR_CURRENCY,DRAFT_CLDR_NEEDS_REVIEW,,kip laosiano,kip laotien,Laotischer Kip,Kip laosiano,kip laotiano,كيب لاوسي,老挝基普,ラオス キープ,라오스 키프,लाओशियन किप,Laos kipi,Kip Laos,Kib Laoti
+lbp,1,CURRENCY_CODE_KEEP,KEEP_CODE,,LBP,LBP,LBP,LBP,LBP,LBP,LBP,LBP,LBP,LBP,LBP,LBP,LBP
+league,1,BATCH3B_DRAFT,DRAFT_MACHINE_NEEDS_NATIVE_REVIEW,L,legua,lieue,Leuge,légua,lega,فرسخ,里格,リーグ,리그,लीग,fersah,liga,liig
+lebanese pound,1,CLDR_CURRENCY,DRAFT_CLDR_NEEDS_REVIEW,,libra libanesa,livre libanaise,Libanesisches Pfund,Libra libanesa,lira libanese,جنيه لبناني,黎巴嫩镑,レバノン ポンド,레바논 파운드,लेबनानी पाउंड,Lübnan lirası,Pound Lebanon,Bowndka Lubnaan
+length,1,REUSE_EXISTING_DICT,REUSED,H,Longitud,Longueur,Länge,Comprimento,Lunghezza,الطول,长度,長さ,길이,लंबाई,Uzunluk,Panjang,Dhererka
+lesotho loti,1,CLDR_CURRENCY,DRAFT_CLDR_NEEDS_REVIEW,,loti lesotense,loti lesothan,Loti,Loti lesotiano,loti del Lesotho,لوتي ليسوتو,莱索托洛蒂,レソト ロティ,레소토 로티,लेसोथो लोटी,Lesotho lotisi,Loti Lesotho,Lesotho Loti
+liberian dollar,1,CLDR_CURRENCY,DRAFT_CLDR_NEEDS_REVIEW,,dólar liberiano,dollar libérien,Liberianischer Dollar,Dólar liberiano,dollaro liberiano,دولار ليبيري,利比里亚元,リベリア ドル,라이베리아 달러,लाइबेरियाई डॉलर,Liberya doları,Dolar Liberia,Doolarka Liberiya
+libyan dinar,1,CLDR_CURRENCY,DRAFT_CLDR_NEEDS_REVIEW,,dinar libio,dinar libyen,Libyscher Dinar,Dinar líbio,dinaro libico,دينار ليبي,利比亚第纳尔,リビア ディナール,리비아 디나르,लीबियाई दिनार,Libya dinarı,Dinar Libya,Dinaarka Libya
+light-minute,1,PHASE2_PARTIAL,LOCKED_FOR_RESOLVED_LANGS_OTHERS_PENDING_PHASE2,,,,Lichtminute,Minuto-luz,Minuto luce,دقيقة ضوئية,光分,光分,광분,प्रकाश-मिनट,Işık dakikası,Menit cahaya,Daqiiqad iftiin
+light-second,1,PHASE2_PARTIAL,LOCKED_FOR_RESOLVED_LANGS_OTHERS_PENDING_PHASE2,,,,Lichtsekunde,Segundo-luz,Secondo luce,ثانية ضوئية,光秒,光秒,광초,प्रकाश-सेकंड,Işık saniyesi,Detik cahaya,Ilbiriqsi iftiin
+light-year,1,BATCH3B_DRAFT,DRAFT_MACHINE_NEEDS_NATIVE_REVIEW,H,año luz,année-lumière,Lichtjahr,ano-luz,anno luce,سنة ضوئية,光年,光年,광년,प्रकाश-वर्ष,ışık yılı,tahun cahaya,sanad iftiin
+link,1,BATCH3B_DRAFT,DRAFT_MACHINE_NEEDS_NATIVE_REVIEW,L,eslabón,chaînon,Link (Messkettenglied),elo,maglia,وصلة,链节,リンク,링크,लिंक,link,link,isku xir
+lkr,1,CURRENCY_CODE_KEEP,KEEP_CODE,,LKR,LKR,LKR,LKR,LKR,LKR,LKR,LKR,LKR,LKR,LKR,LKR,LKR
+lrd,1,CURRENCY_CODE_KEEP,KEEP_CODE,,LRD,LRD,LRD,LRD,LRD,LRD,LRD,LRD,LRD,LRD,LRD,LRD,LRD
+lsl,1,CURRENCY_CODE_KEEP,KEEP_CODE,,LSL,LSL,LSL,LSL,LSL,LSL,LSL,LSL,LSL,LSL,LSL,LSL,LSL
+lumen,1,BATCH3B_DRAFT,DRAFT_MACHINE_NEEDS_NATIVE_REVIEW,H,lumen,lumen,Lumen,lúmen,lumen,لومن,流明,ルーメン,루멘,ल्यूमेन,lümen,lumen,lumen
+lunar distance,1,PHASE2_PARTIAL,LOCKED_FOR_RESOLVED_LANGS_OTHERS_PENDING_PHASE2,,,,Monddistanz,Distância lunar,Distanza lunare,المسافة القمرية,地月距离,地月距離,지구-달 거리,चंद्र दूरी,Ay mesafesi,Jarak Bulan,Masaafada Dayaxa
+lux,1,PHASE2_PARTIAL,LOCKED_FOR_RESOLVED_LANGS_OTHERS_PENDING_PHASE2,,,,Lux,Lux,Lux,لوكس,勒克斯,ルクス,럭스,लक्स,Lüks,Lux,Lux
+lyd,1,CURRENCY_CODE_KEEP,KEEP_CODE,,LYD,LYD,LYD,LYD,LYD,LYD,LYD,LYD,LYD,LYD,LYD,LYD,LYD
+m/s,1,KEEP_SYMBOL,KEEP_SYMBOL,,M/S,M/S,M/S,M/S,M/S,M/S,M/S,M/S,M/S,M/S,M/S,M/S,M/S
+macanese pataca,1,CLDR_CURRENCY,DRAFT_CLDR_NEEDS_REVIEW,,pataca macaense,pataca macanaise,Macao-Pataca,Pataca macaense,pataca di Macao,باتاكا ماكاوي,澳门币,マカオ パタカ,마카오 파타카,मेकानीज़ पाटाका,Makao patakası,Pataca Makau,Bataka Makana
+macedonian denar,1,CLDR_CURRENCY,DRAFT_CLDR_NEEDS_REVIEW,,dinar macedonio,denar macédonien,Mazedonischer Denar,Dinar macedônio,dinaro macedone,دينار مقدوني,马其顿第纳尔,マケドニア デナル,마케도니아 디나르,मैसीडोनियन दिनार,Makedonya dinarı,Denar Makedonia,Denaarka Masedoniya
+mach,1,BATCH3B_DRAFT,DRAFT_MACHINE_NEEDS_NATIVE_REVIEW,H,mach,mach,Mach,mach,mach,ماخ,马赫,マッハ,마하,मैक,mach,mach,maak
+mad,1,CURRENCY_CODE_KEEP,KEEP_CODE,,MAD,MAD,MAD,MAD,MAD,MAD,MAD,MAD,MAD,MAD,MAD,MAD,MAD
+malagasy ariary,1,CLDR_CURRENCY,DRAFT_CLDR_NEEDS_REVIEW,,ariari malgache,ariary malgache,Madagaskar-Ariary,Ariary malgaxe,ariary malgascio,أرياري مدغشقر,马达加斯加阿里亚里,マダガスカル アリアリ,마다가스카르 아리아리,मालागासी आरियरी,Madagaskar ariarisi,Ariary Madagaskar,Arayrida Madagaskar
+malawian kwacha,1,CLDR_CURRENCY,DRAFT_CLDR_NEEDS_REVIEW,,kuacha malauí,kwacha malawite,Malawi-Kwacha,Kwacha malauiana,kwacha malawiano,كواشا مالاوي,马拉维克瓦查,マラウィ クワチャ,말라위 콰차,मालावियन क्वाचा,Malavi kvaçası,Kwacha Malawi,Kawajada Malawi
+malaysian ringgit,1,CLDR_CURRENCY,DRAFT_CLDR_NEEDS_REVIEW,,ringit malasio,ringgit malais,Malaysischer Ringgit,Ringgit malaio,ringgit malese,رينغيت ماليزي,马来西亚林吉特,マレーシア リンギット,말레이시아 링깃,मलेशियाई रिंगित,Malezya ringgiti,Ringgit Malaysia,Ringitda Malayshiya
+maldivian rufiyaa,1,CLDR_CURRENCY,DRAFT_CLDR_NEEDS_REVIEW,,rufiya maldiva,rufiyaa maldivienne,Malediven-Rufiyaa,Rupia maldivana,rufiyaa delle Maldive,روفيه جزر المالديف,马尔代夫卢菲亚,モルディブ ルフィア,몰디브 제도 루피아,मालदीवी रुफ़िया,Maldiv rufiyaası,Rufiyaa Maladewa,Rufiyada Maldifiya
+mass/weight,1,BATCH3B_DRAFT,DRAFT_MACHINE_NEEDS_NATIVE_REVIEW,H,masa/peso,masse/poids,Masse/Gewicht,massa/peso,massa/peso,الكتلة/الوزن,质量/重量,質量/重さ,질량/무게,द्रव्यमान/वज़न,kütle/ağırlık,massa/berat,cufka/miisaanka
+mauritanian ouguiya,1,CLDR_CURRENCY,DRAFT_CLDR_NEEDS_REVIEW,,uguiya mauritano,ouguiya mauritanien,Mauretanischer Ouguiya,Ouguiya mauritana,ouguiya della Mauritania,أوقية موريتانية,毛里塔尼亚乌吉亚,モーリタニア ウギア,모리타니 우기야,मॉरीटेनियन ओगुइया,Moritanya ugiyası,Ouguiya Mauritania,Oogiyada Mawritaaniya
+mauritian rupee,1,CLDR_CURRENCY,DRAFT_CLDR_NEEDS_REVIEW,,rupia mauriciana,roupie mauricienne,Mauritius-Rupie,Rupia mauriciana,rupia mauriziana,روبية موريشيوسية,毛里求斯卢比,モーリシャス ルピー,모리셔스 루피,मॉरिशियन रुपया,Mauritius rupisi,Rupee Mauritius,Rubiga Mowrishiya
+maxwell,1,PHASE2_PARTIAL,LOCKED_FOR_RESOLVED_LANGS_OTHERS_PENDING_PHASE2,,,,Maxwell,Maxwell,Maxwell,ماكسويل,麦克斯韦,マクスウェル,맥스웰,मैक्सवेल,Maxwell,Maxwell,Maxwell
+mb,1,KEEP_SYMBOL,KEEP_SYMBOL,,MB,MB,MB,MB,MB,MB,MB,MB,MB,MB,MB,MB,MB
+mdl,1,CURRENCY_CODE_KEEP,KEEP_CODE,,MDL,MDL,MDL,MDL,MDL,MDL,MDL,MDL,MDL,MDL,MDL,MDL,MDL
+megapascal square root meter,1,PHASE2_PARTIAL,LOCKED_FOR_RESOLVED_LANGS_OTHERS_PENDING_PHASE2,,,,Megapascal-Quadratwurzel-Meter,Megapascal-raiz quadrada de metro,Megapascal-radice quadrata di metro,ميغا باسكال الجذر التربيعي لـمتر,兆帕斯卡平方根米,メガパスカル平方根メートル,메가파스칼 제곱근 미터,मेगापास्कल-वर्गमूल मीटर,Megapaskal karekök metre,Megapascal-akar kuadrat meter,Megapascal xididka laba-jibbaaran ee mitirka
+meter of water,1,BATCH3B_DRAFT,DRAFT_MACHINE_NEEDS_NATIVE_REVIEW,M,metro de columna de agua,mètre d'eau,Meter Wassersäule,metro de coluna de água,metro d'acqua,متر ماء,米水柱,メートル水柱,수주 미터,मीटर जल स्तंभ,metre su sütunu,meter air,mitir biyood
+meter-kelvin (w/(m²·k)),1,COVERED_BY_PHASE2_FULL_NAME,COVERED_BY_PHASE2_FULL_NAME,,,,,,,,,,,,,,
+meter-kelvin (w/(m·k)),1,COVERED_BY_PHASE2_FULL_NAME,COVERED_BY_PHASE2_FULL_NAME,,,,,,,,,,,,,,
+meters,1,PLURAL_VARIANT_OF:meter,PLURAL_VARIANT_OF:meter,,,,,,,,,,,,,,
+metric horsepower,1,BATCH3B_DRAFT,DRAFT_MACHINE_NEEDS_NATIVE_REVIEW,M,caballo de vapor,cheval-vapeur,metrische Pferdestärke (PS),cavalo-vapor métrico,cavallo vapore metrico,حصان متري,公制马力,仏馬力,미터 마력,मीट्रिक अश्वशक्ति,metrik beygir gücü,tenaga kuda metrik,xoogga faraska metrik ah
+mexican peso,1,CLDR_CURRENCY,DRAFT_CLDR_NEEDS_REVIEW,,peso mexicano,peso mexicain,Mexikanischer Peso,Peso mexicano,peso messicano,بيزو مكسيكي,墨西哥比索,メキシコ ペソ,멕시코 페소,मैक्सिकन पेसो,Meksika pesosu,Peso Meksiko,Beesada Meksiko
+mga,1,CURRENCY_CODE_KEEP,KEEP_CODE,,MGA,MGA,MGA,MGA,MGA,MGA,MGA,MGA,MGA,MGA,MGA,MGA,MGA
+mib,1,KEEP_SYMBOL,KEEP_SYMBOL,,MIB,MIB,MIB,MIB,MIB,MIB,MIB,MIB,MIB,MIB,MIB,MIB,MIB
+milliequivalent,1,BATCH3B_DRAFT,DRAFT_MACHINE_NEEDS_NATIVE_REVIEW,M,miliequivalente,milliéquivalent,Milliäquivalent,miliequivalente,milliequivalente,ملي مكافئ,毫当量,ミリ当量,밀리당량,मिलीइक्विवैलेंट,miliekivalan,miliekuivalen,Milliequivalent
+millimeter (depth) (mm (depth)),1,COMPOSED_NUMBER_PLUS_UNIT,COMPOSED_NUMBER_PLUS_UNIT,,,,,,,,,,,,,,
+millimeter (irrigation) (mm (irrig.)),1,COMPOSED_NUMBER_PLUS_UNIT,COMPOSED_NUMBER_PLUS_UNIT,,,,,,,,,,,,,,
+million,1,COVERED_BY_PHASE2_FULL_NAME,COVERED_BY_PHASE2_FULL_NAME,,,,,,,,,,,,,,
+million us gallons,1,COVERED_BY_PHASE2_FULL_NAME,COVERED_BY_PHASE2_FULL_NAME,,,,,,,,,,,,,,
+million water,1,COVERED_BY_PHASE2_FULL_NAME,COVERED_BY_PHASE2_FULL_NAME,,,,,,,,,,,,,,
+mkd,1,CURRENCY_CODE_KEEP,KEEP_CODE,,MKD,MKD,MKD,MKD,MKD,MKD,MKD,MKD,MKD,MKD,MKD,MKD,MKD
+mmhg,1,KEEP_SYMBOL,KEEP_SYMBOL,,mmhg,mmhg,mmhg,mmhg,mmhg,mmhg,mmhg,mmhg,mmhg,mmhg,mmhg,mmhg,mmhg
+mmk,1,CURRENCY_CODE_KEEP,KEEP_CODE,,MMK,MMK,MMK,MMK,MMK,MMK,MMK,MMK,MMK,MMK,MMK,MMK,MMK
+mnt,1,CURRENCY_CODE_KEEP,KEEP_CODE,,MNT,MNT,MNT,MNT,MNT,MNT,MNT,MNT,MNT,MNT,MNT,MNT,MNT
+moldovan leu,1,CLDR_CURRENCY,DRAFT_CLDR_NEEDS_REVIEW,,leu moldavo,leu moldave,Moldau-Leu,Leu moldávio,leu moldavo,ليو مولدوفي,摩尔多瓦列伊,モルドバ レイ,몰도바 레이,मोल्डोवन लियू,Moldova leyi,Leu Moldova,Leeyuuda Moldofa
+molecule,1,PHASE2_PARTIAL,LOCKED_FOR_RESOLVED_LANGS_OTHERS_PENDING_PHASE2,,,,Molekül,Molécula,Molecola,جزيء,分子,分子,분자,अणु,Molekül,Molekul,Molekiyuul
+mongolian tugrik,1,CLDR_CURRENCY,DRAFT_CLDR_NEEDS_REVIEW,,tugrik mongol,tugrik mongol,Mongolischer Tögrög,Tugrik mongol,tugrik mongolo,توغروغ منغولي,蒙古图格里克,モンゴル トグログ,몽골 투그릭,मंगोलियाई टगरिक,Moğolistan tugriki,Tugrik Mongolia,Tugrikta Mongoliya
+mop,1,CURRENCY_CODE_KEEP,KEEP_CODE,,MOP,MOP,MOP,MOP,MOP,MOP,MOP,MOP,MOP,MOP,MOP,MOP,MOP
+moroccan dirham,1,CLDR_CURRENCY,DRAFT_CLDR_NEEDS_REVIEW,,dírham marroquí,dirham marocain,Marokkanischer Dirham,Dirham marroquino,dirham marocchino,درهم مغربي,摩洛哥迪拉姆,モロッコ ディルハム,모로코 디르함,मोरक्को दिरहम,Fas dirhemi,Dirham Maroko,Dirhamka Moroko
+mozambican metical,1,CLDR_CURRENCY,DRAFT_CLDR_NEEDS_REVIEW,,metical mozambiqueño,metical mozambicain,Mosambikanischer Metical,Metical moçambicano,metical mozambicano,متكال موزمبيقي,莫桑比克美提卡,モザンビーク メティカル,모잠비크 메티칼,मोज़ाम्बिकन मेटिकल,Mozambik metikali,Metical Mozambik,Metikalka Mosambik
+mph,1,KEEP_SYMBOL,KEEP_SYMBOL,,MPH,MPH,MPH,MPH,MPH,MPH,MPH,MPH,MPH,MPH,MPH,MPH,MPH
+mru,1,CURRENCY_CODE_KEEP,KEEP_CODE,,MRU,MRU,MRU,MRU,MRU,MRU,MRU,MRU,MRU,MRU,MRU,MRU,MRU
+mur,1,CURRENCY_CODE_KEEP,KEEP_CODE,,MUR,MUR,MUR,MUR,MUR,MUR,MUR,MUR,MUR,MUR,MUR,MUR,MUR
+mvr,1,CURRENCY_CODE_KEEP,KEEP_CODE,,MVR,MVR,MVR,MVR,MVR,MVR,MVR,MVR,MVR,MVR,MVR,MVR,MVR
+mwk,1,CURRENCY_CODE_KEEP,KEEP_CODE,,MWK,MWK,MWK,MWK,MWK,MWK,MWK,MWK,MWK,MWK,MWK,MWK,MWK
+mxn,1,CURRENCY_CODE_KEEP,KEEP_CODE,,MXN,MXN,MXN,MXN,MXN,MXN,MXN,MXN,MXN,MXN,MXN,MXN,MXN
+myanmar kyat,1,CLDR_CURRENCY,DRAFT_CLDR_NEEDS_REVIEW,,kiat de Myanmar,kyat myanmarais,Myanmarischer Kyat,Quiate mianmarense,kyat di Myanmar,كيات ميانمار,缅甸元,ミャンマー チャット,미얀마 키얏,म्यांमार क्याट,Myanmar kyatı,Kyat Myanmar,Kayatda Mayanmaar
+myr,1,CURRENCY_CODE_KEEP,KEEP_CODE,,MYR,MYR,MYR,MYR,MYR,MYR,MYR,MYR,MYR,MYR,MYR,MYR,MYR
+mzn,1,CURRENCY_CODE_KEEP,KEEP_CODE,,MZN,MZN,MZN,MZN,MZN,MZN,MZN,MZN,MZN,MZN,MZN,MZN,MZN
+nad,1,CURRENCY_CODE_KEEP,KEEP_CODE,,NAD,NAD,NAD,NAD,NAD,NAD,NAD,NAD,NAD,NAD,NAD,NAD,NAD
+namibian dollar,1,CLDR_CURRENCY,DRAFT_CLDR_NEEDS_REVIEW,,dólar namibio,dollar namibien,Namibia-Dollar,Dólar namibiano,dollaro namibiano,دولار ناميبي,纳米比亚元,ナミビア ドル,나미비아 달러,नामीबियाई डॉलर,Namibya doları,Dolar Namibia,Doolarka Namibiya
+nanomolar,1,BATCH3B_DRAFT,DRAFT_MACHINE_NEEDS_NATIVE_REVIEW,M,nanomolar,nanomolaire,nanomolar,nanomolar,nanomolare,نانومولار,纳摩尔浓度,ナノモラー,나노몰 농도,नैनोमोलर,nanomolar,nanomolar,nanomoolar
+nepalese rupee,1,CLDR_CURRENCY,DRAFT_CLDR_NEEDS_REVIEW,,rupia nepalí,roupie népalaise,Nepalesische Rupie,Rupia nepalesa,rupia nepalese,روبية نيبالي,尼泊尔卢比,ネパール ルピー,네팔 루피,नेपाली रुपया,Nepal rupisi,Rupee Nepal,Rubiga Nebal
+netherlands antillean guilder,1,CLDR_CURRENCY,DRAFT_CLDR_NEEDS_REVIEW,,florín antillano,florin antillais,Niederländische-Antillen-Gulden,Florim das Antilhas Holandesas,fiorino delle Antille olandesi,غيلدر أنتيلي هولندي,荷属安的列斯盾,オランダ領アンティル ギルダー,네덜란드령 안틸레스 길더,नीदरलैंड एंटीलियन गिल्डर,Hollanda Antilleri guldeni,Guilder Antilla Belanda,Galdarka Nadarlaan Antiliyaan
+new taiwan dollar,1,CLDR_CURRENCY,DRAFT_CLDR_NEEDS_REVIEW,,nuevo dólar taiwanés,nouveau dollar taïwanais,Neuer Taiwan-Dollar,Novo dólar taiwanês,nuovo dollaro taiwanese,دولار تايواني,新台币,新台湾ドル,신 타이완 달러,नया ताईवानी डॉलर,Yeni Tayvan doları,Dolar Baru Taiwan,Doolarka Taywaanta Cusub
+new zealand dollar,1,CLDR_CURRENCY,DRAFT_CLDR_NEEDS_REVIEW,,dólar neozelandés,dollar néo-zélandais,Neuseeland-Dollar,Dólar neozelandês,dollaro neozelandese,دولار نيوزيلندي,新西兰元,ニュージーランド ドル,뉴질랜드 달러,न्यूज़ीलैंड डॉलर,Yeni Zelanda doları,Dolar Selandia Baru,Doolarka Niyuu Siyalaan
+newton centimeter,1,PHASE2_PARTIAL,LOCKED_FOR_RESOLVED_LANGS_OTHERS_PENDING_PHASE2,,,,Newtonzentimeter,Newton-centímetro,Newton-centimetro,نيوتن سنتيمتر,牛顿厘米,ニュートンセンチメートル,뉴턴센티미터,न्यूटन-सेंटीमीटर,Newton santimetre,Newton sentimeter,Newton-sentimitir
+newton-meter,1,VARIANT_OF:newton meter,VARIANT_OF:newton meter,,,,,,,,,,,,,,
+ngn,1,CURRENCY_CODE_KEEP,KEEP_CODE,,NGN,NGN,NGN,NGN,NGN,NGN,NGN,NGN,NGN,NGN,NGN,NGN,NGN
+nibble,1,BATCH3B_DRAFT,DRAFT_MACHINE_NEEDS_NATIVE_REVIEW,M,nibble,quartet,Nibble,nibble,nibble,نبل,半字节,ニブル,니블,निबल,nibble,nibble,nibble
+nicaraguan cordoba,1,CLDR_CURRENCY,DRAFT_CLDR_NEEDS_REVIEW,,córdoba oro,córdoba oro nicaraguayen,Nicaragua-Córdoba,Córdoba nicaraguense,córdoba nicaraguense,قرطبة نيكاراغوا,尼加拉瓜科多巴,ニカラグア コルドバ オロ,니카라과 코르도바,निकारागुअन कोरडोबा,Nikaragua kordobası,Cordoba Nikaragua,Kordobada Nikargow
+nigerian naira,1,CLDR_CURRENCY,DRAFT_CLDR_NEEDS_REVIEW,,naira nigeriano,naira nigérian,Nigerianischer Naira,Naira nigeriana,naira nigeriana,نايرا نيجيري,尼日利亚奈拉,ナイジェリア ナイラ,나이지리아 나이라,नाइजीरियाई नाइरा,Nijerya nairası,Naira Nigeria,Nairada Neyjeeriya
+nio,1,CURRENCY_CODE_KEEP,KEEP_CODE,,NIO,NIO,NIO,NIO,NIO,NIO,NIO,NIO,NIO,NIO,NIO,NIO,NIO
+nit,1,PHASE2_PARTIAL,LOCKED_FOR_RESOLVED_LANGS_OTHERS_PENDING_PHASE2,,,,Nit,Nit,Nit,نت,尼特,ニト,니트,निट,Nit,Nit,Nit
+nok,1,CURRENCY_CODE_KEEP,KEEP_CODE,,NOK,NOK,NOK,NOK,NOK,NOK,NOK,NOK,NOK,NOK,NOK,NOK,NOK
+north korean won,1,CLDR_CURRENCY,DRAFT_CLDR_NEEDS_REVIEW,,won norcoreano,won nord-coréen,Nordkoreanischer Won,Won norte-coreano,won nordcoreano,وون كوريا الشمالية,朝鲜元,北朝鮮ウォン,조선 민주주의 인민 공화국 원,उत्तर कोरियाई वॉन,Kuzey Kore wonu,Won Korea Utara,Wonka Waqooyiga Kuuriya
+norwegian krone,1,CLDR_CURRENCY,DRAFT_CLDR_NEEDS_REVIEW,,corona noruega,couronne norvégienne,Norwegische Krone,Coroa norueguesa,corona norvegese,كرونة نرويجية,挪威克朗,ノルウェー クローネ,노르웨이 크로네,नॉर्वेजियन क्रोन,Norveç kronu,Krone Norwegia,Koronka Norway
+npr,1,CURRENCY_CODE_KEEP,KEEP_CODE,,NPR,NPR,NPR,NPR,NPR,NPR,NPR,NPR,NPR,NPR,NPR,NPR,NPR
+nzd,1,CURRENCY_CODE_KEEP,KEEP_CODE,,NZD,NZD,NZD,NZD,NZD,NZD,NZD,NZD,NZD,NZD,NZD,NZD,NZD
+oersted,1,PHASE2_PARTIAL,LOCKED_FOR_RESOLVED_LANGS_OTHERS_PENDING_PHASE2,,,,Oersted,Oersted,Oersted,أورستد,奥斯特,エルステッド,에르스텟,ओर्स्टेड,Oersted,Oersted,Oersted
+omani rial,1,CLDR_CURRENCY,DRAFT_CLDR_NEEDS_REVIEW,,rial omaní,riyal omanais,Omanischer Rial,Rial omanense,rial omanita,ريال عماني,阿曼里亚尔,オマーン リアル,오만 리알,ओमानी रियाल,Umman riyali,Rial Oman,Riyaalka Cumaan
+omr,1,CURRENCY_CODE_KEEP,KEEP_CODE,,OMR,OMR,OMR,OMR,OMR,OMR,OMR,OMR,OMR,OMR,OMR,OMR,OMR
+ounce-force,1,BATCH3B_DRAFT,DRAFT_MACHINE_NEEDS_NATIVE_REVIEW,M,onza fuerza,once-force,Unzenkraft,onça-força,oncia-forza,أونصة قوة,盎司力,オンス重,온스힘,औंस-बल,ons-kuvvet,ons-gaya,owniska-xoog
+ounce-inch,1,BATCH3B_DRAFT,DRAFT_MACHINE_NEEDS_NATIVE_REVIEW,M,onza-pulgada,once-pouce,Unze-Zoll,onça-polegada,oncia-pollice,أونصة-بوصة,盎司英寸,オンスインチ,온스인치,औंस-इंच,ons-inç,ons-inci,owniska-inji
+pab,1,CURRENCY_CODE_KEEP,KEEP_CODE,,PAB,PAB,PAB,PAB,PAB,PAB,PAB,PAB,PAB,PAB,PAB,PAB,PAB
+pakistani rupee,1,CLDR_CURRENCY,DRAFT_CLDR_NEEDS_REVIEW,,rupia pakistaní,roupie pakistanaise,Pakistanische Rupie,Rupia paquistanesa,rupia pakistana,روبية باكستاني,巴基斯坦卢比,パキスタン ルピー,파키스탄 루피,पाकिस्तानी रुपया,Pakistan rupisi,Rupee Pakistan,Rubiga Bakistan
+panamanian balboa,1,CLDR_CURRENCY,DRAFT_CLDR_NEEDS_REVIEW,,balboa panameño,balboa panaméen,Panamaischer Balboa,Balboa panamenho,balboa panamense,بالبوا بنمي,巴拿马巴波亚,パナマ バルボア,파나마 발보아,पनामेनियन बैल्बोआ,Panama balboası,Balboa Panama,Balbow Banama
+papua new guinea kina,1,CLDR_CURRENCY,DRAFT_CLDR_NEEDS_REVIEW,,kina papú,kina papouan-néo-guinéen,Papua-neuguineischer Kina,Kina papuásia,kina papuana,كينا بابوا غينيا الجديدة,巴布亚新几内亚基那,パプアニューギニア キナ,파푸아뉴기니 키나,पापुआ न्यू गिनीयन किना,Papua Yeni Gine kinası,Kina Papua Nugini,Kinada Babua Niyuu Gini
+paraguayan guarani,1,CLDR_CURRENCY,DRAFT_CLDR_NEEDS_REVIEW,,guaraní paraguayo,guaraní paraguayen,Paraguayischer Guaraní,Guarani paraguaio,guaraní paraguayano,غواراني باراغواي,巴拉圭瓜拉尼,パラグアイ グアラニ,파라과이 과라니,पैराग्वियन गुआरानी,Paraguay guaranisi,Guarani Paraguay,Guranida Baraguway
+pb,1,KEEP_SYMBOL,KEEP_SYMBOL,,PB,PB,PB,PB,PB,PB,PB,PB,PB,PB,PB,PB,PB
+pen,1,CURRENCY_CODE_KEEP,KEEP_CODE,,PEN,PEN,PEN,PEN,PEN,PEN,PEN,PEN,PEN,PEN,PEN,PEN,PEN
+percent,1,PHASE2_PARTIAL,LOCKED_FOR_RESOLVED_LANGS_OTHERS_PENDING_PHASE2,,,,Prozent,Porcentagem,Percentuale,نسبة مئوية,百分比,パーセント,퍼센트,प्रतिशत,Yüzde,Persen,Boqolkiiba
+percent weight/volume,1,PHASE2_PARTIAL,LOCKED_FOR_RESOLVED_LANGS_OTHERS_PENDING_PHASE2,,,,Prozent Gewicht/Volumen,Porcentagem peso/volume,Percentuale peso/volume,نسبة مئوية وزن/حجم,重量/体积百分比,重量/体積パーセント,중량/부피 퍼센트,प्रतिशत भार/आयतन,Yüzde ağırlık/hacim,Persen berat/volume,Boqolkiiba miisaan/mug
+peruvian sol,1,CLDR_CURRENCY,DRAFT_CLDR_NEEDS_REVIEW,,sol peruano,sol péruvien,Peruanischer Sol,Novo sol peruano,sol peruviano,سول بيروفي,秘鲁索尔,ペルー ソル,페루 솔,पेरूवियन सोल,Peru solü,Sol Peru,Solsha Beeru
+pgk,1,CURRENCY_CODE_KEEP,KEEP_CODE,,PGK,PGK,PGK,PGK,PGK,PGK,PGK,PGK,PGK,PGK,PGK,PGK,PGK
+philippine peso,1,CLDR_CURRENCY,DRAFT_CLDR_NEEDS_REVIEW,,peso filipino,peso philippin,Philippinischer Peso,Peso filipino,peso filippino,بيزو فلبيني,菲律宾比索,フィリピン ペソ,필리핀 페소,फ़िलिपीनी पेसो,Filipinler pesosu,Peso Filipina,Biso Filibin
+php,1,CURRENCY_CODE_KEEP,KEEP_CODE,,PHP,PHP,PHP,PHP,PHP,PHP,PHP,PHP,PHP,PHP,PHP,PHP,PHP
+pib,1,KEEP_SYMBOL,KEEP_SYMBOL,,PIB,PIB,PIB,PIB,PIB,PIB,PIB,PIB,PIB,PIB,PIB,PIB,PIB
+pica,1,BATCH3B_DRAFT,DRAFT_MACHINE_NEEDS_NATIVE_REVIEW,M,pica,pica,Pica,paica,pica,بيكا,派卡,パイカ,파이카,पाइका,pika,pika,bika
+pinch,1,BATCH3B_DRAFT,DRAFT_MACHINE_NEEDS_NATIVE_REVIEW,L,pellizco,pincée,Prise,pitada,pizzico,قرصة,一撮,ひとつまみ,한 꼬집,चुटकी,tutam,jumput,qayb yar
+pkr,1,CURRENCY_CODE_KEEP,KEEP_CODE,,PKR,PKR,PKR,PKR,PKR,PKR,PKR,PKR,PKR,PKR,PKR,PKR,PKR
+pln,1,CURRENCY_CODE_KEEP,KEEP_CODE,,PLN,PLN,PLN,PLN,PLN,PLN,PLN,PLN,PLN,PLN,PLN,PLN,PLN
+point,1,BATCH3B_DRAFT,DRAFT_MACHINE_NEEDS_NATIVE_REVIEW,M,punto,point,Punkt,ponto,punto,نقطة,点,ポイント,포인트,प्वाइंट,punto,poin,dhibco
+polish zloty,1,CLDR_CURRENCY,DRAFT_CLDR_NEEDS_REVIEW,,esloti polaco,zloty polonais,Polnischer Złoty,Zloty polonês,zloty polacco,زلوتي بولندي,波兰兹罗提,ポーランド ズウォティ,폴란드 즈워티,पोलिश ज़्लॉटी,Polonya zlotisi,Zloty Polandia,Solotida Bolaan
+pound sterling,1,CLDR_CURRENCY,DRAFT_CLDR_NEEDS_REVIEW,,libra esterlina,livre sterling,Britisches Pfund,Libra esterlina,sterlina britannica,جنيه إسترليني,英镑,英国ポンド,영국 파운드,ब्रिटिश पाउंड स्टर्लिंग,İngiliz sterlini,Pound Inggris,Bowndka Biritishka
+pound-foot squared,1,PHASE2_PARTIAL,LOCKED_FOR_RESOLVED_LANGS_OTHERS_PENDING_PHASE2,,,,Pfund-Quadratfuß,Libra-pé quadrado,Libbra-piede quadrato,رطل قدم مربع,磅平方英尺,重量ポンド平方フィート,파운드제곱피트,पाउंड-वर्ग फ़ुट,Pound-kare fit,Pound-foot kuadrat,Rodol-fuudh laba jibbaaran
+pound-inch,1,BATCH3B_DRAFT,DRAFT_MACHINE_NEEDS_NATIVE_REVIEW,M,libra-pulgada,livre-pouce,Pfund-Zoll,libra-polegada,libbra-pollice,رطل-بوصة,磅英寸,ポンドインチ,파운드인치,पाउंड-इंच,pound-inç,pon-inci,rodol-inji
+pound-°f (btu/(lb·°f)),1,COVERED_BY_PHASE2_FULL_NAME,COVERED_BY_PHASE2_FULL_NAME,,,,,,,,,,,,,,
+poundal,1,PHASE2_PARTIAL,LOCKED_FOR_RESOLVED_LANGS_OTHERS_PENDING_PHASE2,,,,Poundal,Poundal,Poundal,باوندال,磅达,パウンダル,파운달,पाउंडल,Poundal,Poundal,Poundal
+power,1,REUSE_TIER_A,REUSED,H,Potencia,Puissance,Leistung,Potência,Potenza,القدرة,功率,電力,전력,शक्ति,Güç,Daya,Awoodda
+pressure,1,REUSE_EXISTING_DICT,REUSED,H,Presión,Pression,Druck,Pressão,Pressione,الضغط,压力,圧力,압력,दबाव,Basınç,Tekanan,Cadaadiska
+psi,1,KEEP_SYMBOL,KEEP_SYMBOL,,PSI,PSI,PSI,PSI,PSI,PSI,PSI,PSI,PSI,PSI,PSI,PSI,PSI
+pyg,1,CURRENCY_CODE_KEEP,KEEP_CODE,,PYG,PYG,PYG,PYG,PYG,PYG,PYG,PYG,PYG,PYG,PYG,PYG,PYG
+qar,1,CURRENCY_CODE_KEEP,KEEP_CODE,,QAR,QAR,QAR,QAR,QAR,QAR,QAR,QAR,QAR,QAR,QAR,QAR,QAR
+qatari riyal,1,CLDR_CURRENCY,DRAFT_CLDR_NEEDS_REVIEW,,rial catarí,riyal qatari,Katar-Riyal,Rial catariano,rial qatariano,ريال قطري,卡塔尔里亚尔,カタール リアル,카타르 리얄,क़तरी रियाल,Katar riyali,Rial Qatar,Riyaalka Qatar
+quadrant,1,PHASE2_PARTIAL,LOCKED_FOR_RESOLVED_LANGS_OTHERS_PENDING_PHASE2,,,,Quadrant,Quadrante,Quadrante,ربع,象限,象限,사분원,चतुर्थांश,Çeyrek,Kuadran,Rubuc-wareeg
+rad,1,BATCH3B_DRAFT,DRAFT_MACHINE_NEEDS_NATIVE_REVIEW,H,rad,rad,Rad,rad,rad,راد,拉德,ラド,라드,रैड,rad,rad,raad
+radians,1,PLURAL_VARIANT_OF:radian,PLURAL_VARIANT_OF:radian,,,,,,,,,,,,,,
+radiation,1,REUSE_TIER_A,REUSED,H,Radiación,Rayonnement,Strahlung,Radiação,Radiazioni,الإشعاع,辐射,放射線,방사선,विकिरण,Radyasyon,Radiasi,Shucaaca
+rankine,1,BATCH3B_DRAFT,DRAFT_MACHINE_NEEDS_NATIVE_REVIEW,H,Rankine,Rankine,Rankine,Rankine,Rankine,رانكين,兰氏度,ランキン,랭킨,रैंकिन,Rankine,Rankine,Rankine
+reaumur,1,BATCH3B_DRAFT,DRAFT_MACHINE_NEEDS_NATIVE_REVIEW,M,Réaumur,Réaumur,Réaumur,Réaumur,Réaumur,ريومور,列氏度,レオミュール,레오뮈르,रेओमुर,Réaumur,Réaumur,Réaumur
+reciprocal centimeter,1,PHASE2_PARTIAL,LOCKED_FOR_RESOLVED_LANGS_OTHERS_PENDING_PHASE2,,,,Reziproke Zentimeter,Centímetro recíproco,Centimetro reciproco,سنتيمتر مقلوب,倒数厘米,毎センチメートル,역센티미터,व्युत्क्रम सेंटीमीटर,Ters santimetre,Sentimeter resiprokal,Sentimitir rogan
+revolution,1,BATCH3B_DRAFT,DRAFT_MACHINE_NEEDS_NATIVE_REVIEW,M,revolución,tour,Umdrehung,rotação,giro,دورة,转,回転,회전,चक्कर,devir,putaran,wareeg
+rod,1,BATCH3B_DRAFT,DRAFT_MACHINE_NEEDS_NATIVE_REVIEW,L,vara,perche,Rute,vara,pertica,قصبة,杆,ロッド,로드,रॉड,çubuk,rod,usha
+romanian leu,1,CLDR_CURRENCY,DRAFT_CLDR_NEEDS_REVIEW,,leu rumano,leu roumain,Rumänischer Leu,Leu romeno,leu rumeno,ليو روماني,罗马尼亚列伊,ルーマニア レイ,루마니아 레우,रोमानियाई ल्यू,Romen leyi,Leu Rumania,Liyuuda Romaniya
+romer,1,BATCH3B_DRAFT,DRAFT_MACHINE_NEEDS_NATIVE_REVIEW,M,Rømer,Rømer,Rømer,Rømer,Rømer,رومر,罗默度,レーマー,뢰머,रोमर,Rømer,Rømer,Rømer
+ron,1,CURRENCY_CODE_KEEP,KEEP_CODE,,RON,RON,RON,RON,RON,RON,RON,RON,RON,RON,RON,RON,RON
+rood,1,BATCH3B_DRAFT,DRAFT_MACHINE_NEEDS_NATIVE_REVIEW,L,rood,rood,Rood,rood,rood,رود,路德,ルード,루드,रूड,rood,rood,ruud
+rsd,1,CURRENCY_CODE_KEEP,KEEP_CODE,,RSD,RSD,RSD,RSD,RSD,RSD,RSD,RSD,RSD,RSD,RSD,RSD,RSD
+rub,1,CURRENCY_CODE_KEEP,KEEP_CODE,,RUB,RUB,RUB,RUB,RUB,RUB,RUB,RUB,RUB,RUB,RUB,RUB,RUB
+russian ruble,1,CLDR_CURRENCY,DRAFT_CLDR_NEEDS_REVIEW,,rublo ruso,rouble russe,Russischer Rubel,Rublo russo,rublo russo,روبل روسي,俄罗斯卢布,ロシア ルーブル,러시아 루블,रूसी रूबल,Rus rublesi,Rubel Rusia,Rubalka Ruushka
+rutherford,1,PHASE2_PARTIAL,LOCKED_FOR_RESOLVED_LANGS_OTHERS_PENDING_PHASE2,,,,Rutherford,Rutherford,Rutherford,رذرفورد,卢瑟福,ラザフォード,러더퍼드,रदरफ़ोर्ड,Rutherford,Rutherford,Rutherford
+rwandan franc,1,CLDR_CURRENCY,DRAFT_CLDR_NEEDS_REVIEW,,franco ruandés,franc rwandais,Ruanda-Franc,Franco ruandês,franco ruandese,فرنك رواندي,卢旺达法郎,ルワンダ フラン,르완다 프랑,रवांडाई फ़्रैंक,Ruanda frangı,Franc Rwanda,Faranka Ruwanda
+rwf,1,CURRENCY_CODE_KEEP,KEEP_CODE,,RWF,RWF,RWF,RWF,RWF,RWF,RWF,RWF,RWF,RWF,RWF,RWF,RWF
+saint helena pound,1,CLDR_CURRENCY,DRAFT_CLDR_NEEDS_REVIEW,,libra de Santa Elena,livre de Sainte-Hélène,St.-Helena-Pfund,Libra de Santa Helena,sterlina di Sant’Elena,جنيه سانت هيلين,圣赫勒拿群岛磅,セントヘレナ ポンド,세인트헬레나 파운드,सेंट हेलेना पाउंड,Saint Helena lirası,Pound Saint Helena,Bowndka St Helen
+samoan tala,1,CLDR_CURRENCY,DRAFT_CLDR_NEEDS_REVIEW,,tala samoano,tala samoan,Samoanischer Tala,Tala samoano,tala samoano,تالا ساموا,萨摩亚塔拉,サモア タラ,서 사모아 탈라,समोआई ताला,Samoa talası,Tala Samoa,Tala Samao
+sao tome and principe dobra,1,CLDR_CURRENCY,DRAFT_CLDR_NEEDS_REVIEW,,dobra santotomense,dobra santoméen,São-toméischer Dobra,Dobra de São Tomé e Príncipe,dobra di Sao Tomé e Príncipe,دوبرا ساو تومي وبرينسيبي,圣多美和普林西比多布拉,サントメ・プリンシペ ドブラ,상투메 프린시페 도브라,साओ टोम और प्रिंसिपे डोबरा,Sao Tome ve Principe dobrası,Dobra Sao Tome dan Principe,Dobra Sao Tome & Birinsibi
+sar,1,CURRENCY_CODE_KEEP,KEEP_CODE,,SAR,SAR,SAR,SAR,SAR,SAR,SAR,SAR,SAR,SAR,SAR,SAR,SAR
+saudi riyal,1,CLDR_CURRENCY,DRAFT_CLDR_NEEDS_REVIEW,,rial saudí,riyal saoudien,Saudi-Rial,Riyal saudita,riyal saudita,ريال سعودي,沙特里亚尔,サウジ リヤル,사우디아라비아 리얄,सउदी रियाल,Suudi Arabistan riyali,Riyal Arab Saudi,Riyaalka Sacuudiga
+sbd,1,CURRENCY_CODE_KEEP,KEEP_CODE,,SBD,SBD,SBD,SBD,SBD,SBD,SBD,SBD,SBD,SBD,SBD,SBD,SBD
+scientific,1,REUSE_EXISTING_DICT,REUSED,H,Científica,Scientifique,Wissenschaftlich,Científica,Scientifica,علمي,科学计数法,指数表記,지수 표기,वैज्ञानिक,Bilimsel,Ilmiah,Sayniska
+scientific units,1,BATCH3B_DRAFT,DRAFT_MACHINE_NEEDS_NATIVE_REVIEW,H,unidades científicas,unités scientifiques,wissenschaftliche Einheiten,unidades científicas,unità scientifiche,وحدات علمية,科学单位,科学単位,과학 단위,वैज्ञानिक इकाइयाँ,bilimsel birimler,satuan ilmiah,cutubyada sayniska
+scr,1,CURRENCY_CODE_KEEP,KEEP_CODE,,SCR,SCR,SCR,SCR,SCR,SCR,SCR,SCR,SCR,SCR,SCR,SCR,SCR
+sdg,1,CURRENCY_CODE_KEEP,KEEP_CODE,,SDG,SDG,SDG,SDG,SDG,SDG,SDG,SDG,SDG,SDG,SDG,SDG,SDG
+section,1,BATCH3B_DRAFT,DRAFT_MACHINE_NEEDS_NATIVE_REVIEW,L,sección,section,Section,seção,sezione,قسم,区段,セクション,섹션,सेक्शन,bölüm,seksi,qayb
+sek,1,CURRENCY_CODE_KEEP,KEEP_CODE,,SEK,SEK,SEK,SEK,SEK,SEK,SEK,SEK,SEK,SEK,SEK,SEK,SEK
+serbian dinar,1,CLDR_CURRENCY,DRAFT_CLDR_NEEDS_REVIEW,,dinar serbio,dinar serbe,Serbischer Dinar,Dinar sérvio,dinaro serbo,دينار صربي,塞尔维亚第纳尔,セルビア ディナール,세르비아 디나르,सर्बियन दिनार,Sırp dinarı,Dinar Serbia,Dinaarka Serbiya
+seychellois rupee,1,CLDR_CURRENCY,DRAFT_CLDR_NEEDS_REVIEW,,rupia seychellense,roupie des Seychelles,Seychellen-Rupie,Rupia seichelense,rupia delle Seychelles,روبية سيشيلية,塞舌尔卢比,セーシェル ルピー,세이셸 루피,सेशेल्सियाई रुपया,Seyşeller rupisi,Rupee Seychelles,Rubiga Siisalis
+sgd,1,CURRENCY_CODE_KEEP,KEEP_CODE,,SGD,SGD,SGD,SGD,SGD,SGD,SGD,SGD,SGD,SGD,SGD,SGD,SGD
+shp,1,CURRENCY_CODE_KEEP,KEEP_CODE,,SHP,SHP,SHP,SHP,SHP,SHP,SHP,SHP,SHP,SHP,SHP,SHP,SHP
+sidereal day,1,PHASE2_PARTIAL,LOCKED_FOR_RESOLVED_LANGS_OTHERS_PENDING_PHASE2,,,,Siderischer Tag,Dia sideral,Giorno siderale,يوم نجمي,恒星日,恒星日,항성일,नाक्षत्र दिवस,Yıldız günü,Hari sideris,Maalin xiddigeed
+sierra leonean leone,1,CLDR_CURRENCY,DRAFT_CLDR_NEEDS_REVIEW,,leona sierraleonesa,leone sierra-léonais,Sierra-leonischer Leone,Leone de Serra Leoa,leone della Sierra Leone,ليون سيراليوني,塞拉利昂新利昂,シエラレオネ レオン,시에라리온 리온,सिएरा लियोनियन लियोन,Sierra Leone leonesi,Leone Sierra Leone,Leonka Sira Leon
+singapore dollar,1,CLDR_CURRENCY,DRAFT_CLDR_NEEDS_REVIEW,,dólar singapurense,dollar de Singapour,Singapur-Dollar,Dólar singapuriano,dollaro di Singapore,دولار سنغافوري,新加坡元,シンガポール ドル,싱가포르 달러,सिंगापुर डॉलर,Singapur doları,Dolar Singapura,Doolarka Singabuur
+sle,1,CURRENCY_CODE_KEEP,KEEP_CODE,,SLE,SLE,SLE,SLE,SLE,SLE,SLE,SLE,SLE,SLE,SLE,SLE,SLE
+solar hour,1,PHASE2_PARTIAL,LOCKED_FOR_RESOLVED_LANGS_OTHERS_PENDING_PHASE2,,,,Solarstunde,Hora solar,Ora solare,ساعة شمسية,太阳时,太陽時,태양시,सौर घंटा,Güneş saati,Jam surya,Saacad qorraxeed
+solar radius,1,PHASE2_PARTIAL,LOCKED_FOR_RESOLVED_LANGS_OTHERS_PENDING_PHASE2,,,,Sonnenradius,Raio solar,Raggio solare,نصف القطر الشمسي,太阳半径,太陽半径,태양 반지름,सौर त्रिज्या,Güneş yarıçapı,Jari-jari Matahari,Raadiyaska Qorraxda
+solomon islands dollar,1,CLDR_CURRENCY,DRAFT_CLDR_NEEDS_REVIEW,,dólar salomonense,dollar des îles Salomon,Salomonen-Dollar,Dólar das Ilhas Salomão,dollaro delle Isole Salomone,دولار جزر سليمان,所罗门群岛元,ソロモン諸島 ドル,솔로몬 제도 달러,सोलोमन द्वीपसमूह डॉलर,Solomon Adaları doları,Dolar Kepulauan Solomon,Doolarka Solomon Aylaanis
+somali shilling,1,CLDR_CURRENCY,DRAFT_CLDR_NEEDS_REVIEW,,chelín somalí,shilling somalien,Somalia-Schilling,Xelim somali,scellino somalo,شلن صومالي,索马里先令,ソマリア シリング,소말리아 실링,सोमाली शिलिंग,Somali şilini,Shilling Somalia,Shilingka Soomaaliya
+sos,1,CURRENCY_CODE_KEEP,KEEP_CODE,,SOS,SOS,SOS,SOS,SOS,SOS,SOS,SOS,SOS,SOS,SOS,SOS,SOS
+south african rand,1,CLDR_CURRENCY,DRAFT_CLDR_NEEDS_REVIEW,,rand sudafricano,rand sud-africain,Südafrikanischer Rand,Rand sul-africano,rand sudafricano,راند جنوب أفريقيا,南非兰特,南アフリカ ランド,남아프리카 랜드,दक्षिण अफ़्रीकी रैंड,Güney Afrika randı,Rand Afrika Selatan,Randka Koonfur Afrika
+south korean won,1,CLDR_CURRENCY,DRAFT_CLDR_NEEDS_REVIEW,,won surcoreano,won sud-coréen,Südkoreanischer Won,Won sul-coreano,won sudcoreano,وون كوريا الجنوبية,韩元,韓国ウォン,대한민국 원,दक्षिण कोरियाई वॉन,Güney Kore wonu,Won Korea Selatan,Wonka Koonfur Kuuriya
+south sudanese pound,1,CLDR_CURRENCY,DRAFT_CLDR_NEEDS_REVIEW,,libra sursudanesa,livre sud-soudanaise,Südsudanesisches Pfund,Libra sul-sudanesa,sterlina sud-sudanese,جنيه جنوب السودان,南苏丹镑,南スーダン ポンド,남수단 파운드,दक्षिण सूडानी पाउंड,Güney Sudan lirası,Pound Sudan Selatan,Bowndka Koonfurta Suudaan
+speed,1,REUSE_TIER_A,REUSED,H,Velocidad,Vitesse,Geschwindigkeit,Velocidade,Velocità,السرعة,速度,速度,속도,गति,Hız,Kecepatan,Xawaaraha
+speed of light,1,BATCH3B_DRAFT,DRAFT_MACHINE_NEEDS_NATIVE_REVIEW,H,velocidad de la luz,vitesse de la lumière,Lichtgeschwindigkeit,velocidade da luz,velocità della luce,سرعة الضوء,光速,光速,광속,प्रकाश की गति,ışık hızı,kecepatan cahaya,xawaaraha iftiinka
+srd,1,CURRENCY_CODE_KEEP,KEEP_CODE,,SRD,SRD,SRD,SRD,SRD,SRD,SRD,SRD,SRD,SRD,SRD,SRD,SRD
+sri lankan rupee,1,CLDR_CURRENCY,DRAFT_CLDR_NEEDS_REVIEW,,rupia esrilanquesa,roupie srilankaise,Sri-Lanka-Rupie,Rupia cingalesa,rupia di Sri Lanka,روبية سريلانكية,斯里兰卡卢比,スリランカ ルピー,스리랑카 루피,श्रीलंकाई रुपया,Sri Lanka rupisi,Rupee Sri Lanka,Rubiga Siri lanka
+ssp,1,CURRENCY_CODE_KEEP,KEEP_CODE,,SSP,SSP,SSP,SSP,SSP,SSP,SSP,SSP,SSP,SSP,SSP,SSP,SSP
+standard cubic foot,1,BATCH3B_DRAFT,DRAFT_MACHINE_NEEDS_NATIVE_REVIEW,M,pie cúbico estándar,pied cube standard,Standard-Kubikfuß,pé cúbico padrão,piede cubo standard,قدم مكعب قياسي,标准立方英尺,標準立方フィート,표준 세제곱피트,मानक घन फ़ुट,standart küp fit,kaki kubik standar,fuudh saddex-jibbaaran oo halbeeg ah
+stn,1,CURRENCY_CODE_KEEP,KEEP_CODE,,STN,STN,STN,STN,STN,STN,STN,STN,STN,STN,STN,STN,STN
+sudanese pound,1,CLDR_CURRENCY,DRAFT_CLDR_NEEDS_REVIEW,,libra sudanesa,livre soudanaise,Sudanesisches Pfund,Libra sudanesa,sterlina sudanese,جنيه سوداني,苏丹镑,スーダン ポンド,수단 파운드,सूडानी पाउंड,Sudan lirası,Pound Sudan,Bowndka Suudaan
+surinamese dollar,1,CLDR_CURRENCY,DRAFT_CLDR_NEEDS_REVIEW,,dólar surinamés,dollar surinamais,Suriname-Dollar,Dólar surinamês,dollaro del Suriname,دولار سورينامي,苏里南元,スリナム ドル,수리남 달러,सूरीनामी डॉलर,Surinam doları,Dolar Suriname,Doolarka Surinamees
+svedberg,1,PHASE2_PARTIAL,LOCKED_FOR_RESOLVED_LANGS_OTHERS_PENDING_PHASE2,,,,Svedberg,Svedberg,Svedberg,سفيدبيرغ,斯维德伯格,スベドベリ,스베드베리,स्वेडबर्ग,Svedberg,Svedberg,Svedberg
+swedish krona,1,CLDR_CURRENCY,DRAFT_CLDR_NEEDS_REVIEW,,corona sueca,couronne suédoise,Schwedische Krone,Coroa sueca,corona svedese,كرونة سويدية,瑞典克朗,スウェーデン クローナ,스웨덴 크로나,स्वीडीश क्रोना,İsveç kronu,Krona Swedia,Koronka Isweden
+swiss franc,1,CLDR_CURRENCY,DRAFT_CLDR_NEEDS_REVIEW,,franco suizo,franc suisse,Schweizer Franken,Franco suíço,franco svizzero,فرنك سويسري,瑞士法郎,スイス フラン,스위스 프랑,स्विस फ़्रैंक,İsviçre frangı,Franc Swiss,Faranka Iswiska
+syp,1,CURRENCY_CODE_KEEP,KEEP_CODE,,SYP,SYP,SYP,SYP,SYP,SYP,SYP,SYP,SYP,SYP,SYP,SYP,SYP
+syrian pound,1,CLDR_CURRENCY,DRAFT_CLDR_NEEDS_REVIEW,,libra siria,livre syrienne,Syrisches Pfund,Libra síria,lira siriana,ليرة سورية,叙利亚镑,シリア ポンド,시리아 파운드,सीरियाई पाउंड,Suriye lirası,Pound Suriah,Bowndka Suuriya
+szl,1,CURRENCY_CODE_KEEP,KEEP_CODE,,SZL,SZL,SZL,SZL,SZL,SZL,SZL,SZL,SZL,SZL,SZL,SZL,SZL
+tajikistani somoni,1,CLDR_CURRENCY,DRAFT_CLDR_NEEDS_REVIEW,,somoni tayiko,somoni tadjik,Tadschikistan-Somoni,Somoni tadjique,somoni tagiko,سوموني طاجيكستاني,塔吉克斯坦索莫尼,タジキスタン ソモニ,타지키스탄 소모니,ताजिकिस्तानी सोमोनी,Tacikistan somonisi,Somoni Tajikistan,Somoonida Tajikistan
+tanzanian shilling,1,CLDR_CURRENCY,DRAFT_CLDR_NEEDS_REVIEW,,chelín tanzano,shilling tanzanien,Tansania-Schilling,Xelim tanzaniano,scellino della Tanzania,شلن تنزاني,坦桑尼亚先令,タンザニア シリング,탄자니아 실링,तंज़ानियाई शिलिंग,Tanzanya şilini,Shilling Tanzania,Shilingka Tansaaniya
+tb,1,KEEP_SYMBOL,KEEP_SYMBOL,,TB,TB,TB,TB,TB,TB,TB,TB,TB,TB,TB,TB,TB
+technical atmosphere,1,BATCH3B_DRAFT,DRAFT_MACHINE_NEEDS_NATIVE_REVIEW,M,atmósfera técnica,atmosphère technique,technische Atmosphäre,atmosfera técnica,atmosfera tecnica,ضغط جوي تقني,工程大气压,工学気圧,공학 기압,तकनीकी वायुमंडल,teknik atmosfer,atmosfer teknis,atmosfeer farsamo
+temperature,1,REUSE_EXISTING_DICT,REUSED,H,Temperatura,Température,Temperatur,Temperatura,Temperatura,درجة الحرارة,温度,温度,온도,तापमान,Sıcaklık,Suhu,Heerkulka
+thai baht,1,CLDR_CURRENCY,DRAFT_CLDR_NEEDS_REVIEW,,bat tailandés,baht thaïlandais,Thailändischer Baht,Baht tailandês,baht thailandese,باخت تايلاندي,泰铢,タイ バーツ,태국 바트,थाई बहत,Tayland bahtı,Baht Thailand,Baatka Taylaan
+thb,1,CURRENCY_CODE_KEEP,KEEP_CODE,,THB,THB,THB,THB,THB,THB,THB,THB,THB,THB,THB,THB,THB
+tib,1,KEEP_SYMBOL,KEEP_SYMBOL,,TIB,TIB,TIB,TIB,TIB,TIB,TIB,TIB,TIB,TIB,TIB,TIB,TIB
+time,1,REUSE_EXISTING_DICT,REUSED,H,Tiempo,Temps,Zeit,Tempo,Tempo,الوقت,时间,時間,시간,समय,Zaman,Waktu,Waqtiga
+tjs,1,CURRENCY_CODE_KEEP,KEEP_CODE,,TJS,TJS,TJS,TJS,TJS,TJS,TJS,TJS,TJS,TJS,TJS,TJS,TJS
+tmt,1,CURRENCY_CODE_KEEP,KEEP_CODE,,TMT,TMT,TMT,TMT,TMT,TMT,TMT,TMT,TMT,TMT,TMT,TMT,TMT
+tnd,1,CURRENCY_CODE_KEEP,KEEP_CODE,,TND,TND,TND,TND,TND,TND,TND,TND,TND,TND,TND,TND,TND
+ton of refrigeration,1,BATCH3B_DRAFT,DRAFT_MACHINE_NEEDS_NATIVE_REVIEW,M,tonelada de refrigeración,tonne de réfrigération,Kältetonne,tonelada de refrigeração,tonnellata di refrigerazione,طن تبريد,冷吨,冷凍トン,냉동톤,रेफ्रिजरेशन टन,soğutma tonu,ton refrigerasi,tan qaboojin
+ton of tnt,1,PHASE2_PARTIAL,LOCKED_FOR_RESOLVED_LANGS_OTHERS_PENDING_PHASE2,,,,Tonne TNT,Tonelada de TNT,Tonnellata di TNT,طن من تي إن تي,吨TNT当量,TNT換算トン,TNT 톤,टन टीएनटी,TNT tonu,Ton TNT,Tan oo TNT ah
+ton-force (metric),1,PHASE2_PARTIAL,LOCKED_FOR_RESOLVED_LANGS_OTHERS_PENDING_PHASE2,,,,Tonne-Kraft (metrisch),Tonelada-força (métrica),Tonnellata-forza (metrica),طن قوة (متري),吨力(公制),重量トン(メトリック),톤힘 (미터법),टन-बल (मीट्रिक),Ton-kuvvet (metrik),Ton-force (metrik),Tan-xoog (mitrik)
+ton-force (us),1,PHASE2_PARTIAL,LOCKED_FOR_RESOLVED_LANGS_OTHERS_PENDING_PHASE2,,,,Tonne-Kraft (US),Tonelada-força (EUA),Tonnellata-forza (USA),طن قوة (الولايات المتحدة),吨力(美制),重量トン(米国),톤힘 (미국),टन-बल (अमेरिका),Ton-kuvvet (ABD),Ton-force (AS),Tan-xoog (Mareykan)
+tongan paʻanga,1,CLDR_CURRENCY,DRAFT_CLDR_NEEDS_REVIEW,,paanga tongano,pa’anga tongan,Tongaischer Paʻanga,Paʻanga tonganesa,paʻanga tongano,بانغا تونغا,汤加潘加,トンガ パ・アンガ,통가 파앙가,टोंगन पांगा,Tonga paʻangası,Paʻanga Tonga,Ba’angada Tonga
+top,1,CURRENCY_CODE_KEEP,KEEP_CODE,,TOP,TOP,TOP,TOP,TOP,TOP,TOP,TOP,TOP,TOP,TOP,TOP,TOP
+torque,1,REUSE_TIER_A,REUSED,H,Par de torsión,Couple,Drehmoment,Torque,Coppia,عزم الدوران,扭矩,トルク,토크,बलाघूर्ण,Tork,Torsi,Xoogga leexinta
+torr,1,BATCH3B_DRAFT,DRAFT_MACHINE_NEEDS_NATIVE_REVIEW,H,torr,torr,Torr,torr,torr,تور,托,トル,토르,टॉर,torr,torr,toor
+township,1,BATCH3B_DRAFT,DRAFT_MACHINE_NEEDS_NATIVE_REVIEW,L,municipio (township),township,Township,township,township,تاونشيب,镇区,タウンシップ,타운십,टाउनशिप,township,township,tawnshib
+trillion,1,COVERED_BY_PHASE2_FULL_NAME,COVERED_BY_PHASE2_FULL_NAME,,,,,,,,,,,,,,
+trinidad and tobago dollar,1,CLDR_CURRENCY,DRAFT_CLDR_NEEDS_REVIEW,,dólar de Trinidad y Tobago,dollar de Trinité-et-Tobago,Trinidad-und-Tobago-Dollar,Dólar de Trinidad e Tobago,dollaro di Trinidad e Tobago,دولار ترينداد وتوباغو,特立尼达和多巴哥元,トリニダード・トバゴ ドル,트리니다드 토바고 달러,त्रिनिदाद और टोबैगो डॉलर,Trinidad ve Tobago doları,Dolar Trinidad dan Tobago,Doolarka Tirinidad iyo Tobago
+try,1,CURRENCY_CODE_KEEP,KEEP_CODE,,TRY,TRY,TRY,TRY,TRY,TRY,TRY,TRY,TRY,TRY,TRY,TRY,TRY
+ttd,1,CURRENCY_CODE_KEEP,KEEP_CODE,,TTD,TTD,TTD,TTD,TTD,TTD,TTD,TTD,TTD,TTD,TTD,TTD,TTD
+tunisian dinar,1,CLDR_CURRENCY,DRAFT_CLDR_NEEDS_REVIEW,,dinar tunecino,dinar tunisien,Tunesischer Dinar,Dinar tunisiano,dinaro tunisino,دينار تونسي,突尼斯第纳尔,チュニジア ディナール,튀니지 디나르,ट्यूनीशियाई दिनार,Tunus dinarı,Dinar Tunisia,Dinaarka Tunisiya
+turkish lira,1,CLDR_CURRENCY,DRAFT_CLDR_NEEDS_REVIEW,,lira turca,livre turque,Türkische Lira,Lira turca,lira turca,ليرة تركية,土耳其里拉,トルコ リラ,튀르키예 리라,तुर्की लीरा,Türk lirası,Lira Turki,Liirada Turkiga
+turkmenistani manat,1,CLDR_CURRENCY,DRAFT_CLDR_NEEDS_REVIEW,,manat turcomano,nouveau manat turkmène,Turkmenistan-Manat,Manat turcomeno,manat turkmeno,مانات تركمانستان,土库曼斯坦马纳特,トルクメニスタン マナト,투르크메니스탄 마나트,तुर्कमेनिस्तानी मैनत,Türkmenistan manatı,Manat Turkmenistan,Manaata Turkmenistan
+turn,1,BATCH3B_DRAFT,DRAFT_MACHINE_NEEDS_NATIVE_REVIEW,L,vuelta,tour,Umdrehung,volta,giro,دورة,圈,回転,회전,चक्कर,tur,putaran,wareeg
+twd,1,CURRENCY_CODE_KEEP,KEEP_CODE,,TWD,TWD,TWD,TWD,TWD,TWD,TWD,TWD,TWD,TWD,TWD,TWD,TWD
+tzs,1,CURRENCY_CODE_KEEP,KEEP_CODE,,TZS,TZS,TZS,TZS,TZS,TZS,TZS,TZS,TZS,TZS,TZS,TZS,TZS
+uae dirham,1,CLDR_CURRENCY,DRAFT_CLDR_NEEDS_REVIEW,,dírham de los Emiratos Árabes Unidos,dirham des Émirats arabes unis,VAE-Dirham,Dirham dos Emirados Árabes Unidos,dirham degli Emirati Arabi Uniti,درهم إماراتي,阿联酋迪拉姆,アラブ首長国連邦ディルハム,아랍에미리트 디르함,संयुक्त अरब अमीरात दिरहाम,Birleşik Arap Emirlikleri dirhemi,Dirham Uni Emirat Arab,Dirhamka Isutaga Imaaraatka Carabta
+uah,1,CURRENCY_CODE_KEEP,KEEP_CODE,,UAH,UAH,UAH,UAH,UAH,UAH,UAH,UAH,UAH,UAH,UAH,UAH,UAH
+ugandan shilling,1,CLDR_CURRENCY,DRAFT_CLDR_NEEDS_REVIEW,,chelín ugandés,shilling ougandais,Uganda-Schilling,Xelim ugandense,scellino ugandese,شلن أوغندي,乌干达先令,ウガンダ シリング,우간다 실링,युगांडाई शिलिंग,Uganda şilini,Shilling Uganda,Shilingka Yugandha
+ugx,1,CURRENCY_CODE_KEEP,KEEP_CODE,,UGX,UGX,UGX,UGX,UGX,UGX,UGX,UGX,UGX,UGX,UGX,UGX,UGX
+uk tablespoon,1,PHASE2_PARTIAL,LOCKED_FOR_RESOLVED_LANGS_OTHERS_PENDING_PHASE2,,,,Britischer Esslöffel,Colher de sopa britânica,Cucchiaio britannico,ملعقة كبيرة بريطانية,英制汤匙,英国大さじ,영국 큰술,ब्रिटिश बड़ा चम्मच,Britanya yemek kaşığı,Sendok makan Inggris,Qaaddo weyn (UK)
+ukrainian hryvnia,1,CLDR_CURRENCY,DRAFT_CLDR_NEEDS_REVIEW,,grivna ucraniana,hryvnia ukrainienne,Ukrainische Hrywnja,Hryvnia ucraniano,grivnia ucraina,هريفنيا أوكراني,乌克兰格里夫纳,ウクライナ フリヴニャ,우크라이나 그리브나,यूक्रेनियन रिव्निया,Ukrayna grivnası,Hryvnia Ukraina,Hirfiniyada Yukreeyn
+uruguayan peso,1,CLDR_CURRENCY,DRAFT_CLDR_NEEDS_REVIEW,,peso uruguayo,peso uruguayen,Uruguayischer Peso,Peso uruguaio,peso uruguayano,بيزو اوروغواي,乌拉圭比索,ウルグアイ ペソ,우루과이 페소,उरुग्वियन पेसो,Uruguay pesosu,Peso Uruguay,Beesada Urugway
+us dollar,1,CLDR_CURRENCY,DRAFT_CLDR_NEEDS_REVIEW,,dólar estadounidense,dollar des États-Unis,US-Dollar,Dólar americano,dollaro statunitense,دولار أمريكي,美元,米ドル,미국 달러,यूएस डॉलर,ABD doları,Dolar Amerika Serikat,Doolarka Mareeykanka
+us gallon,1,COVERED_BY_PHASE2_FULL_NAME,COVERED_BY_PHASE2_FULL_NAME,,,,,,,,,,,,,,
+us gallons,1,PLURAL_VARIANT_OF:us gallon,PLURAL_VARIANT_OF:us gallon,,,,,,,,,,,,,,
+us survey foot,1,BATCH3B_DRAFT,DRAFT_MACHINE_NEEDS_NATIVE_REVIEW,M,pie topográfico de EE. UU.,pied topographique américain,US-Vermessungsfuß,pé topográfico dos EUA,piede topografico statunitense,قدم مساحية أمريكية,美国测量英尺,米国測量フィート,미국 측량 피트,यूएस सर्वे फ़ुट,ABD ölçüm fiti,foot survei AS,fuudh cabbirka Mareykan
+us therm,1,BATCH3B_DRAFT,DRAFT_MACHINE_NEEDS_NATIVE_REVIEW,L,therm estadounidense,therm américain,US-Therm,therm americano,therm statunitense,ثيرم أمريكي,美制色姆,米国サーム,미국 섬,यूएस थर्म,ABD therm,therm AS,therm Mareykan ah
+usd,1,CURRENCY_CODE_KEEP,KEEP_CODE,,USD,USD,USD,USD,USD,USD,USD,USD,USD,USD,USD,USD,USD
+uyu,1,CURRENCY_CODE_KEEP,KEEP_CODE,,UYU,UYU,UYU,UYU,UYU,UYU,UYU,UYU,UYU,UYU,UYU,UYU,UYU
+uzbekistani som,1,CLDR_CURRENCY,DRAFT_CLDR_NEEDS_REVIEW,,sum uzbeko,sum ouzbek,Usbekistan-Sum,Som uzbeque,sum uzbeco,سوم أوزبكستاني,乌兹别克斯坦苏姆,ウズベキスタン スム,우즈베키스탄 숨,उज़्बेकिस्तानी सोम,Özbekistan somu,Som Uzbekistan,Somta Usbekistan
+uzs,1,CURRENCY_CODE_KEEP,KEEP_CODE,,UZS,UZS,UZS,UZS,UZS,UZS,UZS,UZS,UZS,UZS,UZS,UZS,UZS
+vanuatu vatu,1,CLDR_CURRENCY,DRAFT_CLDR_NEEDS_REVIEW,,vatu vanuatense,vatu vanuatuan,Vanuatu-Vatu,Vatu de Vanuatu,vatu di Vanuatu,فاتو فانواتو,瓦努阿图瓦图,バヌアツ バツ,바누아투 바투,वनुआतू वातू,Vanuatu vatusu,Vatu Vanuatu,Fatu Fanuatu
+venezuelan bolivar,1,CLDR_CURRENCY,DRAFT_CLDR_NEEDS_REVIEW,,bolívar venezolano,bolivar vénézuélien,Venezolanischer Bolívar,Bolívar venezuelano,bolívar venezuelano,بوليفار فنزويلي,委内瑞拉玻利瓦尔,ベネズエラ ボリバル,베네수엘라 볼리바르,वेनेज़ुएला बोलिवर,Venezuela bolivarı,Bolivar Venezuela,Bolifarada Fenesuwela
+ves,1,CURRENCY_CODE_KEEP,KEEP_CODE,,VES,VES,VES,VES,VES,VES,VES,VES,VES,VES,VES,VES,VES
+vietnamese dong,1,CLDR_CURRENCY,DRAFT_CLDR_NEEDS_REVIEW,,dong vietnamita,dông vietnamien,Vietnamesischer Dong,Dong vietnamita,dong vietnamita,دونج فيتنامي,越南盾,ベトナム ドン,베트남 동,वियतनामी डोंग,Vietnam dongu,Dong Vietnam,Dongta Fitnaam
+vnd,1,CURRENCY_CODE_KEEP,KEEP_CODE,,VND,VND,VND,VND,VND,VND,VND,VND,VND,VND,VND,VND,VND
+volume,1,REUSE_EXISTING_DICT,REUSED,H,Volumen,Volume,Volumen,Volume,Volume,الحجم,体积,体積,부피,आयतन,Hacim,Volume,Xajmiga
+vuv,1,CURRENCY_CODE_KEEP,KEEP_CODE,,VUV,VUV,VUV,VUV,VUV,VUV,VUV,VUV,VUV,VUV,VUV,VUV,VUV
+weber,1,PHASE2_PARTIAL,LOCKED_FOR_RESOLVED_LANGS_OTHERS_PENDING_PHASE2,,,,Weber,Weber,Weber,ويبر,韦伯,ウェーバ,웨버,वेबर,Weber,Weber,Weber
+west african cfa franc,1,CLDR_CURRENCY,DRAFT_CLDR_NEEDS_REVIEW,,franco CFA de África Occidental,franc CFA (BCEAO),CFA-Franc (BCEAO),Franco CFA de BCEAO,franco CFA BCEAO,فرنك غرب أفريقي,西非法郎,西アフリカ CFA フラン,서아프리카 CFA 프랑,पश्चिमी अफ़्रीकी CFA फ़्रैंक,Batı Afrika CFA frangı,Franc CFA Afrika Barat,Faranka CFA Galbeedka Afrika
+wst,1,CURRENCY_CODE_KEEP,KEEP_CODE,,WST,WST,WST,WST,WST,WST,WST,WST,WST,WST,WST,WST,WST
+xaf,1,CURRENCY_CODE_KEEP,KEEP_CODE,,XAF,XAF,XAF,XAF,XAF,XAF,XAF,XAF,XAF,XAF,XAF,XAF,XAF
+xcd,1,CURRENCY_CODE_KEEP,KEEP_CODE,,XCD,XCD,XCD,XCD,XCD,XCD,XCD,XCD,XCD,XCD,XCD,XCD,XCD
+xcg,1,CURRENCY_CODE_KEEP,KEEP_CODE,,XCG,XCG,XCG,XCG,XCG,XCG,XCG,XCG,XCG,XCG,XCG,XCG,XCG
+xof,1,CURRENCY_CODE_KEEP,KEEP_CODE,,XOF,XOF,XOF,XOF,XOF,XOF,XOF,XOF,XOF,XOF,XOF,XOF,XOF
+xpf,1,CURRENCY_CODE_KEEP,KEEP_CODE,,XPF,XPF,XPF,XPF,XPF,XPF,XPF,XPF,XPF,XPF,XPF,XPF,XPF
+yb,1,KEEP_SYMBOL,KEEP_SYMBOL,,YB,YB,YB,YB,YB,YB,YB,YB,YB,YB,YB,YB,YB
+yemeni rial,1,CLDR_CURRENCY,DRAFT_CLDR_NEEDS_REVIEW,,rial yemení,riyal yéménite,Jemen-Rial,Rial iemenita,riyal yemenita,ريال يمني,也门里亚尔,イエメン リアル,예멘 리알,यमनी रियाल,Yemen riyali,Rial Yaman,Riyaalka Yemen
+yer,1,CURRENCY_CODE_KEEP,KEEP_CODE,,YER,YER,YER,YER,YER,YER,YER,YER,YER,YER,YER,YER,YER
+zambian kwacha,1,CLDR_CURRENCY,DRAFT_CLDR_NEEDS_REVIEW,,kuacha zambiano,kwacha zambien,Kwacha,Kwacha zambiano,kwacha zambiano,كواشا زامبي,赞比亚克瓦查,ザンビア クワチャ,잠비아 콰차,ज़ाम्बियन क्वाचा,Zambiya kvaçası,Kwacha Zambia,Kawajada Sambiya
+zar,1,CURRENCY_CODE_KEEP,KEEP_CODE,,ZAR,ZAR,ZAR,ZAR,ZAR,ZAR,ZAR,ZAR,ZAR,ZAR,ZAR,ZAR,ZAR
+zb,1,KEEP_SYMBOL,KEEP_SYMBOL,,ZB,ZB,ZB,ZB,ZB,ZB,ZB,ZB,ZB,ZB,ZB,ZB,ZB
+zimbabwe gold,1,CLDR_CURRENCY,DRAFT_CLDR_NEEDS_REVIEW,,oro zimbabuense,or du Zimbabwe,Simbabwe-Gold,Ouro zimbabueano,Zimbabwe Gold,ذهب زيمبابوي,津巴布韦金元,ジンバブエ ゴールド,짐바브웨 골드,ज़िंबाब्वियन गोल्ड,Zimbabve altını,Emas Zimbabwe,Dahabka Zimbabwe
+zmw,1,CURRENCY_CODE_KEEP,KEEP_CODE,,ZMW,ZMW,ZMW,ZMW,ZMW,ZMW,ZMW,ZMW,ZMW,ZMW,ZMW,ZMW,ZMW
+zwg,1,CURRENCY_CODE_KEEP,KEEP_CODE,,ZWG,ZWG,ZWG,ZWG,ZWG,ZWG,ZWG,ZWG,ZWG,ZWG,ZWG,ZWG,ZWG
+knot,1 (singular of knots),BATCH3B_DRAFT,DRAFT_MACHINE_NEEDS_NATIVE_REVIEW,H,nudo,nœud,Knoten,nó,nodo,عقدة,节,ノット,노트,नॉट,knot,knot,noot
