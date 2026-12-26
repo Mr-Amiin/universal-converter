@@ -250,15 +250,6 @@ TIER_DEFAULT = 99
 
 SLUG_RE = re.compile(r"^[a-z0-9]+(?:-[a-z0-9]+)*$")
 CONV_TITLE_RE = re.compile(r"^(.*) Converter — (.*)$")
-# Approved SEO page-title format: "Convert <From name> to <To name>" (the title carries no symbols).
-CONVERT_TITLE_RE = re.compile(r"^Convert (.+) to (.+)$")
-# Symbols for units whose pages use the symbol-less "Convert X to Y" title. Keyed by (category id,
-# URL slug token) - the route slug is the unit identity in the index, so the symbol is attached to
-# that exact token instead of being guessed from a pluralized name.
-CONVERT_TITLE_SYMBOLS = {
-    ("flow", "acre-feet-per-day"): "ac ft/d",
-    ("flow", "cubic-meters-per-second"): "m\u00b3/s",
-}
 TITLE_TAG_RE = re.compile(rb"<title>(.*?)</title>", re.S | re.I)
 
 # Curated display names/symbols for popular ROOT conversion pages whose <title> no longer
@@ -449,11 +440,6 @@ def classify(inv, site_dir: Path) -> Build:
                 s = m.group(2).split(" to ")
                 if len(n) == 2 and len(s) == 2:
                     names, syms = n, s
-            if names is None:
-                mc = CONVERT_TITLE_RE.match(raw)
-                if mc and mc.group(0).count(" to ") == 1:
-                    names = [mc.group(1).strip(), mc.group(2).strip()]
-                    syms = [CONVERT_TITLE_SYMBOLS.get((cat, parts[0]), ""), CONVERT_TITLE_SYMBOLS.get((cat, parts[1]), "")]
             if names is None:
                 b.fallback_titles.append(url)
                 names = [title_words(parts[0]), title_words(parts[1])]

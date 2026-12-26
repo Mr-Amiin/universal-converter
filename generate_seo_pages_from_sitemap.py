@@ -64,43 +64,7 @@ CATEGORY_LABELS = {
     "energy": "Energy",
     "electricity": "Electricity",
     "currency": "Currency",
-    "flow": "Flow Rate",
-    "flow-rate": "Flow Rate",
 }
-
-# Public folder for categories whose URL folder differs from the category id used by the unit
-# catalog / converter. Flow Rate pages live under /flow-rate-converter/<from>-to-<to>/ and the
-# catalog category id is "flow".
-CATEGORY_FOLDERS = {"flow": "flow-rate-converter", "flow-rate": "flow-rate-converter"}
-FOLDER_TO_CATEGORY = {"flow-rate-converter": "flow"}
-
-
-def category_folder(category: str) -> str:
-    return CATEGORY_FOLDERS.get(category, category)
-
-# Explicit per-page SEO overrides, keyed by the page's URL path (with leading and trailing slash).
-# Recognised keys: title, description, keywords, h1Description, breadcrumb. h1Description is trusted markup
-# limited to plain text plus same-site <a href="/path/">text</a> anchors (see render_h1_description).
-PAGE_OVERRIDES: Dict[str, Dict[str, str]] = {}
-
-# When True, render_page emits every FAQ item (not just the three template slots) and a FAQPage
-# JSON-LD block built from exactly the FAQ items that are rendered. Off by default so pages of
-# other categories regenerate byte-for-byte as before.
-EMIT_FAQ_SCHEMA = False
-
-_TRUSTED_ANCHOR_RE = re.compile(r'<a href="(/[A-Za-z0-9_\-/]*/)">([A-Za-z0-9 ,.\-]{1,60})</a>')
-
-
-def render_h1_description(raw: str) -> str:
-    """Escape everything except same-site anchors of the exact form <a href="/path/">Text</a>."""
-    out = []
-    pos = 0
-    for match in _TRUSTED_ANCHOR_RE.finditer(raw):
-        out.append(escape(raw[pos:match.start()]))
-        out.append(f'<a href="{escape(match.group(1), quote=True)}">{escape(match.group(2))}</a>')
-        pos = match.end()
-    out.append(escape(raw[pos:]))
-    return "".join(out)
 
 RELATED_RULES = {
     "weight": ["gram", "ounce", "stone", "tonne"],
@@ -273,7 +237,7 @@ def get_category_label(path: str, page_data: Dict[str, object]) -> str:
         parsed_path = urlparse(path).path
     normalized_path = normalize_slug(parsed_path)
     if normalized_path:
-        first_segment = FOLDER_TO_CATEGORY.get(normalized_path.split("/")[0], normalized_path.split("/")[0])
+        first_segment = normalized_path.split("/")[0]
         if first_segment in CATEGORY_LABELS:
             return CATEGORY_LABELS[first_segment]
 
@@ -306,15 +270,13 @@ def build_breadcrumb_html(page_data: Dict[str, object], depth: int, category_lab
         )
 
     category = str(page_data.get("category", "general")).strip().lower()
-    # Category landing pages always live at "<category-folder>/index.html" off the
+    # Category landing pages always live at "<category>/index.html" off the
     # site root (see CATEGORY_LABELS / the category registry) -- link there
     # directly instead of a hardcoded, sometimes-nonexistent "*-converter.html".
     # Fall back to the general converter hub for categories that don't have a
-    # dedicated landing page yet, so we never emit a broken link. The folder can
-    # differ from the category id (flow -> flow-rate-converter).
-    folder = category_folder(category)
-    if category and (ROOT / folder / "index.html").exists():
-        category_page = f"{folder}/" if folder != category else f"{category}/index.html"
+    # dedicated landing page yet, so we never emit a broken link.
+    if category and (ROOT / category / "index.html").exists():
+        category_page = f"{category}/index.html"
     elif (ROOT / "online-calculator.html").exists():
         category_page = "online-calculator.html"
     else:
@@ -458,7 +420,6 @@ def load_app_js_registry() -> Dict[str, Dict[str, object]]:
 def build_page_metadata(path: str, canonical: str, registry: Dict[str, Dict[str, object]]) -> Dict[str, object]:
     slug = normalize_slug(path.strip("/"))
     path_category = normalize_slug(path).split("/")[0] if normalize_slug(path) else ""
-    path_category = FOLDER_TO_CATEGORY.get(path_category, path_category)
     if path_category in CATEGORY_LABELS:
         category_hint = path_category
     else:
@@ -613,37 +574,16 @@ def build_about_text(from_info: Dict[str, object], to_info: Dict[str, object], c
     )
 
 
-def build_json_ld(page_data: Dict[str, object], canonical: str, display_title: Optional[str] = None, description: Optional[str] = None, breadcrumb: Optional[List[Tuple[str, str]]] = None) -> str:
+def build_json_ld(page_data: Dict[str, object], canonical: str, display_title: Optional[str] = None) -> str:
     title = display_title or str(page_data.get("title", "Universal Converter"))
-    if description is None:
-        description = page_data.get("description", "Convert units instantly.")
-    data = {
+    description = page_data.get("description", "Convert units instantly.")
+    return json.dumps({
         "@context": "https://schema.org",
         "@type": "WebPage",
         "name": title,
         "description": description,
         "url": canonical,
         "about": {"@type": "Thing", "name": f"{page_data.get('fromUnitId', '')} to {page_data.get('toUnitId', '')}"},
-    }
-    if breadcrumb:
-        data["breadcrumb"] = {
-            "@type": "BreadcrumbList",
-            "itemListElement": [
-                {"@type": "ListItem", "position": index, "name": name, "item": item}
-                for index, (name, item) in enumerate(breadcrumb, start=1)
-            ],
-        }
-    return json.dumps(data, ensure_ascii=False)
-
-
-def build_faq_json_ld(faq_items: List[Tuple[str, str]]) -> str:
-    return json.dumps({
-        "@context": "https://schema.org",
-        "@type": "FAQPage",
-        "mainEntity": [
-            {"@type": "Question", "name": question, "acceptedAnswer": {"@type": "Answer", "text": answer}}
-            for question, answer in faq_items
-        ],
     }, ensure_ascii=False)
 
 
@@ -680,22 +620,8 @@ def render_page(page_data: Dict[str, object], canonical: str, depth: int) -> str
         about_text = build_about_text(from_info, to_info, category)
 
     canonical = canonical if canonical.startswith("http") else f"https://theuniversalconverter.com{canonical}"
-    override_path = urlparse(canonical).path
-    if not override_path.endswith("/"):
-        override_path += "/"
-    override = PAGE_OVERRIDES.get(override_path, {})
-    if override.get("title"):
-        title = hero_title = override["title"]
-        page_data["title"] = override["title"]
-    if override.get("breadcrumb"):
-        display_title = page_label = override["breadcrumb"]
-    if override.get("description"):
-        description = override["description"]
-        page_data["description"] = override["description"]
     title_tag = title if title else "Universal Converter"
     meta_description = str(page_data.get("description", "Convert units instantly with Universal Converter."))
-    keywords_text = override.get("keywords") or f"{title_tag}, {category_label.lower()} converter"
-    h1_description_html = render_h1_description(override["h1Description"]) if override.get("h1Description") else escape(description)
     page_data_json = json.dumps(page_data, ensure_ascii=False)
     page_slug = str(page_data.get("slug", "")).strip().lower()
     breadcrumb_html = build_breadcrumb_html(page_data, depth, category_label, display_title or page_label or title, is_category_page=is_category_page)
@@ -709,28 +635,14 @@ def render_page(page_data: Dict[str, object], canonical: str, depth: int) -> str
     rendered = template
     rendered = rendered.replace("{{ title | default(\"kg to lbs | Universal Converter\") }}", escape(title_tag))
     rendered = rendered.replace("{{ description | default('Convert kilograms to pounds instantly with the same Universal Converter component used on the homepage.') }}", escape(meta_description))
-    rendered = rendered.replace('content="kg to lbs, kilograms to pounds, weight converter"', f'content="{escape(keywords_text)}"')
+    rendered = rendered.replace('content="kg to lbs, kilograms to pounds, weight converter"', f'content="{escape(title_tag)}, {escape(category_label.lower())} converter"')
     rendered = rendered.replace('<link rel="canonical" href="https://theuniversalconverter.com/kg-to-lbs/">', f'<link rel="canonical" href="{canonical}">')
-    ld_breadcrumb = None
-    if not is_category_page:
-        _folder = category_folder(str(page_data.get("category", "general")).strip().lower())
-        ld_breadcrumb = [
-            ("Home", "https://theuniversalconverter.com/index.html"),
-            (category_label, f"https://theuniversalconverter.com/{_folder}/"),
-            (page_label, canonical),
-        ]
-    ld_html = f'<script type="application/ld+json">{build_json_ld(page_data, canonical, title_tag, meta_description, ld_breadcrumb)}</script>'
-    if EMIT_FAQ_SCHEMA and not is_category_page:
-        ld_html += f'\n  <script type="application/ld+json">{build_faq_json_ld(faq_items)}</script>'
-    rendered = rendered.replace('<script type="application/ld+json">{}</script>', ld_html, 1)
+    rendered = rendered.replace('<script type="application/ld+json">{}</script>', f'<script type="application/ld+json">{build_json_ld(page_data, canonical, display_title)}</script>', 1)
     rendered = rendered.replace('<script type="application/ld+json">{}</script>', '', 1)
-    if EMIT_FAQ_SCHEMA and ld_html not in rendered:
-        # The template has no JSON-LD placeholder, so add the structured data to <head> explicitly.
-        rendered = rendered.replace('</head>', f'  {ld_html}\n</head>', 1)
     # Ensure the hero heading uses the sanitized hero_title (no site name, slug, or category prefix)
     # Ensure the hero heading is the clean human-readable conversion title.
     rendered = rendered.replace('<h1>kg to lbs</h1>', f'<h1>{escape(hero_title)}</h1>')
-    rendered = rendered.replace('<p>Convert kilograms to pounds instantly with the same Universal Converter component used on the homepage.</p>', f'<p>{h1_description_html}</p>')
+    rendered = rendered.replace('<p>Convert kilograms to pounds instantly with the same Universal Converter component used on the homepage.</p>', f'<p>{escape(description)}</p>')
     rendered = rendered.replace('<nav class="breadcrumb" aria-label="Breadcrumb">\n        <a href="/">Home</a>\n        <span>/</span>\n        <a href="../weight-converter.html">Weight</a>\n        <span>/</span>\n        <span>kg to lbs</span>\n      </nav>', f'<nav class="breadcrumb" aria-label="Breadcrumb">\n        {breadcrumb_html}\n      </nav>')
     # The "Formula" and "Conversion table" page-cards (and their placeholder
     # markup '<p>1 Kilograms = 2.2046226218 Pounds</p>' /
@@ -747,21 +659,6 @@ def render_page(page_data: Dict[str, object], canonical: str, depth: int) -> str
     if len(faq_items) > 2:
         rendered = rendered.replace('<h3>Can I convert pounds back to kilograms?</h3>', f'<h3>{escape(faq_items[2][0])}</h3>')
         rendered = rendered.replace('<p>Yes. Use the reverse converter to divide pounds by 2.2046226218 and get kilograms.</p>', f'<p>{escape(faq_items[2][1])}</p>')
-    if EMIT_FAQ_SCHEMA and not is_category_page:
-        # Render every FAQ item (the template only has three slots) so the visible FAQ and the
-        # FAQPage JSON-LD above are built from exactly the same list.
-        rendered, faq_swaps = re.subn(
-            r'(<section class="seo-faq" aria-label="FAQ">\n\s*<h2>Frequently asked questions</h2>\n).*?(\n\s*</section>)',
-            lambda m: m.group(1) + "\n".join(
-                f'            <div class="faq-item">\n              <h3>{escape(q)}</h3>\n              <p>{escape(a)}</p>\n            </div>'
-                for q, a in faq_items
-            ) + m.group(2),
-            rendered,
-            count=1,
-            flags=re.DOTALL,
-        )
-        if faq_swaps != 1:
-            raise RuntimeError("FAQ section not found in template; cannot keep FAQ markup and FAQPage JSON-LD in sync")
     rendered = rendered.replace('<h2>About converting kilograms to pounds</h2>', '<h2>About this conversion</h2>')
     rendered = rendered.replace('<p>Use this calculator to convert between kilograms and pounds accurately. The Universal Converter uses exact unit factors so you can trust results for recipes, shipping, workouts, and everyday measurement tasks.</p>', f'<p>{escape(about_text)}</p>')
     rendered = rendered.replace('<p>If you work across metric and imperial systems often, keeping a reliable kilogram to pound converter handy saves time and reduces rounding errors. The page is designed to stay fast, readable, and useful on both desktop and mobile screens.</p>', '')
@@ -847,21 +744,10 @@ def get_sitemap_paths(sitemap_path: Path) -> List[str]:
             loc_elem = sitemap_elem.find("sm:loc", namespace)
             if loc_elem is None or not loc_elem.text:
                 continue
-            loc_path = urlparse(loc_elem.text.strip()).path
-            part_name = Path(loc_path).name
-            # Child sitemaps are published under /sitemaps/ (sitemap.xml only lists their URLs),
-            # so resolve the URL path itself first, then fall back to the folders a part can live in.
-            candidates = [
-                ROOT / loc_path.lstrip("/"),
-                sitemap_path.parent / loc_path.lstrip("/"),
-                sitemap_path.parent / part_name,
-                sitemap_path.parent / "sitemaps" / part_name,
-                ROOT / "sitemaps" / part_name,
-            ]
-            part_path = next((c for c in candidates if c.is_file()), None)
-            if part_path is None:
-                tried = ", ".join(str(c) for c in candidates)
-                raise FileNotFoundError(f"Sitemap {part_name} listed in {sitemap_path.name} was not found (tried: {tried})")
+            part_name = Path(urlparse(loc_elem.text.strip()).path).name
+            part_path = sitemap_path.parent / part_name
+            if not part_path.is_file():
+                raise FileNotFoundError(f"Sitemap {part_name} listed in {sitemap_path.name} was not found at {part_path}")
             urls.extend(get_sitemap_paths(part_path))
         return urls
     for url_elem in root.findall("sm:url", namespace):
@@ -871,12 +757,7 @@ def get_sitemap_paths(sitemap_path: Path) -> List[str]:
     return urls
 
 
-def generate_pages(urls: List[str], root: Path, overwrite: bool = False, dry_run: bool = False) -> int:
-    """Render pages for ``urls`` under ``root``.
-
-    Existing pages are left untouched unless ``overwrite`` is True (opt-in). With ``dry_run`` nothing
-    is written; the return value is the number of pages that would be written.
-    """
+def generate_pages(urls: List[str], root: Path, overwrite: bool = True) -> int:
     if not TEMPLATE_PATH.exists():
         raise FileNotFoundError(f"Template not found: {TEMPLATE_PATH}")
 
@@ -895,6 +776,7 @@ def generate_pages(urls: List[str], root: Path, overwrite: bool = False, dry_run
             continue
 
         output_path = root / path.strip("/") / "index.html"
+        output_path.parent.mkdir(parents=True, exist_ok=True)
         if output_path.exists() and not overwrite:
             continue
 
@@ -937,28 +819,20 @@ def generate_pages(urls: List[str], root: Path, overwrite: bool = False, dry_run
             page_data["description"] = f"Convert {page_data.get('fromUnitId', '').replace('_', ' ')} to {page_data.get('toUnitId', '').replace('_', ' ')} instantly."
 
         depth = len([segment for segment in path.strip("/").split("/") if segment])
-        rendered_page = render_page(page_data, raw_url, depth)
-        if not dry_run:
-            output_path.parent.mkdir(parents=True, exist_ok=True)
-            output_path.write_text(rendered_page, encoding="utf-8", newline="\n")
+        output_path.write_text(render_page(page_data, raw_url, depth), encoding="utf-8")
         count += 1
 
     return count
 
 
 def main() -> None:
-    parser = argparse.ArgumentParser(description="Generate SEO pages for every URL in sitemap.xml that has no page yet")
-    parser.add_argument("--overwrite-existing", action="store_true", help="Opt in to rewriting pages that already exist (default: existing pages are never touched)")
-    parser.add_argument("--skip-existing", action="store_true", help="Deprecated no-op: skipping existing pages is now the default")
-    parser.add_argument("--dry-run", action="store_true", help="Report how many pages would be written without writing anything")
-    parser.add_argument("--no-search-index", action="store_true", help="Do not run generate_search_index.py afterwards")
+    parser = argparse.ArgumentParser(description="Generate SEO pages for every URL in sitemap.xml")
+    parser.add_argument("--skip-existing", action="store_true", help="Skip URLs whose output page already exists")
     args = parser.parse_args()
 
     urls = get_sitemap_paths(SITEMAP_PATH)
-    count = generate_pages(urls, ROOT, overwrite=args.overwrite_existing, dry_run=args.dry_run)
-    print(f"{'Would generate' if args.dry_run else 'Generated'} {count} SEO page(s) from {SITEMAP_PATH.name}")
-    if args.dry_run or args.no_search_index or count == 0:
-        return
+    count = generate_pages(urls, ROOT, overwrite=not args.skip_existing)
+    print(f"Generated {count} SEO page(s) from {SITEMAP_PATH.name}")
 
     # The registry this script just wrote is the source of truth for the
     # global search box, so every regeneration must refresh the search
