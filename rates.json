@@ -8,167 +8,167 @@
  "provider_endpoint": "v2/rates (default blended rates; individual providers not queried)",
  "source_note": "Composite central-bank reference rates published about once per day. Not tick-by-tick live trading quotes.",
  "update_frequency": "6h",
- "generated_at": "2026-12-30T06:39:17Z",
- "retrieved_at": "2026-12-30T06:39:17Z",
- "data_changed_at": "2026-12-30T06:39:17Z",
+ "generated_at": "2026-12-30T19:38:20Z",
+ "retrieved_at": "2026-12-30T19:38:20Z",
+ "data_changed_at": "2026-12-30T19:38:20Z",
  "observation_date": "2026-12-30",
- "observation_date_oldest": "2026-12-29",
+ "observation_date_oldest": "2026-12-30",
  "rates": {
   "USD": 1.0,
-  "EUR": 1.06700810926,
-  "GBP": 1.27746550843,
-  "JPY": 0.00614590375515,
-  "CHF": 1.15537480359,
-  "CAD": 0.695700570474,
-  "AUD": 0.650660420327,
-  "NZD": 0.537547707359,
-  "CNY": 0.149817222988,
-  "HKD": 0.127487601831,
-  "SGD": 0.769112444239,
-  "KRW": 0.000749568997826,
-  "INR": 0.0107020547945,
-  "IDR": 5.42064180399e-05,
-  "MYR": 0.240321068948,
-  "THB": 0.0294108996794,
-  "PHP": 0.0155540347166,
-  "VND": 3.84689363339e-05,
-  "PKR": 0.00361624416881,
-  "BDT": 0.00798212005109,
-  "LKR": 0.00299508805559,
-  "NPR": 0.00667958052234,
-  "MMK": 0.000476683048674,
-  "KHR": 0.000244875970321,
-  "LAK": 4.44978418547e-05,
-  "BND": 0.769112444239,
-  "MOP": 0.123774631152,
-  "TWD": 0.0302736740131,
-  "MNT": 0.00027550030856,
-  "KZT": 0.00219852698692,
-  "UZS": 8.23384108687e-05,
-  "KGS": 0.0114324911398,
-  "TJS": 0.108213396819,
+  "EUR": 1.06446393596,
+  "GBP": 1.27536379752,
+  "JPY": 0.0061470371281,
+  "CHF": 1.15353558657,
+  "CAD": 0.69473391691,
+  "AUD": 0.649814802781,
+  "NZD": 0.536912751678,
+  "CNY": 0.149956512611,
+  "HKD": 0.127474600686,
+  "SGD": 0.76893502499,
+  "KRW": 0.00075004687793,
+  "INR": 0.0106940434178,
+  "IDR": 5.41506471002e-05,
+  "MYR": 0.240315293665,
+  "THB": 0.0294221489938,
+  "PHP": 0.0155576644834,
+  "VND": 3.84822596783e-05,
+  "PKR": 0.00361781411671,
+  "BDT": 0.00797829902665,
+  "LKR": 0.00299428092344,
+  "NPR": 0.00667601308499,
+  "MMK": 0.000476571733577,
+  "KHR": 0.00024482980656,
+  "LAK": 4.44266737749e-05,
+  "BND": 0.76893502499,
+  "MOP": 0.123760844544,
+  "TWD": 0.0302654278018,
+  "MNT": 0.000275718315141,
+  "KZT": 0.00220619057074,
+  "UZS": 8.20277253712e-05,
+  "KGS": 0.0114311842707,
+  "TJS": 0.108220423358,
   "TMT": 0.285714285714,
-  "AFN": 0.0148849394183,
-  "AMD": 0.00280229788427,
-  "AZN": 0.588235294118,
-  "GEL": 0.386697602475,
-  "RUB": 0.0121758188238,
-  "BYN": 0.332170735758,
-  "UAH": 0.0222000222,
-  "MDL": 0.0533430061985,
-  "PLN": 0.240587032359,
-  "CZK": 0.0435085276714,
-  "HUF": 0.00291902621286,
-  "RON": 0.199445541395,
-  "BGN": 0.545552583436,
-  "HRK": 0.141616312862,
-  "RSD": 0.00907935355003,
-  "ALL": 0.01196744854,
-  "MKD": 0.0173298211562,
-  "BAM": 0.545553737043,
-  "ISK": 0.0078727759408,
-  "NOK": 0.100380441875,
-  "SEK": 0.0949929230272,
-  "DKK": 0.142712391717,
-  "TRY": 0.0193580858725,
-  "ILS": 0.301077858734,
+  "AFN": 0.0149296069035,
+  "AMD": 0.0028031619667,
+  "AZN": 0.588166098106,
+  "GEL": 0.386847195358,
+  "RUB": 0.012144765606,
+  "BYN": 0.331235508447,
+  "UAH": 0.0221474131821,
+  "MDL": 0.0533122927485,
+  "PLN": 0.239808153477,
+  "CZK": 0.0434084299171,
+  "HUF": 0.00291774866513,
+  "RON": 0.198811109565,
+  "BGN": 0.544251768283,
+  "HRK": 0.141278643037,
+  "RSD": 0.00906289650172,
+  "ALL": 0.0119289037337,
+  "MKD": 0.0172726487607,
+  "BAM": 0.544247305976,
+  "ISK": 0.00785545954438,
+  "NOK": 0.100119141779,
+  "SEK": 0.0947795427835,
+  "DKK": 0.142373074404,
+  "TRY": 0.019347598963,
+  "ILS": 0.30105973025,
   "JOD": 1.41043723554,
-  "LBP": 1.11353614538e-05,
-  "SYP": 0.00819000819001,
-  "IQD": 0.00066037985049,
-  "IRR": 4.89992875504e-07,
+  "LBP": 1.11441721552e-05,
+  "SYP": 0.00819067900729,
+  "IQD": 0.000660340603683,
+  "IRR": 4.93077439291e-07,
   "SAR": 0.266666666667,
   "AED": 0.272294077604,
   "QAR": 0.274725274725,
-  "KWD": 3.21181949574,
+  "KWD": 3.20996372741,
   "BHD": 2.65957446809,
   "OMR": 2.60078023407,
   "YER": 0.00422904508162,
-  "EGP": 0.0185714816328,
-  "LYD": 0.152991753744,
-  "TND": 0.319887399635,
-  "DZD": 0.00712859994297,
-  "MAD": 0.0972507220866,
-  "MRU": 0.0244433037569,
-  "XOF": 0.00162665105082,
-  "XAF": 0.00162665105082,
-  "GHS": 0.0845129938728,
-  "NGN": 0.000714510274658,
-  "XPF": 0.00893655049151,
-  "KES": 0.00769704433498,
-  "TZS": 0.000356862465206,
-  "UGX": 0.000231143327354,
-  "RWF": 0.000676763985328,
-  "BIF": 0.000331483654541,
-  "ETB": 0.00618085172137,
-  "SOS": 0.00175238762814,
+  "EGP": 0.0186094982879,
+  "LYD": 0.152685742205,
+  "TND": 0.319335781574,
+  "DZD": 0.00712250712251,
+  "MAD": 0.0970110883674,
+  "MRU": 0.0244075077494,
+  "XOF": 0.00162277071873,
+  "XAF": 0.00162277071873,
+  "GHS": 0.0846131065702,
+  "NGN": 0.000718086443246,
+  "XPF": 0.00889046941679,
+  "KES": 0.00769763682549,
+  "TZS": 0.000356535473497,
+  "UGX": 0.000231288205921,
+  "RWF": 0.000675936002379,
+  "BIF": 0.000331448496218,
+  "ETB": 0.00615953187558,
+  "SOS": 0.00175128281466,
   "DJF": 0.00562682871933,
-  "SDG": 0.00166622234071,
-  "SSP": 0.000165152766309,
-  "ERN": 0.0657099300846,
-  "ZAR": 0.0560755000533,
-  "NAD": 0.0560755000533,
-  "BWP": 0.0704081560808,
-  "SZL": 0.0560755000533,
-  "LSL": 0.0560755000533,
-  "ZMW": 0.0438943025195,
-  "MWK": 0.000576791080503,
-  "MZN": 0.0157054906395,
-  "AOA": 0.00108772502311,
-  "CDF": 0.000437631015785,
-  "MGA": 0.000216480673688,
-  "MUR": 0.0210322634922,
-  "SCR": 0.0685339894321,
-  "KMF": 0.00216886806776,
-  "CVE": 0.00967679504548,
-  "STN": 0.0435521100997,
-  "GMD": 0.0135385781785,
-  "GNF": 0.000111395789239,
-  "SLE": 0.0424682549794,
-  "LRD": 0.00620078129844,
-  "MXN": 0.0502563071665,
-  "BRL": 0.176186616865,
-  "ARS": 0.000613813253456,
-  "CLP": 0.000979825395115,
-  "COP": 0.000292639815988,
-  "PEN": 0.285893990508,
-  "BOB": 0.0856626433778,
-  "PYG": 0.000160359204618,
-  "UYU": 0.02416918429,
-  "VES": 0.00105484119366,
-  "GYD": 0.00472947408248,
-  "SRD": 0.0267372530146,
-  "TTD": 0.147843699641,
-  "JMD": 0.00634638573332,
+  "SDG": 0.00166600026656,
+  "SSP": 0.00016518004625,
+  "ERN": 0.0658809268129,
+  "ZAR": 0.0559759974923,
+  "NAD": 0.0559759974923,
+  "BWP": 0.0699951703332,
+  "SZL": 0.0559759974923,
+  "LSL": 0.0559759974923,
+  "ZMW": 0.0439927851832,
+  "MWK": 0.000576691291385,
+  "MZN": 0.0156602355299,
+  "AOA": 0.00108850646029,
+  "CDF": 0.000435672896789,
+  "MGA": 0.000216353278942,
+  "MUR": 0.0211873384465,
+  "SCR": 0.0699232242997,
+  "KMF": 0.00216365918041,
+  "CVE": 0.00965344145188,
+  "STN": 0.0434480361488,
+  "GMD": 0.0135001957528,
+  "GNF": 0.000111321384838,
+  "SLE": 0.0421762969211,
+  "LRD": 0.00620347394541,
+  "MXN": 0.0502081126268,
+  "BRL": 0.176189721092,
+  "ARS": 0.000613805718214,
+  "CLP": 0.000975914431823,
+  "COP": 0.000291798705581,
+  "PEN": 0.285396272725,
+  "BOB": 0.085209359396,
+  "PYG": 0.000159744408946,
+  "UYU": 0.0241551728303,
+  "VES": 0.00105328572482,
+  "GYD": 0.00473596968979,
+  "SRD": 0.0267544211681,
+  "TTD": 0.147588405455,
+  "JMD": 0.00634236062663,
   "BSD": 1.0,
   "BBD": 0.5,
   "BZD": 0.5,
   "XCD": 0.37037037037,
-  "HTG": 0.00763067531477,
-  "DOP": 0.0162538196476,
+  "HTG": 0.00763009308714,
+  "DOP": 0.0162116594255,
   "CUP": 0.0416666666667,
-  "HNL": 0.0372481096584,
-  "GTQ": 0.13049719431,
+  "HNL": 0.0372508847085,
+  "GTQ": 0.130476762089,
   "NIO": 0.0273044997816,
-  "CRC": 0.00224019355272,
-  "PAB": 1.0000100001,
-  "PGK": 0.220926122305,
-  "FJD": 0.431034482759,
-  "SBD": 0.122285267071,
-  "TOP": 0.406570174012,
-  "VUV": 0.00814796708221,
-  "WST": 0.351037315267,
-  "BTN": 0.0107020547945,
-  "MVR": 0.0649540450132,
+  "CRC": 0.0022373867323,
+  "PAB": 0.999800039992,
+  "PGK": 0.220901720824,
+  "FJD": 0.430496362306,
+  "SBD": 0.122895416001,
+  "TOP": 0.406058391197,
+  "VUV": 0.00816926721673,
+  "WST": 0.351320966835,
+  "BTN": 0.0106940434178,
+  "MVR": 0.0649017711693,
   "BMD": 1.0,
-  "KYD": 1.19477167913,
+  "KYD": 1.19442918229,
   "ANG": 0.558659217877,
-  "AWG": 0.558253782169,
-  "SHP": 1.27746550843,
-  "FKP": 1.27746550843,
-  "GIP": 1.26206853032,
-  "ZWG": 0.0380387234204,
-  "KPW": 0.00769230769231,
+  "AWG": 0.558347292016,
+  "SHP": 1.27536379752,
+  "FKP": 1.27536379752,
+  "GIP": 1.25922381444,
+  "ZWG": 0.0378300673375,
+  "KPW": 0.00769171602184,
   "XCG": 0.554908162699
  },
  "meta": {
@@ -1399,6 +1399,7 @@
     "CBSL",
     "CBU",
     "CBUAE",
+    "LB",
     "MAS",
     "NB",
     "NBC",
@@ -1431,6 +1432,7 @@
     "CBU",
     "CBUAE",
     "DAB",
+    "LB",
     "NB",
     "NBK",
     "NBKR",
@@ -1456,6 +1458,7 @@
     "CBSL",
     "CBU",
     "CBUAE",
+    "LB",
     "NB",
     "NBP",
     "NBU",
@@ -1478,6 +1481,7 @@
     "CBSL",
     "CBUAE",
     "FRED",
+    "LB",
     "NBP",
     "RBM",
     "SAMA"
@@ -1538,7 +1542,7 @@
   },
   "LAK": {
    "status": "reference",
-   "date": "2026-12-29",
+   "date": "2026-12-30",
    "basis": "blended",
    "providers": [
     "BDI",
@@ -1583,6 +1587,7 @@
     "CBSL",
     "CBUAE",
     "FRED",
+    "LB",
     "MAS",
     "NB",
     "NBC",
@@ -1605,6 +1610,7 @@
     "CBKKW",
     "CBR",
     "CBU",
+    "LB",
     "NBK",
     "NBKR",
     "NBP",
@@ -1626,6 +1632,7 @@
     "CBR",
     "CBU",
     "CBUAE",
+    "LB",
     "NBG",
     "NBK",
     "NBKR",
@@ -1649,6 +1656,7 @@
     "CBR",
     "CBU",
     "CBUAE",
+    "LB",
     "NBG",
     "NBK",
     "NBKR",
@@ -1668,6 +1676,7 @@
     "CBKKW",
     "CBR",
     "CBU",
+    "LB",
     "NBG",
     "NBK",
     "NBKR",
@@ -1687,6 +1696,7 @@
     "CBIIR",
     "CBR",
     "CBU",
+    "LB",
     "NBG",
     "NBK",
     "NBKR",
@@ -1714,6 +1724,7 @@
     "CBKKW",
     "CBU",
     "DAB",
+    "LB",
     "NBKR",
     "NBP",
     "NBT",
@@ -1731,6 +1742,7 @@
     "CBKKW",
     "CBR",
     "CBU",
+    "LB",
     "NBG",
     "NBK",
     "NBKR",
@@ -1752,6 +1764,7 @@
     "CBR",
     "CBU",
     "CBUAE",
+    "LB",
     "NBG",
     "NBK",
     "NBKR",
@@ -1774,6 +1787,7 @@
     "CBKKW",
     "CBR",
     "CBU",
+    "LB",
     "NBG",
     "NBK",
     "NBKR",
@@ -1835,6 +1849,7 @@
     "CBR",
     "CBU",
     "CBUAE",
+    "LB",
     "NB",
     "NBG",
     "NBK",
@@ -1860,6 +1875,7 @@
     "CBKKW",
     "CBR",
     "CBU",
+    "LB",
     "MNB",
     "NBG",
     "NBK",
@@ -1882,6 +1898,7 @@
     "CBKKW",
     "CBR",
     "CBU",
+    "LB",
     "NBG",
     "NBK",
     "NBKR",
@@ -2084,6 +2101,7 @@
     "CBR",
     "CBU",
     "CBUAE",
+    "LB",
     "MNB",
     "NBG",
     "NBM",
@@ -2103,6 +2121,7 @@
     "BNA",
     "BSH",
     "CBKKW",
+    "LB",
     "NBM",
     "NBP",
     "SAMA"
@@ -2110,11 +2129,12 @@
   },
   "MKD": {
    "status": "reference",
-   "date": "2026-12-29",
+   "date": "2026-12-30",
    "basis": "blended",
    "providers": [
     "BDI",
     "CBUAE",
+    "LB",
     "NBM",
     "NBP",
     "NBRM",
@@ -2510,6 +2530,7 @@
     "CBO",
     "CBU",
     "CBUAE",
+    "LB",
     "NBP",
     "NBT",
     "NBU",
@@ -2530,6 +2551,7 @@
     "CBO",
     "CBU",
     "CBUAE",
+    "LB",
     "NBP",
     "NBT"
    ],
@@ -2550,6 +2572,7 @@
     "CBKKW",
     "CBU",
     "CBUAE",
+    "LB",
     "NBP",
     "NBT"
    ]
@@ -2564,6 +2587,8 @@
     "CBIIR",
     "CBR",
     "CBU",
+    "CBUAE",
+    "LB",
     "NBG",
     "NBK",
     "NBKR",
@@ -2626,6 +2651,7 @@
     "CBU",
     "CBUAE",
     "IMF",
+    "LB",
     "NBE",
     "NBG",
     "NBK",
@@ -2668,6 +2694,7 @@
     "CBO",
     "CBU",
     "CBUAE",
+    "LB",
     "NBP",
     "SAMA"
    ],
@@ -2696,6 +2723,7 @@
     "CBSL",
     "CBU",
     "CBUAE",
+    "LB",
     "NBG",
     "NBK",
     "NBP",
@@ -2719,6 +2747,7 @@
     "CBL",
     "CBU",
     "CBUAE",
+    "LB",
     "NBP",
     "SAMA"
    ],
@@ -2740,6 +2769,7 @@
     "CBO",
     "CBU",
     "CBUAE",
+    "LB",
     "NBP",
     "NBT",
     "NBU",
@@ -2762,6 +2792,7 @@
     "CBU",
     "CBUAE",
     "IMF",
+    "LB",
     "NBP",
     "NBT",
     "NBU",
@@ -2783,13 +2814,14 @@
     "CBO",
     "CBU",
     "CBUAE",
+    "LB",
     "NBP",
     "SAMA"
    ]
   },
   "MRU": {
    "status": "reference",
-   "date": "2026-12-29",
+   "date": "2026-12-30",
    "basis": "blended",
    "providers": [
     "BAM",
@@ -2839,7 +2871,6 @@
     "BNA",
     "BOG",
     "BOTA",
-    "CBG",
     "CBKKW",
     "CBN",
     "CBR",
@@ -2853,7 +2884,7 @@
   },
   "XPF": {
    "status": "reference",
-   "date": "2026-12-29",
+   "date": "2026-12-30",
    "basis": "blended",
    "providers": [
     "BDI",
@@ -2879,6 +2910,7 @@
     "CBO",
     "CBSL",
     "CBUAE",
+    "LB",
     "NBE",
     "NBP",
     "RBM",
@@ -2902,6 +2934,7 @@
     "CBKKW",
     "CBO",
     "CBUAE",
+    "LB",
     "NBP",
     "RBM",
     "SAMA"
@@ -2926,7 +2959,7 @@
   },
   "RWF": {
    "status": "reference",
-   "date": "2026-12-29",
+   "date": "2026-12-30",
    "basis": "blended",
    "providers": [
     "BCCCD",
@@ -2942,7 +2975,7 @@
   },
   "BIF": {
    "status": "reference",
-   "date": "2026-12-29",
+   "date": "2026-12-30",
    "basis": "blended",
    "providers": [
     "BCCCD",
@@ -2966,6 +2999,7 @@
     "CBO",
     "CBR",
     "CBUAE",
+    "LB",
     "NBE",
     "NBP",
     "RBM",
@@ -2996,7 +3030,7 @@
   },
   "SDG": {
    "status": "reference",
-   "date": "2026-12-29",
+   "date": "2026-12-30",
    "basis": "blended",
    "providers": [
     "BDI",
@@ -3010,7 +3044,7 @@
   },
   "SSP": {
    "status": "reference",
-   "date": "2026-12-29",
+   "date": "2026-12-30",
    "basis": "blended",
    "providers": [
     "BDI",
@@ -3022,7 +3056,7 @@
   },
   "ERN": {
    "status": "reference",
-   "date": "2026-12-29",
+   "date": "2026-12-30",
    "basis": "blended",
    "providers": [
     "BDI",
@@ -3097,7 +3131,7 @@
   },
   "NAD": {
    "status": "reference",
-   "date": "2026-12-29",
+   "date": "2026-12-30",
    "basis": "no_provider_attribution",
    "flags": [
     "managed_or_pegged"
@@ -3105,7 +3139,7 @@
   },
   "BWP": {
    "status": "reference",
-   "date": "2026-12-29",
+   "date": "2026-12-30",
    "basis": "blended",
    "providers": [
     "BDI",
@@ -3123,7 +3157,7 @@
   },
   "SZL": {
    "status": "reference",
-   "date": "2026-12-29",
+   "date": "2026-12-30",
    "basis": "no_provider_attribution",
    "flags": [
     "managed_or_pegged"
@@ -3131,7 +3165,7 @@
   },
   "LSL": {
    "status": "reference",
-   "date": "2026-12-29",
+   "date": "2026-12-30",
    "basis": "no_provider_attribution",
    "flags": [
     "managed_or_pegged"
@@ -3157,7 +3191,7 @@
   },
   "MWK": {
    "status": "reference",
-   "date": "2026-12-29",
+   "date": "2026-12-30",
    "basis": "blended",
    "providers": [
     "BDI",
@@ -3171,20 +3205,21 @@
   },
   "MZN": {
    "status": "reference",
-   "date": "2026-12-29",
+   "date": "2026-12-30",
    "basis": "blended",
    "providers": [
     "BDI",
     "BM",
     "BNA",
     "CBKKW",
+    "LB",
     "NBP",
     "RBM"
    ]
   },
   "AOA": {
    "status": "reference",
-   "date": "2026-12-29",
+   "date": "2026-12-30",
    "basis": "blended",
    "providers": [
     "BCCCD",
@@ -3196,7 +3231,7 @@
   },
   "CDF": {
    "status": "reference",
-   "date": "2026-12-29",
+   "date": "2026-12-30",
    "basis": "blended",
    "providers": [
     "BCCCD",
@@ -3213,6 +3248,7 @@
    "providers": [
     "BDI",
     "CBKKW",
+    "LB",
     "NBP",
     "RBM",
     "SAMA"
@@ -3248,7 +3284,7 @@
   },
   "KMF": {
    "status": "reference",
-   "date": "2026-12-29",
+   "date": "2026-12-30",
    "basis": "no_provider_attribution",
    "flags": [
     "managed_or_pegged"
@@ -3256,7 +3292,7 @@
   },
   "CVE": {
    "status": "reference",
-   "date": "2026-12-29",
+   "date": "2026-12-30",
    "basis": "no_provider_attribution",
    "flags": [
     "managed_or_pegged"
@@ -3264,12 +3300,12 @@
   },
   "STN": {
    "status": "reference",
-   "date": "2026-12-29",
+   "date": "2026-12-30",
    "basis": "no_provider_attribution"
   },
   "GMD": {
    "status": "reference",
-   "date": "2026-12-29",
+   "date": "2026-12-30",
    "basis": "blended",
    "providers": [
     "BDI",
@@ -3287,13 +3323,14 @@
     "BCRG",
     "BDI",
     "CBKKW",
+    "LB",
     "NBP",
     "SAMA"
    ]
   },
   "SLE": {
    "status": "reference",
-   "date": "2026-12-29",
+   "date": "2026-12-30",
    "basis": "blended",
    "providers": [
     "BDI",
@@ -3304,7 +3341,7 @@
   },
   "LRD": {
    "status": "reference",
-   "date": "2026-12-29",
+   "date": "2026-12-30",
    "basis": "blended",
    "providers": [
     "BDI",
@@ -3416,6 +3453,7 @@
     "CBKKW",
     "CBU",
     "CBUAE",
+    "LB",
     "NBP",
     "NBT",
     "RBM",
@@ -3437,6 +3475,7 @@
     "CBKKW",
     "CBUAE",
     "IMF",
+    "LB",
     "NBP",
     "NBT",
     "SAMA"
@@ -3456,6 +3495,7 @@
     "BDI",
     "CBKKW",
     "CBUAE",
+    "LB",
     "NBP",
     "NBT",
     "SAMA"
@@ -3463,7 +3503,7 @@
   },
   "PEN": {
    "status": "reference",
-   "date": "2026-12-29",
+   "date": "2026-12-30",
    "basis": "blended",
    "providers": [
     "BCBO",
@@ -3478,12 +3518,13 @@
     "CBKKW",
     "CBUAE",
     "IMF",
+    "LB",
     "NBP"
    ]
   },
   "BOB": {
    "status": "reference",
-   "date": "2026-12-29",
+   "date": "2026-12-30",
    "basis": "blended",
    "providers": [
     "BCBO",
@@ -3494,12 +3535,13 @@
     "BNA",
     "CBKKW",
     "CBR",
+    "LB",
     "NBP"
    ]
   },
   "PYG": {
    "status": "reference",
-   "date": "2026-12-29",
+   "date": "2026-12-30",
    "basis": "blended",
    "providers": [
     "BCBO",
@@ -3513,7 +3555,7 @@
   },
   "UYU": {
    "status": "reference",
-   "date": "2026-12-29",
+   "date": "2026-12-30",
    "basis": "blended",
    "providers": [
     "BCBO",
@@ -3525,6 +3567,7 @@
     "CBKKW",
     "CBU",
     "IMF",
+    "LB",
     "NBP"
    ]
   },
@@ -3538,6 +3581,7 @@
     "BNA",
     "CBIIR",
     "CBU",
+    "LB",
     "NBP"
    ],
    "flags": [
@@ -3546,7 +3590,7 @@
   },
   "GYD": {
    "status": "reference",
-   "date": "2026-12-29",
+   "date": "2026-12-30",
    "basis": "blended",
    "providers": [
     "BDI",
@@ -3560,7 +3604,7 @@
   },
   "SRD": {
    "status": "reference",
-   "date": "2026-12-29",
+   "date": "2026-12-30",
    "basis": "blended",
    "providers": [
     "BDI",
@@ -3571,7 +3615,7 @@
   },
   "TTD": {
    "status": "reference",
-   "date": "2026-12-29",
+   "date": "2026-12-30",
    "basis": "blended",
    "providers": [
     "BCV",
@@ -3586,7 +3630,7 @@
   },
   "JMD": {
    "status": "reference",
-   "date": "2026-12-29",
+   "date": "2026-12-30",
    "basis": "blended",
    "providers": [
     "BDI",
@@ -3599,7 +3643,7 @@
   },
   "BSD": {
    "status": "reference",
-   "date": "2026-12-29",
+   "date": "2026-12-30",
    "basis": "no_provider_attribution",
    "flags": [
     "managed_or_pegged"
@@ -3607,7 +3651,7 @@
   },
   "BBD": {
    "status": "reference",
-   "date": "2026-12-29",
+   "date": "2026-12-30",
    "basis": "no_provider_attribution",
    "flags": [
     "managed_or_pegged"
@@ -3615,7 +3659,7 @@
   },
   "BZD": {
    "status": "reference",
-   "date": "2026-12-29",
+   "date": "2026-12-30",
    "basis": "no_provider_attribution",
    "flags": [
     "managed_or_pegged"
@@ -3623,7 +3667,7 @@
   },
   "XCD": {
    "status": "reference",
-   "date": "2026-12-29",
+   "date": "2026-12-30",
    "basis": "no_provider_attribution",
    "flags": [
     "managed_or_pegged"
@@ -3631,7 +3675,7 @@
   },
   "HTG": {
    "status": "reference",
-   "date": "2026-12-29",
+   "date": "2026-12-30",
    "basis": "blended",
    "providers": [
     "BDI",
@@ -3641,7 +3685,7 @@
   },
   "DOP": {
    "status": "reference",
-   "date": "2026-12-29",
+   "date": "2026-12-30",
    "basis": "blended",
    "providers": [
     "BCRD",
@@ -3670,7 +3714,7 @@
   },
   "HNL": {
    "status": "reference",
-   "date": "2026-12-29",
+   "date": "2026-12-30",
    "basis": "blended",
    "providers": [
     "BCH",
@@ -3681,7 +3725,7 @@
   },
   "GTQ": {
    "status": "reference",
-   "date": "2026-12-29",
+   "date": "2026-12-30",
    "basis": "blended",
    "providers": [
     "BDI",
@@ -3691,12 +3735,12 @@
   },
   "NIO": {
    "status": "reference",
-   "date": "2026-12-29",
+   "date": "2026-12-30",
    "basis": "no_provider_attribution"
   },
   "CRC": {
    "status": "reference",
-   "date": "2026-12-29",
+   "date": "2026-12-30",
    "basis": "blended",
    "providers": [
     "BCCR",
@@ -3708,11 +3752,12 @@
   },
   "PAB": {
    "status": "reference",
-   "date": "2026-12-29",
+   "date": "2026-12-30",
    "basis": "blended",
    "providers": [
     "BDI",
     "CBKKW",
+    "LB",
     "NBP"
    ],
    "flags": [
@@ -3768,7 +3813,7 @@
   },
   "VUV": {
    "status": "reference",
-   "date": "2026-12-29",
+   "date": "2026-12-30",
    "basis": "blended",
    "providers": [
     "BDI",
@@ -3809,7 +3854,7 @@
   },
   "BMD": {
    "status": "reference",
-   "date": "2026-12-29",
+   "date": "2026-12-30",
    "basis": "no_provider_attribution",
    "flags": [
     "managed_or_pegged"
@@ -3817,7 +3862,7 @@
   },
   "KYD": {
    "status": "reference",
-   "date": "2026-12-29",
+   "date": "2026-12-30",
    "basis": "blended",
    "providers": [
     "BDI",
@@ -3829,7 +3874,7 @@
   },
   "ANG": {
    "status": "reference",
-   "date": "2026-12-29",
+   "date": "2026-12-30",
    "basis": "no_provider_attribution",
    "flags": [
     "managed_or_pegged"
@@ -3837,7 +3882,7 @@
   },
   "AWG": {
    "status": "reference",
-   "date": "2026-12-29",
+   "date": "2026-12-30",
    "basis": "blended",
    "providers": [
     "BCRA",
@@ -3851,7 +3896,7 @@
   },
   "SHP": {
    "status": "reference",
-   "date": "2026-12-29",
+   "date": "2026-12-30",
    "basis": "no_provider_attribution",
    "flags": [
     "managed_or_pegged"
@@ -3859,7 +3904,7 @@
   },
   "FKP": {
    "status": "reference",
-   "date": "2026-12-29",
+   "date": "2026-12-30",
    "basis": "no_provider_attribution",
    "flags": [
     "managed_or_pegged"
@@ -3867,7 +3912,7 @@
   },
   "GIP": {
    "status": "reference",
-   "date": "2026-12-29",
+   "date": "2026-12-30",
    "basis": "blended",
    "providers": [
     "BAM",
@@ -3881,7 +3926,7 @@
   },
   "ZWG": {
    "status": "reference",
-   "date": "2026-12-29",
+   "date": "2026-12-30",
    "basis": "blended",
    "providers": [
     "BDI",
@@ -3893,7 +3938,7 @@
   },
   "KPW": {
    "status": "reference",
-   "date": "2026-12-29",
+   "date": "2026-12-30",
    "basis": "blended",
    "providers": [
     "BOM",
@@ -3905,7 +3950,7 @@
   },
   "XCG": {
    "status": "reference",
-   "date": "2026-12-29",
+   "date": "2026-12-30",
    "basis": "blended",
    "providers": [
     "BDI",
