@@ -489,7 +489,8 @@
     "watt_per_square_meter_kelvin": "ワット毎平方メートル毎ケルビン",
     "weber": "ウェーバ",
     "word_32": "32ビットダブルワード",
-    "word_64": "64ビットクアッドワード"
+    "word_64": "64ビットクアッドワード",
+    "exabit": "エクサビット"
   },
   "unitDefinitions": {
     "acre": "国際エーカーは4046.8564224平方メートルです。",
@@ -704,7 +705,8 @@
     "micromole_per_liter": "マイクロモル濃度。",
     "parts_per_million_water": "水中でおおよそmg/L。",
     "parts_per_billion_water": "水中でおおよそµg/L。",
-    "bushel_wheat": "小麦1ブッシェルのおおよその質量。"
+    "bushel_wheat": "小麦1ブッシェルのおおよその質量。",
+    "exabit": "エクサビットはデジタルストレージの単位です。"
   },
   "faq": {
     "q1_question": "1 {FROM} は何 {TO} ですか？",

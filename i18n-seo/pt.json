@@ -489,7 +489,8 @@
     "watt_per_square_meter_kelvin": "Watt por metro quadrado-kelvin",
     "weber": "Weber",
     "word_32": "Palavra dupla de 32 bits",
-    "word_64": "Palavra quádrupla de 64 bits"
+    "word_64": "Palavra quádrupla de 64 bits",
+    "exabit": "Exabit"
   },
   "unitDefinitions": {
     "acre": "Um acre internacional equivale a 4046,8564224 metros quadrados.",
@@ -704,7 +705,8 @@
     "micromole_per_liter": "Concentração micromolar.",
     "parts_per_million_water": "Aproximadamente mg/L em água.",
     "parts_per_billion_water": "Aproximadamente µg/L em água.",
-    "bushel_wheat": "Massa aproximada de um bushel de trigo."
+    "bushel_wheat": "Massa aproximada de um bushel de trigo.",
+    "exabit": "O exabit é uma unidade de armazenamento digital."
   },
   "faq": {
     "q1_question": "Quantos {TO} há em 1 {FROM}?",

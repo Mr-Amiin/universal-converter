@@ -489,7 +489,8 @@
     "watt_per_square_meter_kelvin": "瓦特每平方米开尔文",
     "weber": "韦伯",
     "word_32": "32位双字",
-    "word_64": "64位四字"
+    "word_64": "64位四字",
+    "exabit": "艾比特"
   },
   "unitDefinitions": {
     "acre": "1国际英亩等于4046.8564224平方米。",
@@ -704,7 +705,8 @@
     "micromole_per_liter": "微摩尔浓度。",
     "parts_per_million_water": "水中约为mg/L。",
     "parts_per_billion_water": "水中约为µg/L。",
-    "bushel_wheat": "一蒲式耳小麦的近似质量。"
+    "bushel_wheat": "一蒲式耳小麦的近似质量。",
+    "exabit": "艾比特是数字存储单位。"
   },
   "faq": {
     "q1_question": "1 {FROM} 等于多少 {TO}？",

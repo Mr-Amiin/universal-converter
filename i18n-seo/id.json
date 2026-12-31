@@ -489,7 +489,8 @@
     "watt_per_square_meter_kelvin": "Watt per meter persegi-kelvin",
     "weber": "Weber",
     "word_32": "Word ganda 32 bit",
-    "word_64": "Quad word 64 bit"
+    "word_64": "Quad word 64 bit",
+    "exabit": "Eksabit"
   },
   "unitDefinitions": {
     "acre": "Satu acre internasional setara dengan 4046,8564224 meter persegi.",
@@ -704,7 +705,8 @@
     "micromole_per_liter": "Konsentrasi mikromolar.",
     "parts_per_million_water": "Kira-kira mg/L dalam air.",
     "parts_per_billion_water": "Kira-kira µg/L dalam air.",
-    "bushel_wheat": "Massa perkiraan satu bushel gandum."
+    "bushel_wheat": "Massa perkiraan satu bushel gandum.",
+    "exabit": "Eksabit adalah satuan penyimpanan digital."
   },
   "faq": {
     "q1_question": "Berapa {TO} dalam 1 {FROM}?",

@@ -489,7 +489,8 @@
     "watt_per_square_meter_kelvin": "Metrekare-kelvin başına vat",
     "weber": "Weber",
     "word_32": "32 bit çift kelime",
-    "word_64": "64 bit dörtlü kelime"
+    "word_64": "64 bit dörtlü kelime",
+    "exabit": "Eksabit"
   },
   "unitDefinitions": {
     "acre": "Bir uluslararası dönüm (acre) 4046,8564224 metrekaredir.",
@@ -704,7 +705,8 @@
     "micromole_per_liter": "Mikromolar derişim.",
     "parts_per_million_water": "Suda yaklaşık mg/L.",
     "parts_per_billion_water": "Suda yaklaşık µg/L.",
-    "bushel_wheat": "Bir kile buğdayın yaklaşık kütlesi."
+    "bushel_wheat": "Bir kile buğdayın yaklaşık kütlesi.",
+    "exabit": "Eksabit, dijital depolama birimidir."
   },
   "faq": {
     "q1_question": "1 {FROM} kaç {TO} eder?",

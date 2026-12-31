@@ -489,7 +489,8 @@
     "watt_per_square_meter_kelvin": "Watt halkii mitir laba jibbaaran-kelvin",
     "weber": "Weber",
     "word_32": "Eray laba-laaban (32-bit)",
-    "word_64": "Eray afar-laaban (64-bit)"
+    "word_64": "Eray afar-laaban (64-bit)",
+    "exabit": "Exabit"
   },
   "unitDefinitions": {
     "acre": "Eeker caalami ah waa 4046.8564224 mitir laba jibaaran.",
@@ -704,7 +705,8 @@
     "micromole_per_liter": "Xoogga isku-darka ee micromolar.",
     "parts_per_million_water": "Qiyaas ahaan mg/L oo biyo ah.",
     "parts_per_billion_water": "Qiyaas ahaan µg/L oo biyo ah.",
-    "bushel_wheat": "Cufnaanta qiyaastii ah ee hal bushel oo sarreen ah."
+    "bushel_wheat": "Cufnaanta qiyaastii ah ee hal bushel oo sarreen ah.",
+    "exabit": "Exabit waa cabbirka kaydinta dijitaalka ah."
   },
   "faq": {
     "q1_question": "Immisa {TO} ayaa ku jira 1 {FROM}?",
