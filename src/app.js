@@ -2108,7 +2108,7 @@ function applyStep2SharedTranslations(languageCode) {
 
   function translateTextNode(node) {
     const parent = node && node.parentElement;
-    if (!parent || parent.closest("script,style,noscript,textarea,pre,code,[contenteditable='true'],[translate='no'],[data-uc-no-shared-translate],#categoriesNavMenu,#mobileDrawerCategoriesPanel,#categoryList,#activeCategoryName,#overviewGrid .overview-card h3,#popularGrid a > small")) return;
+    if (!parent || parent.closest("script,style,noscript,textarea,pre,code,[contenteditable='true'],[translate='no'],[data-uc-no-shared-translate],.seo-article,#categoriesNavMenu,#mobileDrawerCategoriesPanel,#categoryList,#activeCategoryName,#overviewGrid .overview-card h3,#popularGrid a > small")) return;
     let original = UC_STEP2_SHARED_TEXT_ORIGINALS.get(node);
     if (original === undefined) {
       original = node.nodeValue || "";
@@ -2127,7 +2127,7 @@ function applyStep2SharedTranslations(languageCode) {
 
   function translateElementAttributes(element) {
     if (!element || element.nodeType !== 1) return;
-    if (element.closest("script,style,noscript,textarea,[contenteditable='true'],[translate='no'],[data-uc-no-shared-translate],#categoriesNavMenu,#mobileDrawerCategoriesPanel,#categoryList,#activeCategoryName,#overviewGrid .overview-card h3,#popularGrid a > small")) return;
+    if (element.closest("script,style,noscript,textarea,[contenteditable='true'],[translate='no'],[data-uc-no-shared-translate],.seo-article,#categoriesNavMenu,#mobileDrawerCategoriesPanel,#categoryList,#activeCategoryName,#overviewGrid .overview-card h3,#popularGrid a > small")) return;
     let originals = UC_STEP2_SHARED_ATTRIBUTE_ORIGINALS.get(element);
     UC_STEP2_SHARED_ATTRIBUTES.forEach((attributeName) => {
       if (!element.hasAttribute(attributeName)) return;
