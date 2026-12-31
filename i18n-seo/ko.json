@@ -489,7 +489,8 @@
     "watt_per_square_meter_kelvin": "제곱미터 켈빈당 와트",
     "weber": "웨버",
     "word_32": "32비트 더블 워드",
-    "word_64": "64비트 쿼드 워드"
+    "word_64": "64비트 쿼드 워드",
+    "exabit": "엑사비트"
   },
   "unitDefinitions": {
     "acre": "국제 에이커는 4046.8564224제곱미터입니다.",
@@ -704,7 +705,8 @@
     "micromole_per_liter": "마이크로몰 농도.",
     "parts_per_million_water": "물에서 대략 mg/L.",
     "parts_per_billion_water": "물에서 대략 µg/L.",
-    "bushel_wheat": "밀 1부셸의 대략적인 질량."
+    "bushel_wheat": "밀 1부셸의 대략적인 질량.",
+    "exabit": "엑사비트는 디지털 저장 단위입니다."
   },
   "faq": {
     "q1_question": "1 {FROM}는 몇 {TO}인가요?",

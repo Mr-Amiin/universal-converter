@@ -489,7 +489,8 @@
     "watt_per_square_meter_kelvin": "Watt per metro quadrato-kelvin",
     "weber": "Weber",
     "word_32": "Doppia parola a 32 bit",
-    "word_64": "Parola quadrupla a 64 bit"
+    "word_64": "Parola quadrupla a 64 bit",
+    "exabit": "Exabit"
   },
   "unitDefinitions": {
     "acre": "Un acro internazionale equivale a 4046,8564224 metri quadrati.",
@@ -704,7 +705,8 @@
     "micromole_per_liter": "Concentrazione micromolare.",
     "parts_per_million_water": "Circa mg/L in acqua.",
     "parts_per_billion_water": "Circa µg/L in acqua.",
-    "bushel_wheat": "Massa approssimativa di uno staio di grano."
+    "bushel_wheat": "Massa approssimativa di uno staio di grano.",
+    "exabit": "L'exabit è un'unità di archiviazione digitale."
   },
   "faq": {
     "q1_question": "Quanti {TO} ci sono in 1 {FROM}?",
