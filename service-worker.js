@@ -164,6 +164,8 @@ const GUIDE_PAGES = new Set([
   "/astronomical-distance-units-guide.html",
   "/volume-units-info.html",
   "/bearings-and-azimuths-info.html",
+  "/angle-units-explained-guide.html",
+  "/chemical-concentration-units-guide.html",
 ]);
 
 // A redirected response cannot be used to answer a navigation, so store a clean copy instead.

@@ -1,0 +1,275 @@
+---
+{
+  "slug": "chemical-concentration-units-guide",
+  "modified": "2027-01-01",
+  "category": "chemistry",
+  "title": "Chemical Concentration Units Explained: Molarity, Molality, ppm and ppb",
+  "seo_title": "Chemical Concentration Units: Molarity, Molality, ppm and ppb",
+  "description": "Understand molarity, molality, mass concentration, percent, ppm and ppb. Learn the formulas, worked examples, dilution calculations and why mg/L is not always equal to ppm.",
+  "summary": "A practical guide to solution concentration units, showing how amount concentration, molality, mass ratios and trace-level ppm or ppb values are defined and converted safely.",
+  "keywords": "chemical concentration units, molarity, molality, amount concentration, mol per litre, mol per kilogram, mass concentration, mass percent, ppm, parts per million, ppb, parts per billion, mg/L, mg/kg, dilution equation, solution concentration",
+  "tools": [],
+  "related": [],
+  "sources": [
+    ["iupac-goldbook-amount-concentration", "IUPAC defines amount concentration as amount of constituent divided by the volume of the mixture and identifies molarity as an older or commonly used term."],
+    ["iupac-goldbook-molality", "IUPAC defines molality as amount of solute entities divided by the mass of the solvent."],
+    ["nist-sp811-concentration-quantities", "NIST distinguishes amount concentration, molality, mass concentration and mass fraction, and gives preferred quantity terminology."],
+    ["epa-ppm-mg-l-toxic-endpoints", "The US EPA explains that mg/L is a mass-per-volume quantity and is not universally equivalent to ppm."],
+    ["ucalgary-ppm-ppb-concentration", "The University of Calgary chemistry text explains ppm and ppb as ratios that may be based on mass, volume or number, provided like quantities are compared."],
+    ["nist-sp330-si-quantity-conventions", "NIST's SI reference explains preferred SI quantity notation and warns that ppb and ppt abbreviations are language-dependent and should be avoided in formal SI writing."]
+  ],
+  "author": "amiin-abdi",
+  "schema": "TechArticle"
+}
+---
+
+Chemical concentration describes how much of one constituent is present in a mixture or solution. It is used in laboratory preparation, analytical chemistry, environmental monitoring, medicine, food science, industrial processing and water treatment. The correct unit depends on what is being compared: amount of substance, mass, volume, or a ratio between matching quantities.
+
+Several concentration units can describe the same sample, but they are not interchangeable without additional information. **Molarity** (more formally, amount concentration) relates moles of solute to the final volume of the mixture. **Molality** relates moles of solute to the mass of solvent. **Mass concentration** relates solute mass to solution volume. **Parts per million (ppm)** and **parts per billion (ppb)** express very small ratios, but the basis of the ratio must be stated.
+
+This distinction matters in conversions. For a dilute water sample with density close to 1 kilogram per litre, 1 mg/L is often approximately 1 ppm by mass. That approximation does not apply universally. A gas mixture, concentrated solution, oil, soil sample and aqueous sample may use different concentration bases. This guide explains the units and shows how to calculate them without silently changing the meaning of the result.
+
+## 1. Solute, solvent and solution
+
+A **solute** is a substance dispersed or dissolved in another substance. The **solvent** is the medium in which it is dissolved. The resulting homogeneous mixture is the **solution**. In a salt-water example, salt is the solute, water is the solvent, and salt water is the solution.
+
+Concentration can be expressed relative to the solvent or relative to the whole solution. That difference is important. Molality uses the mass of solvent in its denominator. Molarity uses the final volume of the solution. Mass percentage uses the total mass of the solution. ppm and ppb are ratios whose numerator and denominator must be specified.
+
+The word concentration is often used informally as though it referred to one quantity. In technical work, state the quantity and unit explicitly. For example, 0.25 mol/L, 0.25 mol/kg, 4.0 mg/L and 4.0 mg/kg describe different quantities even when the numerical values look similar.
+
+## 2. Molarity and amount concentration
+
+**Amount concentration** is the amount of a constituent divided by the volume of the mixture. It is commonly expressed in moles per litre (mol/L) in laboratory chemistry. The term **molarity** and the symbol M are widely encountered in teaching and laboratory practice, although IUPAC's formal quantity terminology is amount concentration. NIST's Guide to the SI recommends using amount-of-substance concentration rather than the older terms molarity and molar, and it advises against the symbol M for this quantity. In practical laboratory contexts, M is still widely encountered, so a clear report should state the unit explicitly. The SI unit is mol/m³; mol/L is a commonly used unit equal to 1,000 mol/m³.
+
+The formula is:
+
+**c = n / V**
+
+where c is amount concentration, n is the amount of solute in moles, and V is the final volume of the solution. The denominator is the volume of the completed solution, not simply the volume of solvent poured into the container. If a solid is dissolved in water, the final volume can differ from the initial water volume.
+
+A concentration of 1 mol/L means that each litre of the final solution contains one mole of the specified solute. The substance must be identified: 1 mol/L sodium chloride and 1 mol/L glucose have the same amount concentration but different masses per litre because their molar masses differ.
+
+Because solution volume can change with temperature, amount concentration can also vary with temperature if the solution expands or contracts while the amount of solute remains fixed. When temperature effects are important, the measurement conditions should be documented.
+
+::: example Calculate molarity from moles and final volume
+A solution contains 0.15 mol of dissolved solute and has a final volume of 0.500 L. Calculate its amount concentration.
+
+c = n / V = 0.15 mol / 0.500 L = 0.30 mol/L
+
+**Result: 0.30 mol/L.** The value is based on the final solution volume, not on the volume of solvent before dissolving the solute.
+:::
+
+## 3. Molality
+
+**Molality** is the amount of solute divided by the mass of solvent. Its unit is mole per kilogram (mol/kg). Unlike molarity, the denominator is a mass rather than a volume, so molality is not affected by thermal expansion of the solution in the same direct way as a volume-based concentration.
+
+The formula is:
+
+**b = n / m(solvent)**
+
+where b is molality, n is the amount of solute in moles, and m(solvent) is the mass of solvent in kilograms. Do not use the total mass of the solution as the denominator. The solvent mass is the mass of the component acting as solvent before or as defined for the preparation of the solution.
+
+Molality is useful in thermodynamics and in calculations involving boiling-point elevation, freezing-point depression and other colligative properties. These applications depend on the amount of dissolved particles relative to the amount of solvent. As with all solution quantities, the identity of the solute and solvent must be clear.
+
+::: example Calculate molality from moles and solvent mass
+A sample contains 0.50 mol of solute dissolved in 2.00 kg of solvent. Calculate the molality.
+
+b = n / m(solvent) = 0.50 mol / 2.00 kg = 0.25 mol/kg
+
+**Result: 0.25 mol/kg.** The 2.00 kg value is the mass of the solvent only, not the combined mass of solute and solvent.
+:::
+
+## 4. Molarity and molality compared
+
+Molarity and molality both use moles of solute, but they use different denominators. Molarity uses the final volume of the mixture; molality uses the mass of the solvent. They therefore answer different questions and cannot be converted using a universal fixed factor.
+
+| Feature | Amount concentration (often called molarity) | Molality |
+|---|---|---|
+| Definition | Moles of solute per volume of mixture | Moles of solute per mass of solvent |
+| Common unit | mol/L | mol/kg |
+| Denominator | Final solution volume | Solvent mass |
+| Temperature effect | Can change with volume expansion or contraction | Not directly changed by thermal expansion |
+| Common applications | Preparing solutions, titration, reaction calculations | Thermodynamics and colligative properties |
+
+A conversion between molarity and molality requires information about the solution composition and density. In a binary solution, the molar mass of the solute and the solution density can be used with the concentration to determine the solvent mass associated with a chosen solution volume. Without density and composition data, a numerical conversion is not justified.
+
+## 5. Mass concentration
+
+**Mass concentration** is the mass of a constituent divided by the volume of the mixture. Common units include g/L, mg/L, µg/L and kg/m³. It is widely used in water analysis, environmental measurements, pharmaceuticals and industrial process monitoring.
+
+The formula is:
+
+**ρᵢ = mᵢ / V**
+
+where mᵢ is the mass of the constituent and V is the volume of the mixture. Some references use a different symbol for mass concentration to distinguish it from mass density. The unit should make the quantity clear.
+
+Mass concentration is not the same as amount concentration. To convert between them, the molar mass of the substance is required. For a solute with molar mass M (in g/mol), an amount concentration in mol/L can be converted to g/L by multiplying by M. To convert g/L to mol/L, divide by M. Check that the mass and molar-mass units match before calculating.
+
+::: example Convert amount concentration to mass concentration
+A solution has an amount concentration of 0.20 mol/L for a solute with molar mass 58.44 g/mol. Calculate the mass concentration.
+
+Mass concentration = 0.20 mol/L × 58.44 g/mol
+
+The calculated mass concentration is 11.688 g/L.
+
+**Result: 11.688 g/L**, or approximately **11.7 g/L** to three significant figures. The conversion requires the solute's molar mass.
+:::
+
+## 6. Mass percentage and other percentage bases
+
+A concentration written as a percentage is incomplete unless the percentage basis is known. Common forms include mass fraction, volume fraction and amount fraction. The labels **% w/w**, **% v/v** and **% mol/mol** make the basis explicit.
+
+Mass percentage by mass is:
+
+**% w/w = (mass of solute / mass of solution) × 100%**
+
+The denominator is total solution mass: solute plus solvent and any other components included in the solution. Volume percentage compares the volume of a component with the total mixture volume under stated conditions. Amount percentage compares amount of substance (moles) with total amount of substance. These percentages can differ substantially for the same mixture because mass, volume and amount are different bases.
+
+::: example Calculate mass percentage
+A mixture is prepared from 10 g of solute and 190 g of solvent. The total solution mass is 200 g.
+
+% w/w = (10 g / 200 g) × 100% = 5%
+
+**Result: 5% w/w.** Dividing by the solvent mass alone would give the wrong mass percentage because the denominator must be the total solution mass.
+:::
+
+## 7. Parts per million (ppm)
+
+**Parts per million (ppm)** means a ratio of one part in 1,000,000 parts. It is often used for small concentrations where expressing a tiny fraction as a long decimal would be inconvenient. For a mass-based ratio:
+
+**ppm (mass) = (mass of solute / mass of solution) × 10⁶**
+
+For a mass fraction, 1 ppm corresponds to 1 mg of constituent per kilogram of solution (1 mg/kg). In a volume-based ratio, the compared quantities are volumes and the ratio may be described as ppm by volume. For a gas mixture, ppm may refer to a mole or volume fraction, depending on the reporting convention. These bases must not be silently substituted for one another.
+
+The percentage relationship is useful: 1% is 10,000 ppm, and 1 ppm is 0.0001%. A mass fraction of 4 ppm is 4 parts by mass in every million parts by mass of the stated mixture. For formal SI reporting, prefer an explicit quantity and ratio unit such as mg/kg or µmol/mol rather than relying on the abbreviation ppm alone; state the basis so the value cannot be mistaken for a different kind of ratio.
+
+## 8. Parts per billion (ppb)
+
+**Parts per billion (ppb)** means a ratio of one part in 1,000,000,000 parts. It is used for very small quantities, including trace contaminants in environmental samples and materials testing. For a mass-based ratio:
+
+**ppb (mass) = (mass of solute / mass of solution) × 10⁹**
+
+On the same basis, 1 ppm equals 1,000 ppb. Therefore 1 ppb by mass equals 1 microgram per kilogram (µg/kg). The basis is essential: a volume-based or amount-based ppb value is not automatically the same as a mass-based µg/kg value. There is also a terminology problem: NIST notes that “billion” is language-dependent and advises avoiding ppb and ppt abbreviations in formal SI writing. For an unambiguous report, write the factor explicitly (10⁻⁹) or use a ratio unit such as µg/kg or nmol/mol, with the basis identified.
+
+::: example Convert ppm to ppb
+A sample has a mass-based concentration of 2.5 ppm. Express it in ppb on the same mass-fraction basis.
+
+ppb = ppm × 1,000 = 2.5 × 1,000
+
+**Result: 2,500 ppb.** This conversion is exact because the ratio basis has not changed.
+:::
+
+## 9. Is mg/L the same as ppm?
+
+No, not in every situation. **mg/L** is a mass-per-volume concentration: milligrams of a constituent per litre of mixture. Mass-based **ppm** is a mass-per-mass ratio. The two quantities have different dimensions and need density information to convert exactly.
+
+For a mass concentration C in mg/L and solution density ρ in kg/L, the numerical mass ratio in mg/kg is:
+
+**ppm (mass) = C (mg/L) / ρ (kg/L)**
+
+The units work because dividing milligrams per litre by kilograms per litre leaves milligrams per kilogram. When the solution is dilute water near ordinary laboratory conditions, its density is close to 1 kg/L, so 1 mg/L is often approximated as 1 ppm by mass. This is a convenient approximation, not a universal identity.
+
+For a denser liquid, the density correction changes the numerical result. For gas mixtures, ppm may be a mole or volume ratio and a different conversion model may be required. Environmental and regulatory methods often prescribe the reporting basis, so follow the method rather than converting units by habit.
+
+::: example Convert mg/L to mass-based ppm using density
+A liquid sample has a mass concentration of 5.0 mg/L and a solution density of 1.20 kg/L. Calculate its mass-based ppm value.
+
+ppm (mass) = 5.0 mg/L ÷ 1.20 kg/L = 4.1667 mg/kg
+
+**Result: approximately 4.17 ppm by mass.** Treating the value as exactly 5.0 ppm would ignore the solution density. If the liquid were dilute water with density near 1.00 kg/L, the approximation would be about 5.0 ppm by mass.
+:::
+
+## 10. Dilution calculations
+
+Dilution reduces a solution's concentration by adding solvent or another specified diluent. If the amount of solute remains constant and the solution is treated as having a well-defined final volume, the common dilution equation is:
+
+**C₁V₁ = C₂V₂**
+
+C₁ and V₁ describe the stock solution; C₂ and V₂ describe the diluted solution. Use consistent concentration units and volume units on both sides. The final volume V₂ is the total volume after dilution, not the volume of solvent added.
+
+The equation is most directly applicable when concentration is expressed per volume and the same solute is conserved during dilution. For reactions, evaporation, precipitation, chemical changes or non-additive mixing effects, a more complete mass balance may be needed. When preparing a solution in the laboratory, add stock solution and then bring the mixture to the required final volume using the approved procedure.
+
+::: example Prepare a dilute solution from a stock
+A 2.0 mol/L stock solution is used to prepare 250 mL of a 0.10 mol/L solution. Find the stock volume required.
+
+C₁V₁ = C₂V₂
+
+V₁ = (C₂V₂) / C₁ = (0.10 mol/L × 250 mL) / 2.0 mol/L
+
+V₁ = 12.5 mL
+
+**Result: measure 12.5 mL of stock solution and dilute to a final volume of 250 mL.** Do not add 250 mL of water to the stock; the final mixture must total 250 mL.
+:::
+
+## 11. Significant figures, temperature and reporting
+
+A concentration result should reflect the precision of the measurements used to calculate it. If a balance reads to the nearest milligram and a volumetric flask has a stated tolerance, the final number should not imply unlimited precision. Keep guard digits during calculations and round only the reported value.
+
+Record temperature when volume-based concentrations or density conversions require it. Molarity uses solution volume, and volume can change with temperature. Density also depends on temperature. Molality uses solvent mass, which is not directly affected by thermal expansion, although the sample composition and measurement procedure still matter.
+
+For trace analysis, also report the sample matrix, analytical method, detection limit where relevant, and the basis of ppm or ppb. A result of “0.8 ppm” without stating whether it means mg/kg, mg/L approximation, or gas-phase mole fraction can be ambiguous. A robust report might say “0.8 mg/kg (mass fraction)” or “0.8 mg/L in water,” then explain any permitted approximation separately.
+
+## 12. Common mistakes and quality checks
+
+**Using solvent volume instead of final solution volume.** Amount concentration uses volume of the mixture after preparation. Measure or make up to the final volume as required by the method.
+
+**Using total solution mass for molality.** Molality uses the mass of solvent in kilograms. The solute mass is not added to the denominator.
+
+**Confusing molarity and molality.** Their units differ: mol/L versus mol/kg. A conversion requires density and composition information.
+
+**Treating ppm as a unit with one universal basis.** State whether the ratio is mass-based, volume-based or amount-based. Do not assume every ppm value means mg/L.
+
+**Assuming mg/L always equals ppm.** This is only an approximation under suitable density and matrix conditions. Use density for an exact mass-fraction conversion.
+
+**Converting ppm to ppb with the wrong factor.** On the same ratio basis, multiply ppm by 1,000 to obtain ppb. Dividing by 1,000 converts in the opposite direction.
+
+**Mixing concentration units in a dilution equation.** Ensure C₁ and C₂ use the same units and V₁ and V₂ use the same volume units.
+
+A useful check is dimensional analysis. Molarity must end in amount per volume; molality must end in amount per mass; mass concentration must end in mass per volume; and a mass-based ppm or ppb ratio is dimensionless. When converting mg/L to mass-based ppm, the solution density should appear in the calculation. If the units do not cancel correctly, the conversion is incomplete.
+
+## 13. Frequently asked questions
+
+### What is the difference between molarity and molality?
+
+Molarity (amount concentration) is moles of solute per volume of solution, commonly mol/L. Molality is moles of solute per kilogram of solvent, mol/kg. Molarity can vary with volume changes due to temperature; molality is based on mass.
+
+### Is molarity the same as amount concentration?
+
+Molarity is a commonly used term for amount concentration. IUPAC's formal terminology is amount concentration, defined as amount of constituent divided by volume of mixture. In laboratory practice, mol/L and the symbol M remain familiar, but unit labels should be explicit.
+
+### How many ppb are in one ppm?
+
+On the same ratio basis, 1 ppm equals 1,000 ppb. For mass fractions, this corresponds to 1 mg/kg = 1,000 µg/kg.
+
+### Is 1 mg/L always 1 ppm?
+
+No. mg/L is mass per volume and mass-based ppm is mass per mass. They are approximately equal for dilute water when density is near 1 kg/L, but density and reporting basis matter for other samples.
+
+### Can ppm describe a gas concentration?
+
+Yes, but the basis must be stated. Gas-phase ppm commonly represents a mole fraction or volume fraction under defined conditions. It should not be treated as mass-based mg/kg without the relevant molecular-mass and mixture information.
+
+### How do I convert mol/L to g/L?
+
+Multiply the amount concentration in mol/L by the solute's molar mass in g/mol. The mole units cancel, leaving g/L. To convert g/L to mol/L, divide by the molar mass.
+
+### Does dilution change the amount of solute?
+
+In an ideal dilution, the amount of solute remains constant while the final solution volume increases, so concentration decreases. The equation C₁V₁ = C₂V₂ expresses this conservation for a suitable volume-based concentration.
+
+## Conclusion
+
+Molarity, molality, mass concentration, percentage, ppm and ppb describe concentration from different perspectives. Molarity uses moles per final solution volume, molality uses moles per solvent mass, and mass concentration uses solute mass per solution volume. Percentage and parts-per ratios require a clearly stated basis.
+
+The safest approach is to name the quantity, write its unit, identify the denominator and check that the dimensions match the conversion being made. ppm and ppb are especially important to label because mass, volume and amount ratios are not interchangeable. For dilute water, mg/L may approximate ppm by mass, but density is needed for an exact conversion. Use the appropriate analytical method or regulatory specification whenever a result is reported for compliance or safety decisions.
+
+## References and further reading
+
+1. International Union of Pure and Applied Chemistry (IUPAC), *Compendium of Chemical Terminology (Gold Book): amount concentration*. Defines amount concentration as amount of constituent divided by volume of mixture. https://goldbook.iupac.org/terms/view/A00295
+2. International Union of Pure and Applied Chemistry (IUPAC), *Compendium of Chemical Terminology (Gold Book): molality*. Defines molality as amount of solute entities divided by mass of solvent. https://goldbook.iupac.org/terms/view/M03970
+3. National Institute of Standards and Technology (NIST), *Guide to the SI, Chapter 8*. Distinguishes amount concentration, molality, mass concentration and mass fraction, and discusses quantity terminology. https://www.nist.gov/pml/special-publication-811/nist-guide-si-chapter-8
+4. United States Environmental Protection Agency (EPA), *For toxic endpoints, are milligrams per liter (mg/L) equivalent to parts per million (ppm)?* Explains why mass-per-volume and ratio-based ppm are not universally equivalent. https://www.epa.gov/rmp/toxic-endpoints-are-milligrams-liter-mg-l-equivalent-parts-million-ppm
+5. University of Calgary, *Units of Concentration – Parts per Million (ppm) and Parts per Billion (ppb)*. Explains the ratio basis for ppm and ppb and why the compared quantities must use like units. https://chem-textbook.ucalgary.ca/version2/review-of-background-topics/measurements-and-data/measurements-in-chemistry/parts-per-million-ppm-and-parts-per-billion-ppb/
+6. National Institute of Standards and Technology (NIST), *Guide to the SI, Special Publication 330, Section 5*. Explains preferred SI expression of quantities, and why ppb and ppt abbreviations can be ambiguous across languages. https://www.nist.gov/pml/special-publication-330/sp-330-section-5
+
+*Technical note: This guide is educational and does not replace an analytical method, laboratory procedure, safety data, or regulatory reporting standard. Concentration results used for health, environmental or compliance decisions must follow the method-specific definition, sample matrix and reporting basis.*
