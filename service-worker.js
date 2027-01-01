@@ -1,4 +1,4 @@
-const CACHE_NAME = "universal-converter-v27";
+const CACHE_NAME = "universal-converter-v29";
 const APP_SHELL = [
 "/",
 "/index.html",

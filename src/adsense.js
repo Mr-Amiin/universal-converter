@@ -109,15 +109,60 @@ function clearOptionalCookies() {
   });
 }
 
+// UI readiness only; never carries the consent value.
+function signalConsentUi(state) {
+  window.UC_consentUiState = state;
+  document.dispatchEvent(new CustomEvent("uc:consent-ui", { detail: state }));
+}
+
+function storageReadable() {
+  try { window.localStorage.getItem(KEY); return true; } catch (e) { return false; }
+}
+
+function showSaveError(oldAcceptGone) {
+  var banner = document.getElementById("ucCookieConsent");
+  if (!banner) return;
+  var error = document.getElementById("ucCookieError");
+  if (!error) {
+    error = document.createElement("p");
+    error.id = "ucCookieError";
+    error.setAttribute("role", "alert");
+    error.style.cssText = "flex-basis:100%;margin:0;font-weight:600";
+    banner.appendChild(error);
+  }
+  error.textContent = oldAcceptGone
+    ? "Your choice could not be saved. Optional cookies remain off. Check your browser's storage settings and try again."
+    : "Your choice could not be saved, and an earlier acceptance may still be stored. Clear this site's data in your browser before continuing.";
+}
+
 function choose(value) {
   var wasAccepted = window.UC_hasConsent();
-  var saved = save(value);
-  closeBanner();
-  if (value === "accepted") { grant(); return; }
+  var running = adsLoaded || window.UC_GA_READY === true;
+  var persisted = save(value) && storedValue() === value;
+
+  if (persisted) {
+    closeBanner();
+    if (value === "accepted") {
+      grant();
+    } else {
+      if (window.UC_disableAnalytics) window.UC_disableAnalytics();
+      clearOptionalCookies();
+      if (wasAccepted || running) { window.location.reload(); return; }
+    }
+    signalConsentUi("answered");
+    return;
+  }
+
+  // Not saved: fail closed, whichever button was pressed.
+  sessionChoice = "declined";
+  try { window.localStorage.removeItem(KEY); } catch (e) {}
+  var oldAcceptGone = false; // true only after a successful read
+  try { oldAcceptGone = window.localStorage.getItem(KEY) !== "accepted"; } catch (e) {}
   if (window.UC_disableAnalytics) window.UC_disableAnalytics();
-  clearOptionalCookies();
-  // Reload unless a stored "accepted" survived, which would switch everything straight back on.
-  if (wasAccepted && (saved || storedValue() !== "accepted")) window.location.reload();
+  try { clearOptionalCookies(); } catch (e) {}
+  // Unload running scripts, but only if a reload cannot switch them back on.
+  if (running && oldAcceptGone) { window.location.reload(); return; }
+  showSaveError(oldAcceptGone);
 }
 
 function closeBanner() {
@@ -131,6 +176,7 @@ function privacyHref() {
 }
 
 function buildBanner() {
+  signalConsentUi(null);
   closeBanner();
   var current = read();
   var banner = document.createElement("div");
@@ -156,18 +202,7 @@ function buildBanner() {
     ads.addEventListener("click", function () { window.googlefc.showRevocationMessage(); });
     banner.lastChild.appendChild(ads);
   }
-}
-
-function buildSettingsButton() {
-  if (document.getElementById("ucPrivacySettings")) return;
-  var button = document.createElement("button");
-  button.type = "button";
-  button.id = "ucPrivacySettings";
-  button.textContent = "Privacy Settings";
-  button.setAttribute("data-i18n", "nav.privacySettings");
-  button.style.cssText = "position:fixed;left:8px;bottom:8px;z-index:9998;padding:6px 10px;font-size:12px;border:1px solid #7fe0d6;border-radius:6px;background:#10262b;color:#f2f7f6;cursor:pointer";
-  button.addEventListener("click", buildBanner);
-  document.body.appendChild(button);
+  if (storageReadable()) signalConsentUi("pending");
 }
 
 window.UC_openCookiePreferences = buildBanner;
@@ -188,11 +223,11 @@ window.addEventListener("storage", function (event) {
 });
 
 function init() {
-  buildSettingsButton();
   var choice = read();
   if (choice === "accepted") grant();
   else if (choice !== "declined") buildBanner();
   if (window.location.hash === "#privacy-settings") buildBanner();
+  else if (choice === "accepted" || choice === "declined") signalConsentUi("answered");
 }
 if (document.body) init();
 else document.addEventListener("DOMContentLoaded", init);
