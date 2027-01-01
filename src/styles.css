@@ -3745,3 +3745,44 @@ padding-top: 12px;
 .offline-status:empty { padding: 0; box-shadow: none; }
 .offline-status[data-state="online"] { background: #087d7a; }
 /* END offline-status */
+
+/* Language suggestion (see initLanguageSuggestion in app.js); matches the consent banner. */
+.uc-lang-suggest {
+  position: fixed;
+  right: 16px;
+  bottom: calc(16px + env(safe-area-inset-bottom, 0px));
+  z-index: 9998;
+  box-sizing: border-box;
+  width: min(360px, calc(100vw - 32px));
+  padding: 16px;
+  border: 1px solid #7fe0d6;
+  border-radius: 12px;
+  background: #10262b;
+  color: #f2f7f6;
+  box-shadow: 0 8px 28px rgba(0, 0, 0, 0.3);
+}
+/* The 9px band leaves 3px of solid colour on each side of the ring, whatever is behind it. */
+.uc-lang-suggest:focus {
+  outline: 3px solid #7fe0d6;
+  outline-offset: 3px;
+  box-shadow: 0 0 0 9px var(--bg, #121417), 0 8px 28px rgba(0, 0, 0, 0.3);
+}
+:root[data-theme="light"] .uc-lang-suggest:focus {
+  outline-color: #0a6b67;
+  box-shadow: 0 0 0 9px var(--surface, #ffffff), 0 8px 28px rgba(0, 0, 0, 0.3);
+}
+.uc-lang-suggest p { margin: 0 0 12px; line-height: 1.5; }
+.uc-lang-suggest-actions { display: flex; flex-wrap: wrap; gap: 8px; }
+.uc-lang-suggest button {
+  flex: 1 1 140px;
+  min-height: 44px;
+  padding: 8px 12px;
+  border: 1px solid #7fe0d6;
+  border-radius: 8px;
+  background: transparent;
+  color: inherit;
+  font: inherit;
+  cursor: pointer;
+}
+.uc-lang-suggest button[data-action="accept"] { background: #7fe0d6; color: #10262b; font-weight: 600; }
+.uc-lang-suggest button:focus-visible { outline: 3px solid #fff; outline-offset: 2px; }
