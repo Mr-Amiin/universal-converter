@@ -646,5 +646,13 @@
   "noaa-world-magnetic-model-2025-2030": [
     "https://www.ncei.noaa.gov/products/world-magnetic-model",
     "NOAA National Centers for Environmental Information, World Magnetic Model (2025–2030)"
-  ]
+  ],
+  "nist-sp811-angle-factors": ["https://www.nist.gov/pml/special-publication-811/nist-guide-si-appendix-b-conversion-factors/nist-guide-si-appendix-b9","National Institute of Standards and Technology, Guide to the SI, Special Publication 811, Appendix B.9; conversion factors for angle units including degrees, gon, mils, arcminutes, arcseconds and revolutions."],
+  "nist-sp330-plane-angle": ["https://www.nist.gov/pml/special-publication-330/sp-330-section-5","National Institute of Standards and Technology, SI Brochure of the United States, Special Publication 330, Section 5.4.8; radian definition, plane angle and the exact relationship 360 degrees = 2 pi radians."],
+  "iupac-goldbook-amount-concentration": ["https://goldbook.iupac.org/terms/view/A00295","International Union of Pure and Applied Chemistry, Compendium of Chemical Terminology (Gold Book), amount concentration; amount of a constituent divided by the volume of the mixture."],
+  "iupac-goldbook-molality": ["https://goldbook.iupac.org/terms/view/M03970","International Union of Pure and Applied Chemistry, Compendium of Chemical Terminology (Gold Book), molality; amount of solute entities divided by the mass of the solvent."],
+  "nist-sp811-concentration-quantities": ["https://www.nist.gov/pml/special-publication-811/nist-guide-si-chapter-8","National Institute of Standards and Technology, Guide to the SI, Special Publication 811, Chapter 8.6; amount concentration, molality, volume fraction, mass concentration, density and mass fraction."],
+  "epa-ppm-mg-l-toxic-endpoints": ["https://www.epa.gov/rmp/toxic-endpoints-are-milligrams-liter-mg-l-equivalent-parts-million-ppm","United States Environmental Protection Agency, For toxic endpoints, are milligrams per liter (mg/L) equivalent to parts per million (ppm)? Explains that mg/L and ppm are not universally equivalent because they have different quantity bases."],
+  "ucalgary-ppm-ppb-concentration": ["https://chem-textbook.ucalgary.ca/version2/review-of-background-topics/measurements-and-data/measurements-in-chemistry/parts-per-million-ppm-and-parts-per-billion-ppb/","University of Calgary Chemistry Textbook, Units of Concentration: Parts per Million (ppm) and Parts per Billion (ppb); explains mass-, volume- and amount-based ratios and the need to compare like quantities."],
+  "nist-sp330-si-quantity-conventions": ["https://www.nist.gov/pml/special-publication-330/sp-330-section-5","National Institute of Standards and Technology, Special Publication 330, Section 5.4.7; SI guidance on dimensionless ratios and the language-dependent meanings of ppb and ppt."]
 }

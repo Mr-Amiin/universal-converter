@@ -56,7 +56,8 @@ CATEGORIES = [
     ("general", "General Conversion Knowledge"), ("length-area", "Length and Area"),
     ("agriculture", "Agriculture"), ("cooking", "Cooking"), ("construction", "Construction"),
     ("engineering", "Engineering"), ("pressure-flow", "Pressure and Flow"),
-    ("energy", "Electricity, Energy and Transport"), ("science", "Science and Technology")]
+    ("energy", "Electricity, Energy and Transport"), ("science", "Science and Technology"),
+    ("chemistry", "Chemistry")]
 CAT = dict(CATEGORIES)
 errors = []
 esc = lambda s: html.escape(str(s), quote=True)

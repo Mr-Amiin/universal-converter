@@ -1643,5 +1643,80 @@
     "The current World Magnetic Model product, valid date range and model-based geomagnetic calculators."
    ]
   ]
+ },
+ {
+  "number": 33,
+  "slug": "angle-units-explained-guide",
+  "title": "Angle Units Explained: Degrees, Radians, Gradians, Arcminutes and Arcseconds",
+  "file": "angle-units-explained-guide.html",
+  "category": "engineering",
+  "words": 2355,
+  "total": 2450,
+  "examples": 5,
+  "checks": 0,
+  "minutes": 11,
+  "author": "amiin-abdi",
+  "sources": [
+   [
+    "https://www.bipm.org/en/si-brochure-9",
+    "BIPM, The International System of Units (SI), 9th edition, updated June 2026; includes the current SI prefix presentation and the 2025 binary-prefix update",
+    "The current SI Brochure explains the radian as the coherent SI unit for plane angle and clarifies the status of other angle units."
+   ],
+   [
+    "https://www.nist.gov/pml/special-publication-811/nist-guide-si-appendix-b-conversion-factors/nist-guide-si-appendix-b9",
+    "National Institute of Standards and Technology, Guide to the SI, Special Publication 811, Appendix B.9; conversion factors for angle units including degrees, gon, mils, arcminutes, arcseconds and revolutions.",
+    "NIST conversion-factor tables provide degree, gon, arcminute, arcsecond, revolution and mil conversion factors."
+   ],
+   [
+    "https://www.nist.gov/pml/special-publication-330/sp-330-section-5",
+    "National Institute of Standards and Technology, SI Brochure of the United States, Special Publication 330, Section 5.4.8; radian definition, plane angle and the exact relationship 360 degrees = 2 pi radians.",
+    "NIST's SI reference explains plane angle, the radian, and the exact relationship between a full turn and 2π radians."
+   ]
+  ]
+ },
+ {
+  "number": 34,
+  "slug": "chemical-concentration-units-guide",
+  "title": "Chemical Concentration Units Explained: Molarity, Molality, ppm and ppb",
+  "file": "chemical-concentration-units-guide.html",
+  "category": "chemistry",
+  "words": 3063,
+  "total": 3121,
+  "examples": 7,
+  "checks": 0,
+  "minutes": 14,
+  "author": "amiin-abdi",
+  "sources": [
+   [
+    "https://goldbook.iupac.org/terms/view/A00295",
+    "International Union of Pure and Applied Chemistry, Compendium of Chemical Terminology (Gold Book), amount concentration; amount of a constituent divided by the volume of the mixture.",
+    "IUPAC defines amount concentration as amount of constituent divided by the volume of the mixture and identifies molarity as an older or commonly used term."
+   ],
+   [
+    "https://goldbook.iupac.org/terms/view/M03970",
+    "International Union of Pure and Applied Chemistry, Compendium of Chemical Terminology (Gold Book), molality; amount of solute entities divided by the mass of the solvent.",
+    "IUPAC defines molality as amount of solute entities divided by the mass of the solvent."
+   ],
+   [
+    "https://www.nist.gov/pml/special-publication-811/nist-guide-si-chapter-8",
+    "National Institute of Standards and Technology, Guide to the SI, Special Publication 811, Chapter 8.6; amount concentration, molality, volume fraction, mass concentration, density and mass fraction.",
+    "NIST distinguishes amount concentration, molality, mass concentration and mass fraction, and gives preferred quantity terminology."
+   ],
+   [
+    "https://www.epa.gov/rmp/toxic-endpoints-are-milligrams-liter-mg-l-equivalent-parts-million-ppm",
+    "United States Environmental Protection Agency, For toxic endpoints, are milligrams per liter (mg/L) equivalent to parts per million (ppm)? Explains that mg/L and ppm are not universally equivalent because they have different quantity bases.",
+    "The US EPA explains that mg/L is a mass-per-volume quantity and is not universally equivalent to ppm."
+   ],
+   [
+    "https://chem-textbook.ucalgary.ca/version2/review-of-background-topics/measurements-and-data/measurements-in-chemistry/parts-per-million-ppm-and-parts-per-billion-ppb/",
+    "University of Calgary Chemistry Textbook, Units of Concentration: Parts per Million (ppm) and Parts per Billion (ppb); explains mass-, volume- and amount-based ratios and the need to compare like quantities.",
+    "The University of Calgary chemistry text explains ppm and ppb as ratios that may be based on mass, volume or number, provided like quantities are compared."
+   ],
+   [
+    "https://www.nist.gov/pml/special-publication-330/sp-330-section-5",
+    "National Institute of Standards and Technology, Special Publication 330, Section 5.4.7; SI guidance on dimensionless ratios and the language-dependent meanings of ppb and ppt.",
+    "NIST's SI reference explains preferred SI quantity notation and warns that ppb and ppt abbreviations are language-dependent and should be avoided in formal SI writing."
+   ]
+  ]
  }
 ]

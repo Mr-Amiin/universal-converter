@@ -1,0 +1,262 @@
+---
+{
+  "slug": "angle-units-explained-guide",
+  "modified": "2027-01-01",
+  "category": "engineering",
+  "title": "Angle Units Explained: Degrees, Radians, Gradians, Arcminutes and Arcseconds",
+  "seo_title": "Angle Units Explained: Degrees, Radians, Gradians and More",
+  "description": "Learn how degrees, radians, gradians, arcminutes and arcseconds relate, use exact conversion formulas, convert decimal degrees and DMS, and choose the right angular unit for calculations.",
+  "summary": "A practical reference to common plane-angle units, their definitions and exact relationships, with worked conversions for mathematics, surveying, engineering and astronomy.",
+  "keywords": "angle units, angle conversion, degrees to radians, radians to degrees, gradians to degrees, gon to degrees, arcminutes, arcseconds, decimal degrees, degrees minutes seconds, DMS conversion, milliradians, plane angle, angular measurement",
+  "tools": [
+    [
+      "/angle-converter/",
+      "Angle converter"
+    ]
+  ],
+  "related": [
+    "bearings-and-azimuths-info"
+  ],
+  "sources": [
+    ["bipm-si-brochure-2026", "The current SI Brochure explains the radian as the coherent SI unit for plane angle and clarifies the status of other angle units."],
+    ["nist-sp811-angle-factors", "NIST conversion-factor tables provide degree, gon, arcminute, arcsecond, revolution and mil conversion factors."],
+    ["nist-sp330-plane-angle", "NIST's SI reference explains plane angle, the radian, and the exact relationship between a full turn and 2π radians."]
+  ],
+  "author": "amiin-abdi",
+  "schema": "TechArticle"
+}
+---
+
+An angle describes the amount of rotation between two directions or the separation of two lines that meet at a point. The same angle can be written in several units. A right angle, for example, is **90 degrees**, **π/2 radians**, or **100 gradians (gon)**. Surveying records may divide degrees into minutes and seconds, while astronomy often uses arcminutes and arcseconds to describe very small apparent angles.
+
+These units do not describe different physical quantities. They are different ways to express the same plane angle. The important step in a conversion is to identify the unit attached to the number and apply the correct scale factor. A value of 2.5 is not meaningful as an angle until its unit is known: 2.5 degrees is a small turn, while 2.5 radians is a much larger one.
+
+The **radian (rad)** is the coherent SI unit for plane angle. Degrees, minutes and seconds of arc, and gradians are widely used alternatives. This guide explains their relationships, gives formulas that can be applied in either direction, and works through practical examples. The formulas assume ordinary plane angles, not three-dimensional solid angles, which use the steradian.
+
+## 1. What is a degree?
+
+A **degree**, written with the symbol °, divides one complete revolution into 360 equal parts. A full turn is 360°, a half-turn is 180°, and a right angle is 90°. The degree is familiar in everyday direction descriptions, geometry, navigation, surveying, weather maps and many engineering drawings.
+
+The number 360 is a historical convention, not a physical constant. It makes common fractions of a turn convenient to write: one quarter-turn is 90°, one eighth-turn is 45°, and one sixth-turn is 60°. Degrees can be positive or negative. In a signed rotation system, the sign usually indicates the direction of rotation; the convention for clockwise and anticlockwise must still be stated.
+
+The degree is not the coherent SI unit. In SI work, the radian is used for plane angle, while degrees remain common in practical and historical applications. A unit should be included with a numerical angle, especially in technical documents and software interfaces, so that a value is not accidentally interpreted using the wrong scale.
+
+## 2. What is a radian?
+
+A **radian** is defined using a circle. An angle at the centre of a circle measures one radian when it subtends an arc whose length is equal to the radius. If the arc length is s and the radius is r, the angle in radians is:
+
+**θ = s / r**
+
+The ratio is independent of the circle's size. An arc twice the radius subtends 2 rad, while an arc half the radius subtends 0.5 rad. A complete circumference is 2π times the radius, so one complete revolution is **2π rad**. Since a complete revolution is also 360°, the exact relationship is:
+
+**360° = 2π rad**
+
+Dividing both sides by 360 or by 2π gives the conversion factors used throughout this guide. A radian has no separate physical dimension beyond plane angle, but the symbol rad is useful and should generally be retained in written calculations to make the quantity clear.
+
+Radians appear naturally in trigonometry, calculus, rotational dynamics, oscillations, wave equations and signal processing. In calculus, familiar differentiation formulas for sine and cosine assume that the angle is measured in radians. A calculator set to degrees can therefore produce the wrong result when a mathematical formula expects radians.
+
+## 3. Degrees and radians: exact conversion formulas
+
+Because 180° equals π rad, convert degrees to radians by multiplying by π/180. Convert radians to degrees by multiplying by 180/π.
+
+| Conversion | Formula |
+|---|---|
+| Degrees to radians | rad = degrees × π / 180 |
+| Radians to degrees | degrees = rad × 180 / π |
+| Full revolution | 360° = 2π rad |
+| Half revolution | 180° = π rad |
+| Right angle | 90° = π/2 rad |
+
+The conversion is exact when π is retained symbolically. A decimal answer is an approximation because π has infinitely many non-repeating decimal digits. Keep π through intermediate calculations when high precision matters, then round the final displayed value to the required number of places.
+
+::: example Convert 90 degrees to radians
+A right angle is 90°. Apply the degrees-to-radians formula:
+
+rad = 90 × π / 180 = π/2
+
+**Result: π/2 rad**, approximately **1.570796 rad**. The exact form π/2 is preferable when the result will be used in a symbolic trigonometric calculation.
+:::
+
+::: example Convert 2.4 radians to degrees
+A calculation returns an angle of 2.4 rad. Convert it to degrees:
+
+degrees = 2.4 × 180 / π = 432 / π
+
+**Result: approximately 137.509871°**. The decimal value is rounded to six places; the expression 432/π degrees represents the unrounded conversion.
+:::
+
+## 4. What are gradians and gon?
+
+A **gradian**, also called a **gon**, divides a complete revolution into 400 equal parts. Its symbol is gon. A right angle is 100 gon, a straight angle is 200 gon, and a complete turn is 400 gon. The names grad and grade have also appeared in technical references, but gon is the common unit symbol.
+
+Because 400 gon equals 360°, one gon equals 0.9°. The relationship to radians follows from the fact that a full revolution is 2π rad:
+
+**400 gon = 360° = 2π rad**
+
+Therefore:
+
+| Conversion | Formula |
+|---|---|
+| Gon to degrees | degrees = gon × 0.9 |
+| Degrees to gon | gon = degrees / 0.9 = degrees × 10/9 |
+| Gon to radians | rad = gon × π / 200 |
+| Radians to gon | gon = rad × 200 / π |
+
+Gon is useful in some surveying, land measurement and civil engineering contexts because a right angle is exactly 100 gon. This can simplify quadrant calculations and decimal subdivision. It is not as common internationally as degrees, and software may label the unit as gon, grad or grade. Check the software's documentation rather than assuming those labels are always configured identically.
+
+::: example Convert 45 degrees to gon
+Use the degrees-to-gon formula:
+
+gon = 45 / 0.9 = 50
+
+**Result: 50 gon.** This is half of a right angle because 100 gon equals 90°.
+:::
+
+## 5. Arcminutes and arcseconds
+
+A degree can be subdivided into **60 arcminutes**, and each arcminute can be subdivided into **60 arcseconds**. The symbols are the prime (′) for an arcminute and the double prime (″) for an arcsecond. These are angular units; they are not the same as minutes and seconds of time.
+
+The exact relationships are:
+
+- 1° = 60′
+- 1′ = 60″
+- 1° = 3,600″
+- 1′ = 1/60°
+- 1″ = 1/3,600°
+
+Arcminutes and arcseconds are used in surveying, astronomy, optics, navigation and precision measurement. A small angular error can correspond to a significant lateral displacement over a long distance, so the number of displayed decimal places should not be mistaken for measurement accuracy.
+
+To convert arcminutes to degrees, divide by 60. To convert degrees to arcminutes, multiply by 60. To convert arcseconds to degrees, divide by 3,600. To convert degrees to arcseconds, multiply by 3,600.
+
+::: example Convert 37 degrees 14 minutes 25 seconds to decimal degrees
+The angle is 37° 14′ 25″. Divide the minutes by 60 and the seconds by 3,600, then add them to the degrees:
+
+Decimal degrees = 37 + 14/60 + 25/3,600
+
+Adding the three parts gives 37 + 0.233333… + 0.006944… = approximately 37.240278°.
+
+**Result: approximately 37.240278°.** Retain the full value in intermediate calculations if the survey or instrument specification requires more precision.
+:::
+
+## 6. Degrees, minutes and seconds (DMS)
+
+The notation **degrees, minutes and seconds (DMS)** expresses one angle using three fields. The degree field is the whole-degree part, the minute field is between 0 and 59, and the second field is between 0 and 59 for a normalized representation. For example, 42° 22′ 30″ is an angle of 42 degrees, 22 arcminutes and 30 arcseconds.
+
+To convert DMS to decimal degrees, use:
+
+**Decimal degrees = D + M/60 + S/3,600**
+
+where D is degrees, M is arcminutes and S is arcseconds. For a signed angle, apply the sign to the complete angle rather than attaching a negative sign to only one component. In a compass bearing, preserve the directional letters separately; converting the numerical part to decimal degrees does not remove its quadrant.
+
+To convert decimal degrees to DMS, take the whole-number part as degrees. Multiply the fractional remainder by 60 to obtain minutes. Take the whole-number part of the minutes, then multiply the remaining fractional minute by 60 to obtain seconds. Round seconds only at the end. If rounding produces 60 seconds, carry one minute; if minutes become 60, carry one degree.
+
+::: example Convert 42.375 degrees to DMS
+The whole-number part is 42°, leaving 0.375°.
+
+Minutes = 0.375 × 60 = 22.5′. The whole-minute part is 22′, leaving 0.5′.
+
+Seconds = 0.5 × 60 = 30″.
+
+**Result: 42° 22′ 30″.** The conversion is exact for this decimal input.
+:::
+
+## 7. Milliradians and small-angle measurements
+
+A **milliradian (mrad)** is one-thousandth of a radian:
+
+**1 rad = 1,000 mrad**
+
+Milliradians are useful when describing small angular changes, instrument alignment, optical systems and some engineering measurements. The prefix milli means one-thousandth, so the relationship is exact. Convert milliradians to radians by dividing by 1,000; convert radians to milliradians by multiplying by 1,000.
+
+Do not confuse the milliradian with every unit called a mil. Different historical and national systems have defined angular mils differently. A NATO angular mil, for example, divides a full circle into 6,400 parts, while a milliradian is defined as exactly 0.001 rad. The labels can look similar but are not interchangeable unless the specific convention is known.
+
+Very small angles are also reported in milliarcseconds in astronomy. One milliarcsecond is one-thousandth of an arcsecond. The prefix and base unit should be read together: milliarcseconds are not milliradians.
+
+## 8. Common angle conversion table
+
+The following values provide useful checks when converting between common units.
+
+| Angle | Degrees | Radians | Gon |
+|---|---:|---:|---:|
+| Full revolution | 360° | 2π | 400 gon |
+| Half revolution | 180° | π | 200 gon |
+| Right angle | 90° | π/2 | 100 gon |
+| 45-degree angle | 45° | π/4 | 50 gon |
+| 30-degree angle | 30° | π/6 | 33.333… gon |
+| 1 degree | 1° | π/180 | 1.111… gon |
+
+The exact forms are useful for mathematical work. The decimal forms are useful for displays and data exchange, provided the rounding precision is clear. A conversion result should not imply that an instrument measured an angle to more precision than its resolution or calibration supports.
+
+## 9. Choosing the right angle unit
+
+Use **radians** when a mathematical or physical formula is defined in radians, especially in calculus, trigonometry, oscillations and rotational motion. Many programming libraries also expect radians for trigonometric functions. Check the function documentation: some spreadsheet and calculator functions accept degrees, while many programming-language math libraries use radians.
+
+Use **degrees** when communicating everyday directions, geometric drawings, navigation instructions or measurements that are conventionally expressed in degrees. Degrees are familiar to a broad audience and easy to compare with compass directions.
+
+Use **gon** when a surveying or engineering workflow specifies it. The 100-gon right angle can make some decimal angle calculations convenient, but a file that mixes gon and degrees without explicit unit labels is vulnerable to serious mistakes.
+
+Use **DMS** when a survey, coordinate record, map, navigation system or legacy dataset specifies degrees, minutes and seconds. Preserve the prime and double-prime symbols or use clearly named fields to distinguish angular minutes and seconds from time.
+
+Use **arcminutes or arcseconds** when angles are small enough that decimal degrees would be cumbersome, as in optical alignment and astronomy. Use milliarcseconds or other submultiples when the source's precision and measurement method justify them.
+
+## 10. Common mistakes and quality checks
+
+**Forgetting the calculator mode.** A calculator in degree mode and a formula expecting radians can give different results. Confirm the mode before evaluating trigonometric expressions.
+
+**Using the wrong factor.** Degrees to radians uses π/180, while radians to degrees uses 180/π. Reversing these factors gives an incorrect answer. Test a known right angle: it must convert to π/2 rad and 90°.
+
+**Treating DMS as decimal notation.** The value 12° 30′ is 12.5°, not 12.30°. Minutes are sexagesimal subdivisions, not digits after the decimal point.
+
+**Confusing angular minutes with time.** The prime and double-prime symbols refer to angle when attached to degrees. In a time value, minutes and seconds are different quantities.
+
+**Rounding too early.** Carry extra digits through intermediate steps, then round once at the end. For a long baseline or precision instrument, premature rounding can create a measurable discrepancy.
+
+**Assuming all mils are milliradians.** Check the system's definition. A named mil convention may divide a full turn into a fixed number of units that is not exactly 2π × 1,000.
+
+**Omitting the unit.** A bare value such as 1.2 is ambiguous. Write 1.2 rad, 1.2°, or 1.2 gon, and identify the unit in tables, exports and calculation inputs.
+
+A reliable quality check is to convert a result back to the original unit and compare it within the expected rounding tolerance. Also verify the scale using a benchmark: 90° must equal π/2 rad and 100 gon. If those checks fail, inspect the units, formula direction and calculator mode before trusting the output.
+
+## 11. Frequently asked questions
+
+### How many radians are in 360 degrees?
+
+A complete revolution is exactly 2π radians. This follows because the circumference of a circle is 2πr and the radian measure is arc length divided by radius.
+
+### Is a radian bigger than a degree?
+
+Yes. One radian is approximately 57.2958 degrees. A radian is therefore a much larger unit than one degree, and fewer radians than degrees are needed to describe the same turn.
+
+### How many gon are in a right angle?
+
+A right angle is exactly 100 gon. A full revolution is 400 gon, so one gon equals 0.9°.
+
+### How many arcseconds are in one degree?
+
+There are 60 arcminutes in a degree and 60 arcseconds in an arcminute. Therefore one degree equals 3,600 arcseconds.
+
+### Is 1 milliradian the same as 1 mil?
+
+Not necessarily. A milliradian is exactly 0.001 rad. A mil may refer to a different convention, such as a system that divides a full circle into 6,400 parts. Always check the definition supplied with the instrument or document.
+
+### Do programming languages use degrees or radians?
+
+Many standard mathematical libraries expect radians for trigonometric functions, but some calculators, spreadsheets and domain-specific tools offer degree-based functions or selectable modes. Read the function documentation and convert explicitly when needed.
+
+### How do I avoid DMS conversion errors?
+
+Divide minutes by 60 and seconds by 3,600 when converting to decimal degrees. For the reverse conversion, extract degrees, then minutes, then seconds, carrying any rounded value of 60 into the next field. Do not treat DMS as ordinary decimal digits.
+
+## Conclusion
+
+Degrees, radians, gon, arcminutes and arcseconds are alternative ways to express plane angle. Their relationships are exact: 360° = 2π rad = 400 gon, and each degree contains 60 arcminutes or 3,600 arcseconds. Radians are the coherent SI unit and are essential in many mathematical and scientific formulas, while degrees and DMS remain common in practical measurement and navigation.
+
+The safest conversion method is to write the starting unit, apply the matching formula, retain precision during the calculation and label the result. When a dataset uses gon, mils or DMS, confirm the convention before processing it. For direct conversions, use the [Universal Converter Angle Converter](/angle-converter/). For bearings, azimuths and north-referenced direction angles, see the [Bearings and Azimuths guide](/bearings-and-azimuths-info.html).
+
+## References and further reading
+
+1. Bureau International des Poids et Mesures (BIPM), *The International System of Units (SI Brochure)*, 9th edition, updated 2026. The brochure identifies the radian as the coherent SI unit for plane angle and discusses units used with the SI. https://www.bipm.org/en/publications/si-brochure
+2. National Institute of Standards and Technology (NIST), *Guide to the SI, Appendix B.9: Factors for units listed by kind of quantity or field of science*. Includes conversion factors for degrees, gon, arcminutes, arcseconds, revolutions and mils. https://www.nist.gov/pml/special-publication-811/nist-guide-si-appendix-b-conversion-factors/nist-guide-si-appendix-b9
+3. National Institute of Standards and Technology (NIST), *SP 330: The International System of Units (SI), Section 5*. Explains the plane-angle quantity and radian. https://www.nist.gov/pml/special-publication-330/sp-330-section-5
+
+*Technical note: This guide covers plane-angle units and common conversions. It does not define a particular surveying, navigation or military mil convention. Follow the instrument manual, project specification or applicable measurement standard when a specialized angular convention is required.*
