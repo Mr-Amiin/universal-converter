@@ -6243,7 +6243,30 @@ if (converterTitle) setTranslatedText(converterTitle, `${fromName} → ${toName}
 const heroP = document.querySelector(".hero-content p");
 if (heroP && category) {
 const localized = buildConversionDescription(category, fromUnit, toUnit);
-if (localized) setTranslatedText(heroP, localized);
+if (localized) {
+const original = originalHtml(heroP);
+heroP.innerHTML = original;
+
+// Translate only the opening description. Preserve the page's exact
+// conversion equation, remaining English explanation and existing link.
+const leadNode = Array.from(heroP.childNodes).find(
+(node) => node.nodeType === Node.TEXT_NODE && node.textContent.trim()
+);
+
+if (leadNode) {
+const originalLead = leadNode.textContent;
+const factorMatch = originalLead.match(/\([^)]*=[^)]*\)/);
+
+if (factorMatch && /^Convert\b/i.test(originalLead.trim())) {
+const translatedLead = localized.replace(/[.!?。！？]\s*$/u, "");
+const remainingText = originalLead.slice(
+factorMatch.index + factorMatch[0].length
+);
+
+leadNode.textContent = `${translatedLead} ${factorMatch[0]}${remainingText}`;
+}
+}
+}
 }
 }
 
